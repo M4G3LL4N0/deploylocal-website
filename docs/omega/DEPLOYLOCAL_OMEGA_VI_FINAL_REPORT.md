@@ -42,6 +42,13 @@ beyond its evidence.
    This corroborates the founder's rejection.
 4. **Production has a real defect.** `/privacy` and `/terms` are linked
    from 54 pages but return 404; both are also listed in the sitemap.
+5. **Accessibility baseline is weak.** An axe-core pass over the ten
+   flagship routes found 8 violation types. The home page alone has 45
+   colour-contrast nodes; the portfolio has an ARIA-prohibited attribute;
+   remodeling (6), restaurants (5), med-spas (3), automation lab (4) and
+   pricing (2) also have contrast failures.
+6. **All 101 reachable public routes render without horizontal overflow**
+   at 1440px desktop, and none crashed.
 
 ## Not completed
 

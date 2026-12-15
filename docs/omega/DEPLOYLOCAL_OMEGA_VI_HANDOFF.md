@@ -47,6 +47,12 @@ static uploads. The mirror re-creates the served output.
   both URLs. Fix required.
 - Home page logs 3 console errors; portfolio 1 (captured in
   `screenshots/*/capture-report.json`).
+- axe-core (WCAG 2.x A/AA tags) on 10 flagship routes: 8 violation types.
+  Home: 45 colour-contrast nodes across nearly every muted text style.
+  Portfolio: 1 `aria-prohibited-attr`. Remodeling 6, restaurants 5,
+  med-spas 3, automation lab 4, pricing 2 contrast nodes. Artifact:
+  `artifacts/accessibility.json`. Fix by auditing the colour tokens in
+  `styles.css` against AA contrast, not by spot-patching elements.
 
 ## Commands
 

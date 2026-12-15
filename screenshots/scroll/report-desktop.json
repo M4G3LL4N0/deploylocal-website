@@ -1,0 +1,82 @@
+[
+  {
+    "route": "/examples/hvac/",
+    "checkpoint": 0,
+    "file": "screenshots/scroll/examples-hvac/000.png",
+    "scrollY": 0,
+    "stuck": 0,
+    "visibleText": 1437
+  },
+  {
+    "route": "/examples/hvac/",
+    "checkpoint": 0.25,
+    "file": "screenshots/scroll/examples-hvac/025.png",
+    "scrollY": 434,
+    "stuck": 0,
+    "visibleText": 1437
+  },
+  {
+    "route": "/examples/hvac/",
+    "checkpoint": 0.5,
+    "file": "screenshots/scroll/examples-hvac/050.png",
+    "scrollY": 867,
+    "stuck": 0,
+    "visibleText": 1437
+  },
+  {
+    "route": "/examples/hvac/",
+    "checkpoint": 0.75,
+    "file": "screenshots/scroll/examples-hvac/075.png",
+    "scrollY": 1301,
+    "stuck": 0,
+    "visibleText": 1437
+  },
+  {
+    "route": "/examples/hvac/",
+    "checkpoint": 1,
+    "file": "screenshots/scroll/examples-hvac/100.png",
+    "scrollY": 1734,
+    "stuck": 0,
+    "visibleText": 1437
+  },
+  {
+    "route": "/examples/restaurants/",
+    "checkpoint": 0,
+    "file": "screenshots/scroll/examples-restaurants/000.png",
+    "scrollY": 0,
+    "stuck": 0,
+    "visibleText": 1931
+  },
+  {
+    "route": "/examples/restaurants/",
+    "checkpoint": 0.25,
+    "file": "screenshots/scroll/examples-restaurants/025.png",
+    "scrollY": 301,
+    "stuck": 0,
+    "visibleText": 1931
+  },
+  {
+    "route": "/examples/restaurants/",
+    "checkpoint": 0.5,
+    "file": "screenshots/scroll/examples-restaurants/050.png",
+    "scrollY": 602,
+    "stuck": 0,
+    "visibleText": 1931
+  },
+  {
+    "route": "/examples/restaurants/",
+    "checkpoint": 0.75,
+    "file": "screenshots/scroll/examples-restaurants/075.png",
+    "scrollY": 903,
+    "stuck": 0,
+    "visibleText": 1931
+  },
+  {
+    "route": "/examples/restaurants/",
+    "checkpoint": 1,
+    "file": "screenshots/scroll/examples-restaurants/100.png",
+    "scrollY": 1204,
+    "stuck": 0,
+    "visibleText": 1931
+  }
+]

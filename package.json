@@ -15,7 +15,9 @@
     "mirror:site": "python3 tools/mirror_site.py",
     "vendor:skills": "bash tools/vendor_scrolltide_skills.sh /tmp/skillrev",
     "test:accessibility": "node tools/test_pages.mjs --routes all",
-    "test:accessibility:flagship": "node tools/test_pages.mjs --routes flagship"
+    "test:accessibility:flagship": "node tools/test_pages.mjs --routes flagship",
+    "capture:scroll": "node tools/capture_scroll.mjs --routes flagship --viewport desktop",
+    "capture:scroll:mobile": "node tools/capture_scroll.mjs --routes flagship --viewport mobile"
   },
   "devDependencies": {
     "axe-core": "^4.14.1",

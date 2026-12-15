@@ -1,7 +1,7 @@
 {
   "viewport": "mobile",
-  "capturedAt": "2026-12-15T04:00:19.704Z",
-  "total": 16,
+  "capturedAt": "2026-12-15T04:07:44.253Z",
+  "total": 101,
   "failed": 0,
   "routes": [
     {
@@ -10,9 +10,9 @@
       "screenshot": "screenshots/mobile/home.png",
       "horizontalOverflow": 0,
       "consoleErrors": [
-        "Blocked script execution in 'http://127.0.0.1:4173/examples/hvac/' because the document's frame is sandboxed and the 'allow-scripts' permission is not set.",
+        "Blocked script execution in 'http://127.0.0.1:4173/examples/law-firms/' because the document's frame is sandboxed and the 'allow-scripts' permission is not set.",
         "Blocked script execution in 'http://127.0.0.1:4173/examples/restaurants/' because the document's frame is sandboxed and the 'allow-scripts' permission is not set.",
-        "Blocked script execution in 'http://127.0.0.1:4173/examples/law-firms/' because the document's frame is sandboxed and the 'allow-scripts' permission is not set."
+        "Blocked script execution in 'http://127.0.0.1:4173/examples/hvac/' because the document's frame is sandboxed and the 'allow-scripts' permission is not set."
       ],
       "pageErrors": []
     },
@@ -27,14 +27,6 @@
       "pageErrors": []
     },
     {
-      "route": "/pricing/",
-      "status": 200,
-      "screenshot": "screenshots/mobile/pricing.png",
-      "horizontalOverflow": 0,
-      "consoleErrors": [],
-      "pageErrors": []
-    },
-    {
       "route": "/automation-lab/",
       "status": 200,
       "screenshot": "screenshots/mobile/automation-lab.png",
@@ -43,57 +35,17 @@
       "pageErrors": []
     },
     {
-      "route": "/examples/remodeling/",
+      "route": "/pricing/",
       "status": 200,
-      "screenshot": "screenshots/mobile/examples-remodeling.png",
+      "screenshot": "screenshots/mobile/pricing.png",
       "horizontalOverflow": 0,
       "consoleErrors": [],
       "pageErrors": []
     },
     {
-      "route": "/examples/hvac/",
+      "route": "/help/",
       "status": 200,
-      "screenshot": "screenshots/mobile/examples-hvac.png",
-      "horizontalOverflow": 0,
-      "consoleErrors": [],
-      "pageErrors": []
-    },
-    {
-      "route": "/examples/auto-detailing/",
-      "status": 200,
-      "screenshot": "screenshots/mobile/examples-auto-detailing.png",
-      "horizontalOverflow": 0,
-      "consoleErrors": [],
-      "pageErrors": []
-    },
-    {
-      "route": "/examples/restaurants/",
-      "status": 200,
-      "screenshot": "screenshots/mobile/examples-restaurants.png",
-      "horizontalOverflow": 0,
-      "consoleErrors": [],
-      "pageErrors": []
-    },
-    {
-      "route": "/examples/med-spas/",
-      "status": 200,
-      "screenshot": "screenshots/mobile/examples-med-spas.png",
-      "horizontalOverflow": 0,
-      "consoleErrors": [],
-      "pageErrors": []
-    },
-    {
-      "route": "/examples/accounting/",
-      "status": 200,
-      "screenshot": "screenshots/mobile/examples-accounting.png",
-      "horizontalOverflow": 0,
-      "consoleErrors": [],
-      "pageErrors": []
-    },
-    {
-      "route": "/industries/remodeling/",
-      "status": 200,
-      "screenshot": "screenshots/mobile/industries-remodeling.png",
+      "screenshot": "screenshots/mobile/help.png",
       "horizontalOverflow": 0,
       "consoleErrors": [],
       "pageErrors": []
@@ -107,6 +59,286 @@
       "pageErrors": []
     },
     {
+      "route": "/examples/hvac/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-hvac.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/plumbing/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-plumbing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/plumbing/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-plumbing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/roofing/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-roofing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/roofing/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-roofing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/electrical/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-electrical.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/electrical/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-electrical.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/remodeling/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-remodeling.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/remodeling/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-remodeling.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/landscaping/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-landscaping.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/landscaping/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-landscaping.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/pest-control/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-pest-control.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pest-control/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-pest-control.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/garage-doors/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-garage-doors.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-garage-doors.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/pool-services/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-pool-services.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-pool-services.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/locksmith/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-locksmith.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/locksmith/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-locksmith.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/handyman/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-handyman.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/handyman/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-handyman.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/appliance-repair/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-appliance-repair.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/appliance-repair/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-appliance-repair.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/flooring/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-flooring.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/flooring/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-flooring.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/painting/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-painting.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/painting/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-painting.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/architecture/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-architecture.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-architecture.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/commercial-construction/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-commercial-construction.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-commercial-construction.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/solar-installation/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-solar-installation.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-solar-installation.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/auto-repair/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-auto-repair.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-auto-repair.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
       "route": "/industries/auto-detailing/",
       "status": 200,
       "screenshot": "screenshots/mobile/industries-auto-detailing.png",
@@ -115,9 +347,121 @@
       "pageErrors": []
     },
     {
-      "route": "/industries/restaurants/",
+      "route": "/examples/auto-detailing/",
       "status": 200,
-      "screenshot": "screenshots/mobile/industries-restaurants.png",
+      "screenshot": "screenshots/mobile/examples-auto-detailing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/mobile-mechanics/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-mobile-mechanics.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/mobile-mechanics/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-mobile-mechanics.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/towing/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-towing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/towing/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-towing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/cleaning/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-cleaning.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/cleaning/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-cleaning.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/moving/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-moving.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/moving/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-moving.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/laundromats/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-laundromats.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/laundromats/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-laundromats.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/pet-grooming/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-pet-grooming.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-pet-grooming.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/dog-training/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-dog-training.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-dog-training.png",
       "horizontalOverflow": 0,
       "consoleErrors": [],
       "pageErrors": []
@@ -131,9 +475,345 @@
       "pageErrors": []
     },
     {
+      "route": "/examples/med-spas/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-med-spas.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/hair-salons/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-hair-salons.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/hair-salons/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-hair-salons.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/barbershops/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-barbershops.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-barbershops.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/nail-salons/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-nail-salons.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/nail-salons/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-nail-salons.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/fitness/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-fitness.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-fitness.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/photography/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-photography.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-photography.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/restaurants/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-restaurants.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/restaurants/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-restaurants.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/coffee-shops/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-coffee-shops.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/coffee-shops/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-coffee-shops.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/catering/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-catering.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-catering.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/wedding-venues/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-wedding-venues.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-wedding-venues.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/independent-hotels/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-independent-hotels.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/independent-hotels/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-independent-hotels.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/vacation-rentals/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-vacation-rentals.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/vacation-rentals/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-vacation-rentals.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/real-estate/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-real-estate.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-real-estate.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/property-management/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-property-management.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/property-management/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-property-management.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/law-firms/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-law-firms.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-law-firms.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
       "route": "/industries/accounting/",
       "status": 200,
       "screenshot": "screenshots/mobile/industries-accounting.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/accounting/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-accounting.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/dentistry/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-dentistry.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-dentistry.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/veterinary-practices/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-veterinary-practices.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/veterinary-practices/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-veterinary-practices.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/insurance/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-insurance.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/insurance/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-insurance.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/staffing/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-staffing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/staffing/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-staffing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/retail/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-retail.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-retail.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/e-commerce/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-e-commerce.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/e-commerce/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-e-commerce.png",
       "horizontalOverflow": 0,
       "consoleErrors": [],
       "pageErrors": []

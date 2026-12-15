@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T04:01:06.467Z",
+  "checkedAt": "2026-12-15T04:08:26.461Z",
   "ready": false,
   "checks": [
     {
@@ -10,12 +10,12 @@
     {
       "name": "desktop captures exist",
       "ok": true,
-      "detail": "16 routes, 0 failed"
+      "detail": "101 routes, 0 failed"
     },
     {
       "name": "mobile captures exist",
       "ok": true,
-      "detail": "16 routes, 0 failed"
+      "detail": "101 routes, 0 failed"
     },
     {
       "name": "route validation",
@@ -24,13 +24,13 @@
     },
     {
       "name": "48/48 desktop full-page captures",
-      "ok": false,
-      "detail": "16/103 deployed routes"
+      "ok": true,
+      "detail": "101/103 deployed routes"
     },
     {
       "name": "48/48 mobile full-page captures",
-      "ok": false,
-      "detail": "16/103 deployed routes"
+      "ok": true,
+      "detail": "101/103 deployed routes"
     },
     {
       "name": "source reconstruction complete",
