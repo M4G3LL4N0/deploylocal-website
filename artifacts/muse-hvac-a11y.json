@@ -1,0 +1,12 @@
+{
+  "checkedAt": "2026-12-15T05:32:04.197Z",
+  "routes": 1,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/hvac/",
+      "violations": [],
+      "links": 11
+    }
+  ]
+}

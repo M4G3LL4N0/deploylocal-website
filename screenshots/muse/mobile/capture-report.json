@@ -1,13 +1,13 @@
 {
   "viewport": "mobile",
-  "capturedAt": "2026-12-15T05:30:25.278Z",
+  "capturedAt": "2026-12-15T05:31:50.495Z",
   "total": 1,
   "failed": 0,
   "routes": [
     {
-      "route": "/examples/roofing/",
+      "route": "/examples/hvac/",
       "status": 200,
-      "screenshot": "screenshots/muse/mobile/examples-roofing.png",
+      "screenshot": "screenshots/muse/mobile/examples-hvac.png",
       "horizontalOverflow": 0,
       "consoleErrors": [],
       "pageErrors": []
