@@ -1,5 +1,165 @@
 [
   {
+    "route": "/",
+    "checkpoint": 0,
+    "file": "screenshots/scroll/home/000.png",
+    "scrollY": 0,
+    "stuck": 0,
+    "visibleText": 3810
+  },
+  {
+    "route": "/",
+    "checkpoint": 0.25,
+    "file": "screenshots/scroll/home/025.png",
+    "scrollY": 850,
+    "stuck": 0,
+    "visibleText": 3810
+  },
+  {
+    "route": "/",
+    "checkpoint": 0.5,
+    "file": "screenshots/scroll/home/050.png",
+    "scrollY": 1700,
+    "stuck": 0,
+    "visibleText": 3810
+  },
+  {
+    "route": "/",
+    "checkpoint": 0.75,
+    "file": "screenshots/scroll/home/075.png",
+    "scrollY": 2550,
+    "stuck": 0,
+    "visibleText": 3810
+  },
+  {
+    "route": "/",
+    "checkpoint": 1,
+    "file": "screenshots/scroll/home/100.png",
+    "scrollY": 3400,
+    "stuck": 0,
+    "visibleText": 3810
+  },
+  {
+    "route": "/portfolio/",
+    "checkpoint": 0,
+    "file": "screenshots/scroll/portfolio/000.png",
+    "scrollY": 0,
+    "stuck": 0,
+    "visibleText": 875
+  },
+  {
+    "route": "/portfolio/",
+    "checkpoint": 0.25,
+    "file": "screenshots/scroll/portfolio/025.png",
+    "scrollY": 0,
+    "stuck": 0,
+    "visibleText": 875
+  },
+  {
+    "route": "/portfolio/",
+    "checkpoint": 0.5,
+    "file": "screenshots/scroll/portfolio/050.png",
+    "scrollY": 0,
+    "stuck": 0,
+    "visibleText": 875
+  },
+  {
+    "route": "/portfolio/",
+    "checkpoint": 0.75,
+    "file": "screenshots/scroll/portfolio/075.png",
+    "scrollY": 0,
+    "stuck": 0,
+    "visibleText": 875
+  },
+  {
+    "route": "/portfolio/",
+    "checkpoint": 1,
+    "file": "screenshots/scroll/portfolio/100.png",
+    "scrollY": 0,
+    "stuck": 0,
+    "visibleText": 875
+  },
+  {
+    "route": "/automation-lab/",
+    "checkpoint": 0,
+    "file": "screenshots/scroll/automation-lab/000.png",
+    "scrollY": 0,
+    "stuck": 0,
+    "visibleText": 1310
+  },
+  {
+    "route": "/automation-lab/",
+    "checkpoint": 0.25,
+    "file": "screenshots/scroll/automation-lab/025.png",
+    "scrollY": 110,
+    "stuck": 0,
+    "visibleText": 1310
+  },
+  {
+    "route": "/automation-lab/",
+    "checkpoint": 0.5,
+    "file": "screenshots/scroll/automation-lab/050.png",
+    "scrollY": 219,
+    "stuck": 0,
+    "visibleText": 1310
+  },
+  {
+    "route": "/automation-lab/",
+    "checkpoint": 0.75,
+    "file": "screenshots/scroll/automation-lab/075.png",
+    "scrollY": 329,
+    "stuck": 0,
+    "visibleText": 1310
+  },
+  {
+    "route": "/automation-lab/",
+    "checkpoint": 1,
+    "file": "screenshots/scroll/automation-lab/100.png",
+    "scrollY": 438,
+    "stuck": 0,
+    "visibleText": 1310
+  },
+  {
+    "route": "/examples/remodeling/",
+    "checkpoint": 0,
+    "file": "screenshots/scroll/examples-remodeling/000.png",
+    "scrollY": 0,
+    "stuck": 0,
+    "visibleText": 2549
+  },
+  {
+    "route": "/examples/remodeling/",
+    "checkpoint": 0.25,
+    "file": "screenshots/scroll/examples-remodeling/025.png",
+    "scrollY": 492,
+    "stuck": 0,
+    "visibleText": 2549
+  },
+  {
+    "route": "/examples/remodeling/",
+    "checkpoint": 0.5,
+    "file": "screenshots/scroll/examples-remodeling/050.png",
+    "scrollY": 985,
+    "stuck": 0,
+    "visibleText": 2549
+  },
+  {
+    "route": "/examples/remodeling/",
+    "checkpoint": 0.75,
+    "file": "screenshots/scroll/examples-remodeling/075.png",
+    "scrollY": 1477,
+    "stuck": 0,
+    "visibleText": 2549
+  },
+  {
+    "route": "/examples/remodeling/",
+    "checkpoint": 1,
+    "file": "screenshots/scroll/examples-remodeling/100.png",
+    "scrollY": 1969,
+    "stuck": 0,
+    "visibleText": 2549
+  },
+  {
     "route": "/examples/hvac/",
     "checkpoint": 0,
     "file": "screenshots/scroll/examples-hvac/000.png",
@@ -40,6 +200,46 @@
     "visibleText": 1437
   },
   {
+    "route": "/examples/auto-detailing/",
+    "checkpoint": 0,
+    "file": "screenshots/scroll/examples-auto-detailing/000.png",
+    "scrollY": 0,
+    "stuck": 0,
+    "visibleText": 1574
+  },
+  {
+    "route": "/examples/auto-detailing/",
+    "checkpoint": 0.25,
+    "file": "screenshots/scroll/examples-auto-detailing/025.png",
+    "scrollY": 408,
+    "stuck": 0,
+    "visibleText": 1574
+  },
+  {
+    "route": "/examples/auto-detailing/",
+    "checkpoint": 0.5,
+    "file": "screenshots/scroll/examples-auto-detailing/050.png",
+    "scrollY": 817,
+    "stuck": 0,
+    "visibleText": 1574
+  },
+  {
+    "route": "/examples/auto-detailing/",
+    "checkpoint": 0.75,
+    "file": "screenshots/scroll/examples-auto-detailing/075.png",
+    "scrollY": 1225,
+    "stuck": 0,
+    "visibleText": 1574
+  },
+  {
+    "route": "/examples/auto-detailing/",
+    "checkpoint": 1,
+    "file": "screenshots/scroll/examples-auto-detailing/100.png",
+    "scrollY": 1633,
+    "stuck": 0,
+    "visibleText": 1574
+  },
+  {
     "route": "/examples/restaurants/",
     "checkpoint": 0,
     "file": "screenshots/scroll/examples-restaurants/000.png",
@@ -78,5 +278,85 @@
     "scrollY": 1204,
     "stuck": 0,
     "visibleText": 1931
+  },
+  {
+    "route": "/examples/med-spas/",
+    "checkpoint": 0,
+    "file": "screenshots/scroll/examples-med-spas/000.png",
+    "scrollY": 0,
+    "stuck": 0,
+    "visibleText": 2067
+  },
+  {
+    "route": "/examples/med-spas/",
+    "checkpoint": 0.25,
+    "file": "screenshots/scroll/examples-med-spas/025.png",
+    "scrollY": 420,
+    "stuck": 0,
+    "visibleText": 2067
+  },
+  {
+    "route": "/examples/med-spas/",
+    "checkpoint": 0.5,
+    "file": "screenshots/scroll/examples-med-spas/050.png",
+    "scrollY": 841,
+    "stuck": 0,
+    "visibleText": 2067
+  },
+  {
+    "route": "/examples/med-spas/",
+    "checkpoint": 0.75,
+    "file": "screenshots/scroll/examples-med-spas/075.png",
+    "scrollY": 1261,
+    "stuck": 0,
+    "visibleText": 2067
+  },
+  {
+    "route": "/examples/med-spas/",
+    "checkpoint": 1,
+    "file": "screenshots/scroll/examples-med-spas/100.png",
+    "scrollY": 1681,
+    "stuck": 0,
+    "visibleText": 2067
+  },
+  {
+    "route": "/examples/accounting/",
+    "checkpoint": 0,
+    "file": "screenshots/scroll/examples-accounting/000.png",
+    "scrollY": 0,
+    "stuck": 0,
+    "visibleText": 2009
+  },
+  {
+    "route": "/examples/accounting/",
+    "checkpoint": 0.25,
+    "file": "screenshots/scroll/examples-accounting/025.png",
+    "scrollY": 417,
+    "stuck": 0,
+    "visibleText": 2009
+  },
+  {
+    "route": "/examples/accounting/",
+    "checkpoint": 0.5,
+    "file": "screenshots/scroll/examples-accounting/050.png",
+    "scrollY": 834,
+    "stuck": 0,
+    "visibleText": 2009
+  },
+  {
+    "route": "/examples/accounting/",
+    "checkpoint": 0.75,
+    "file": "screenshots/scroll/examples-accounting/075.png",
+    "scrollY": 1251,
+    "stuck": 0,
+    "visibleText": 2009
+  },
+  {
+    "route": "/examples/accounting/",
+    "checkpoint": 1,
+    "file": "screenshots/scroll/examples-accounting/100.png",
+    "scrollY": 1668,
+    "stuck": 0,
+    "visibleText": 2009
   }
 ]
