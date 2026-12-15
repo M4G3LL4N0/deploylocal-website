@@ -1,0 +1,1430 @@
+[
+  {
+    "path": "src/src/admin/admin.js",
+    "safePath": "src/src/admin/admin.js",
+    "uid": "6dcf73cf068f595c8085fad3afcddfdcd1c42248",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/admin/index.html",
+    "safePath": "src/src/admin/index.html",
+    "uid": "f4494c80270f66b887fc34d3799fedba2fcc4308",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/api/config.js",
+    "safePath": "src/src/api/config.js",
+    "uid": "d0afd439da0877e7e095c763abdaee91268215e5",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/api/create-invoice.js",
+    "safePath": "src/src/api/create-invoice.js",
+    "uid": "999a8b9b3fcef10f0fa6a7c6f9be54d6562721af",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/api/invite-client.js",
+    "safePath": "src/src/api/invite-client.js",
+    "uid": "c4b1782ed821859a5fb6d1c735a5fc2956334c46",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/api/stripe-webhook.js",
+    "safePath": "src/src/api/stripe-webhook.js",
+    "uid": "af1d7347782d7b2aaead01a87cc225f13aac41c2",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/apple-touch-icon.png",
+    "safePath": "src/src/apple-touch-icon.png",
+    "uid": "98dcd2bc2f400946a3ef9b155ccf59cf243f4e4a",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/accounting/gallery-1.webp",
+    "safePath": "src/src/assets/omega/flagships/accounting/gallery-1.webp",
+    "uid": "60b72d30507aef9e28b57753e58037b30d2f76fd",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/accounting/gallery-2.webp",
+    "safePath": "src/src/assets/omega/flagships/accounting/gallery-2.webp",
+    "uid": "84ac061de13bc15c9545b110d831aea5bdfc5cba",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/accounting/gallery-3.webp",
+    "safePath": "src/src/assets/omega/flagships/accounting/gallery-3.webp",
+    "uid": "972e1c9d42ed7fea6ed90f9468e1eb164b157fec",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/accounting/gallery-4.webp",
+    "safePath": "src/src/assets/omega/flagships/accounting/gallery-4.webp",
+    "uid": "64d8bc28f813525b46b3206f9121ccb336363c01",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/accounting/hero.webp",
+    "safePath": "src/src/assets/omega/flagships/accounting/hero.webp",
+    "uid": "d86b87b6a24948b5f831ee00b450e286f5ba5e01",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/auto-detailing/gallery-1.webp",
+    "safePath": "src/src/assets/omega/flagships/auto-detailing/gallery-1.webp",
+    "uid": "8db4bdf03228f32deef043d5d5ab472bea53b419",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/auto-detailing/gallery-2.webp",
+    "safePath": "src/src/assets/omega/flagships/auto-detailing/gallery-2.webp",
+    "uid": "e7ed6a209d50b1e93bf99037266b6cd549e3cc9b",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/auto-detailing/gallery-3.webp",
+    "safePath": "src/src/assets/omega/flagships/auto-detailing/gallery-3.webp",
+    "uid": "f87b665534598942b5a9e6cc57eabffd49673194",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/auto-detailing/gallery-4.webp",
+    "safePath": "src/src/assets/omega/flagships/auto-detailing/gallery-4.webp",
+    "uid": "8d007ea11b9f7a03be772fd96057d74dcf756e12",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/auto-detailing/hero.webp",
+    "safePath": "src/src/assets/omega/flagships/auto-detailing/hero.webp",
+    "uid": "49399abac8f67b65755755d9966a9ea0e8645673",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/hvac/gallery-1.webp",
+    "safePath": "src/src/assets/omega/flagships/hvac/gallery-1.webp",
+    "uid": "f6ffd5900ca37d3a14ccebd68c4260d0b464b010",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/hvac/gallery-2.webp",
+    "safePath": "src/src/assets/omega/flagships/hvac/gallery-2.webp",
+    "uid": "045c9b1ae1173203117fde9b21ad4e4f5ae99477",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/hvac/gallery-3.webp",
+    "safePath": "src/src/assets/omega/flagships/hvac/gallery-3.webp",
+    "uid": "077f0a3ee6517028b5128d938bb71a53184bb1c0",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/hvac/gallery-4.webp",
+    "safePath": "src/src/assets/omega/flagships/hvac/gallery-4.webp",
+    "uid": "e064bfc13bdd3901f1e885263ac7fce90e326ffa",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/hvac/hero.webp",
+    "safePath": "src/src/assets/omega/flagships/hvac/hero.webp",
+    "uid": "cc0e33e221634df6f681cdc0f24d6ba845691a86",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/med-spas/gallery-1.webp",
+    "safePath": "src/src/assets/omega/flagships/med-spas/gallery-1.webp",
+    "uid": "a93eb0613f83c67810a75dc2cfabc8f2b6062d42",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/med-spas/gallery-2.webp",
+    "safePath": "src/src/assets/omega/flagships/med-spas/gallery-2.webp",
+    "uid": "71e81e35a66c430400311e7ecae44a617bfe0b65",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/med-spas/gallery-3.webp",
+    "safePath": "src/src/assets/omega/flagships/med-spas/gallery-3.webp",
+    "uid": "0f8bc4957166cbe0fe9b3437cb65b64e4b89ee56",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/med-spas/gallery-4.webp",
+    "safePath": "src/src/assets/omega/flagships/med-spas/gallery-4.webp",
+    "uid": "8ade6c3c99a7def3ff3d0c918b2958ccc2fd9e3c",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/med-spas/hero.webp",
+    "safePath": "src/src/assets/omega/flagships/med-spas/hero.webp",
+    "uid": "81d489000bfba0615dcd00833603658061f72e75",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/remodeling/gallery-1.webp",
+    "safePath": "src/src/assets/omega/flagships/remodeling/gallery-1.webp",
+    "uid": "6409180283d7646361fdf594521781397c155bf9",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/remodeling/gallery-2.webp",
+    "safePath": "src/src/assets/omega/flagships/remodeling/gallery-2.webp",
+    "uid": "4eff14a99ab4b4521f8285623a7606db6b48f515",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/remodeling/gallery-3.webp",
+    "safePath": "src/src/assets/omega/flagships/remodeling/gallery-3.webp",
+    "uid": "8ec4de7c600b900753380ed251648115784883ee",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/remodeling/gallery-4.webp",
+    "safePath": "src/src/assets/omega/flagships/remodeling/gallery-4.webp",
+    "uid": "9632ef6fa89f3892047a96f7da7a608157a0b904",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/remodeling/hero.webp",
+    "safePath": "src/src/assets/omega/flagships/remodeling/hero.webp",
+    "uid": "cdb1d4a599eb25da66e685694f20c4ac8d4d7cea",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/restaurants/gallery-1.webp",
+    "safePath": "src/src/assets/omega/flagships/restaurants/gallery-1.webp",
+    "uid": "3dafc8ea5259110dddb19c907ac2d0562a22334f",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/restaurants/gallery-2.webp",
+    "safePath": "src/src/assets/omega/flagships/restaurants/gallery-2.webp",
+    "uid": "b09a2cf93073e7c9fa1d71ee53bc54a9b134ecaa",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/restaurants/gallery-3.webp",
+    "safePath": "src/src/assets/omega/flagships/restaurants/gallery-3.webp",
+    "uid": "34e529c87f78578a88922d257db14235c47636d0",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/restaurants/gallery-4.webp",
+    "safePath": "src/src/assets/omega/flagships/restaurants/gallery-4.webp",
+    "uid": "565a8266549be508ee5e973b447a1d037a913fc1",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/flagships/restaurants/hero.webp",
+    "safePath": "src/src/assets/omega/flagships/restaurants/hero.webp",
+    "uid": "4e0d0222f3f0ea298c289420ef00acd92430a4d3",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/industry/catering/hero.webp",
+    "safePath": "src/src/assets/omega/industry/catering/hero.webp",
+    "uid": "2488ac32dcfced8fa6903b872e9e31d77694f017",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/industry/coffee-shops/hero.webp",
+    "safePath": "src/src/assets/omega/industry/coffee-shops/hero.webp",
+    "uid": "d8b6c174bfdaa2b6f6edc3f41afc2461f718e51b",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/industry/independent-hotels/hero.webp",
+    "safePath": "src/src/assets/omega/industry/independent-hotels/hero.webp",
+    "uid": "539be680ae2af0874e91265d5cbefc5357f69e39",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/industry/property-management/hero.webp",
+    "safePath": "src/src/assets/omega/industry/property-management/hero.webp",
+    "uid": "556ad65023823fba8a992aea07de38d78ace8877",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/industry/real-estate/hero.webp",
+    "safePath": "src/src/assets/omega/industry/real-estate/hero.webp",
+    "uid": "313076b366cacece819bd2067121195e968739f3",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/industry/vacation-rentals/hero.webp",
+    "safePath": "src/src/assets/omega/industry/vacation-rentals/hero.webp",
+    "uid": "abe71a444cd644ff84009daf7f09603bc9b13a15",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/assets/omega/industry/wedding-venues/hero.webp",
+    "safePath": "src/src/assets/omega/industry/wedding-venues/hero.webp",
+    "uid": "399525d42b87ce1bb8fecb20336af5068cddf634",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/automation-lab/index.html",
+    "safePath": "src/src/automation-lab/index.html",
+    "uid": "b3496cb60963eef232ffc9d99fe0085203be9195",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/automation-lab/lab.js",
+    "safePath": "src/src/automation-lab/lab.js",
+    "uid": "3e65695b1a797df91a3487d09c06c91c5cba3b50",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/demos/apex-climate/favicon.svg",
+    "safePath": "src/src/demos/apex-climate/favicon.svg",
+    "uid": "60fc16505870548cd3f64dada3111d42dee442ee",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/demos/apex-climate/index.html",
+    "safePath": "src/src/demos/apex-climate/index.html",
+    "uid": "76930993825eced8141906c4761d6a66310138d3",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/demos/clearflow/favicon.svg",
+    "safePath": "src/src/demos/clearflow/favicon.svg",
+    "uid": "e5714d8bf54b67045e1ad1458fbfc2b1707fc0ad",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/demos/clearflow/index.html",
+    "safePath": "src/src/demos/clearflow/index.html",
+    "uid": "2e3d8b254fa39dbe0700bf5191efe3eff1cfc3eb",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/demos/demo-shared.js",
+    "safePath": "src/src/demos/demo-shared.js",
+    "uid": "3c408d29a79a0f916ca365d11119ffba589dd9a3",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/demos/demo.css",
+    "safePath": "src/src/demos/demo.css",
+    "uid": "0cafd081f955e676695facfd25c8b06a1ad8d72a",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/demos/forma/favicon.svg",
+    "safePath": "src/src/demos/forma/favicon.svg",
+    "uid": "7645ce8209ead27e1fe1cf19b0a8186a4bbb090a",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/demos/forma/index.html",
+    "safePath": "src/src/demos/forma/index.html",
+    "uid": "d1bba9512efd9a0414f22d2961835c72bb5c2563",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/demos/ridgeline/favicon.svg",
+    "safePath": "src/src/demos/ridgeline/favicon.svg",
+    "uid": "400b537b8af4144761fe3f43c0919ee11d8c8495",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/demos/ridgeline/index.html",
+    "safePath": "src/src/demos/ridgeline/index.html",
+    "uid": "826ffbe18f2bd6af05ad8efc9aabcb1c54107089",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/demos/terrain/favicon.svg",
+    "safePath": "src/src/demos/terrain/favicon.svg",
+    "uid": "e7d21c121b6635a365824c6dc8d792d36426604e",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/demos/terrain/index.html",
+    "safePath": "src/src/demos/terrain/index.html",
+    "uid": "f740ffc6eb8e53b69e02163dd53eeef5e8640407",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/demos/voltworks/favicon.svg",
+    "safePath": "src/src/demos/voltworks/favicon.svg",
+    "uid": "7ccbfc6f60acc07c70fdd317f58c2809dd01b6e1",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/demos/voltworks/index.html",
+    "safePath": "src/src/demos/voltworks/index.html",
+    "uid": "7baf1c6d5f5ac73574f71871c412ee8cb188596d",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/accounting/favicon.svg",
+    "safePath": "src/src/examples/accounting/favicon.svg",
+    "uid": "f696759bbb2c8e741a8b49a88e8ca060e752d462",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/accounting/index.html",
+    "safePath": "src/src/examples/accounting/index.html",
+    "uid": "e4f542f4c24a7d43af4cb55325573301658396fd",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/appliance-repair/favicon.svg",
+    "safePath": "src/src/examples/appliance-repair/favicon.svg",
+    "uid": "3994c82e0784e1d5dc42fb6f99ac26925e84dfb2",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/appliance-repair/index.html",
+    "safePath": "src/src/examples/appliance-repair/index.html",
+    "uid": "9687fc1d0d085d56e462d9a51fba33f74d4f6200",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/architecture/favicon.svg",
+    "safePath": "src/src/examples/architecture/favicon.svg",
+    "uid": "23f404b8d3d826e9de8d20263f8aadd77279bbc0",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/architecture/index.html",
+    "safePath": "src/src/examples/architecture/index.html",
+    "uid": "c1f1b8daed0f28b74e03d5fa3fba537c8f70549c",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/auto-detailing/favicon.svg",
+    "safePath": "src/src/examples/auto-detailing/favicon.svg",
+    "uid": "ffefb469046dcf3b5dd670a6bc6fd9927fa265fd",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/auto-detailing/index.html",
+    "safePath": "src/src/examples/auto-detailing/index.html",
+    "uid": "77711dd9bd867094f7795226aa7f0586228d2967",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/auto-repair/favicon.svg",
+    "safePath": "src/src/examples/auto-repair/favicon.svg",
+    "uid": "0256c301cf5b22e9ee67f8f11af520f81c3f03dc",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/auto-repair/index.html",
+    "safePath": "src/src/examples/auto-repair/index.html",
+    "uid": "b4191d2a7575310af384037d44fdf91a99cbd435",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/barbershops/favicon.svg",
+    "safePath": "src/src/examples/barbershops/favicon.svg",
+    "uid": "59f99beab1bdc70af2db6a5a2ab00c861024de0b",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/barbershops/index.html",
+    "safePath": "src/src/examples/barbershops/index.html",
+    "uid": "270cae4907c74bf353e603581cc7371be17f7f1f",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/beauty-wellness/index.html",
+    "safePath": "src/src/examples/beauty-wellness/index.html",
+    "uid": "27fbffd4a90b5628b01f272c135dc4c386b0bc5e",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/catering/favicon.svg",
+    "safePath": "src/src/examples/catering/favicon.svg",
+    "uid": "c039def68bfc246923a940b1373af3fc2753a356",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/catering/index.html",
+    "safePath": "src/src/examples/catering/index.html",
+    "uid": "305f8bb6b0e979c38775d56bd61581f5bb16077e",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/cleaning/favicon.svg",
+    "safePath": "src/src/examples/cleaning/favicon.svg",
+    "uid": "6e4f69919e4ffbea0a8f030ff64e1ede3a17d6d2",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/cleaning/index.html",
+    "safePath": "src/src/examples/cleaning/index.html",
+    "uid": "dc2a9ba080577fbf7c2c45f454ac569c7a8f218a",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/coffee-shops/favicon.svg",
+    "safePath": "src/src/examples/coffee-shops/favicon.svg",
+    "uid": "5066458914ae8e51384b9b3782ac99203f2598a4",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/coffee-shops/index.html",
+    "safePath": "src/src/examples/coffee-shops/index.html",
+    "uid": "e1b07c9d4d0099625aaf20fc190a38a08b50764e",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/commercial-construction/favicon.svg",
+    "safePath": "src/src/examples/commercial-construction/favicon.svg",
+    "uid": "4e3542b9d3bd51b9b9e9952c945821fadcfd849f",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/commercial-construction/index.html",
+    "safePath": "src/src/examples/commercial-construction/index.html",
+    "uid": "ac6e132151c244f91fc2d6fe408285e4104d7e57",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/commercial-services/index.html",
+    "safePath": "src/src/examples/commercial-services/index.html",
+    "uid": "df1195b82761b99f843abf3bc9bb2c8dcb1f49d0",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/dentistry/favicon.svg",
+    "safePath": "src/src/examples/dentistry/favicon.svg",
+    "uid": "106c9e19076e90a0365d95af92fe417c914f2d9d",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/dentistry/index.html",
+    "safePath": "src/src/examples/dentistry/index.html",
+    "uid": "bd1b0a22494e1b2331ecef9010d1fa06002120d7",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/dog-training/favicon.svg",
+    "safePath": "src/src/examples/dog-training/favicon.svg",
+    "uid": "21d491a059f383c157adff519b2d4a75cb350556",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/dog-training/index.html",
+    "safePath": "src/src/examples/dog-training/index.html",
+    "uid": "02b75dbf1993157db479017205c9a8526fb95646",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/e-commerce/favicon.svg",
+    "safePath": "src/src/examples/e-commerce/favicon.svg",
+    "uid": "6dcafda4cb6082fd346c60b249a01ec767f306f7",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/e-commerce/index.html",
+    "safePath": "src/src/examples/e-commerce/index.html",
+    "uid": "cfaa8a470a9d39a2458dadb895a8baf27fa1d7e2",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/electrical/favicon.svg",
+    "safePath": "src/src/examples/electrical/favicon.svg",
+    "uid": "d483c52edf362c538c395be19b073b2f87ae0295",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/electrical/index.html",
+    "safePath": "src/src/examples/electrical/index.html",
+    "uid": "b887ce140fbd4b90dfb551259e8b998a1ca80bac",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/fitness/favicon.svg",
+    "safePath": "src/src/examples/fitness/favicon.svg",
+    "uid": "89c181084b875517406e751f73ce40ea793bcc92",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/fitness/index.html",
+    "safePath": "src/src/examples/fitness/index.html",
+    "uid": "f37a4c016dedcde5fc573f3b314f4d09b3bb9e1c",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/flooring/favicon.svg",
+    "safePath": "src/src/examples/flooring/favicon.svg",
+    "uid": "ce4de91b73104cb9624073f588ee01b908880171",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/flooring/index.html",
+    "safePath": "src/src/examples/flooring/index.html",
+    "uid": "b8af6a75465a4d8c1ed89aa5380fbd826341828f",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/garage-doors/favicon.svg",
+    "safePath": "src/src/examples/garage-doors/favicon.svg",
+    "uid": "fab85263f527322ca4fd31fe6e660fe003b72db5",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/garage-doors/index.html",
+    "safePath": "src/src/examples/garage-doors/index.html",
+    "uid": "7d0db643bad460e712093bc36e11d7fbbc8d4a94",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/hair-salons/favicon.svg",
+    "safePath": "src/src/examples/hair-salons/favicon.svg",
+    "uid": "5cd79abb60775a34106c83f9620929ec2f4ab9f7",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/hair-salons/index.html",
+    "safePath": "src/src/examples/hair-salons/index.html",
+    "uid": "67474607a13e61decf5852a6193239004db6b8a3",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/handyman/favicon.svg",
+    "safePath": "src/src/examples/handyman/favicon.svg",
+    "uid": "1c981b3d2872b718d62f1afc7c829991a778547c",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/handyman/index.html",
+    "safePath": "src/src/examples/handyman/index.html",
+    "uid": "acb30cd380d39ea32ec93b34df08989250be5e53",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/hvac/favicon.svg",
+    "safePath": "src/src/examples/hvac/favicon.svg",
+    "uid": "d69987c72ac371349972b046f445a3b43af5f1ce",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/hvac/index.html",
+    "safePath": "src/src/examples/hvac/index.html",
+    "uid": "967be835d468f0f2ce115b8f4ce7ea16b9572274",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/independent-hotels/favicon.svg",
+    "safePath": "src/src/examples/independent-hotels/favicon.svg",
+    "uid": "6bca8b229baf588a3ccf5a25c0e1931a86db02d6",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/independent-hotels/index.html",
+    "safePath": "src/src/examples/independent-hotels/index.html",
+    "uid": "0a2bc4aa09e38e67719407374c0795d207d2234a",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/insurance/favicon.svg",
+    "safePath": "src/src/examples/insurance/favicon.svg",
+    "uid": "e156a51d622ccdb807c09b01055edc128e69c994",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/insurance/index.html",
+    "safePath": "src/src/examples/insurance/index.html",
+    "uid": "225a5583315c764aeeebf91199966a458aca5357",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/landscaping/favicon.svg",
+    "safePath": "src/src/examples/landscaping/favicon.svg",
+    "uid": "480d50310aef1a0bd5462abd8ecc9f138f82d899",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/landscaping/index.html",
+    "safePath": "src/src/examples/landscaping/index.html",
+    "uid": "2d931c4fcc6fee5e859de3a16f32600a7eaea917",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/laundromats/favicon.svg",
+    "safePath": "src/src/examples/laundromats/favicon.svg",
+    "uid": "939724f42e627da13c828a444534e0ea7c1427df",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/laundromats/index.html",
+    "safePath": "src/src/examples/laundromats/index.html",
+    "uid": "c96c2dc8f870a6c0769770ae6e9be16f63b6fe22",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/law-firms/favicon.svg",
+    "safePath": "src/src/examples/law-firms/favicon.svg",
+    "uid": "b2c3dea080fd5094b582e539da82a5dbee825392",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/law-firms/index.html",
+    "safePath": "src/src/examples/law-firms/index.html",
+    "uid": "50cf630eceebe488237875da5cb2964ed1d486ff",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/locksmith/favicon.svg",
+    "safePath": "src/src/examples/locksmith/favicon.svg",
+    "uid": "c7ff2dca787e53d2bea677ce57d860f69f99c3d1",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/locksmith/index.html",
+    "safePath": "src/src/examples/locksmith/index.html",
+    "uid": "bedbbe2c57ff3ace9d267538ba1e4ac3319966c8",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/med-spas/favicon.svg",
+    "safePath": "src/src/examples/med-spas/favicon.svg",
+    "uid": "f4c52e46d61559efcc05533c3d01a6da5a70eb47",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/med-spas/index.html",
+    "safePath": "src/src/examples/med-spas/index.html",
+    "uid": "a5f1c097475f52db13414085161e0bf5f7ecb675",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/mobile-mechanics/favicon.svg",
+    "safePath": "src/src/examples/mobile-mechanics/favicon.svg",
+    "uid": "98a7ccc05081ff91fe1177797d49c1b0ba8a8b36",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/mobile-mechanics/index.html",
+    "safePath": "src/src/examples/mobile-mechanics/index.html",
+    "uid": "e88ea106b3596b5e1b9f8250cc6461e3a6b3c965",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/moving/favicon.svg",
+    "safePath": "src/src/examples/moving/favicon.svg",
+    "uid": "c0e00f75783c13cf70a3300a5d63258a035ebec4",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/moving/index.html",
+    "safePath": "src/src/examples/moving/index.html",
+    "uid": "a55f2e8e4b118316111507cc986075c93a71bef8",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/nail-salons/favicon.svg",
+    "safePath": "src/src/examples/nail-salons/favicon.svg",
+    "uid": "6169d04f25cd04a48a4d4fd3d4795fb5edb237f0",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/nail-salons/index.html",
+    "safePath": "src/src/examples/nail-salons/index.html",
+    "uid": "75b24469f157cca6e37e01644d0f6451f241578a",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/painting/favicon.svg",
+    "safePath": "src/src/examples/painting/favicon.svg",
+    "uid": "54afd7c72c7f9cb47da067cd0b1b42b8084bc60c",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/painting/index.html",
+    "safePath": "src/src/examples/painting/index.html",
+    "uid": "891d3ce6475ee63281069dcc42547b7580781d2f",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/pest-control/favicon.svg",
+    "safePath": "src/src/examples/pest-control/favicon.svg",
+    "uid": "169f694c9e7d71252cc6fcfe92ac35ef5017d261",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/pest-control/index.html",
+    "safePath": "src/src/examples/pest-control/index.html",
+    "uid": "6ce58e13184f27335002f784fb0b78fc5f837bd0",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/pet-grooming/favicon.svg",
+    "safePath": "src/src/examples/pet-grooming/favicon.svg",
+    "uid": "7527228eb76f430770367ed1ebe0f5eb545829b1",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/pet-grooming/index.html",
+    "safePath": "src/src/examples/pet-grooming/index.html",
+    "uid": "daec10711a62d9618ba28b62ded008b06cf88927",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/pet-services/index.html",
+    "safePath": "src/src/examples/pet-services/index.html",
+    "uid": "9d67cdf8c9f0d6df4e8159c1e7a2c413c49c75df",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/photography/favicon.svg",
+    "safePath": "src/src/examples/photography/favicon.svg",
+    "uid": "60fa5cd7eb73b89686f24b5fa4a5095d3ad4a396",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/photography/index.html",
+    "safePath": "src/src/examples/photography/index.html",
+    "uid": "fb3a6e9b997727a613f048f0105b91ba47901db6",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/plumbing/favicon.svg",
+    "safePath": "src/src/examples/plumbing/favicon.svg",
+    "uid": "29ae244f1b365ba194029f5cc223dd78e8fba958",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/plumbing/index.html",
+    "safePath": "src/src/examples/plumbing/index.html",
+    "uid": "38792f0189942daf0b6c3d419d6c88c870191ae0",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/pool-services/favicon.svg",
+    "safePath": "src/src/examples/pool-services/favicon.svg",
+    "uid": "2e46210582e7c20910fe308e96db37dd144ba859",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/pool-services/index.html",
+    "safePath": "src/src/examples/pool-services/index.html",
+    "uid": "eb1f6c2300041af6f3ad5d4f1021c69ada0b0be4",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/pools-outdoor/index.html",
+    "safePath": "src/src/examples/pools-outdoor/index.html",
+    "uid": "3ccd3da4a90f5ee4c59210809c49b9104637c556",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/professional-services/index.html",
+    "safePath": "src/src/examples/professional-services/index.html",
+    "uid": "b369bae72327d57bc5fb892b5882fbc469837a23",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/property-management/favicon.svg",
+    "safePath": "src/src/examples/property-management/favicon.svg",
+    "uid": "4a921f456f931d00fa5f99d515e15581deb27377",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/property-management/index.html",
+    "safePath": "src/src/examples/property-management/index.html",
+    "uid": "725209776eb21089e21ddab91498a4827d88fc82",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/property-services/index.html",
+    "safePath": "src/src/examples/property-services/index.html",
+    "uid": "e5483780a95723c897d8386698d547d2272a9ed0",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/real-estate/favicon.svg",
+    "safePath": "src/src/examples/real-estate/favicon.svg",
+    "uid": "bb85aa9b78a188b51d5b330f6fc49853c9c5ad78",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/real-estate/index.html",
+    "safePath": "src/src/examples/real-estate/index.html",
+    "uid": "efcee623c5e2399d8027fce7ebb91293c30a0d92",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/remodeling/favicon.svg",
+    "safePath": "src/src/examples/remodeling/favicon.svg",
+    "uid": "3d978586db050f5759eee215c6770ef61005aaf4",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/remodeling/index.html",
+    "safePath": "src/src/examples/remodeling/index.html",
+    "uid": "48c2dbea905816c36dad3c3eb1bb27f8d75d9c68",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/restaurants/favicon.svg",
+    "safePath": "src/src/examples/restaurants/favicon.svg",
+    "uid": "dde74c6b963ebe2b0b9d0312165a0ce3a40408ba",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/restaurants/index.html",
+    "safePath": "src/src/examples/restaurants/index.html",
+    "uid": "9d396936cdc162924e06950baf32479c7047da20",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/retail/favicon.svg",
+    "safePath": "src/src/examples/retail/favicon.svg",
+    "uid": "b7628082308704a27a385191274b4dabb74f25ea",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/retail/index.html",
+    "safePath": "src/src/examples/retail/index.html",
+    "uid": "162eb3880eb37ce35c08181cfd249e5ad18dd714",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/roofing/favicon.svg",
+    "safePath": "src/src/examples/roofing/favicon.svg",
+    "uid": "83b697643d38340d6c23989207fb77cd353f345f",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/roofing/index.html",
+    "safePath": "src/src/examples/roofing/index.html",
+    "uid": "16d073aea93f38ae207851ce89e391a92c09c666",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/solar-installation/favicon.svg",
+    "safePath": "src/src/examples/solar-installation/favicon.svg",
+    "uid": "40fae6dc2d58f5e81490ec012f513864936f7d21",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/solar-installation/index.html",
+    "safePath": "src/src/examples/solar-installation/index.html",
+    "uid": "2da61423d18941bdd4237e7dfcbf7585fd1bb22d",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/staffing/favicon.svg",
+    "safePath": "src/src/examples/staffing/favicon.svg",
+    "uid": "bb5b3ae7703824d0c8ef73c8bcc8a696a115a26f",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/staffing/index.html",
+    "safePath": "src/src/examples/staffing/index.html",
+    "uid": "a648991e7c28173705f164a83d0a1e1cc79ab8f5",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/towing/favicon.svg",
+    "safePath": "src/src/examples/towing/favicon.svg",
+    "uid": "36be2869c18d47eba0c6ad8b36b1908060923375",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/towing/index.html",
+    "safePath": "src/src/examples/towing/index.html",
+    "uid": "b4f85dede30800a4fa5db37eb1717d09850e3ec0",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/vacation-rentals/favicon.svg",
+    "safePath": "src/src/examples/vacation-rentals/favicon.svg",
+    "uid": "c3830d11f1a28224c5d29b7afb88d4e3f5be300b",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/vacation-rentals/index.html",
+    "safePath": "src/src/examples/vacation-rentals/index.html",
+    "uid": "65c82aff3ae148c17d593341a5229b943771601b",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/veterinary-practices/favicon.svg",
+    "safePath": "src/src/examples/veterinary-practices/favicon.svg",
+    "uid": "d6803798be5a8e29ce9c0c91e298b4bfe371fa5d",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/veterinary-practices/index.html",
+    "safePath": "src/src/examples/veterinary-practices/index.html",
+    "uid": "9e323265bbd50c4bb98a5d9e9edbbde044db6d98",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/wedding-venues/favicon.svg",
+    "safePath": "src/src/examples/wedding-venues/favicon.svg",
+    "uid": "87664e4385f5e09139dcaad154dacc2b9431d179",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/wedding-venues/index.html",
+    "safePath": "src/src/examples/wedding-venues/index.html",
+    "uid": "aa1705ff52e818ca9b100b0468b75ddcd42ff313",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/examples/weddings-events/index.html",
+    "safePath": "src/src/examples/weddings-events/index.html",
+    "uid": "4036fcd602b31dafe1bf4babdb12d00cbe64de0d",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/favicon.svg",
+    "safePath": "src/src/favicon.svg",
+    "uid": "ceaccac19d4d425023e664b363fc6580ca309d13",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/help/index.html",
+    "safePath": "src/src/help/index.html",
+    "uid": "f287d2563d8dbf80434824f865fb9ed46d483c35",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/index.html",
+    "safePath": "src/src/index.html",
+    "uid": "44c9c0f6db8fe483feeebe0c274108947ec79b68",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/accounting/index.html",
+    "safePath": "src/src/industries/accounting/index.html",
+    "uid": "c7699881c85f16ee650c52c72528e399a893cea3",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/appliance-repair/index.html",
+    "safePath": "src/src/industries/appliance-repair/index.html",
+    "uid": "76886617a39e636096590dffad87220f8fd11b68",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/architecture/index.html",
+    "safePath": "src/src/industries/architecture/index.html",
+    "uid": "3428a06cfa5c2ab7be47398e17ffcdb575f5df92",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/auto-detailing/index.html",
+    "safePath": "src/src/industries/auto-detailing/index.html",
+    "uid": "b9e081516c95e42cc1e82f2239450931c42a77b9",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/auto-repair/index.html",
+    "safePath": "src/src/industries/auto-repair/index.html",
+    "uid": "ef823c63559f753171516891da7a112c0612d3e6",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/barbershops/index.html",
+    "safePath": "src/src/industries/barbershops/index.html",
+    "uid": "4b69c9de23aa877e8b2913917479e3875ccb8c51",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/beauty-wellness/index.html",
+    "safePath": "src/src/industries/beauty-wellness/index.html",
+    "uid": "390784dc068006553823f475a2583a4fb33a5f6c",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/catering/index.html",
+    "safePath": "src/src/industries/catering/index.html",
+    "uid": "f704d58d77fb1b1a91278fff8c2458e9d55115db",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/cleaning/index.html",
+    "safePath": "src/src/industries/cleaning/index.html",
+    "uid": "5e2a2869411016dfeef078e8bcc97e26fa6850f7",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/coffee-shops/index.html",
+    "safePath": "src/src/industries/coffee-shops/index.html",
+    "uid": "162e2563018a5f9c4d67ec21ef818436b4ba7a0b",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/commercial-construction/index.html",
+    "safePath": "src/src/industries/commercial-construction/index.html",
+    "uid": "301500c52daa450fb5bc0ad0c2862c38da33b8a7",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/commercial-services/index.html",
+    "safePath": "src/src/industries/commercial-services/index.html",
+    "uid": "09fd7e83069a2772123bc14fa7ff7ccf3b15558f",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/dentistry/index.html",
+    "safePath": "src/src/industries/dentistry/index.html",
+    "uid": "4d1309c4c92504de6f43b8e40a3baf69f4677977",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/dog-training/index.html",
+    "safePath": "src/src/industries/dog-training/index.html",
+    "uid": "fbf697f097a6faaae640bc2f1e865ac2444b53e7",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/e-commerce/index.html",
+    "safePath": "src/src/industries/e-commerce/index.html",
+    "uid": "246ff31e6779a6c23afd07adf44bf70639187193",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/electrical/index.html",
+    "safePath": "src/src/industries/electrical/index.html",
+    "uid": "f079e6e65b47506b960bff8f18aafdd87a8f9acf",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/fitness/index.html",
+    "safePath": "src/src/industries/fitness/index.html",
+    "uid": "782bbd5bfecb070d7e1cb2f745928590467f3d75",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/flooring/index.html",
+    "safePath": "src/src/industries/flooring/index.html",
+    "uid": "efaa1cb93d8e6c5ec6acdcc1aa4e97a525235722",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/garage-doors/index.html",
+    "safePath": "src/src/industries/garage-doors/index.html",
+    "uid": "322324599136d93aba9f227be72419ea4bcd83fa",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/hair-salons/index.html",
+    "safePath": "src/src/industries/hair-salons/index.html",
+    "uid": "b41fd25cdccbe6d2324867e8197298e88841cba9",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/handyman/index.html",
+    "safePath": "src/src/industries/handyman/index.html",
+    "uid": "7bd4e20830c931f5e89b3307116551a786791d30",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/hvac/index.html",
+    "safePath": "src/src/industries/hvac/index.html",
+    "uid": "b7f3d924e1e1c3d07a9a1bb0fe1b5c4e33739a17",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/independent-hotels/index.html",
+    "safePath": "src/src/industries/independent-hotels/index.html",
+    "uid": "b0eb906e1aad1cc72f70641ebe3f85b5bf79970f",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/index.html",
+    "safePath": "src/src/industries/index.html",
+    "uid": "08eebb5a38398ea3fe7de82b165f590619b81e47",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/insurance/index.html",
+    "safePath": "src/src/industries/insurance/index.html",
+    "uid": "df1e0b81f3f0239de1006cb14f508528324dfdda",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/landscaping/index.html",
+    "safePath": "src/src/industries/landscaping/index.html",
+    "uid": "6cfd16d112f46275ea75fcc5ee4b506f9ec1e91c",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/laundromats/index.html",
+    "safePath": "src/src/industries/laundromats/index.html",
+    "uid": "462af615f74a072752226f240bc3cd0f4df27e42",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/law-firms/index.html",
+    "safePath": "src/src/industries/law-firms/index.html",
+    "uid": "6ddeb4817029ff8128e98396f55fc8db87a5b9c8",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/locksmith/index.html",
+    "safePath": "src/src/industries/locksmith/index.html",
+    "uid": "3f2aeb44a869029db5fe7d1684f581a39eb2ff54",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/med-spas/index.html",
+    "safePath": "src/src/industries/med-spas/index.html",
+    "uid": "5fb66e8108c59e95b3796c3e219449335297ef16",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/mobile-mechanics/index.html",
+    "safePath": "src/src/industries/mobile-mechanics/index.html",
+    "uid": "d3b1490fc6b31bc5d6f15b9c4f5f1bf3889c0942",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/moving/index.html",
+    "safePath": "src/src/industries/moving/index.html",
+    "uid": "cbf1e31e2dda676cafa66d445effa70ccc8990ff",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/nail-salons/index.html",
+    "safePath": "src/src/industries/nail-salons/index.html",
+    "uid": "eda6cf845044167f69edc8a0b4acd288d10a2931",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/painting/index.html",
+    "safePath": "src/src/industries/painting/index.html",
+    "uid": "02238195d33591cd789f2cd5eacce78da2ac8013",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/pest-control/index.html",
+    "safePath": "src/src/industries/pest-control/index.html",
+    "uid": "92bf1eb6f0bd56700337ed03db8c24f8f2c488e1",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/pet-grooming/index.html",
+    "safePath": "src/src/industries/pet-grooming/index.html",
+    "uid": "62c29406d9a0ee6fe9393616597aab8ff6860181",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/pet-services/index.html",
+    "safePath": "src/src/industries/pet-services/index.html",
+    "uid": "b7bcb1fe796fcbc5689be174bfceca19ad37b67b",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/photography/index.html",
+    "safePath": "src/src/industries/photography/index.html",
+    "uid": "0c6254cb865a503b77c2fa19f97e971f6962975c",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/plumbing/index.html",
+    "safePath": "src/src/industries/plumbing/index.html",
+    "uid": "864e7acf06c7b496b68b0a0c69584b3daf84c062",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/pool-services/index.html",
+    "safePath": "src/src/industries/pool-services/index.html",
+    "uid": "e6e3ca24ded5b3e0793533d5b4a5a26fd9d90df0",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/pools-outdoor/index.html",
+    "safePath": "src/src/industries/pools-outdoor/index.html",
+    "uid": "ee4eb77854b8d4e13b5238159e5e94248868c48a",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/professional-services/index.html",
+    "safePath": "src/src/industries/professional-services/index.html",
+    "uid": "3ffc493155a29063e4e31b7447c4899baceb2dc8",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/property-management/index.html",
+    "safePath": "src/src/industries/property-management/index.html",
+    "uid": "d3ec1ebcd5863893e9f192a49d86568cea94f8a0",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/property-services/index.html",
+    "safePath": "src/src/industries/property-services/index.html",
+    "uid": "6e58443911920c59cf2c36d7880e608771193f67",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/real-estate/index.html",
+    "safePath": "src/src/industries/real-estate/index.html",
+    "uid": "3519ceb639bf8a9f2f04d91cc8bf4690732d33d7",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/remodeling/index.html",
+    "safePath": "src/src/industries/remodeling/index.html",
+    "uid": "64b64286a12bf65ea610bb99871090ed56bd5088",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/restaurants/index.html",
+    "safePath": "src/src/industries/restaurants/index.html",
+    "uid": "4e16c04b197ae55fe54c224952c56027c0637e3a",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/retail/index.html",
+    "safePath": "src/src/industries/retail/index.html",
+    "uid": "388c805c19936c6025bebc250c360348a4a74c2d",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/roofing/index.html",
+    "safePath": "src/src/industries/roofing/index.html",
+    "uid": "65a05194d5bd8a373ed297a351cd816ceaa037d6",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/solar-installation/index.html",
+    "safePath": "src/src/industries/solar-installation/index.html",
+    "uid": "080e56aa436d28a6275ad2c37c10ba9f94c04d46",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/staffing/index.html",
+    "safePath": "src/src/industries/staffing/index.html",
+    "uid": "88e01ad67c64079db2da2e172748f8b77f1f097a",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/towing/index.html",
+    "safePath": "src/src/industries/towing/index.html",
+    "uid": "66c7a40eae6a54db304f4d3c91d007ad5801b5a4",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/vacation-rentals/index.html",
+    "safePath": "src/src/industries/vacation-rentals/index.html",
+    "uid": "872c18cc1f98ebc801a1619c3386420f1761ac45",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/veterinary-practices/index.html",
+    "safePath": "src/src/industries/veterinary-practices/index.html",
+    "uid": "dba88e5490ae4e6af4caede95f07140e1c9e9f55",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/wedding-venues/index.html",
+    "safePath": "src/src/industries/wedding-venues/index.html",
+    "uid": "8265c4156cef71e1941a8c1aa631f0be39a24390",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/industries/weddings-events/index.html",
+    "safePath": "src/src/industries/weddings-events/index.html",
+    "uid": "184c66dfe9968c44c35f9ee42f325db37b5076bc",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/og-image.png",
+    "safePath": "src/src/og-image.png",
+    "uid": "14d73eb38e87c1f7734f627637419b25a4bd4600",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/og-image.svg",
+    "safePath": "src/src/og-image.svg",
+    "uid": "01cf2385bba77a5e054e504e2582e7d8c5457519",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/omega/industry-art-directions.json",
+    "safePath": "src/src/omega/industry-art-directions.json",
+    "uid": "4f0bfdda5c5321332869f510bb91315515f5094f",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/omega/industry-catalog.json",
+    "safePath": "src/src/omega/industry-catalog.json",
+    "uid": "65b3d718f0fb92ca1b9b256340cdb2feac954e31",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/portal/index.html",
+    "safePath": "src/src/portal/index.html",
+    "uid": "a507decc072d6efa7d745db03c5d49fd1b9efee5",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/portal/portal.js",
+    "safePath": "src/src/portal/portal.js",
+    "uid": "46715b094811f26336f24c4bb10ad705f4a73663",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/portfolio/index.html",
+    "safePath": "src/src/portfolio/index.html",
+    "uid": "7aee1ccec47f66bcd47077eac3b273f579d5eb06",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/pricing/index.html",
+    "safePath": "src/src/pricing/index.html",
+    "uid": "2097a30abe031e1569ad7daf000a3424190209bb",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/privacy.html",
+    "safePath": "src/src/privacy.html",
+    "uid": "982373f7a8395d7c74d2ae2a8d4f3932b32f1f4b",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/robots.txt",
+    "safePath": "src/src/robots.txt",
+    "uid": "a537cfbeae0f2200d8978137f5f2fcb13004c43b",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/script.js",
+    "safePath": "src/src/script.js",
+    "uid": "bdc8c2736ded6119238fc53358a3678c285ece51",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/site.webmanifest",
+    "safePath": "src/src/site.webmanifest",
+    "uid": "947f9ca6c5d33dd8dcedcb419dff8920567e8d2d",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/sitemap.xml",
+    "safePath": "src/src/sitemap.xml",
+    "uid": "4dd779348f716615b7d239b1e7e32b57eb0bd71f",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/styles.css",
+    "safePath": "src/src/styles.css",
+    "uid": "91b72f7d27303b7e80a6bb900888f1b77a68404b",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/terms.html",
+    "safePath": "src/src/terms.html",
+    "uid": "1945ce85be8549d1177cef8f3cee879cf7920974",
+    "mode": 33206
+  },
+  {
+    "path": "src/src/vercel.json",
+    "safePath": "src/src/vercel.json",
+    "uid": "83359ca1b3a3eb2731ed525c9ebc418dcd5395a7",
+    "mode": 33206
+  }
+]

@@ -16,7 +16,6 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const SITE = path.join(ROOT, 'site-recovered');
 const PORT = 4173;
 
 const args = process.argv.slice(2);
@@ -24,6 +23,8 @@ const get = (flag, fallback) => {
   const i = args.indexOf(flag);
   return i >= 0 ? args[i + 1] : fallback;
 };
+const SITE = path.resolve(ROOT, get('--site', 'site-recovered'));
+const OUTROOT = path.resolve(ROOT, get('--out', 'screenshots'));
 const viewportName = get('--viewport', 'desktop');
 const routesArg = get('--routes', 'flagship');
 const VIEWPORTS = {
@@ -84,7 +85,7 @@ const slug = r => (r === '/' ? 'home' : r.replace(/^\/|\/$/g, '').replace(/[^a-z
 
 (async () => {
   const routes = resolveRoutes();
-  const outDir = path.join(ROOT, 'screenshots', viewportName);
+  const outDir = path.join(OUTROOT, viewportName);
   fs.mkdirSync(outDir, { recursive: true });
   const server = await startServer();
   const browser = await chromium.launch();

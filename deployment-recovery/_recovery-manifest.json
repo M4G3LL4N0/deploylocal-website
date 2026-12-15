@@ -1,0 +1,1441 @@
+{
+  "deployment": "dpl_CzawCcLWXRSkb4RPapuB54zoPtVU",
+  "team": "team_Lz4OCU2eTnruvq8tL9XUVkUZ",
+  "recoveredAt": "2026-12-15T04:41:50Z",
+  "inventoryCount": 238,
+  "files": [
+    {
+      "path": "src/src/admin/admin.js",
+      "bytes": 11669,
+      "sha256": "151046a4cb3bcd15e2c0e6cb1091da81a3f78cad12357bf418963841a15d55d9",
+      "issues": []
+    },
+    {
+      "path": "src/src/admin/index.html",
+      "bytes": 5511,
+      "sha256": "4918f6772247285ce2b0cf2a40679ce8654d243880dbd8044bb0d4025fa4abb2",
+      "issues": []
+    },
+    {
+      "path": "src/src/api/config.js",
+      "bytes": 466,
+      "sha256": "1833043d03abdda744f5a8888bd4a8027975cc82ef778b20cd0938e2192906b9",
+      "issues": []
+    },
+    {
+      "path": "src/src/api/create-invoice.js",
+      "bytes": 5072,
+      "sha256": "53ff8f18b2937364e2fd4c606852cfd377a9bf72b5cc756986bf876eb246cd03",
+      "issues": []
+    },
+    {
+      "path": "src/src/api/invite-client.js",
+      "bytes": 2874,
+      "sha256": "94df4d70aee147079ca8716be7a153819d7749704afad25b9c570875cc9442bd",
+      "issues": []
+    },
+    {
+      "path": "src/src/api/stripe-webhook.js",
+      "bytes": 2510,
+      "sha256": "46995e212a107a4177ed11cfe9e06bae8cf8e82276d5cf8922bedb115d88406e",
+      "issues": []
+    },
+    {
+      "path": "src/src/apple-touch-icon.png",
+      "bytes": 6853,
+      "sha256": "e13394a989a08269c788a56211438c25676bf5e56dc62abd5dbda1f51dbeb193",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/accounting/gallery-1.webp",
+      "bytes": 34214,
+      "sha256": "6f049c7123a9f13edeb14f298d9747b533108268e5b3479b3db036ad574e5ca2",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/accounting/gallery-2.webp",
+      "bytes": 24464,
+      "sha256": "794371e8fe74ef3fb668dfb5e43c686c8fe50e1b1cd32b681d1f48d2424aa5ff",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/accounting/gallery-3.webp",
+      "bytes": 29998,
+      "sha256": "f55da174d472134defaa4ceaf214f7b47cdcc7bb38a50a9613d95b3108d4697b",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/accounting/gallery-4.webp",
+      "bytes": 62344,
+      "sha256": "f1a020eb782d6ae1da33ab24b756aa1b608f08f0f507e64a66767aa7c63949c0",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/accounting/hero.webp",
+      "bytes": 97558,
+      "sha256": "c6fb1f07b4d8886d3c0609110b28d2a4fc70683827659031ccfaf7fafe3f1acd",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/auto-detailing/gallery-1.webp",
+      "bytes": 30564,
+      "sha256": "675b87677d0e28c79e995a47f1bc636119a6f1c73af53a6f77f2978f0e3019c3",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/auto-detailing/gallery-2.webp",
+      "bytes": 42440,
+      "sha256": "a460cd3a4ac312f0fde01c26ab1adaf10efe07bafe9527f8aaefe9dec2572585",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/auto-detailing/gallery-3.webp",
+      "bytes": 41768,
+      "sha256": "6878eb1d3aceb6bcbb33b5f4e81e3406f2a01c41d170d51346412fdf1ad4b029",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/auto-detailing/gallery-4.webp",
+      "bytes": 18066,
+      "sha256": "02e93280d9418bbf95aaf14f254a07cf9c178b675eac998acf674a52efb04c05",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/auto-detailing/hero.webp",
+      "bytes": 107306,
+      "sha256": "f138eee2a595b7d5cdfa8ebd007ab5b2d0d316ad39147141b4d5fb6f296c799e",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/hvac/gallery-1.webp",
+      "bytes": 99208,
+      "sha256": "4e1086ba2c7af9074a105d06a03ad147621c6425cc4483bf2b221b3b78e9a639",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/hvac/gallery-2.webp",
+      "bytes": 53038,
+      "sha256": "57dbf9244bb99909fbb71f0efb4300c7cef62b836199dac71c794b59bb6ed4ab",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/hvac/gallery-3.webp",
+      "bytes": 33768,
+      "sha256": "bf624bff37332d63027531659a30e64bb4388ca1fe47824ad2bdd6f94fb2321d",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/hvac/gallery-4.webp",
+      "bytes": 50106,
+      "sha256": "b1b19336995e9ae096520fb9a32579b09ac9e3dee7f96f147d2aa5bc3c874d42",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/hvac/hero.webp",
+      "bytes": 293904,
+      "sha256": "a1880d95f03f96b54b56ee5d7e1f77331ffb8d6ef31666c560b8753ceb1ef68e",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/med-spas/gallery-1.webp",
+      "bytes": 53982,
+      "sha256": "94583b65a5d29453bf18889da4f3c5d7069740e999338f9ab02d5aec6663af27",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/med-spas/gallery-2.webp",
+      "bytes": 39528,
+      "sha256": "bb32ef9eab1fee86f1b14edf361e60960dcc33db45c993b79a0b52a86d11aceb",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/med-spas/gallery-3.webp",
+      "bytes": 53890,
+      "sha256": "48768052196d2215263bfd54a397399f848800acd450f5a06897bc3504ba72fb",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/med-spas/gallery-4.webp",
+      "bytes": 66728,
+      "sha256": "7de06a55d1c262b7b9c2d631ad319f5d2d2ef9cc530bfb0cec8c0c816d81e811",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/med-spas/hero.webp",
+      "bytes": 131950,
+      "sha256": "11ea7096ecadb20e9c5237bf328b9ef2a28998b71041fe3e0532ba0204f445f3",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/remodeling/gallery-1.webp",
+      "bytes": 60572,
+      "sha256": "777c09d05554ce5a931a86b6f2b195bdd2038f9d4c9622f2507b0d153bcdc784",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/remodeling/gallery-2.webp",
+      "bytes": 77544,
+      "sha256": "3ff7bf35f3f88cb20416a7b659b5a9bfa0f44baadae04bde3246da280063b6a6",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/remodeling/gallery-3.webp",
+      "bytes": 50464,
+      "sha256": "c5d8b18eba9dcafe801b3b058156f7c0fe4e7693815ecade19213a2a46461b56",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/remodeling/gallery-4.webp",
+      "bytes": 90418,
+      "sha256": "15a40d29dd81612b49cfe207ab88248fdc9c774b6a5f0fde1481dfe88713075c",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/remodeling/hero.webp",
+      "bytes": 206046,
+      "sha256": "7e0b005c836d294c4f2c55fae445e9dc76de68d1092e7d0801d6bf76ae0921ec",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/restaurants/gallery-1.webp",
+      "bytes": 74574,
+      "sha256": "d42a5b4e2fdb0a3bcd0ed31cc2c2c30422313f7cb5e3dec1cc5d4caa011c7b77",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/restaurants/gallery-2.webp",
+      "bytes": 68904,
+      "sha256": "24c62de418135888332ca6dc2fa8eccc0a118699ad32194eba25689038b1c2e2",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/restaurants/gallery-3.webp",
+      "bytes": 53168,
+      "sha256": "25d015fc3ca6f26b7d55dec3448a0468cf9dd61b97e20e5c323c729d3350e6ea",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/restaurants/gallery-4.webp",
+      "bytes": 44246,
+      "sha256": "b24d7e1500673cd5393345535debac674b5d1f628c62e23d0667eb6385d72e83",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/flagships/restaurants/hero.webp",
+      "bytes": 209142,
+      "sha256": "1f06c0b07c16c7fc3a1e959ddefee46f4a29a39b9b2cb6b0decd88e0955639ab",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/industry/catering/hero.webp",
+      "bytes": 223362,
+      "sha256": "cb67b5b950c43d21514e6e80e245cc0f5add1e0e0f013746c72ee14e88b28d1c",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/industry/coffee-shops/hero.webp",
+      "bytes": 187304,
+      "sha256": "f09e5a7dec72ca1bdf1c4516187b3b49925cebb6fbb3b3147f307b91aad9163b",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/industry/independent-hotels/hero.webp",
+      "bytes": 393680,
+      "sha256": "834c6a5a62ad6df116de384f75a2a38ef792c7acd646c46647ea37d5c6f556ea",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/industry/property-management/hero.webp",
+      "bytes": 469280,
+      "sha256": "3610982e362a910934c8e8d8fa135b6e894ca3ddbeeda1b585056f5a0240b292",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/industry/real-estate/hero.webp",
+      "bytes": 274840,
+      "sha256": "df53db4fbbd6bbd24dfe84470a1f6734ed1f0153e65228567968b18326a33dd3",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/industry/vacation-rentals/hero.webp",
+      "bytes": 272158,
+      "sha256": "9f77c556c77b591ed4a392f7cd2dba00a5fac940edf145b610105885fa90f40a",
+      "issues": []
+    },
+    {
+      "path": "src/src/assets/omega/industry/wedding-venues/hero.webp",
+      "bytes": 343612,
+      "sha256": "c7a672aa02e54cba6372dae36fe103dbc6a971193be752fe0120f309fdd07ca1",
+      "issues": []
+    },
+    {
+      "path": "src/src/automation-lab/index.html",
+      "bytes": 13513,
+      "sha256": "26841af9966607bd7bc72ad9c3acb1ad4e67c1f4ff04c44fed48dce7b58ced19",
+      "issues": []
+    },
+    {
+      "path": "src/src/automation-lab/lab.js",
+      "bytes": 3453,
+      "sha256": "bab3670d1ed974d3fcc97f89cffab8e6f4dae8b2c63c1292f2097d30c2944775",
+      "issues": []
+    },
+    {
+      "path": "src/src/demos/apex-climate/favicon.svg",
+      "bytes": 302,
+      "sha256": "9bb23e22a2b2d276eece6dbccded2c37cbcaf672af4975ae7eb9d26e36192d5d",
+      "issues": []
+    },
+    {
+      "path": "src/src/demos/apex-climate/index.html",
+      "bytes": 7304,
+      "sha256": "c7849e5445643146971e8397d0d37ba119d71341e6c9df1d59cdf375f93cb5fc",
+      "issues": []
+    },
+    {
+      "path": "src/src/demos/clearflow/favicon.svg",
+      "bytes": 302,
+      "sha256": "085ea3882082d7613c6b1d1f845f12821f3ae3266e42a5f29f87545e59c7814a",
+      "issues": []
+    },
+    {
+      "path": "src/src/demos/clearflow/index.html",
+      "bytes": 7274,
+      "sha256": "497c9bf6976bfddff99388783bfa02e046c1e3033819e27369b66bb834f5d23d",
+      "issues": []
+    },
+    {
+      "path": "src/src/demos/demo-shared.js",
+      "bytes": 1163,
+      "sha256": "d2d9a296e33f63e7e37d5fb4bcf94105a1609b1acb3e2ef0e3df1cf4c621759a",
+      "issues": []
+    },
+    {
+      "path": "src/src/demos/demo.css",
+      "bytes": 11376,
+      "sha256": "e9a6efb81224293052d97e63dad5012a61f3dcf5db22c1d646480002b1e050c0",
+      "issues": []
+    },
+    {
+      "path": "src/src/demos/forma/favicon.svg",
+      "bytes": 302,
+      "sha256": "d4ff882da528556dc923c98c33b5fa98129082d61aab0a97926a920982d3713f",
+      "issues": []
+    },
+    {
+      "path": "src/src/demos/forma/index.html",
+      "bytes": 7260,
+      "sha256": "9c689a4ad5629e9ff4641803fa4ed4a3b48b4a1cd59599c5740784ab3be9673b",
+      "issues": []
+    },
+    {
+      "path": "src/src/demos/ridgeline/favicon.svg",
+      "bytes": 302,
+      "sha256": "96af10c880030bd8a0d333bb2df6407f5248bf80ea71c9084c84ebd719ce3fec",
+      "issues": []
+    },
+    {
+      "path": "src/src/demos/ridgeline/index.html",
+      "bytes": 7319,
+      "sha256": "2b7cac3e95dad36fff5c424d7c87463f9d18284418eae630348c3191086067f7",
+      "issues": []
+    },
+    {
+      "path": "src/src/demos/terrain/favicon.svg",
+      "bytes": 302,
+      "sha256": "6efebb010182659d1835474cb598f21439847d9f0468dec66a8c411bef646ee3",
+      "issues": []
+    },
+    {
+      "path": "src/src/demos/terrain/index.html",
+      "bytes": 7210,
+      "sha256": "7e775e5437aeeb02ef071c73c4a5b9bc193248db1da7191e437050e6217d79ef",
+      "issues": []
+    },
+    {
+      "path": "src/src/demos/voltworks/favicon.svg",
+      "bytes": 302,
+      "sha256": "943c8c7f268ec6d2ff86a568d0aab3b8228927068003eb4430aed32ab344939f",
+      "issues": []
+    },
+    {
+      "path": "src/src/demos/voltworks/index.html",
+      "bytes": 7286,
+      "sha256": "0346880dc2c581baf6b0d3a66cb62457c81385e165d243fb4d393baf21783574",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/accounting/favicon.svg",
+      "bytes": 323,
+      "sha256": "a97ce227e8424fe5624c8a1d6e01387fcacf50d36714edb5a2500e9b0d84ace8",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/accounting/index.html",
+      "bytes": 14614,
+      "sha256": "ab3742dff0b72fac67a5d363b578604ee3887305eae01e9e2007592665c8aa37",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/appliance-repair/favicon.svg",
+      "bytes": 244,
+      "sha256": "59acf9a3e7d030bf953fbebdab9466d7d56c63c39231ff4c025d9f8499e5805c",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/appliance-repair/index.html",
+      "bytes": 13114,
+      "sha256": "fe2f0c55a3b371bf1024d03d30b82387bbb1b64294d91c7464d5b7bc72d8b5ba",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/architecture/favicon.svg",
+      "bytes": 244,
+      "sha256": "bf26c896ba30f929e35ac2ac2076cc1d550070158d873ef4d12d7dd14354fe4d",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/architecture/index.html",
+      "bytes": 13063,
+      "sha256": "539d45b6273fe9dc1a0779d7b851f4329df3d62ae992d7e44a9597c2e7680a07",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/auto-detailing/favicon.svg",
+      "bytes": 383,
+      "sha256": "d39839204da3764f4762ddbfd7d984b25ae753a97fd36871f51cff798cd1f9a6",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/auto-detailing/index.html",
+      "bytes": 13384,
+      "sha256": "fcfee4ee4a0038bdd13142cdd3d6744b27045184f626163af7aacd5af85e3bde",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/auto-repair/favicon.svg",
+      "bytes": 312,
+      "sha256": "d7567153ff4b7dd7006563512ccb049b1f7548789b099896a449ab860d8408ec",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/auto-repair/index.html",
+      "bytes": 8027,
+      "sha256": "5cd28d0c34cb733e9abb7d60d4e9c878ffdaa176f54be9fb50663999c5b87171",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/barbershops/favicon.svg",
+      "bytes": 236,
+      "sha256": "5092256d5aa2ed4bdf9916e0b8969abb8a4de3954da9d95ac0e2678226738e5b",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/barbershops/index.html",
+      "bytes": 8688,
+      "sha256": "d4ad712f3a37ee2f3d3db5088e622d7c4ce078ff4d6e86d6e7451bc34b68aa50",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/beauty-wellness/index.html",
+      "bytes": 632,
+      "sha256": "410954c5a9f50d4c7fab464f617f01534f6e10828be2d634269351f299765d1e",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/catering/favicon.svg",
+      "bytes": 308,
+      "sha256": "4d16a5ba9a0b8b1b2d33f05713230f4aa06bedab29bb153ce3b04d48cf537ed4",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/catering/index.html",
+      "bytes": 10028,
+      "sha256": "ca695587eb0b89bac7c605552b120cd980930e02bcb193324101cf1373d6c8e1",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/cleaning/favicon.svg",
+      "bytes": 244,
+      "sha256": "5158813c65cbc3094df2f35315f06edfbcbbef0f2110daada735b35795c51efd",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/cleaning/index.html",
+      "bytes": 12122,
+      "sha256": "6c586af8ccb6fc9cde484461c91a130fc26b3d82aba200a56b789d679c785c7d",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/coffee-shops/favicon.svg",
+      "bytes": 307,
+      "sha256": "7ba36148020ba924e551c2e2e1249824fdd254e3c7b420694d4900c7f8ae61d2",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/coffee-shops/index.html",
+      "bytes": 10159,
+      "sha256": "6e4e64e5d5705e63fc0d8b36c31e2336fa7be0ddb70246ddac930886e47ab38e",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/commercial-construction/favicon.svg",
+      "bytes": 244,
+      "sha256": "bd120a5a946d1bd6ac34e6244b36777ddf26c397b5c4c5417f04663efda82e83",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/commercial-construction/index.html",
+      "bytes": 13164,
+      "sha256": "045487bba9ed5f1f255df0df6e871842c7a062cc32e3d65e0457621c767f86ad",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/commercial-services/index.html",
+      "bytes": 707,
+      "sha256": "2e7873347af545ed8540a006b079a0365a3cf02621ed6bc92b3839a3e2fd0b02",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/dentistry/favicon.svg",
+      "bytes": 236,
+      "sha256": "9204603ad3a693415bc17f0ecfc2aec675b0409775776e782bbefbd1633410fb",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/dentistry/index.html",
+      "bytes": 9030,
+      "sha256": "fc526e0fb5c0a134bddeeba8a08fcf69de638aa4b9b854db74cd89041f3b8f29",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/dog-training/favicon.svg",
+      "bytes": 236,
+      "sha256": "3e62fc82ba1a5ee73b7a3f9165568a6d2389d8a4065c7ca57ce406c4b0be5281",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/dog-training/index.html",
+      "bytes": 8792,
+      "sha256": "d8c8cba4deda9209c5921a04b553b9e1bcd819776bca6825222ae0bbc941e54d",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/e-commerce/favicon.svg",
+      "bytes": 236,
+      "sha256": "e39c70ce0c00408611b624efd00dd86eab8f0a7ed812534a81362afe7564a832",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/e-commerce/index.html",
+      "bytes": 9033,
+      "sha256": "2f0b8cc7dd177cf1b6aeff9b9f00cf4d401b4db974d8c11a8eeae2fe5a314b4c",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/electrical/favicon.svg",
+      "bytes": 312,
+      "sha256": "0ef07ae2f2dd5d075cc52a7afa24f1c81998d0f077e91dcac34f5799e0648df0",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/electrical/index.html",
+      "bytes": 7475,
+      "sha256": "8b5d004d9c8a907a49f26b20cc9763631bdb2a2f25ae2e6255fd59ec2641c6c3",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/fitness/favicon.svg",
+      "bytes": 236,
+      "sha256": "dcbfb64b8ac8ca73a3415301e6d976ae7d4cd840c8d9617d624a8472d0077717",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/fitness/index.html",
+      "bytes": 8712,
+      "sha256": "3b9ee82e1c006e7be9ef190e717ac30fd84ed2a74d7051334d22429fd58b9a04",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/flooring/favicon.svg",
+      "bytes": 244,
+      "sha256": "0ee98243e28082217fc2c2f037706c62d2a02b747b6cb43a20ee74ba3b991cf3",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/flooring/index.html",
+      "bytes": 12945,
+      "sha256": "8dc6e8b66cb57fb174fd2dfca1170c3f2dec8414bfe40425d2d12edcff94e4be",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/garage-doors/favicon.svg",
+      "bytes": 244,
+      "sha256": "cacc2e48e43c5c82e56a5c8b71247d7a3872f9c40731af3dcd78e03e6d37edf1",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/garage-doors/index.html",
+      "bytes": 12026,
+      "sha256": "ed8dbd2fa57303e7ee243dfe2b9114fec7f3b9cb8bd01fed7052ba224a45dc7d",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/hair-salons/favicon.svg",
+      "bytes": 236,
+      "sha256": "b384e25474fa2b49c71fc0abfb1c04ee0f57013aa47be283fbfeefc8d41d1944",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/hair-salons/index.html",
+      "bytes": 8777,
+      "sha256": "9ebfa16d7fbdf3606451c51b510f3ee762774311ab6b7127230b2a5fd51307ed",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/handyman/favicon.svg",
+      "bytes": 244,
+      "sha256": "744f77b31ddf6bc9aff16490b5feaff631ab6339c0ca95dbb72d3bfe13fb4b0a",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/handyman/index.html",
+      "bytes": 12983,
+      "sha256": "28f2b490b61afc98160731a6b845ad3d5ba5e6e7af4bbbe43f57e7a8c9df561c",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/hvac/favicon.svg",
+      "bytes": 327,
+      "sha256": "f9781e2c0d11dfa3bc12629b0873c60ee6af87f52c529b04734e4056d4de8728",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/hvac/index.html",
+      "bytes": 12371,
+      "sha256": "e357ce044f10113e528fced8fd3403c3f87091cac39a6f87badb8216bfead921",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/independent-hotels/favicon.svg",
+      "bytes": 307,
+      "sha256": "1d1ecbaf8e2b624e9ec6ab1d0435d0c17cfa8cf70ee054374c2fe3276bb4eae1",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/independent-hotels/index.html",
+      "bytes": 10843,
+      "sha256": "37686de60a4e41931e85b067084e05c625f8c478bb76224b391c7ec15a45786f",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/insurance/favicon.svg",
+      "bytes": 236,
+      "sha256": "1c6c7cb64c2543684898ed91496c5e26532f81c1a9ca3b19a75b1db933be4315",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/insurance/index.html",
+      "bytes": 9042,
+      "sha256": "aa7669cc276fbef7879a15f77478af9fa22c8c9076c8f14e9b47bf4a4576b6fa",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/landscaping/favicon.svg",
+      "bytes": 244,
+      "sha256": "243bdeafdff7811b8eb9bdbe8cf86d32bb8ff69cf599a4ebbf40e9fcffba2dc7",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/landscaping/index.html",
+      "bytes": 11928,
+      "sha256": "21c5791fb442c31078f2cab29d5224873beb2494415924cc92de2434606f9c9f",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/laundromats/favicon.svg",
+      "bytes": 244,
+      "sha256": "7988c66b1621a0264a9bb85c7771a3b2f73b949863a912d96822dd34c67f63f5",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/laundromats/index.html",
+      "bytes": 12177,
+      "sha256": "4329297d158ddc276ec21fe3fc7be1ac487d7f03d3ca8ab9ea1920a60f91dc6a",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/law-firms/favicon.svg",
+      "bytes": 236,
+      "sha256": "54db1fa61f7fdd13425cb4ad62d910f99368ac17fd4d507c860ca2db44bd7f70",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/law-firms/index.html",
+      "bytes": 8995,
+      "sha256": "875f45db51c7148f4325af4358fb4b39c6a70becc17520402a06e51a6a2731a5",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/locksmith/favicon.svg",
+      "bytes": 244,
+      "sha256": "af06f3a87b2eca774653268f4130d635be48fbaafc8b1b3ba4c8b273613b8f4f",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/locksmith/index.html",
+      "bytes": 13074,
+      "sha256": "222576c391c5f77ec9349b84893c883ce76d0de8c78b2e3f59c88791c9ab26d0",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/med-spas/favicon.svg",
+      "bytes": 334,
+      "sha256": "3b75e79358f2e2787c847c24b6b24cca6890ad063300ac5a7ad600d5dd90f60f",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/med-spas/index.html",
+      "bytes": 13955,
+      "sha256": "0a985e38041bb3d3de0e8b380d1eb6b8d92185995bc97e68fdc7c101dfd6bed9",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/mobile-mechanics/favicon.svg",
+      "bytes": 312,
+      "sha256": "74873afa5c6b14b62eb50450e95333ab89c2366d17e8023035351392ce077eaa",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/mobile-mechanics/index.html",
+      "bytes": 8077,
+      "sha256": "00252a74c2812021fbaa2b63d1ae17e4460c57819115c2a052656cf0b8a6e783",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/moving/favicon.svg",
+      "bytes": 244,
+      "sha256": "22746bff1300a68f3e50de473cb53cde2d4d77dea4170f2f8603136f076455f4",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/moving/index.html",
+      "bytes": 12154,
+      "sha256": "4ecd36d9d4fd73aa24ac53f81b027ada91a6b42b3c6746c4c065e23b93ff762b",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/nail-salons/favicon.svg",
+      "bytes": 236,
+      "sha256": "7255c8570854dc0f812ac5b81a42d494294c5bf49332d63aa43151a34d61ba07",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/nail-salons/index.html",
+      "bytes": 8750,
+      "sha256": "846498ff03b7c87c526959448a26d79002e66fb3a39c4f8191c06ef960b346ca",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/painting/favicon.svg",
+      "bytes": 244,
+      "sha256": "bde10a611f2f6eb9e78181093ae51d9bd460c039bbb72b764f237a677839825f",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/painting/index.html",
+      "bytes": 12913,
+      "sha256": "fa97d0dda467b9cf3a2e1f71f928624f4be2c5e9b686ca2165ec454d1587f733",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/pest-control/favicon.svg",
+      "bytes": 244,
+      "sha256": "8154491891c6a40fecfb5b1e1fe1b4dfb35c031dc685c2e02134c187d69e0161",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/pest-control/index.html",
+      "bytes": 11997,
+      "sha256": "ec9047d351bcadb6fc881703ad3beb702cb6984ce53d78ffdc036deb65673c3e",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/pet-grooming/favicon.svg",
+      "bytes": 236,
+      "sha256": "8cab5e8674899243fd6d24566ef729914574f6d3a7dfbf8c8d2445db0d412db9",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/pet-grooming/index.html",
+      "bytes": 8791,
+      "sha256": "9f163989061d50bcfdf54f20e5090afda49e16b07bce69149d5b9f49eade233a",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/pet-services/index.html",
+      "bytes": 652,
+      "sha256": "5566012a4e837e03f25ffce1cb1e30fb8c4d44b933f160bfa803f10118f99d3f",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/photography/favicon.svg",
+      "bytes": 236,
+      "sha256": "49d216d83c5b9bf9a5396e18d43921afbf0909a690e942c96d31be1ce1573a6f",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/photography/index.html",
+      "bytes": 8746,
+      "sha256": "6936530e6fe8324048f6aaf859bbc2dd3c192c64619139dbc1b208604e81147b",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/plumbing/favicon.svg",
+      "bytes": 312,
+      "sha256": "4b6f154a78e08186aa22cee65b8c6937158f0d2fcefa6dc29cd2329b920c0891",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/plumbing/index.html",
+      "bytes": 7562,
+      "sha256": "a985d2a38d02d74e21f84aa9d4d104b1d860ba9b56b5c5ed6fda1832a16e8a81",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/pool-services/favicon.svg",
+      "bytes": 244,
+      "sha256": "c1a3c8095cdf1ee5229f2c880efe6fd8ef4c1ee716494048ffc4051b10bc7710",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/pool-services/index.html",
+      "bytes": 13026,
+      "sha256": "ae3b43ef35f254dd17e12b6de390fa659b47508493acb8687cd5bb7723832052",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/pools-outdoor/index.html",
+      "bytes": 657,
+      "sha256": "76ef172afbaa75a3d0566760c96ca8b60599774beab04a73248b746a24be361d",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/professional-services/index.html",
+      "bytes": 642,
+      "sha256": "05fff8d7b7e886f5e606fd71db5f4ae7531fa2cd537b8df3d5825af85844f433",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/property-management/favicon.svg",
+      "bytes": 307,
+      "sha256": "895d0bcefeb4bf7cfec4eb3d7df4e1d371b9377e2c4a2a51c4ee2d91e92068d4",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/property-management/index.html",
+      "bytes": 12684,
+      "sha256": "493e8954c559d743c6ee558c7b8a274fad350d4a85d7ae10929b42f0c0b1485f",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/property-services/index.html",
+      "bytes": 687,
+      "sha256": "f56e4120bab0ea1faf1a746844e596bd59cd8d89a5715e697afd88a9f31e0933",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/real-estate/favicon.svg",
+      "bytes": 306,
+      "sha256": "7338486da2af10d8e600fbb2c85c03325ff08c2c6d892516cf967f1906721e98",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/real-estate/index.html",
+      "bytes": 13059,
+      "sha256": "3bfa87193c89fc08fe85422b9218ddcb3ee8fc5f54e6c29cbc3f8c03d813f507",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/remodeling/favicon.svg",
+      "bytes": 285,
+      "sha256": "58d7ff6876d81cc8bae0e6b673011dab2cbb70ea41a6e2ccacbd8851201ddc15",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/remodeling/index.html",
+      "bytes": 12582,
+      "sha256": "6dbb7a9c2485a49509c2f6520336bda3c3e00e3c14f82fed20ccaee957070731",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/restaurants/favicon.svg",
+      "bytes": 405,
+      "sha256": "418d7ea1d488f85dab6b8870aceea8e0eb7e02aa5f7b33e1bd6c44fa326afb12",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/restaurants/index.html",
+      "bytes": 14442,
+      "sha256": "7978683b3a20448b9e159afb3e92441b2a5ac8166a9d5ff90aa57ceba2387035",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/retail/favicon.svg",
+      "bytes": 236,
+      "sha256": "963df4e040de15f34cbf42f42bc274ae3ba04bc38f0476ab0c1397f5837d1974",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/retail/index.html",
+      "bytes": 8985,
+      "sha256": "2d01f109d2d93e696ecf54ed607d5b5959346482cc9aa1185792b4a8b2bd259a",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/roofing/favicon.svg",
+      "bytes": 312,
+      "sha256": "7d7c70f9bb023ac8f3f1c7b120a3b09061d1507e8018f9d3087043a5f80a5191",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/roofing/index.html",
+      "bytes": 7499,
+      "sha256": "4254ea134996c1a9875fee341327bc0f0bca8d30ef417c91a74cda505477e988",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/solar-installation/favicon.svg",
+      "bytes": 312,
+      "sha256": "fbf5011fc684e645579e97c06828e69452a772544183630ecef609b1bd6525fa",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/solar-installation/index.html",
+      "bytes": 8077,
+      "sha256": "52b642e5634104f2690eab4d1c10e3117cb0d2cedc4cc0659efa6819ba335204",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/staffing/favicon.svg",
+      "bytes": 236,
+      "sha256": "29813cbf94d0a785a0a41fcfc58574d9c7130a1ebba02a8aafaab1349961dfb9",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/staffing/index.html",
+      "bytes": 9000,
+      "sha256": "f78822f25382016fba1b31608635d9a67e9c4788829ebbc73c1c8a686a90b916",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/towing/favicon.svg",
+      "bytes": 244,
+      "sha256": "496388f271e56459bbd4b5543be931c503ea01b61c1fd64c13f37ffe128018f2",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/towing/index.html",
+      "bytes": 12177,
+      "sha256": "213fe94bd6cea3a382e358f23ab71e01d4d1c1631b50228885c601a6be9cf560",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/vacation-rentals/favicon.svg",
+      "bytes": 306,
+      "sha256": "a5381b55e24b3a60a870b2cdcffac8eaab455c1ab26163bef5833468b6f5ba33",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/vacation-rentals/index.html",
+      "bytes": 12009,
+      "sha256": "9b8186539d602aac5948f388c270ae2791a96aaf8365511d288edf5c645fbf3c",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/veterinary-practices/favicon.svg",
+      "bytes": 236,
+      "sha256": "33ca85dafa969c444f1d01e71c485b0eecbd1638943c83bda9e5127fcdd7c85f",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/veterinary-practices/index.html",
+      "bytes": 9142,
+      "sha256": "9ae80e599d7ee53350d5b464600214235aa88f5250eca3db866c5163300cfb1b",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/wedding-venues/favicon.svg",
+      "bytes": 307,
+      "sha256": "0ca86dcd8b16162b9ed7a6bc948d1f0f29127af4c24dccd9a50a14a0db371f62",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/wedding-venues/index.html",
+      "bytes": 10020,
+      "sha256": "6111eeabb8c250960ec35c6a3066513d6f4fa8cc994b83a6dc7a4b0dfe922dd9",
+      "issues": []
+    },
+    {
+      "path": "src/src/examples/weddings-events/index.html",
+      "bytes": 662,
+      "sha256": "9de1c97a5156dcbab2f8c31cd4b95fb14b0e1f3c9b57914da2df42cd5d2fe3c4",
+      "issues": []
+    },
+    {
+      "path": "src/src/favicon.svg",
+      "bytes": 303,
+      "sha256": "48e249d2df3be8f7e05f2a322e89806ff03e2064311691e88a4d7bccc66d9148",
+      "issues": []
+    },
+    {
+      "path": "src/src/help/index.html",
+      "bytes": 3058,
+      "sha256": "aec3a9cdd5208ed99df80ae3ace106120b4128fa76b7bbf1de0217f6f9347c56",
+      "issues": []
+    },
+    {
+      "path": "src/src/index.html",
+      "bytes": 12092,
+      "sha256": "de908f7373552670538208e162523e5e8f0f7ad26818408e5c87162c9b8e6bf5",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/accounting/index.html",
+      "bytes": 14042,
+      "sha256": "df4bd65fc5c25f470c95edb0d5a2836d7ef7929985caf3715377faf01db8c483",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/appliance-repair/index.html",
+      "bytes": 13523,
+      "sha256": "7ba45c3d7a5d4696595fbf5f93af9961a34c3aedb6ee2875d14a6c386a7cfb73",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/architecture/index.html",
+      "bytes": 13433,
+      "sha256": "9cdd2e6fc7bb9a676af51e68cdabd585623a04c838613d2fc1b268e122075957",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/auto-detailing/index.html",
+      "bytes": 14059,
+      "sha256": "f0ad7f3d0d000df5df6accf2ce93943c34ea012dda59128b820ec1c8811850ac",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/auto-repair/index.html",
+      "bytes": 13440,
+      "sha256": "e0d96422ab7058483da26e5aa4b6dd926eb1e5c4dcd557daad4d1f546df956b5",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/barbershops/index.html",
+      "bytes": 13402,
+      "sha256": "fa739fdd56594c8b7b3e06738f71850824df628b336b0792b30f322b0af3cc4d",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/beauty-wellness/index.html",
+      "bytes": 640,
+      "sha256": "213d89879216b6268c47a2480f4b7926dde2007b60a44a4ba712f3da3d56bc89",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/catering/index.html",
+      "bytes": 13406,
+      "sha256": "455761e3a5d6814f2a2c9457ea5c87adae78920576b9fbec198dedb636625af9",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/cleaning/index.html",
+      "bytes": 13360,
+      "sha256": "67fdfd80c56fc7984f8f36bf45a733c2963c59e4b6609540e6de9970279d3f9a",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/coffee-shops/index.html",
+      "bytes": 13411,
+      "sha256": "4cacd7e647077a410502c516e81856740af7ae9e0109338366138877537bdf18",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/commercial-construction/index.html",
+      "bytes": 13565,
+      "sha256": "97a19db0c8b1f86b3c199306da2de5e17af8ce9b48e2faba1bcd5076d1dad829",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/commercial-services/index.html",
+      "bytes": 715,
+      "sha256": "22c9c56708ab338447c864f14f04cd0c0700e3565cc34a75d5bbbd4bf6e36c8f",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/dentistry/index.html",
+      "bytes": 13438,
+      "sha256": "5ea9b84ddeca538fd802fc4e157f0bb7e0658d40913caf7825802d935e484aac",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/dog-training/index.html",
+      "bytes": 13420,
+      "sha256": "a2d7200047d91e6e1104b9f2662e38cea2d68695fbe718a8f26bde4281b65a3e",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/e-commerce/index.html",
+      "bytes": 13465,
+      "sha256": "07984772a7b8e98aad9f2a1765b78fc57b5fe386e7ad05be6ff91ffb1ce67661",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/electrical/index.html",
+      "bytes": 13422,
+      "sha256": "7dddf0224e9e662d51d5959afb121c9a6dd6e50e81d9ec9e56162f1d11133520",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/fitness/index.html",
+      "bytes": 13372,
+      "sha256": "16922472f8d095b138f0dd65f1ed22e84a065ce5187f938be0def19844ec0e2c",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/flooring/index.html",
+      "bytes": 13377,
+      "sha256": "73f517dea7c9c1d6d3aec98a7bf46d08c23a452e98c7aaf59795ca759b32a60c",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/garage-doors/index.html",
+      "bytes": 13439,
+      "sha256": "cead5fd2b2eaaf9d7701cf377046e3eb19a2973019f49959258a0a943b0db62e",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/hair-salons/index.html",
+      "bytes": 13427,
+      "sha256": "047cd193567035328efda3f079c1600a2d6f102be54b3fbeba302c6a5638ae5f",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/handyman/index.html",
+      "bytes": 13409,
+      "sha256": "d58ddf340cfb51addc035848eb87fb5c0d5f0e495dc5ae0040bb87b0b2eb422e",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/hvac/index.html",
+      "bytes": 13906,
+      "sha256": "f2b0798fdeb2aa4f7cdf93b1988846aceb4279534eb679f09dc53ed030755cf3",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/independent-hotels/index.html",
+      "bytes": 13510,
+      "sha256": "cd646217b4c38382a4b3d199f4817f3b9d7b927a4b03f544928a3417b0f17eb0",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/index.html",
+      "bytes": 6626,
+      "sha256": "2a4e26c0221fd47902a594b08180592e48ca4fc3e4987c4dea969797397664d8",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/insurance/index.html",
+      "bytes": 13437,
+      "sha256": "f8f0fb1cde054a6952ca8c5e538af3bd514811e272af166f210a13f2382d14b7",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/landscaping/index.html",
+      "bytes": 13381,
+      "sha256": "0035b0d9c40956c5ec0b9e8ef8330db5c8d5471e36f0f9bf6ce68dd2034e66ec",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/laundromats/index.html",
+      "bytes": 13413,
+      "sha256": "bcd988e92bb5d51059dc24a1d38b81804a74d163515b0c2bfd60846ac9df192e",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/law-firms/index.html",
+      "bytes": 13423,
+      "sha256": "0a0e22fe07860286cdd784189d3f8d5b5edd0d67728d34d10f18de94e3412736",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/locksmith/index.html",
+      "bytes": 13407,
+      "sha256": "838f81d3f5eb45b90c763afc31e6f2cdc390e5bbdcb4998b5336eb1a73762136",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/med-spas/index.html",
+      "bytes": 13973,
+      "sha256": "7d56eb9a31ab6e6ed6586aad6cb3f87c98f26a716b319b21e838e1da9f8354ea",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/mobile-mechanics/index.html",
+      "bytes": 13528,
+      "sha256": "043049b36832c1882a264d0967fbbea87ec14d6c3f50423b3a7b2b90cfe37845",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/moving/index.html",
+      "bytes": 13362,
+      "sha256": "74a03f205b2290fa7cc4f922ad2d1c0bf202fcccb73cbe61a060b14130ba83bb",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/nail-salons/index.html",
+      "bytes": 13464,
+      "sha256": "4797f4653ad6c096e87dfb92fcce2e6859fa29a4d882109761177c9072681709",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/painting/index.html",
+      "bytes": 13343,
+      "sha256": "bbf02691c34729b0a42e4ba2b55cb7a6981c218b55f392462ed735e736c1a759",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/pest-control/index.html",
+      "bytes": 13418,
+      "sha256": "40cd9fbf7d75babfcd58e4a7ec9fc6aced456909ae5d9b6bb496993e60d38bbc",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/pet-grooming/index.html",
+      "bytes": 13413,
+      "sha256": "f312e15600a0be7a1f27e19d5d7fe4bd754608dfd1aaf2db7f545134ef4d2416",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/pet-services/index.html",
+      "bytes": 660,
+      "sha256": "70d72db4e0d0f1d1e394639592d879cebc804442dfd95e874f8c9b0a6b86a441",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/photography/index.html",
+      "bytes": 13420,
+      "sha256": "615a47648ed8dd95c741e403c2950ebf27ce0642e5eabf6f9e2c28e0a0f5d4ef",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/plumbing/index.html",
+      "bytes": 13399,
+      "sha256": "019d78e3f6a2448ef3394cf1fd784ff555322fe59204dc5188045f8f5d587e5d",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/pool-services/index.html",
+      "bytes": 13434,
+      "sha256": "1575646869ddb54d19637d86dc3f7229b27da301169c6c7554b5d7ac469c2ad0",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/pools-outdoor/index.html",
+      "bytes": 665,
+      "sha256": "da83f02155ad9b53dfcb204c86eecefae020a96be2dbc2322d3cf4abd99b4885",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/professional-services/index.html",
+      "bytes": 650,
+      "sha256": "a7ceca17b226e9a071708d4716099ab3e25205e1406e7b16ab8a3e38a964193e",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/property-management/index.html",
+      "bytes": 13535,
+      "sha256": "5f894bd0e127f8e354b4f22fdbe1aa4d497ef93be2e75a03a49df3cc5e2c3335",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/property-services/index.html",
+      "bytes": 695,
+      "sha256": "9521c313dad33b62cc696ff6148848ac88b680f57e777970ed8300ed53a91c49",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/real-estate/index.html",
+      "bytes": 13421,
+      "sha256": "eae2a6cb2b919cb82309ce83ea4bef16fcc797c2d88f805175cf39273d44b3aa",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/remodeling/index.html",
+      "bytes": 13943,
+      "sha256": "c29684042e0e3c17964d1c9b7b3ec8eba5011cc2ea59b70724621ee9f0c07ee2",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/restaurants/index.html",
+      "bytes": 13929,
+      "sha256": "5cd1cf9b22bb7816fad729a90a753d4fd6651cc675bd3df00837915b4dfc4364",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/retail/index.html",
+      "bytes": 13378,
+      "sha256": "4676d8df41177138dcd54302b42e8e12fe6c0097979efeac3a2a540f54ea9bf2",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/roofing/index.html",
+      "bytes": 13380,
+      "sha256": "d684f461365c42ead680e6dc1b3b90e35e148506335cb84b4dc2afae628ab97c",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/solar-installation/index.html",
+      "bytes": 13521,
+      "sha256": "197a57289dd6cf277d5013b37e681f921b7aa5a7b63c35b1e00df9621f083688",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/staffing/index.html",
+      "bytes": 13427,
+      "sha256": "db56fd1e2b750bca39d0ebae21e34da1142171015d3d30c1ad22c3b99e8beaa5",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/towing/index.html",
+      "bytes": 13364,
+      "sha256": "e7368227c1882190009b7d5dd4fc7278fe4264862c64fc626d4bc43ba16f4caa",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/vacation-rentals/index.html",
+      "bytes": 13456,
+      "sha256": "a17d1f84afcabbcd9bbe2474e46a4f745631c63e53166d2b907d3145cbeee415",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/veterinary-practices/index.html",
+      "bytes": 13557,
+      "sha256": "fabf7fb990db65ed61202ef154d4ed033660fbd0be0c2504107830abcb7e45bf",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/wedding-venues/index.html",
+      "bytes": 13459,
+      "sha256": "3363491fd2656ecfd3d33088585937722a46a2a71c93b85a255cb387b372352f",
+      "issues": []
+    },
+    {
+      "path": "src/src/industries/weddings-events/index.html",
+      "bytes": 670,
+      "sha256": "6ad4948a6f2f681935a7903eac980d797d3d3034305bbfaea7788747fc78a1f3",
+      "issues": []
+    },
+    {
+      "path": "src/src/og-image.png",
+      "bytes": 82624,
+      "sha256": "006c79cb2cdd635c526cc3526235b94197e2c67307f5925ef8ca756a1c19d102",
+      "issues": []
+    },
+    {
+      "path": "src/src/og-image.svg",
+      "bytes": 1324,
+      "sha256": "e27a8b682b77b2a7e3b2a1c43a243bacdca902151c63c360d0d270018093cfe0",
+      "issues": []
+    },
+    {
+      "path": "src/src/omega/industry-art-directions.json",
+      "bytes": 29077,
+      "sha256": "4f01869c1c05c139fa1a7a40ab620f63ba4be61149e0c452e9d0f33ae5eea3ac",
+      "issues": []
+    },
+    {
+      "path": "src/src/omega/industry-catalog.json",
+      "bytes": 48911,
+      "sha256": "362d013cf757d1c30cc7a825e36fdff65b2355f443c1a3fb3ba7a67f01b5fed4",
+      "issues": []
+    },
+    {
+      "path": "src/src/portal/index.html",
+      "bytes": 3231,
+      "sha256": "dd1873ffcde90bcbb21179f78ec6b8eb2964a49483be3f1477a678906edeef91",
+      "issues": []
+    },
+    {
+      "path": "src/src/portal/portal.js",
+      "bytes": 6616,
+      "sha256": "6b2b1cfbf97a3c2d52af4a3a3ae9d8ac2070e9e1c3b55fb4ddc6a5fff11a14ce",
+      "issues": []
+    },
+    {
+      "path": "src/src/portfolio/index.html",
+      "bytes": 9394,
+      "sha256": "3d5ec1cbe734b0da2880440b737ed4efe33c8c6c7eea5a9b3c80f9c88317c380",
+      "issues": []
+    },
+    {
+      "path": "src/src/pricing/index.html",
+      "bytes": 6694,
+      "sha256": "fcd77ac8e3c3667f70031fab9659e8217f208c4dfe1f9fcee0ca6b43402da7f5",
+      "issues": []
+    },
+    {
+      "path": "src/src/privacy.html",
+      "bytes": 6296,
+      "sha256": "bb81305f73c9616bd26d35f65adf2761726a191d8ab9b759f9c8681aa1818ae3",
+      "issues": []
+    },
+    {
+      "path": "src/src/robots.txt",
+      "bytes": 126,
+      "sha256": "124ce601a8385946d8db7964383c2d236683bdfc31f055da05eb6a233b62f89b",
+      "issues": []
+    },
+    {
+      "path": "src/src/script.js",
+      "bytes": 994,
+      "sha256": "608558f1dcfbbba3aaad4e227de5c4e5c236fbc1068b31e8072691b0cd84c263",
+      "issues": []
+    },
+    {
+      "path": "src/src/site.webmanifest",
+      "bytes": 283,
+      "sha256": "9f3d14cbd38cfd8988fdf856d85c507faff78ef2c4bfed86f210cfeebdb9d551",
+      "issues": []
+    },
+    {
+      "path": "src/src/sitemap.xml",
+      "bytes": 7431,
+      "sha256": "afe9ccbfd15e814497c5e970662cb5b506ef8d27fc0960f54b5b4b7baa9ed0d0",
+      "issues": []
+    },
+    {
+      "path": "src/src/styles.css",
+      "bytes": 38836,
+      "sha256": "0e0141cd7c4f136323bf4e97818b9868fd27e714512cebfe10934ff0015c5994",
+      "issues": []
+    },
+    {
+      "path": "src/src/terms.html",
+      "bytes": 4906,
+      "sha256": "f65af51f41f849892690c883d905c52eecec439a4167958e1c15d76b4395226d",
+      "issues": []
+    },
+    {
+      "path": "src/src/vercel.json",
+      "bytes": 18,
+      "sha256": "f4ba1403cee1aed17ca70929dca9c966f5c56ddaf92af5de1505ff9ff1da433a",
+      "issues": []
+    }
+  ],
+  "failures": [],
+  "unsafePaths": [],
+  "recoveredCount": 238,
+  "failureCount": 0,
+  "issueCount": 0
+}

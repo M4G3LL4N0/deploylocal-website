@@ -1,0 +1,1101 @@
+[
+  {
+    "slug": "accounting",
+    "source": {
+      "bytes": 14585,
+      "sections": 6,
+      "imgs": 5,
+      "webp": 5,
+      "script": 1,
+      "links": 10,
+      "title": "Alder & Co. \u2014 Accounting and advisory concept | DeployLocal"
+    },
+    "production": {
+      "bytes": 9008,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Alder &amp; Co. \u2014 Accounting concept | DeployLocal"
+    }
+  },
+  {
+    "slug": "appliance-repair",
+    "source": {
+      "bytes": 13088,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Benchline Appliance Repair \u2014 Appliance repair concept"
+    },
+    "production": {
+      "bytes": 13088,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Benchline Appliance Repair \u2014 Appliance repair concept"
+    }
+  },
+  {
+    "slug": "architecture",
+    "source": {
+      "bytes": 13037,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Northline Architecture \u2014 Architecture concept"
+    },
+    "production": {
+      "bytes": 13037,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Northline Architecture \u2014 Architecture concept"
+    }
+  },
+  {
+    "slug": "auto-detailing",
+    "source": {
+      "bytes": 13360,
+      "sections": 5,
+      "imgs": 5,
+      "webp": 5,
+      "script": 1,
+      "links": 7,
+      "title": "Obsidian \u2014 Automotive detailing concept | DeployLocal"
+    },
+    "production": {
+      "bytes": 8002,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Glossworks Detail \u2014 Auto detailing concept"
+    }
+  },
+  {
+    "slug": "auto-repair",
+    "source": {
+      "bytes": 8006,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Motorhaus Service \u2014 Auto repair concept"
+    },
+    "production": {
+      "bytes": 8006,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Motorhaus Service \u2014 Auto repair concept"
+    }
+  },
+  {
+    "slug": "barbershops",
+    "source": {
+      "bytes": 8669,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Northside Barber \u2014 Barbershop concept | DeployLocal"
+    },
+    "production": {
+      "bytes": 8669,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Northside Barber \u2014 Barbershop concept | DeployLocal"
+    }
+  },
+  {
+    "slug": "beauty-wellness",
+    "source": {
+      "bytes": 630,
+      "sections": 0,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 1,
+      "title": "Opening the current med-spas concept \u2014 DeployLocal"
+    },
+    "production": {}
+  },
+  {
+    "slug": "catering",
+    "source": {
+      "bytes": 10008,
+      "sections": 4,
+      "imgs": 1,
+      "webp": 1,
+      "script": 1,
+      "links": 7,
+      "title": "Field & Feast Catering \u2014 fictional catering concept"
+    },
+    "production": {
+      "bytes": 9924,
+      "sections": 4,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Field & Feast Catering \u2014 Catering concept | DeployLocal"
+    }
+  },
+  {
+    "slug": "cleaning",
+    "source": {
+      "bytes": 12098,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Purespace Cleaning \u2014 Cleaning concept"
+    },
+    "production": {
+      "bytes": 12098,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Purespace Cleaning \u2014 Cleaning concept"
+    }
+  },
+  {
+    "slug": "coffee-shops",
+    "source": {
+      "bytes": 10133,
+      "sections": 4,
+      "imgs": 1,
+      "webp": 1,
+      "script": 1,
+      "links": 8,
+      "title": "Common Grounds Coffee \u2014 fictional coffee shop concept"
+    },
+    "production": {
+      "bytes": 9931,
+      "sections": 4,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Common Grounds Coffee \u2014 Coffee shop concept | DeployLocal"
+    }
+  },
+  {
+    "slug": "commercial-construction",
+    "source": {
+      "bytes": 13138,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Civic Form Build \u2014 Commercial construction concept"
+    },
+    "production": {
+      "bytes": 13138,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Civic Form Build \u2014 Commercial construction concept"
+    }
+  },
+  {
+    "slug": "commercial-services",
+    "source": {
+      "bytes": 705,
+      "sections": 0,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 1,
+      "title": "Opening the current commercial-construction concept \u2014 DeployLocal"
+    },
+    "production": {}
+  },
+  {
+    "slug": "dentistry",
+    "source": {
+      "bytes": 9013,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Northstar Dental \u2014 Dentistry concept | DeployLocal"
+    },
+    "production": {
+      "bytes": 9013,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Northstar Dental \u2014 Dentistry concept | DeployLocal"
+    }
+  },
+  {
+    "slug": "dog-training",
+    "source": {
+      "bytes": 8774,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Good Company Canine \u2014 Dog training concept | DeployLocal"
+    },
+    "production": {
+      "bytes": 8774,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Good Company Canine \u2014 Dog training concept | DeployLocal"
+    }
+  },
+  {
+    "slug": "e-commerce",
+    "source": {
+      "bytes": 9016,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Common Goods Online \u2014 E-commerce concept | DeployLocal"
+    },
+    "production": {
+      "bytes": 9016,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Common Goods Online \u2014 E-commerce concept | DeployLocal"
+    }
+  },
+  {
+    "slug": "electrical",
+    "source": {
+      "bytes": 7454,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Voltworks Electric \u2014 Electrical concept"
+    },
+    "production": {
+      "bytes": 7454,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Voltworks Electric \u2014 Electrical concept"
+    }
+  },
+  {
+    "slug": "fitness",
+    "source": {
+      "bytes": 8693,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Form Athletics \u2014 Fitness concept | DeployLocal"
+    },
+    "production": {
+      "bytes": 8693,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Form Athletics \u2014 Fitness concept | DeployLocal"
+    }
+  },
+  {
+    "slug": "flooring",
+    "source": {
+      "bytes": 12917,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Grain &amp; Ground \u2014 Flooring concept"
+    },
+    "production": {
+      "bytes": 12917,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Grain &amp; Ground \u2014 Flooring concept"
+    }
+  },
+  {
+    "slug": "garage-doors",
+    "source": {
+      "bytes": 12009,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Liftline Garage Doors \u2014 Garage doors concept"
+    },
+    "production": {
+      "bytes": 12009,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Liftline Garage Doors \u2014 Garage doors concept"
+    }
+  },
+  {
+    "slug": "hair-salons",
+    "source": {
+      "bytes": 8759,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Serein Hair Studio \u2014 Hair salon concept | DeployLocal"
+    },
+    "production": {
+      "bytes": 8759,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Serein Hair Studio \u2014 Hair salon concept | DeployLocal"
+    }
+  },
+  {
+    "slug": "handyman",
+    "source": {
+      "bytes": 12957,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Goodstead Home Repair \u2014 Handyman concept"
+    },
+    "production": {
+      "bytes": 12957,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Goodstead Home Repair \u2014 Handyman concept"
+    }
+  },
+  {
+    "slug": "hvac",
+    "source": {
+      "bytes": 12344,
+      "sections": 5,
+      "imgs": 5,
+      "webp": 5,
+      "script": 1,
+      "links": 7,
+      "title": "Apex Climate \u2014 Heating and cooling concept | DeployLocal"
+    },
+    "production": {
+      "bytes": 7499,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Apex Climate \u2014 HVAC concept"
+    }
+  },
+  {
+    "slug": "independent-hotels",
+    "source": {
+      "bytes": 10823,
+      "sections": 4,
+      "imgs": 1,
+      "webp": 1,
+      "script": 1,
+      "links": 7,
+      "title": "Northline House Hotel \u2014 fictional boutique hotel concept"
+    },
+    "production": {
+      "bytes": 10027,
+      "sections": 4,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Northline House Hotel \u2014 Independent hotel concept | DeployLocal"
+    }
+  },
+  {
+    "slug": "insurance",
+    "source": {
+      "bytes": 9025,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Northline Insurance \u2014 Insurance concept | DeployLocal"
+    },
+    "production": {
+      "bytes": 9025,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Northline Insurance \u2014 Insurance concept | DeployLocal"
+    }
+  },
+  {
+    "slug": "landscaping",
+    "source": {
+      "bytes": 11911,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Terrain \u2014 Landscaping concept"
+    },
+    "production": {
+      "bytes": 11911,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Terrain \u2014 Landscaping concept"
+    }
+  },
+  {
+    "slug": "laundromats",
+    "source": {
+      "bytes": 12153,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Common Cycle Laundry \u2014 Laundromat concept"
+    },
+    "production": {
+      "bytes": 12153,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Common Cycle Laundry \u2014 Laundromat concept"
+    }
+  },
+  {
+    "slug": "law-firms",
+    "source": {
+      "bytes": 8978,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Meridian Legal \u2014 Law firm concept | DeployLocal"
+    },
+    "production": {
+      "bytes": 8978,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Meridian Legal \u2014 Law firm concept | DeployLocal"
+    }
+  },
+  {
+    "slug": "locksmith",
+    "source": {
+      "bytes": 13048,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Latch &amp; Key \u2014 Locksmith concept"
+    },
+    "production": {
+      "bytes": 13048,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Latch &amp; Key \u2014 Locksmith concept"
+    }
+  },
+  {
+    "slug": "med-spas",
+    "source": {
+      "bytes": 13927,
+      "sections": 6,
+      "imgs": 4,
+      "webp": 4,
+      "script": 1,
+      "links": 11,
+      "title": "Serein Aesthetics \u2014 Aesthetic wellness studio concept | DeployLocal"
+    },
+    "production": {
+      "bytes": 8786,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Serein Aesthetics \u2014 Med spa concept | DeployLocal"
+    }
+  },
+  {
+    "slug": "mobile-mechanics",
+    "source": {
+      "bytes": 8054,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Roadside Mechanics Co. \u2014 Mobile mechanics concept"
+    },
+    "production": {
+      "bytes": 8054,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Roadside Mechanics Co. \u2014 Mobile mechanics concept"
+    }
+  },
+  {
+    "slug": "moving",
+    "source": {
+      "bytes": 12130,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Lift &amp; Lane Movers \u2014 Moving concept"
+    },
+    "production": {
+      "bytes": 12130,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Lift &amp; Lane Movers \u2014 Moving concept"
+    }
+  },
+  {
+    "slug": "nail-salons",
+    "source": {
+      "bytes": 8731,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Gloss & Grain Nail Studio \u2014 Nail salon concept | DeployLocal"
+    },
+    "production": {
+      "bytes": 8731,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Gloss & Grain Nail Studio \u2014 Nail salon concept | DeployLocal"
+    }
+  },
+  {
+    "slug": "painting",
+    "source": {
+      "bytes": 12887,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Goodcoat Painting \u2014 Painting concept"
+    },
+    "production": {
+      "bytes": 12887,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Goodcoat Painting \u2014 Painting concept"
+    }
+  },
+  {
+    "slug": "pest-control",
+    "source": {
+      "bytes": 11978,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Shield Pest \u2014 Pest control concept"
+    },
+    "production": {
+      "bytes": 11978,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Shield Pest \u2014 Pest control concept"
+    }
+  },
+  {
+    "slug": "pet-grooming",
+    "source": {
+      "bytes": 8773,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Tidy Tails Studio \u2014 Pet grooming concept | DeployLocal"
+    },
+    "production": {
+      "bytes": 8773,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Tidy Tails Studio \u2014 Pet grooming concept | DeployLocal"
+    }
+  },
+  {
+    "slug": "pet-services",
+    "source": {
+      "bytes": 650,
+      "sections": 0,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 1,
+      "title": "Opening the current pet-grooming concept \u2014 DeployLocal"
+    },
+    "production": {}
+  },
+  {
+    "slug": "photography",
+    "source": {
+      "bytes": 8727,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Everframe Studio \u2014 Photography concept | DeployLocal"
+    },
+    "production": {
+      "bytes": 8727,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Everframe Studio \u2014 Photography concept | DeployLocal"
+    }
+  },
+  {
+    "slug": "plumbing",
+    "source": {
+      "bytes": 7541,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Clearflow Plumbing \u2014 Plumbing concept"
+    },
+    "production": {
+      "bytes": 7541,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Clearflow Plumbing \u2014 Plumbing concept"
+    }
+  },
+  {
+    "slug": "pool-services",
+    "source": {
+      "bytes": 13000,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Bluewater Pools \u2014 Pool services concept"
+    },
+    "production": {
+      "bytes": 13000,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Bluewater Pools \u2014 Pool services concept"
+    }
+  },
+  {
+    "slug": "pools-outdoor",
+    "source": {
+      "bytes": 655,
+      "sections": 0,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 1,
+      "title": "Opening the current pool-services concept \u2014 DeployLocal"
+    },
+    "production": {}
+  },
+  {
+    "slug": "professional-services",
+    "source": {
+      "bytes": 640,
+      "sections": 0,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 1,
+      "title": "Opening the current accounting concept \u2014 DeployLocal"
+    },
+    "production": {}
+  },
+  {
+    "slug": "property-management",
+    "source": {
+      "bytes": 12665,
+      "sections": 4,
+      "imgs": 1,
+      "webp": 1,
+      "script": 1,
+      "links": 7,
+      "title": "Haven Property Group \u2014 fictional property management concept"
+    },
+    "production": {
+      "bytes": 10064,
+      "sections": 4,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Haven Property Group \u2014 Property management concept | DeployLocal"
+    }
+  },
+  {
+    "slug": "property-services",
+    "source": {
+      "bytes": 685,
+      "sections": 0,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 1,
+      "title": "Opening the current property-management concept \u2014 DeployLocal"
+    },
+    "production": {}
+  },
+  {
+    "slug": "real-estate",
+    "source": {
+      "bytes": 13033,
+      "sections": 4,
+      "imgs": 1,
+      "webp": 1,
+      "script": 1,
+      "links": 10,
+      "title": "Fieldstone Realty \u2014 fictional real estate concept"
+    },
+    "production": {
+      "bytes": 9938,
+      "sections": 4,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Fieldstone Realty \u2014 Real estate concept | DeployLocal"
+    }
+  },
+  {
+    "slug": "remodeling",
+    "source": {
+      "bytes": 12562,
+      "sections": 5,
+      "imgs": 4,
+      "webp": 4,
+      "script": 1,
+      "links": 7,
+      "title": "Forma Studio \u2014 Residential remodeling concept | DeployLocal"
+    },
+    "production": {
+      "bytes": 11821,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Forma Studio \u2014 Remodeling concept"
+    }
+  },
+  {
+    "slug": "restaurants",
+    "source": {
+      "bytes": 14411,
+      "sections": 5,
+      "imgs": 3,
+      "webp": 3,
+      "script": 1,
+      "links": 8,
+      "title": "Mesa Table \u2014 Neighborhood restaurant concept | DeployLocal"
+    },
+    "production": {
+      "bytes": 9857,
+      "sections": 4,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Mesa Table \u2014 Restaurant concept | DeployLocal"
+    }
+  },
+  {
+    "slug": "retail",
+    "source": {
+      "bytes": 8968,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Good Company Supply \u2014 Retail concept | DeployLocal"
+    },
+    "production": {
+      "bytes": 8968,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Good Company Supply \u2014 Retail concept | DeployLocal"
+    }
+  },
+  {
+    "slug": "roofing",
+    "source": {
+      "bytes": 7478,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Ridgeline Roofing \u2014 Roofing concept"
+    },
+    "production": {
+      "bytes": 7478,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Ridgeline Roofing \u2014 Roofing concept"
+    }
+  },
+  {
+    "slug": "solar-installation",
+    "source": {
+      "bytes": 8056,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Solstice Solar \u2014 Solar installation concept"
+    },
+    "production": {
+      "bytes": 8056,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Solstice Solar \u2014 Solar installation concept"
+    }
+  },
+  {
+    "slug": "staffing",
+    "source": {
+      "bytes": 8983,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Workwell Talent \u2014 Staffing concept | DeployLocal"
+    },
+    "production": {
+      "bytes": 8983,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Workwell Talent \u2014 Staffing concept | DeployLocal"
+    }
+  },
+  {
+    "slug": "towing",
+    "source": {
+      "bytes": 12153,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Towline Recovery \u2014 Towing concept"
+    },
+    "production": {
+      "bytes": 12153,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Towline Recovery \u2014 Towing concept"
+    }
+  },
+  {
+    "slug": "vacation-rentals",
+    "source": {
+      "bytes": 11982,
+      "sections": 4,
+      "imgs": 1,
+      "webp": 1,
+      "script": 1,
+      "links": 9,
+      "title": "Haven Stay Co. \u2014 fictional vacation rental concept"
+    },
+    "production": {
+      "bytes": 10001,
+      "sections": 4,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Haven Stay Co. \u2014 Vacation rentals concept | DeployLocal"
+    }
+  },
+  {
+    "slug": "veterinary-practices",
+    "source": {
+      "bytes": 9125,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Goodheart Veterinary \u2014 Veterinary practice concept | DeployLocal"
+    },
+    "production": {
+      "bytes": 9125,
+      "sections": 5,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 7,
+      "title": "Goodheart Veterinary \u2014 Veterinary practice concept | DeployLocal"
+    }
+  },
+  {
+    "slug": "wedding-venues",
+    "source": {
+      "bytes": 9996,
+      "sections": 4,
+      "imgs": 1,
+      "webp": 1,
+      "script": 1,
+      "links": 7,
+      "title": "Evermore House \u2014 fictional wedding venue concept"
+    },
+    "production": {
+      "bytes": 9979,
+      "sections": 4,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 9,
+      "title": "Evermore House \u2014 Wedding venue concept | DeployLocal"
+    }
+  },
+  {
+    "slug": "weddings-events",
+    "source": {
+      "bytes": 660,
+      "sections": 0,
+      "imgs": 0,
+      "webp": 0,
+      "script": 1,
+      "links": 1,
+      "title": "Opening the current wedding-venues concept \u2014 DeployLocal"
+    },
+    "production": {}
+  }
+]

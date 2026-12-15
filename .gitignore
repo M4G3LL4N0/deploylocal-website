@@ -2,3 +2,4 @@ node_modules/
 site/
 .vercel/
 screenshots/**/*.png
+.DS_Store
