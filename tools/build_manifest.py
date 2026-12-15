@@ -117,7 +117,7 @@ def main():
         "workspace": str(ROOT),
         "statusVocabulary": ["PASS", "PARTIAL", "BLOCKED", "UNKNOWN"],
         "recovery": {
-            "omegaIVCheckpointArchive": "NOT FOUND on local Mac or vmi3635094",
+            "omegaIVCheckpointArchive": "NOT FOUND on local Mac or the NOAERTH server",
             "reviewerSourceBundle": "NOT FOUND",
             "omegaIVStatusDocs": "NOT FOUND",
             "authoritativePublicArtifact": "https://www.deploylocal.app (recovered into site-recovered/)",

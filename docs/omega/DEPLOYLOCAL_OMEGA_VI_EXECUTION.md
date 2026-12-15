@@ -14,7 +14,7 @@ been performed.
 ## Actions taken, in order
 
 1. **Searched for the OMEGA IV checkpoint.** Bounded searches on the local
-   Mac and on `vmi3635094` found no checkpoint archive, reviewer bundle,
+   Mac and on `the NOAERTH server` found no checkpoint archive, reviewer bundle,
    status documents or sales catalog. Recorded as NOT FOUND - not as
    recovered.
 2. **Identified the authoritative properties.**

@@ -28,7 +28,7 @@ beyond its evidence.
 ## Key findings
 
 1. **The OMEGA IV checkpoint is missing.** None of the archives or status
-   documents named in the mandate exist on this Mac or on `vmi3635094`.
+   documents named in the mandate exist on this Mac or on `the NOAERTH server`.
    The deployed site is the recovered baseline.
 2. **The production source directory is missing.** Deployments are
    prebuilt static uploads (2-6 s), and no local source directory matching

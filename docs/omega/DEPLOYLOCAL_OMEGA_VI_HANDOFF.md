@@ -21,7 +21,7 @@ Workspace: `~/deploylocal-omega-vi`
 ## What was NOT found
 
 The mandate names these files. They do not exist on this Mac or on
-`vmi3635094` under any searched path:
+`the NOAERTH server` under any searched path:
 
 - `deploylocal-omega-iv-checkpoint-20261215-updated.tar.gz`
 - `reviewer-source-bundle.zip`

@@ -75,7 +75,7 @@ node tools/test_pages.mjs --site site-source --routes all
 ## Standing cautions
 
 - The OMEGA IV checkpoint archives named in the mandate were not present on
-  this Mac or on vmi3635094. The deployed site is the recovered baseline.
+  this Mac or on the NOAERTH server. The deployed site is the recovered baseline.
 - The production source directory has not been located. Do not pretend the
   recovered HTML mirror is the original source tree.
 - Search policy for the NOAERTH server applies: bounded roots only, no
