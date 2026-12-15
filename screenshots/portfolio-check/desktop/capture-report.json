@@ -1,7 +1,7 @@
 {
   "viewport": "desktop",
-  "capturedAt": "2026-12-15T21:08:09.698Z",
-  "total": 8,
+  "capturedAt": "2026-12-15T21:21:14.415Z",
+  "total": 9,
   "failed": 0,
   "routes": [
     {
@@ -64,6 +64,14 @@
       "route": "/examples/roofing/",
       "status": 200,
       "screenshot": "screenshots/portfolio-check/desktop/examples-roofing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/accounting/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/examples-accounting.png",
       "horizontalOverflow": 0,
       "consoleErrors": [],
       "pageErrors": []
