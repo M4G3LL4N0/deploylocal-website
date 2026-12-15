@@ -1,7 +1,7 @@
 {
   "viewport": "desktop",
-  "capturedAt": "2026-12-15T20:41:07.398Z",
-  "total": 6,
+  "capturedAt": "2026-12-15T20:54:17.722Z",
+  "total": 7,
   "failed": 0,
   "routes": [
     {
@@ -48,6 +48,14 @@
       "route": "/examples/plumbing/",
       "status": 200,
       "screenshot": "screenshots/portfolio-check/desktop/examples-plumbing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/independent-hotels/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/examples-independent-hotels.png",
       "horizontalOverflow": 0,
       "consoleErrors": [],
       "pageErrors": []
