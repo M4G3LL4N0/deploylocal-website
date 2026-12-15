@@ -1,0 +1,29 @@
+{
+  "checkedAt": "2026-12-15T19:32:49.104Z",
+  "routes": 3,
+  "totalViolations": 1,
+  "results": [
+    {
+      "route": "/industries/restaurants/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 16
+        }
+      ],
+      "links": 21
+    },
+    {
+      "route": "/examples/restaurants/concepts/concept-a.html",
+      "violations": [],
+      "links": 5
+    },
+    {
+      "route": "/examples/restaurants/concepts/concept-b.html",
+      "violations": [],
+      "links": 5
+    }
+  ]
+}

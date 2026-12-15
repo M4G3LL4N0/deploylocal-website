@@ -1,0 +1,56 @@
+{
+  "viewport": "desktop",
+  "capturedAt": "2026-12-15T20:41:07.398Z",
+  "total": 6,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/hvac/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/examples-hvac.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/restaurants/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/examples-restaurants.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/remodeling/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/examples-remodeling.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-detailing/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/examples-auto-detailing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/med-spas/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/examples-med-spas.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/plumbing/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/examples-plumbing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}
