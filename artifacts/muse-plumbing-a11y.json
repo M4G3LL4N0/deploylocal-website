@@ -1,0 +1,12 @@
+{
+  "checkedAt": "2026-12-15T05:28:11.078Z",
+  "routes": 1,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/plumbing/",
+      "violations": [],
+      "links": 10
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "viewport": "mobile",
+  "capturedAt": "2026-12-15T05:28:28.440Z",
+  "total": 1,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/plumbing/",
+      "status": 200,
+      "screenshot": "screenshots/muse/mobile/examples-plumbing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}
