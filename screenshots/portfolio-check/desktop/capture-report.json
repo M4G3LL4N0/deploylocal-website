@@ -1,9 +1,49 @@
 {
   "viewport": "desktop",
-  "capturedAt": "2026-12-15T22:00:41.931Z",
-  "total": 5,
+  "capturedAt": "2026-12-15T23:41:13.077Z",
+  "total": 26,
   "failed": 0,
   "routes": [
+    {
+      "route": "/examples/hvac/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/examples-hvac.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/restaurants/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/examples-restaurants.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/remodeling/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/examples-remodeling.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-detailing/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/examples-auto-detailing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/med-spas/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/examples-med-spas.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
     {
       "route": "/examples/plumbing/",
       "status": 200,
@@ -40,6 +80,138 @@
       "route": "/examples/landscaping/",
       "status": 200,
       "screenshot": "screenshots/portfolio-check/desktop/examples-landscaping.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/coffee-shops/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/examples-coffee-shops.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/hvac/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/industries-hvac.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/restaurants/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/industries-restaurants.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/remodeling/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/industries-remodeling.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/auto-detailing/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/industries-auto-detailing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/med-spas/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/industries-med-spas.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/plumbing/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/industries-plumbing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/independent-hotels/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/industries-independent-hotels.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/roofing/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/industries-roofing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/accounting/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/industries-accounting.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/landscaping/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/industries-landscaping.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/coffee-shops/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/industries-coffee-shops.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/home.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [
+        "Blocked script execution in 'http://127.0.0.1:4173/examples/hvac/' because the document's frame is sandboxed and the 'allow-scripts' permission is not set.",
+        "Blocked script execution in 'http://127.0.0.1:4173/examples/restaurants/' because the document's frame is sandboxed and the 'allow-scripts' permission is not set.",
+        "Blocked script execution in 'http://127.0.0.1:4173/examples/law-firms/' because the document's frame is sandboxed and the 'allow-scripts' permission is not set."
+      ],
+      "pageErrors": []
+    },
+    {
+      "route": "/portfolio/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/portfolio.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/pricing/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/pricing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/automation-lab/",
+      "status": 200,
+      "screenshot": "screenshots/portfolio-check/desktop/automation-lab.png",
       "horizontalOverflow": 0,
       "consoleErrors": [],
       "pageErrors": []

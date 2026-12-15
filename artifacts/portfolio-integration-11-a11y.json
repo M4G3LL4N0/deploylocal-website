@@ -1,0 +1,137 @@
+{
+  "checkedAt": "2026-12-15T23:38:33.569Z",
+  "routes": 26,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/hvac/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/restaurants/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/remodeling/",
+      "violations": [],
+      "links": 40
+    },
+    {
+      "route": "/examples/auto-detailing/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/med-spas/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/plumbing/",
+      "violations": [],
+      "links": 49
+    },
+    {
+      "route": "/examples/independent-hotels/",
+      "violations": [],
+      "links": 36
+    },
+    {
+      "route": "/examples/roofing/",
+      "violations": [],
+      "links": 47
+    },
+    {
+      "route": "/examples/accounting/",
+      "violations": [],
+      "links": 42
+    },
+    {
+      "route": "/examples/landscaping/",
+      "violations": [],
+      "links": 42
+    },
+    {
+      "route": "/examples/coffee-shops/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/industries/hvac/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/industries/restaurants/",
+      "violations": [],
+      "links": 22
+    },
+    {
+      "route": "/industries/remodeling/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/industries/auto-detailing/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/industries/med-spas/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/industries/plumbing/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/industries/independent-hotels/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/industries/roofing/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/industries/accounting/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/industries/landscaping/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/industries/coffee-shops/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/portfolio/",
+      "violations": [],
+      "links": 22
+    },
+    {
+      "route": "/pricing/",
+      "violations": [],
+      "links": 12
+    },
+    {
+      "route": "/automation-lab/",
+      "violations": [],
+      "links": 12
+    }
+  ]
+}
