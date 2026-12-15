@@ -3,3 +3,4 @@ site/
 .vercel/
 screenshots/**/*.png
 .DS_Store
+artifacts/*.bundle
