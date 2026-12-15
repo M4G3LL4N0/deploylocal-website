@@ -1,0 +1,102 @@
+{
+  "checkedAt": "2026-12-15T20:51:39.707Z",
+  "routes": 19,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/independent-hotels/",
+      "violations": [],
+      "links": 36
+    },
+    {
+      "route": "/examples/independent-hotels/rooms/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/independent-hotels/rooms/desert-suite/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/independent-hotels/rooms/courtyard-suite/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/independent-hotels/rooms/panorama-residence/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/independent-hotels/property/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/independent-hotels/dining/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/independent-hotels/wellness/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/independent-hotels/experiences/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/independent-hotels/destination/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/independent-hotels/gallery/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/independent-hotels/events/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/independent-hotels/offers/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/independent-hotels/story/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/independent-hotels/guest-info/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/independent-hotels/accessibility/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/independent-hotels/reservations/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/independent-hotels/contact/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/independent-hotels/faq/",
+      "violations": [],
+      "links": 29
+    }
+  ]
+}

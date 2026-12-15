@@ -56,8 +56,9 @@
     {
       "n": 7,
       "slug": "independent-hotels",
-      "brand": "Northline House Hotel",
-      "status": "queued"
+      "brand": "Casa Ocotillo",
+      "status": "built-pending-acceptance",
+      "concept": "A-desert-reverie-provisional"
     },
     {
       "n": 8,

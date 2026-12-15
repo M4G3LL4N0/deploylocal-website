@@ -29,3 +29,6 @@ Concepts + captures, full site, automation + calculator, rebuilt showcase, manif
 
 ## 06 Plumbing (Clearflow)
 - Branch `omega-x-06-clearflow-plumbing` — Concept A (Fluid Intelligence) provisional flagship, 18 pages, Living Water technique, explorer, planner+7-state desk, 2 calculators, rebuilt showcase. Zero recovered UNKNOWN assets used. Founder retains concept choice. Acceptance PENDING.
+
+## 07 Independent Hotels (Casa Ocotillo; renamed from provisional Aster House after conflict review)
+- Branch `omega-x-07-aster-house` — Concept A (Desert Reverie) provisional flagship, 19 pages, engine+7-state desk, revenue calculator, rebuilt showcase. Zero recovered UNKNOWN assets used. Founder retains concept choice. Acceptance PENDING.

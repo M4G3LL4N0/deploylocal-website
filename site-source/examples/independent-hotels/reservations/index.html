@@ -1,0 +1,119 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><meta name="theme-color" content="#f6f1e6"><title>Reservations — Casa Ocotillo (Fictional Concept)</title><link rel="canonical" href="https://www.deploylocal.app/examples/independent-hotels/reservations/"><link rel="icon" href="/examples/independent-hotels/favicon.svg" type="image/svg+xml"><style>
+:root{--paper:#f6f1e6;--paper2:#efe7d3;--card:#fffdf6;--ink:#33302a;--body:#5c564a;--muted:#5c564a;--line:#ddd2b8;--bronze:#a8803f;--bronze-d:#75591f;--olive:#6a7245;--focus:#1f6feb;--display:Georgia,serif;--sans:Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 var(--display)}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.concept{padding:9px 18px;text-align:center;font:700 10px/1.5 var(--sans);letter-spacing:.15em;text-transform:uppercase;background:var(--ink);color:#e8d9b0}
+.hoursbar{background:var(--paper2);color:var(--body);font:12px var(--sans);padding:9px 5%;display:flex;gap:20px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.hoursbar b{color:var(--bronze-d)}
+header.site{position:sticky;top:0;z-index:20;background:#f6f1e6f2;border-bottom:1px solid var(--line)}
+.navwrap{display:flex;align-items:center;gap:18px;padding:14px 5%;max-width:1500px;margin:auto}
+.brand{font:400 26px var(--display);letter-spacing:.02em;text-decoration:none;color:var(--ink);white-space:nowrap}.brand span{font-style:italic;color:var(--bronze)}
+nav.main{display:flex;gap:0;margin-left:auto;flex-wrap:wrap}
+nav.main a{font:11px var(--sans);letter-spacing:.09em;text-transform:uppercase;text-decoration:none;color:var(--body);padding:10px 8px}
+nav.main a.cta{background:var(--ink);color:var(--paper);font-weight:800;border-radius:999px}
+.menu-btn{display:none;min-width:48px;min-height:48px;background:transparent;border:1.5px solid var(--line);border-radius:6px;font-size:20px;color:var(--ink)}
+main{max-width:1020px;margin:auto;padding:clamp(40px,6vw,90px) 6% 90px}
+.kick{font:700 11px var(--sans);letter-spacing:.28em;color:var(--bronze);text-transform:uppercase}
+h1{font:400 clamp(40px,6vw,80px)/1.06 var(--display);margin:10px 0 12px}
+h1 em{font-style:italic;color:var(--bronze)}
+.lede{font-style:italic;color:var(--body);max-width:62ch}
+.banner{margin:26px 0 0;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.banner img{width:100%;height:clamp(220px,36vw,380px);object-fit:cover;display:block}
+.banner figcaption{padding:8px 14px;font:700 10.5px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h2{font:italic 400 clamp(24px,3vw,34px)/1.15 var(--display);margin:42px 0 8px}
+p,li{color:var(--body);font-size:15.5px;max-width:70ch}ul{padding-left:20px}
+.card{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:24px;margin-top:18px}
+.card b{color:var(--ink)}
+.btn{display:inline-block;margin-top:22px;padding:14px 24px;background:var(--ink);color:var(--paper);font:700 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border-radius:999px;border:0;cursor:pointer;min-height:50px}
+label.fl{display:block;font:700 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--body);margin:14px 0 0}
+select.fl,input.fl,textarea.fl{width:100%;max-width:560px;background:#fff;border:1.5px solid var(--muted);border-radius:8px;padding:12px 14px;min-height:50px;margin-top:6px;font:15px var(--sans);color:var(--ink)}
+.fbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.fbtns button{border:1.5px solid var(--muted);background:transparent;border-radius:999px;padding:10px 18px;font:700 12px var(--sans);cursor:pointer;min-height:46px;color:var(--ink)}
+.fbtns button[aria-pressed="true"],.fbtns button.on{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.rel{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.rel a{border:1.5px solid var(--muted);border-radius:999px;padding:10px 18px;font:700 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--body)}
+footer.site{padding:28px 5%;border-top:1px solid var(--line);font:12.5px var(--sans);color:var(--muted)}
+footer.site nav{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}
+footer.site a{color:var(--body)}
+@media(max-width:760px){nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);flex-direction:column;padding:10px 5% 18px}nav.main.open{display:flex}.menu-btn{display:block}}
+.kick{color:#75591f !important}th{color:#75591f !important}/*casa-a11y*/</style></head><body>
+<div class="concept"><strong>Fictional concept</strong> · Casa Ocotillo · No real bookings, charges or stays.</div>
+<div class="hoursbar"><span><b>Twelve rooms</b> · One courtyard (fictional)</span><span>Agave Flats high desert (fictional)</span></div>
+<header class="site"><div class="navwrap"><a class="brand" href="/examples/independent-hotels/">Casa <span>Ocotillo</span></a><nav class="main" id="nav" aria-label="Casa Ocotillo sections"><a href="/examples/independent-hotels/">Home</a><a href="/examples/independent-hotels/rooms/">Rooms</a><a href="/examples/independent-hotels/property/">Property</a><a href="/examples/independent-hotels/dining/">Dining</a><a href="/examples/independent-hotels/experiences/">Experiences</a><a href="/examples/independent-hotels/offers/">Offers</a><a href="/examples/independent-hotels/gallery/">Gallery</a><a href="/examples/independent-hotels/faq/" class="cta">FAQ</a></nav><button class="menu-btn" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">☰</button></div></header>
+<main><p class="kick">Engine · Dates to confirmation, simulated</p><h1>Check dates, <em>honestly.</em></h1><p class="lede">Deterministic fictional inventory, disclosed example taxes and fees, comparison, synthetic confirmation, cancellation and reset. Nothing is held, charged or sent.</p><h2>Reservation engine — dates to confirmation, simulated</h2><p>Deterministic fictional inventory. Date validation, occupancy checks, disclosed example taxes and fees, comparison, synthetic confirmation, cancellation and reset. Nothing is held, charged or sent.</p>
+<div class="card" id="engine">
+<label class="fl" for="r-in">Check-in<input class="fl" type="date" id="r-in"></label>
+<label class="fl" for="r-out">Check-out<input class="fl" type="date" id="r-out"></label>
+<label class="fl" for="r-adults">Adults<select class="fl" id="r-adults"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+<label class="fl" for="r-children">Children<select class="fl" id="r-children"><option selected>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+<label class="fl" for="r-rooms">Rooms<select class="fl" id="r-rooms"><option selected>1</option><option>2</option><option>3</option></select></label>
+<label class="fl" for="r-pkg">Package (illustrative)<select class="fl" id="r-pkg"><option value="">Room only</option><option value="breakfast">Desert breakfast · $45/day</option><option value="stars">Stargazing kit · $60/stay</option><option value="spa">Spa credit · $150/stay</option></select></label>
+<div class="fbtns"><button id="r-search" type="button" class="on">Search availability (sample)</button><button id="r-reset" type="button">Reset</button></div>
+<div id="r-msg" style="margin-top:12px" aria-live="polite"></div>
+<div id="r-results" style="margin-top:12px"></div>
+<div id="r-summary" style="margin-top:12px" aria-live="polite"></div>
+</div>
+<h2>Front-office desk — synthetic operations</h2><div class="card"><p style="font:11px Arial;color:#5c564a">SYNTHETIC STAYS · INVENTORY SHARED WITH ENGINE · THIS BROWSER ONLY · NO REAL GUESTS</p><table style="width:100%;font:13px Arial;border-collapse:collapse" aria-label="Sample reservations"><thead><tr><th style="text-align:left;color:#a8803f;font-size:10.5px;letter-spacing:.12em">STAY</th><th style="text-align:left;color:#a8803f;font-size:10.5px;letter-spacing:.12em">DETAIL</th><th style="text-align:left;color:#a8803f;font-size:10.5px;letter-spacing:.12em">STATUS</th></tr></thead><tbody id="desk"></tbody></table><div class="fbtns"><button id="desk-advance" type="button">Advance desk</button><button id="desk-cancel" type="button">Cancel last stay</button><button id="desk-reset" type="button">Reset desk</button></div>
+<h3 style="font:italic 400 20px Georgia;margin:18px 0 6px">Housekeeping today (fiction)</h3><div id="housekeeping" style="font-size:13.5px"></div></div>
+<div class="rel"><a href="/examples/independent-hotels/rooms/">rooms</a><a href="/examples/independent-hotels/faq/">faq</a><a href="/examples/independent-hotels/contact/">contact</a></div><p style="margin-top:30px"><a class="btn" href="/examples/independent-hotels/reservations/">Check dates</a></p></main>
+<footer class="site"><span>Casa Ocotillo · fictional desert retreat · Local-only simulation.</span><nav aria-label="All Casa Ocotillo pages"><a href="/examples/independent-hotels//">Home</a> <a href="/examples/independent-hotels/rooms//">Rooms</a> <a href="/examples/independent-hotels/property//">Property</a> <a href="/examples/independent-hotels/dining//">Dining</a> <a href="/examples/independent-hotels/wellness//">Wellness</a> <a href="/examples/independent-hotels/experiences//">Experiences</a> <a href="/examples/independent-hotels/destination//">Destination</a> <a href="/examples/independent-hotels/gallery//">Gallery</a> <a href="/examples/independent-hotels/events//">Events</a> <a href="/examples/independent-hotels/offers//">Offers</a> <a href="/examples/independent-hotels/story//">Story</a> <a href="/examples/independent-hotels/guest-info//">Guest info</a> <a href="/examples/independent-hotels/accessibility//">Accessibility</a> <a href="/examples/independent-hotels/reservations//">Reservations</a> <a href="/examples/independent-hotels/contact//">Contact</a> <a href="/examples/independent-hotels/faq//">FAQ</a></nav></footer>
+<script>(function(){var nav=document.getElementById('nav'),m=document.querySelector('.menu-btn');if(m&&nav)m.addEventListener('click',function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));m.textContent=o?'☰':'×';nav.classList.toggle('open',!o);});var ROOMS=[{id:'desert',n:'Desert Suite',sleeps:2,rate:420,inv:6,img:'/assets/omega/casa-ocotillo/suite-desert.jpg'},{id:'courtyard',n:'Courtyard Suite',sleeps:2,rate:560,inv:4,img:'/assets/omega/casa-ocotillo/suite-courtyard.jpg'},{id:'panorama',n:'Panorama Residence',sleeps:6,rate:1400,inv:1,img:'/assets/omega/casa-ocotillo/residence-living.jpg'}];
+var PKG={breakfast:{n:'Desert breakfast',per:'day',v:45},stars:{n:'Stargazing kit',per:'stay',v:60},spa:{n:'Spa credit',per:'stay',v:150}};
+var TAX=0.13;
+(function init(){var q=new URLSearchParams(location.search);if(q.get('in'))document.getElementById('r-in').value=q.get('in');if(q.get('out'))document.getElementById('r-out').value=q.get('out');if(q.get('adults'))document.getElementById('r-adults').value=q.get('adults');if(q.get('rooms'))document.getElementById('r-rooms').value=q.get('rooms');if(q.get('pkg'))document.getElementById('r-pkg').value=q.get('pkg');})();
+function val(id){return (document.getElementById('r-'+id).value||'').trim();}
+function nights(a,b){return Math.round((new Date(b)-new Date(a))/864e5);}
+function seed(str){var h=0;for(var i=0;i<str.length;i++)h=(h*31+str.charCodeAt(i))%997;return h;}
+function loadD(){try{return JSON.parse(localStorage.getItem('casa_desk')||'[]')}catch(e){return[]}}
+function saveD(d){try{localStorage.setItem('casa_desk',JSON.stringify(d))}catch(e){}}
+var STS=['requested','reviewed','confirmed (sim)','pre-arrival','checked in (sim)','checked out (sim)','follow-up'];
+var chosen=null,lastQuote=null;
+function search(){
+var msg=document.getElementById('r-msg'),res=document.getElementById('r-results'),sum=document.getElementById('r-summary');
+chosen=null;lastQuote=null;sum.innerHTML='';
+var a=val('in'),b=val('out');
+if(!a||!b){msg.innerHTML='<b>Pick both dates.</b> Checkout must follow check-in.';res.innerHTML='';return;}
+var n=nights(a,b);
+if(!(n>=1)){msg.innerHTML='<b>Checkout must be after check-in.</b> Same-day fictional turnarounds are not offered.';res.innerHTML='';return;}
+if(n>21){msg.innerHTML='<b>Long stays (over 21 nights) need a human.</b> Use the contact page in fiction.';res.innerHTML='';return;}
+var ad=+val('adults')+(+val('children')),rm=+val('rooms'),pkg=val('pkg');
+var perRoomCap=Math.ceil(ad/rm);
+var desk=loadD();
+res.innerHTML='<div style="display:grid;gap:10px;margin-top:6px">'+ROOMS.map(function(r,i){
+var fits=perRoomCap<=r.sleeps,need=rm;
+var held=desk.filter(function(x){return x.room===r.id&&x.a===a;}).length;
+var left=Math.max(r.inv-held,0),ok=fits&&left>=need;
+var sd=seed(a+r.id);var weekend=(new Date(a).getDay()%6===0)?1.15:1;
+var rate=Math.round(r.rate*weekend);
+var sub=rate*n*need,pkgCost=pkg?(PKG[pkg].per==='day'?PKG[pkg].v*n*need:PKG[pkg].v):0;
+var tax=(sub+pkgCost)*TAX,total=sub+pkgCost+tax;
+return '<div style="border:1px solid #ddd2b8;border-radius:10px;padding:16px;background:#fffdf6"><b>'+r.n+'</b> · sleeps '+r.sleeps+' · '+left+' of '+r.inv+' free (fiction) · '+rate+'/night'+(weekend>1?' (weekend illustrative)':'')+'<br><span style="font-size:13px">Subtotal '+sub.toLocaleString('en-US')+' + package '+pkgCost.toLocaleString('en-US')+' + example tax 13% → <b>'+Math.round(total).toLocaleString('en-US')+' total illustrative</b></span><br>'+(ok?'<button data-room="'+i+'" class="pick" type="button" style="margin-top:10px;min-height:48px;padding:12px 22px;background:#33302a;color:#fff;border:0;border-radius:999px;font:800 12px Arial;cursor:pointer">Select '+r.n+' (sample)</button>':'<span style="font-size:13px"><b>'+(fits?'Not enough fictional rooms free':'Sleeps exceeded — needs '+(Math.ceil(ad/6))+' residence(s) or fewer guests')+'.</b> Try another room or fewer rooms.</span>')+'</div>';}).join('')+'</div>';
+msg.innerHTML='<b>'+n+' night(s), '+ad+' guest(s), '+rm+' room(s).</b> Rates illustrative; example tax 13% disclosed; nothing held or charged.';
+res.querySelectorAll('.pick').forEach(function(btn){btn.addEventListener('click',function(){pickRoom(+btn.dataset.room,n,ad,rm,pkg);});});
+}
+function pickRoom(i,n,ad,rm,pkg){
+var r=ROOMS[i],weekend=(new Date(val('in')).getDay()%6===0)?1.15:1;
+var rate=Math.round(r.rate*weekend),sub=rate*n*rm,pkgCost=pkg?(PKG[pkg].per==='day'?PKG[pkg].v*n*rm:PKG[pkg].v):0;
+var tax=(sub+pkgCost)*TAX,total=sub+pkgCost+tax;
+chosen=r.id;lastQuote={room:r.id,n:r.n,a:val('in'),b:val('out'),n8:n,ad:ad,rm:rm,pkg:pkg,rate:rate,total:Math.round(total)};
+document.getElementById('r-summary').innerHTML='<b>Summary (not booked):</b> '+r.n+' · '+val('in')+' → '+val('out')+' ('+n+' nights) · '+ad+' guests · '+rm+' room(s)'+(pkg?' · + '+PKG[pkg].n:'')+' · <b>'+Math.round(total).toLocaleString('en-US')+' total illustrative</b> (incl. example tax 13%).<br><button id="r-confirm" type="button" style="margin-top:10px;min-height:48px;padding:12px 22px;background:#a8803f;color:#fff;border:0;border-radius:999px;font:800 12px Arial;cursor:pointer">Confirm sample stay</button>';
+document.getElementById('r-confirm').addEventListener('click',confirm);
+}
+function confirm(){
+if(!lastQuote)return;
+var d=loadD();d.push({id:'CAS-'+(1000+d.length*17),room:lastQuote.room,n:lastQuote.n,a:lastQuote.a,b:lastQuote.b,q:lastQuote,addOns:[],st:0});saveD(d);renderD();
+document.getElementById('r-summary').innerHTML+='<br><b>Confirmation CAS synthetic — nothing held or charged.</b> Add dining or experiences below, or cancel anytime.';
+renderHK();
+}
+function renderD(){var d=loadD(),tb=document.getElementById('desk');
+tb.innerHTML=d.length?d.map(function(x){return '<tr><td><b>'+x.id+'</b><br>'+x.q.n+'</td><td>'+x.q.a+' → '+x.q.b+' · '+x.q.ad+' guests'+(x.addOns.length?'<br>+ '+x.addOns.join(', '):'')+'</td><td><b>'+STS[Math.min(x.st,6)]+'</b></td></tr>'}).join(''):'<tr><td colspan="3" style="color:#5c564a">Desk is empty — search dates and confirm a sample stay.</td></tr>';}
+function renderHK(){var d=loadD(),hk=document.getElementById('housekeeping');
+var counts={};d.forEach(function(x){if(x.st>=2&&x.st<=4)counts[x.room]=(counts[x.room]||0)+1;});
+hk.innerHTML=ROOMS.map(function(r){var c=counts[r.id]||0;return '<span style="display:inline-block;border:1px solid #ddd2b8;border-radius:999px;padding:8px 16px;margin:0 8px 8px 0;font:12px Arial">'+r.n+': '+(c?c+' to prepare (fiction)':'ready (fiction)')+'</span>'}).join('');}
+document.getElementById('r-search').addEventListener('click',search);
+document.getElementById('r-reset').addEventListener('click',function(){['in','out'].forEach(function(k){document.getElementById('r-'+k).value=''});document.getElementById('r-msg').innerHTML='';document.getElementById('r-results').innerHTML='';document.getElementById('r-summary').innerHTML='';chosen=null;});
+document.getElementById('desk-advance').addEventListener('click',function(){var d=loadD();d.forEach(function(x){if(x.st<6)x.st++});saveD(d);renderD();renderHK();});
+document.getElementById('desk-cancel').addEventListener('click',function(){var d=loadD();d.pop();saveD(d);renderD();renderHK();});
+document.getElementById('desk-reset').addEventListener('click',function(){saveD([]);renderD();renderHK();});
+renderD();renderHK();
+})();</script></body></html>

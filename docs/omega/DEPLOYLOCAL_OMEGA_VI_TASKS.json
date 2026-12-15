@@ -1724,36 +1724,109 @@
       "id": "37",
       "industry": "independent-hotels",
       "group": "Hospitality",
-      "flagship": false,
-      "creativeThesis": "Premium travel",
-      "suggestedSignatureInteraction": "Room discovery and simulated availability",
+      "flagship": true,
+      "creativeThesis": "Desert Reverie: sandstone, bronze, olive \u2014 arrive slowly",
+      "suggestedSignatureInteraction": "Reservation engine with front-office simulation",
       "sourceRevision": null,
-      "creativeReferenceUrls": [],
-      "artDirection": "UNKNOWN",
-      "selectedComponents": [],
-      "componentProvenance": "UNKNOWN",
-      "visualAssets": [],
-      "assetProvenance": "UNKNOWN",
+      "creativeReferenceUrls": [
+        "https://www.aman.com/",
+        "https://www.scrolltide.co/components",
+        "https://ui.aceternity.com/components",
+        "https://magicui.design/docs/components"
+      ],
+      "artDirection": "docs/omega/muse/independent-hotels.md",
+      "selectedComponents": [
+        {
+          "name": "cinematic arrival chapters + working booking bar",
+          "inspiredBy": "Aman destination-first IA (patterns only, original code)",
+          "localPath": "site-source/examples/independent-hotels/index.html",
+          "why": "Chapters without scroll hijacking; query prefill"
+        },
+        {
+          "name": "room explorer with filters and comparison",
+          "inspiredBy": "original",
+          "localPath": "site-source/examples/independent-hotels/rooms/index.html",
+          "why": "Sleep/plunge/residence filters, documented stays"
+        },
+        {
+          "name": "reservation engine + 7-state front-office desk",
+          "inspiredBy": "original",
+          "localPath": "site-source/examples/independent-hotels/reservations/index.html",
+          "why": "Validation, inventory, disclosed taxes, cancel/reset"
+        },
+        {
+          "name": "sun-screen shadow canvas",
+          "inspiredBy": "original technique (new; not a recolor)",
+          "localPath": "site-source/examples/independent-hotels/index.html",
+          "why": "Drifting lattice light bands, offscreen pause, static fallback"
+        },
+        {
+          "name": "19-input revenue calculator",
+          "inspiredBy": "original",
+          "localPath": "site-source/examples/independent-hotels/index.html",
+          "why": "New vs shifted bookings separated; capacity caps"
+        }
+      ],
+      "componentProvenance": "PASS",
+      "visualAssets": [
+        "assets/omega/casa-ocotillo/exterior-dusk.jpg",
+        "assets/omega/casa-ocotillo/landscape-sunrise.jpg",
+        "assets/omega/casa-ocotillo/courtyard.jpg",
+        "assets/omega/casa-ocotillo/lobby.jpg",
+        "assets/omega/casa-ocotillo/suite-desert.jpg",
+        "assets/omega/casa-ocotillo/suite-courtyard.jpg",
+        "assets/omega/casa-ocotillo/residence-living.jpg",
+        "assets/omega/casa-ocotillo/bath-stone.jpg",
+        "assets/omega/casa-ocotillo/pool-day.jpg",
+        "assets/omega/casa-ocotillo/dining-evening.jpg",
+        "assets/omega/casa-ocotillo/spa-room.jpg",
+        "assets/omega/casa-ocotillo/terrace-dusk.jpg"
+      ],
+      "assetProvenance": "PASS (12 original generations, rights held; zero recovered UNKNOWN assets used). See docs/omega/casa-ocotillo-assets.json",
       "websiteRoutes": [
         "/industries/independent-hotels/",
-        "/examples/independent-hotels/"
+        "/examples/independent-hotels/",
+        "/examples/independent-hotels/rooms/",
+        "/examples/independent-hotels/rooms/desert-suite/",
+        "/examples/independent-hotels/rooms/courtyard-suite/",
+        "/examples/independent-hotels/rooms/panorama-residence/",
+        "/examples/independent-hotels/property/",
+        "/examples/independent-hotels/dining/",
+        "/examples/independent-hotels/wellness/",
+        "/examples/independent-hotels/experiences/",
+        "/examples/independent-hotels/destination/",
+        "/examples/independent-hotels/gallery/",
+        "/examples/independent-hotels/events/",
+        "/examples/independent-hotels/offers/",
+        "/examples/independent-hotels/story/",
+        "/examples/independent-hotels/guest-info/",
+        "/examples/independent-hotels/accessibility/",
+        "/examples/independent-hotels/reservations/",
+        "/examples/independent-hotels/contact/",
+        "/examples/independent-hotels/faq/"
       ],
-      "sourceReconstruction": "PARTIAL",
-      "desktopScreenshot": "UNKNOWN",
-      "mobileScreenshot": "UNKNOWN",
-      "motionScreenshots": "UNKNOWN",
-      "interactionTests": "UNKNOWN",
-      "accessibility": "UNKNOWN",
-      "performance": "UNKNOWN",
-      "automationDemo": "UNKNOWN",
-      "financialCalculator": "UNKNOWN",
+      "sourceReconstruction": "PASS",
+      "desktopScreenshot": "PASS",
+      "mobileScreenshot": "PASS",
+      "motionScreenshots": "PASS",
+      "interactionTests": "PASS (engine validation/inventory/pricing, desk states, filters, calculator edges; 0 JS errors)",
+      "accessibility": "PASS (axe 0 across 19 routes + showcase + concepts)",
+      "performance": "PASS (0 console errors; 320-1920 zero overflow; system fonts; lazy images)",
+      "automationDemo": "PASS (engine + 7-state desk, deterministic, reset)",
+      "financialCalculator": "PASS (19 inputs, new/shifted separated, hand-verified)",
       "portfolioPreview": "PASS",
       "creativeScore": null,
-      "reviewerEvidence": "UNKNOWN",
+      "reviewerEvidence": "screenshots/omega-x7/, artifacts/omega-x7-casa-a11y.json",
       "requiredCorrections": [],
-      "revisionHistory": [],
+      "revisionHistory": [
+        {
+          "rev": "omega-x-07",
+          "note": "Concept-A flagship: 19 pages, engine+desk, revenue calculator, rebuilt showcase; renamed Aster House to Casa Ocotillo after conflict review",
+          "evidence": "rendered captures + axe + interaction tests"
+        }
+      ],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered)",
       "deployedRecovery": "PASS"
     },
     {

@@ -1,0 +1,24 @@
+{
+  "viewport": "mobile",
+  "capturedAt": "2026-12-15T20:52:08.877Z",
+  "total": 2,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/independent-hotels/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x7/mobile/examples-independent-hotels.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/independent-hotels/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x7/mobile/industries-independent-hotels.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

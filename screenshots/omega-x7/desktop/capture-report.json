@@ -1,0 +1,16 @@
+{
+  "viewport": "desktop",
+  "capturedAt": "2026-12-15T20:52:16.844Z",
+  "total": 1,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/independent-hotels/rooms/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x7/desktop/examples-independent-hotels-rooms.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}
