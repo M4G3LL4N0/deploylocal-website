@@ -1203,33 +1203,103 @@
       "industry": "med-spas",
       "group": "Beauty & lifestyle",
       "flagship": true,
-      "creativeThesis": "Luxury skincare editorial",
+      "creativeThesis": "Quiet Ritual: ivory, limestone, botanical greens \u2014 the consultation before the treatment",
       "suggestedSignatureInteraction": "Treatment exploration and consultation requests",
       "sourceRevision": null,
-      "creativeReferenceUrls": [],
-      "artDirection": "UNKNOWN",
-      "selectedComponents": [],
-      "componentProvenance": "UNKNOWN",
-      "visualAssets": [],
-      "assetProvenance": "UNKNOWN",
+      "creativeReferenceUrls": [
+        "https://www.tatcha.com/",
+        "https://www.aad.org/public/cosmetic",
+        "https://aestheramarketing.com/blog/best-med-spa-websites",
+        "https://www.scrolltide.co/components",
+        "https://ui.aceternity.com/components",
+        "https://magicui.design/docs/components"
+      ],
+      "artDirection": "docs/omega/muse/med-spas.md",
+      "selectedComponents": [
+        {
+          "name": "educational treatment explorer (topic filters)",
+          "inspiredBy": "Facile/EverBody concern-navigation pattern (patterns only, original code)",
+          "localPath": "site-source/examples/med-spas/discovery/index.html",
+          "why": "Teaches without recommending; always ends with clinician"
+        },
+        {
+          "name": "simplified skin-layer SVG with selectable layers",
+          "inspiredBy": "original educational illustration",
+          "localPath": "site-source/examples/med-spas/index.html",
+          "why": "No depths, percentages or diagnosis"
+        },
+        {
+          "name": "direction-aware rooms gallery",
+          "inspiredBy": "Aceternity Direction Aware Hover (instruction only, original code)",
+          "localPath": "site-source/examples/med-spas/index.html",
+          "why": "Rooms and objects only; zero patient imagery"
+        },
+        {
+          "name": "5-step concierge + admin desk",
+          "inspiredBy": "original; Tatcha consultation framing (pattern only)",
+          "localPath": "site-source/examples/med-spas/consultation/index.html",
+          "why": "Admin data only; no PHI; missing-info flags; reset"
+        },
+        {
+          "name": "membership comparison + 14-input calculator",
+          "inspiredBy": "original",
+          "localPath": "site-source/examples/med-spas/membership/index.html",
+          "why": "No-pressure tiers; conservative capacity-aware math"
+        }
+      ],
+      "componentProvenance": "PASS",
+      "visualAssets": [
+        "assets/omega/flagships/med-spas/hero.webp",
+        "assets/omega/flagships/med-spas/gallery-1..4.webp",
+        "assets/omega/serein/reception.jpg",
+        "assets/omega/serein/serum-macro.jpg",
+        "assets/omega/serein/botanical-stone.jpg",
+        "assets/omega/serein/device-study.jpg",
+        "assets/omega/serein/pearl-texture.jpg",
+        "assets/omega/serein/linen-stone.jpg",
+        "assets/omega/serein/glass-ritual.jpg"
+      ],
+      "assetProvenance": "MIXED: 5 recovered (licence UNKNOWN, fictional-concept reuse only) + 7 original generations (rights held). See docs/omega/serein-assets.json",
       "websiteRoutes": [
         "/industries/med-spas/",
-        "/examples/med-spas/"
+        "/examples/med-spas/",
+        "/examples/med-spas/discovery/",
+        "/examples/med-spas/facials/",
+        "/examples/med-spas/peels/",
+        "/examples/med-spas/microneedling/",
+        "/examples/med-spas/laser/",
+        "/examples/med-spas/injectables/",
+        "/examples/med-spas/consultation/",
+        "/examples/med-spas/routines/",
+        "/examples/med-spas/studio/",
+        "/examples/med-spas/preparation/",
+        "/examples/med-spas/aftercare/",
+        "/examples/med-spas/membership/",
+        "/examples/med-spas/about/",
+        "/examples/med-spas/faq/",
+        "/examples/med-spas/booking/",
+        "/examples/med-spas/contact/"
       ],
-      "sourceReconstruction": "PARTIAL",
-      "desktopScreenshot": "PARTIAL",
-      "mobileScreenshot": "UNKNOWN",
-      "motionScreenshots": "UNKNOWN",
-      "interactionTests": "UNKNOWN",
-      "accessibility": "UNKNOWN",
-      "performance": "UNKNOWN",
-      "automationDemo": "UNKNOWN",
-      "financialCalculator": "UNKNOWN",
+      "sourceReconstruction": "PASS",
+      "desktopScreenshot": "PASS",
+      "mobileScreenshot": "PASS",
+      "motionScreenshots": "PASS",
+      "interactionTests": "PASS (explorer, layers, concierge+desk, booking, calculator; 0 JS errors)",
+      "accessibility": "PASS (axe 0 across 17 routes + showcase + concepts)",
+      "performance": "PASS (0 console errors; 320-1920 zero overflow; system fonts; lazy images)",
+      "automationDemo": "PASS (concierge + admin desk, deterministic, no PHI, reset)",
+      "financialCalculator": "PASS (14 inputs, conservative, hand-verified)",
       "portfolioPreview": "PASS",
       "creativeScore": null,
-      "reviewerEvidence": "UNKNOWN",
+      "reviewerEvidence": "screenshots/omega-x5/, artifacts/omega-x5-serein-a11y.json, artifacts/omega-x5-showcase-a11y.json",
       "requiredCorrections": [],
-      "revisionHistory": [],
+      "revisionHistory": [
+        {
+          "rev": "omega-x-05",
+          "note": "Concept-A flagship: 17 pages, explorer, skin diagram, concierge+desk, membership, calculator, rebuilt showcase",
+          "evidence": "rendered captures + axe + interaction tests"
+        }
+      ],
       "previewDeployment": null,
       "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"

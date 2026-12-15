@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-12-15T20:27:00.883Z",
+  "routes": 3,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/industries/med-spas/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/examples/med-spas/concepts/quiet-ritual.html",
+      "violations": [],
+      "links": 5
+    },
+    {
+      "route": "/examples/med-spas/concepts/skin-science.html",
+      "violations": [],
+      "links": 5
+    }
+  ]
+}

@@ -23,3 +23,6 @@ Concepts + captures, full site, automation + calculator, rebuilt showcase, manif
 
 ## 04 Auto Detailing (Obsidian Automotive)
 - Branch `omega-x-04-obsidian-automotive` — Concept A (Black Velocity) provisional flagship, 16 pages, correction lab, configurator, gallery, concierge CRM, calculator, rebuilt showcase. Founder retains concept choice. Acceptance PENDING.
+
+## 05 Med Spas (Serein Skin Studio)
+- Branch `omega-x-05-serein-skin-studio` — Concept A (Quiet Ritual) provisional flagship, 17 pages, explorer, skin diagram, concierge+desk, membership, calculator, rebuilt showcase. Founder retains concept choice. Acceptance PENDING.

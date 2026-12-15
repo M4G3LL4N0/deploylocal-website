@@ -1,0 +1,92 @@
+{
+  "checkedAt": "2026-12-15T20:26:42.030Z",
+  "routes": 17,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/med-spas/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/med-spas/discovery/",
+      "violations": [],
+      "links": 36
+    },
+    {
+      "route": "/examples/med-spas/facials/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/med-spas/peels/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/med-spas/microneedling/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/med-spas/laser/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/med-spas/injectables/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/med-spas/consultation/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/med-spas/routines/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/med-spas/studio/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/med-spas/preparation/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/med-spas/aftercare/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/med-spas/membership/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/med-spas/about/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/med-spas/faq/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/med-spas/booking/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/med-spas/contact/",
+      "violations": [],
+      "links": 30
+    }
+  ]
+}

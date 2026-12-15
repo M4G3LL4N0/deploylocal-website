@@ -1,0 +1,40 @@
+{
+  "viewport": "desktop",
+  "capturedAt": "2026-12-15T20:27:07.471Z",
+  "total": 4,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/med-spas/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x5/desktop/examples-med-spas.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/med-spas/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x5/desktop/industries-med-spas.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/med-spas/consultation/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x5/desktop/examples-med-spas-consultation.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/med-spas/discovery/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x5/desktop/examples-med-spas-discovery.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

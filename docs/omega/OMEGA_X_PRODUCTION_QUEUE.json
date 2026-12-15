@@ -43,7 +43,8 @@
       "n": 5,
       "slug": "med-spas",
       "brand": "Serein Aesthetics",
-      "status": "queued"
+      "status": "built-pending-acceptance",
+      "concept": "A-quiet-ritual-provisional"
     },
     {
       "n": 6,
