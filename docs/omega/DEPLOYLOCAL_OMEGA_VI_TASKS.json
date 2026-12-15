@@ -1278,33 +1278,44 @@
       "industry": "restaurants",
       "group": "Hospitality",
       "flagship": true,
-      "creativeThesis": "Neighborhood editorial: readable menu, hours on the door, separate door for big nights",
+      "creativeThesis": "Fire & Earth: cinematic culinary editorial, cooked by oak fire",
       "suggestedSignatureInteraction": "Interactive menu and simulated reservations",
       "sourceRevision": null,
       "creativeReferenceUrls": [
         "https://www.elevenmadisonpark.com/",
         "https://primidigital.com/best-restaurant-websites/",
-        "https://www.scrolltide.co/components"
+        "https://www.scrolltide.co/components",
+        "https://tympanus.net/codrops/",
+        "https://reactbits.dev/",
+        "https://ui.aceternity.com/components",
+        "https://magicui.design/docs/components",
+        "https://godly.website/"
       ],
       "artDirection": "docs/omega/muse/restaurants.md",
       "selectedComponents": [
         {
-          "name": "interactive menu explorer (course tabs + dietary filters)",
-          "inspiredBy": "Scrolltide Hover List + shadcn Tabs discipline (instruction only, original code)",
+          "name": "direction-aware ember gallery + scroll blur-fade",
+          "inspiredBy": "Acetnity Direction Aware Hover + Magic UI Blur Fade (instruction only, original code)",
           "localPath": "site-source/examples/restaurants/index.html",
-          "why": "Readable HTML menu with filters, never a PDF"
+          "why": "Image-reveal editorial motion over recovered photography"
         },
         {
-          "name": "reservation availability grid + host-book ledger",
-          "inspiredBy": "Scrolltide Neon Stay booking-calendar idea (instruction only, original code)",
+          "name": "concierge desk unifying reservations, inquiries, tickets",
+          "inspiredBy": "Scrolltide Neon Stay booking idea (instruction only, original code)",
           "localPath": "site-source/examples/restaurants/index.html",
-          "why": "Deterministic sample booking with 9+ escalation and state machine"
+          "why": "One synthetic ledger across pages via localStorage"
         },
         {
-          "name": "covers-based value calculator",
+          "name": "simulated ordering with kitchen pass",
           "inspiredBy": "original",
+          "localPath": "site-source/examples/restaurants/catering/index.html",
+          "why": "Cart builder, ticket states, no cooking or charging"
+        },
+        {
+          "name": "12-input value model with animated tickers",
+          "inspiredBy": "Magic UI Number Ticker (instruction only, original code)",
           "localPath": "site-source/examples/restaurants/index.html",
-          "why": "Revenue vs contribution vs rescued no-shows vs time, break-even, payback"
+          "why": "Dine-in, orders, events, waste, hours kept separate"
         }
       ],
       "componentProvenance": "PASS",
@@ -1316,31 +1327,41 @@
       "websiteRoutes": [
         "/industries/restaurants/",
         "/examples/restaurants/",
-        "/examples/restaurants/menu/",
+        "/examples/restaurants/seasonal-menu/",
+        "/examples/restaurants/lunch/",
+        "/examples/restaurants/dinner/",
+        "/examples/restaurants/drinks/",
+        "/examples/restaurants/story/",
+        "/examples/restaurants/chef/",
+        "/examples/restaurants/private-dining/",
+        "/examples/restaurants/events/",
         "/examples/restaurants/reservations/",
-        "/examples/restaurants/private-events/",
         "/examples/restaurants/catering/",
-        "/examples/restaurants/our-story/",
         "/examples/restaurants/visit/",
-        "/examples/restaurants/contact/"
+        "/examples/restaurants/faq/"
       ],
       "sourceReconstruction": "PASS",
       "desktopScreenshot": "PASS",
       "mobileScreenshot": "PASS",
       "motionScreenshots": "PASS",
-      "interactionTests": "PASS (menu filters, reservation flow, 9+ routing, host advance, calculator; 0 JS errors)",
-      "accessibility": "PASS (axe 0 across 8 routes + showcase + 2 concepts)",
+      "interactionTests": "PASS (menu filters, reservation+concierge incl. cross-page inquiry, ordering+tickets, calculator; 0 JS errors)",
+      "accessibility": "PASS (axe 0 across 17 site routes + showcase + 4 concepts)",
       "performance": "PASS (0 console errors; 320-1920 zero overflow; system font stack, no external requests)",
       "automationDemo": "PASS (sample booking + host book, deterministic, reset)",
       "financialCalculator": "PASS (9 inputs, verified recompute)",
       "portfolioPreview": "PASS",
       "creativeScore": null,
-      "reviewerEvidence": "screenshots/omega-x/, artifacts/omega-x-restaurants-a11y.json, artifacts/omega-x-showcase-a11y.json",
+      "reviewerEvidence": "screenshots/omega-x2/, screenshots/omega-x/, artifacts/omega-x2-restaurants-a11y.json, artifacts/omega-x2-showcase-a11y.json",
       "requiredCorrections": [],
       "revisionHistory": [
         {
           "rev": "omega-x-02",
           "note": "Concept-A flagship rebuild: 8 pages, reservation demo + host book, calculator, rebuilt showcase",
+          "evidence": "rendered captures + axe + interaction tests"
+        },
+        {
+          "rev": "omega-x-02b",
+          "note": "Project 002 Fire & Earth: 14 pages, private-dining inquiry, simulated ordering, extended calculator, rebuilt showcase",
           "evidence": "rendered captures + axe + interaction tests"
         }
       ],

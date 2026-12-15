@@ -1,0 +1,48 @@
+{
+  "viewport": "desktop",
+  "capturedAt": "2026-12-15T19:40:22.238Z",
+  "total": 5,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/restaurants/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x2/desktop/examples-restaurants.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/restaurants/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x2/desktop/industries-restaurants.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/restaurants/private-dining/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x2/desktop/examples-restaurants-private-dining.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/restaurants/catering/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x2/desktop/examples-restaurants-catering.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/restaurants/chef/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x2/desktop/examples-restaurants-chef.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "viewport": "mobile",
+  "capturedAt": "2026-12-15T19:40:25.537Z",
+  "total": 2,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/restaurants/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x2/mobile/examples-restaurants.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/restaurants/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x2/mobile/industries-restaurants.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

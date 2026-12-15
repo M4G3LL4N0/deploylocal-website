@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-12-15T19:40:08.827Z",
+  "routes": 3,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/industries/restaurants/",
+      "violations": [],
+      "links": 22
+    },
+    {
+      "route": "/examples/restaurants/concepts/fire-earth.html",
+      "violations": [],
+      "links": 5
+    },
+    {
+      "route": "/examples/restaurants/concepts/seasonal-table.html",
+      "violations": [],
+      "links": 5
+    }
+  ]
+}

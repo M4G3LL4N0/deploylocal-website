@@ -1,0 +1,92 @@
+{
+  "checkedAt": "2026-12-15T19:38:48.096Z",
+  "routes": 17,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/restaurants/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/restaurants/seasonal-menu/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/restaurants/lunch/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/restaurants/dinner/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/restaurants/drinks/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/restaurants/story/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/restaurants/chef/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/restaurants/private-dining/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/restaurants/events/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/restaurants/reservations/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/restaurants/catering/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/restaurants/visit/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/restaurants/faq/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/restaurants/menu/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/restaurants/our-story/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/restaurants/contact/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/restaurants/private-events/",
+      "violations": [],
+      "links": 31
+    }
+  ]
+}
