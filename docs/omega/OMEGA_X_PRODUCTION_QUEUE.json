@@ -70,8 +70,9 @@
     {
       "n": 9,
       "slug": "accounting",
-      "brand": "Alder & Co.",
-      "status": "queued"
+      "brand": "Agave Ledger",
+      "status": "built-pending-acceptance",
+      "concept": "B-financial-intelligence-provisional"
     },
     {
       "n": 10,

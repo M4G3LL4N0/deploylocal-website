@@ -2020,37 +2020,106 @@
     {
       "id": "42",
       "industry": "accounting",
-      "group": "Professional/property",
+      "group": "Professional",
       "flagship": true,
-      "creativeThesis": "Refined financial credibility",
-      "suggestedSignatureInteraction": "Service discovery and administrative onboarding",
+      "creativeThesis": "Financial Intelligence: cobalt, porcelain, deep ink \u2014 know your numbers",
+      "suggestedSignatureInteraction": "Living financial statement with reconciling dashboard",
       "sourceRevision": null,
-      "creativeReferenceUrls": [],
-      "artDirection": "UNKNOWN",
-      "selectedComponents": [],
-      "componentProvenance": "UNKNOWN",
-      "visualAssets": [],
-      "assetProvenance": "UNKNOWN",
+      "creativeReferenceUrls": [
+        "https://stripe.com/",
+        "https://mercury.com/",
+        "https://www.pilot.com/",
+        "https://www.scrolltide.co/components",
+        "https://ui.aceternity.com/components"
+      ],
+      "artDirection": "docs/omega/muse/accounting.md",
+      "selectedComponents": [
+        {
+          "name": "living waterfall statement (quarter switching, linked selection)",
+          "inspiredBy": "original SVG + single reconciling dataset",
+          "localPath": "site-source/examples/accounting/index.html",
+          "why": "One dataset drives every view; figures reconcile"
+        },
+        {
+          "name": "insights lab (8 sliders, 3 scenarios)",
+          "inspiredBy": "original; Pilot scenario-question framing (patterns only)",
+          "localPath": "site-source/examples/accounting/lab/index.html",
+          "why": "Profit vs cash with visible formulas"
+        },
+        {
+          "name": "reporting dashboard (AR/AP aging, close checklist)",
+          "inspiredBy": "original",
+          "localPath": "site-source/examples/accounting/reporting/index.html",
+          "why": "Aging sums reconcile; dependencies enforced"
+        },
+        {
+          "name": "8-step onboarding (zero sensitive data)",
+          "inspiredBy": "original",
+          "localPath": "site-source/examples/accounting/onboarding/index.html",
+          "why": "Examples, synthetic checklist, validation, review"
+        },
+        {
+          "name": "retention-modeled value calculator",
+          "inspiredBy": "original",
+          "localPath": "site-source/examples/accounting/index.html",
+          "why": "MRR vs first-year cash separated; stock caps"
+        }
+      ],
+      "componentProvenance": "PASS",
+      "visualAssets": [
+        "assets/omega/agave-ledger/office-interior.jpg",
+        "assets/omega/agave-ledger/meeting-room.jpg",
+        "assets/omega/agave-ledger/ledger-still-life.jpg",
+        "assets/omega/agave-ledger/paper-ink.jpg",
+        "assets/omega/agave-ledger/workplace-detail.jpg"
+      ],
+      "assetProvenance": "PASS (5 original generations, rights held; zero recovered UNKNOWN assets used). See docs/omega/agave-ledger-assets.json",
       "websiteRoutes": [
         "/industries/accounting/",
-        "/examples/accounting/"
+        "/examples/accounting/",
+        "/examples/accounting/services/",
+        "/examples/accounting/bookkeeping/",
+        "/examples/accounting/reporting/",
+        "/examples/accounting/tax-prep/",
+        "/examples/accounting/tax-planning/",
+        "/examples/accounting/payroll/",
+        "/examples/accounting/ap-ar/",
+        "/examples/accounting/fractional-cfo/",
+        "/examples/accounting/cashflow/",
+        "/examples/accounting/advisory/",
+        "/examples/accounting/startup/",
+        "/examples/accounting/small-business/",
+        "/examples/accounting/industries/",
+        "/examples/accounting/lab/",
+        "/examples/accounting/onboarding/",
+        "/examples/accounting/packages/",
+        "/examples/accounting/resources/",
+        "/examples/accounting/about/",
+        "/examples/accounting/faq/",
+        "/examples/accounting/contact/"
       ],
-      "sourceReconstruction": "PARTIAL",
-      "desktopScreenshot": "PARTIAL",
-      "mobileScreenshot": "UNKNOWN",
-      "motionScreenshots": "UNKNOWN",
-      "interactionTests": "UNKNOWN",
-      "accessibility": "UNKNOWN",
-      "performance": "UNKNOWN",
-      "automationDemo": "UNKNOWN",
-      "financialCalculator": "UNKNOWN",
+      "sourceReconstruction": "PASS",
+      "desktopScreenshot": "PASS",
+      "mobileScreenshot": "PASS",
+      "motionScreenshots": "PASS",
+      "interactionTests": "PASS (statement, lab, reconciliation, close deps, onboarding, CRM, calculator edges; 0 JS errors)",
+      "accessibility": "PASS (axe 0 across 21 routes + showcase + concepts)",
+      "performance": "PASS (0 console errors; 320-1920 zero overflow; system fonts; lazy images)",
+      "automationDemo": "PASS (concierge + 8-state CRM, deterministic, no financial data, reset)",
+      "financialCalculator": "PASS (retention + stock caps, hand-verified cases)",
       "portfolioPreview": "PASS",
       "creativeScore": null,
-      "reviewerEvidence": "UNKNOWN",
+      "reviewerEvidence": "screenshots/omega-x9/, artifacts/omega-x9-agave-a11y.json",
       "requiredCorrections": [],
-      "revisionHistory": [],
+      "revisionHistory": [
+        {
+          "rev": "omega-x-09",
+          "note": "Concept-B flagship: 21 pages, statement, lab, dashboard, onboarding, close, CRM, calculator, rebuilt showcase; renamed Alder to Agave Ledger after conflict review",
+          "evidence": "rendered captures + axe + interaction tests"
+        }
+      ],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered)",
       "deployedRecovery": "PASS"
     },
     {

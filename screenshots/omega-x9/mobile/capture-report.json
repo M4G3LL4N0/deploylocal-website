@@ -1,0 +1,24 @@
+{
+  "viewport": "mobile",
+  "capturedAt": "2026-12-15T21:19:24.601Z",
+  "total": 2,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/accounting/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x9/mobile/examples-accounting.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/accounting/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x9/mobile/industries-accounting.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

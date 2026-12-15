@@ -35,3 +35,6 @@ Concepts + captures, full site, automation + calculator, rebuilt showcase, manif
 
 ## 08 Roofing (Ironlark Roofing Co.; renamed from provisional Ridgeline Roofing after conflict review)
 - Branch `omega-x-08-ridgeline-roofing` — Concept A (Structural Authority) provisional flagship, 24 pages, visualizer, explorer, planner+8-state desk, calculator, rebuilt showcase. Zero recovered UNKNOWN assets used. Founder retains concept choice. Acceptance PENDING.
+
+## 09 Accounting (Agave Ledger; renamed from provisional Alder & Co after conflict review)
+- Branch `omega-x-09-alder-accounting` — Concept B (Financial Intelligence) provisional flagship, 21 pages, statement, lab, dashboard, onboarding, close, CRM, calculator, rebuilt showcase. Zero recovered UNKNOWN assets used. Founder retains concept choice. Acceptance PENDING.

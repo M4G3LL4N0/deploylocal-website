@@ -1,0 +1,48 @@
+{
+  "viewport": "desktop",
+  "capturedAt": "2026-12-15T21:19:21.484Z",
+  "total": 5,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/accounting/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x9/desktop/examples-accounting.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/accounting/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x9/desktop/industries-accounting.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/accounting/lab/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x9/desktop/examples-accounting-lab.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/accounting/reporting/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x9/desktop/examples-accounting-reporting.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/accounting/onboarding/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x9/desktop/examples-accounting-onboarding.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "checkedAt": "2026-12-15T21:18:52.339Z",
+  "routes": 14,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/accounting/tax-prep/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/accounting/tax-planning/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/accounting/payroll/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/accounting/ap-ar/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/accounting/fractional-cfo/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/accounting/cashflow/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/accounting/advisory/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/accounting/startup/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/accounting/small-business/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/accounting/industries/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/accounting/packages/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/accounting/resources/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/accounting/about/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/accounting/faq/",
+      "violations": [],
+      "links": 33
+    }
+  ]
+}

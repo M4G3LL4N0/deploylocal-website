@@ -1,0 +1,103 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><meta name="theme-color" content="#0a1628"><title>Client Onboarding — Agave Ledger (Fictional Concept)</title><link rel="canonical" href="https://www.deploylocal.app/examples/accounting/onboarding/"><link rel="icon" href="/examples/accounting/favicon.svg" type="image/svg+xml"><style>
+:root{--ink:#0a1628;--ink2:#101d33;--paper:#f4f2fa;--card:#ffffff;--tx:#eef2f8;--body:#a9b4c4;--muted:#7c8798;--line:#ffffff1e;--plin:#e2ddf0;--blue:#4da3ff;--mint:#7fd0a8;--gold:#e8b64c;--lav:#9a8fd0;--focus:#ff8f3d;--display:Arial,sans-serif;--mono:"Courier New",monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--ink);color:var(--tx);font:15.5px/1.65 var(--display)}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.concept{padding:9px 18px;text-align:center;font:700 10px/1.5 var(--display);letter-spacing:.15em;text-transform:uppercase;background:#000;color:#9cc4ff}
+.hoursbar{background:#000;color:var(--body);font:12px var(--display);padding:9px 5%;display:flex;gap:20px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.hoursbar b{color:var(--blue)}
+header.site{position:sticky;top:0;z-index:20;background:#0a1628f2;border-bottom:1px solid var(--line)}
+.navwrap{display:flex;align-items:center;gap:18px;padding:14px 5%;max-width:1500px;margin:auto}
+.brand{font:800 25px var(--display);letter-spacing:-.02em;text-decoration:none;color:var(--tx);white-space:nowrap}.brand span{color:var(--blue)}
+nav.main{display:flex;gap:0;margin-left:auto;flex-wrap:wrap}
+nav.main a{font:700 11px var(--display);letter-spacing:.09em;text-transform:uppercase;text-decoration:none;color:var(--body);padding:10px 9px}
+nav.main a.cta{background:var(--blue);color:#0a1628;border-radius:4px}
+.menu-btn{display:none;min-width:48px;min-height:48px;background:transparent;border:1px solid var(--line);border-radius:6px;font-size:20px;color:var(--tx)}
+main{max-width:1020px;margin:auto;padding:clamp(40px,6vw,90px) 6% 90px}
+.kick{font:700 11px var(--display);letter-spacing:.28em;color:var(--blue);text-transform:uppercase}
+h1{font:800 clamp(38px,6vw,76px)/1 var(--display);letter-spacing:-.025em;margin:10px 0 12px}
+h1 em{font-style:normal;color:var(--mint)}
+.lede{color:var(--body);max-width:62ch}
+.banner{margin:26px 0 0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.banner img{width:100%;height:clamp(200px,32vw,340px);object-fit:cover;display:block}
+.banner figcaption{padding:8px 14px;font:700 10.5px var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h2{font:800 clamp(22px,3vw,32px)/1.1 var(--display);letter-spacing:-.02em;margin:42px 0 8px}
+p,li{color:var(--body);font-size:15px;max-width:70ch}ul{padding-left:20px}
+.card{border:1px solid var(--line);border-radius:10px;background:var(--ink2);padding:24px;margin-top:18px}
+.card b{color:var(--tx)}
+.spec{font:11px/1.7 var(--mono);color:var(--muted);letter-spacing:.06em}
+.btn{display:inline-block;margin-top:22px;padding:14px 24px;background:var(--blue);color:#0a1628;font:800 12px var(--display);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border-radius:6px;border:0;cursor:pointer;min-height:50px}
+label.fl{display:block;font:700 12px var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--body);margin:14px 0 0}
+select.fl,input.fl,textarea.fl{width:100%;max-width:560px;background:#0a1628;border:1px solid var(--muted);border-radius:8px;padding:12px 14px;min-height:50px;margin-top:6px;font:15px var(--display);color:var(--tx)}
+.fbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.fbtns button{border:1px solid var(--muted);background:transparent;border-radius:999px;padding:10px 18px;font:700 12px var(--display);cursor:pointer;min-height:46px;color:var(--tx)}
+.fbtns button[aria-pressed="true"],.fbtns button.on{background:var(--blue);border-color:var(--blue);color:#0a1628}
+table.grid{width:100%;border-collapse:collapse;font-size:13px;margin-top:14px;font-variant-numeric:tabular-nums}
+table.grid th{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-align:left;padding:9px;border-bottom:1px solid var(--line)}
+table.grid td{padding:9px;border-bottom:1px solid #ffffff10;color:var(--body)}
+table.grid td b,table.grid td.num{color:var(--tx);text-align:right;white-space:nowrap}
+.rel{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.rel a{border:1px solid var(--muted);border-radius:999px;padding:10px 18px;font:700 12px var(--display);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--body)}
+footer.site{padding:28px 5%;border-top:1px solid var(--line);font:12.5px var(--display);color:var(--muted)}
+footer.site nav{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}
+footer.site a{color:var(--body)}
+@media(max-width:760px){nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--ink);flex-direction:column;padding:10px 5% 18px}nav.main.open{display:flex}.menu-btn{display:block}.card{overflow-x:auto}}
+</style></head><body>
+<div class="concept"><strong>Fictional concept</strong> · Agave Ledger · Educational only — not professional advice.</div>
+<div class="hoursbar"><span><b>Books close monthly</b> · Fictional practice</span><span>Agave Flats (fictional)</span></div>
+<header class="site"><div class="navwrap"><a class="brand" href="/examples/accounting/">AGAVE<span>/LEDGER</span></a><nav class="main" id="nav" aria-label="Agave Ledger sections"><a href="/examples/accounting/">Home</a><a href="/examples/accounting/services/">Services</a><a href="/examples/accounting/lab/">Lab</a><a href="/examples/accounting/reporting/">Reporting</a><a href="/examples/accounting/onboarding/">Onboarding</a><a href="/examples/accounting/packages/">Packages</a><a href="/examples/accounting/faq/" class="cta">FAQ</a></nav><button class="menu-btn" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">☰</button></div></header>
+<main><p class="kick">Eight steps · Zero sensitive data</p><h1>Welcome, <em>carefully.</em></h1><p class="lede">Profile, needs, process, reporting, checklist, consult, review, done. Fictional examples included; sensitive data never asked.</p><h2>Onboarding — eight steps, no sensitive data</h2><p>Pick a fictional example business or describe your own in general terms. The journey asks for <b>no SSNs, EINs, bank details, credentials, documents, payroll records or statements</b> — document checklists use synthetic filenames only.</p>
+<div class="card" id="onb">
+<div class="fbtns" role="group" aria-label="Example businesses"><button data-ex="cafe" type="button">Example: Desert café</button><button data-ex="contractor" type="button">Example: Contractor</button><button data-ex="studio" type="button">Example: Design studio</button><button data-ex="custom" type="button" class="on">Describe my own (general)</button></div>
+<div class="steps" aria-hidden="true" style="font:700 11px Arial;letter-spacing:.08em;color:#7c8798;margin-top:14px"><span><b>1</b> Profile</span> → <span><b>2</b> Needs</span> → <span><b>3</b> Process</span> → <span><b>4</b> Reporting</span> → <span><b>5</b> Checklist</span> → <span><b>6</b> Consult</span> → <span><b>7</b> Review</span> → <span><b>8</b> Done</span></div>
+<fieldset data-step="1"><legend style="font:800 20px Arial">Step 1 — Business profile</legend>
+<label class="fl">Business type<select class="fl" id="b-type"><option value="">Choose…</option><option>Café / hospitality</option><option>Contractor / trades</option><option>Design / professional studio</option><option>Retail</option><option>Other service business</option></select></label>
+<label class="fl">Team size<select class="fl" id="b-size"><option value="">Choose…</option><option>Just me</option><option>2–10</option><option>11–50</option></select></label>
+<div class="fbtns"><button data-next="2" type="button" class="on">Continue</button></div></fieldset>
+<fieldset data-step="2" hidden><legend style="font:800 20px Arial">Step 2 — Needs</legend>
+<label class="fl">What do you need?<select class="fl" id="b-need"><option value="">Choose…</option><option>Monthly bookkeeping</option><option>Cleanup + ongoing</option><option>Tax preparation (info)</option><option>CFO-style guidance</option></select></label>
+<div class="fbtns"><button data-next="1" type="button">Back</button><button data-next="3" type="button" class="on">Continue</button></div></fieldset>
+<fieldset data-step="3" hidden><legend style="font:800 20px Arial">Step 3 — Current process</legend>
+<label class="fl">How do books happen now?<select class="fl" id="b-now"><option value="">Choose…</option><option>Spreadsheets</option><option>Software, behind</option><option>Software, current</option><option>Shoebox / none yet</option></select></label>
+<div class="fbtns"><button data-next="2" type="button">Back</button><button data-next="4" type="button" class="on">Continue</button></div></fieldset>
+<fieldset data-step="4" hidden><legend style="font:800 20px Arial">Step 4 — Reporting</legend>
+<label class="fl">How often should reports arrive?<select class="fl" id="b-rep"><option value="">Choose…</option><option>Monthly</option><option>Quarterly</option><option>On request</option></select></label>
+<div class="fbtns"><button data-next="3" type="button">Back</button><button data-next="5" type="button" class="on">Continue</button></div></fieldset>
+<fieldset data-step="5" hidden><legend style="font:800 20px Arial">Step 5 — Document checklist (synthetic)</legend>
+<p style="font-size:14px">Tick what you <i>would</i> gather. Filenames below are examples — nothing uploads anywhere.</p>
+<div id="doc-list"></div>
+<div class="fbtns"><button data-next="4" type="button">Back</button><button data-next="6" type="button" class="on">Continue</button></div></fieldset>
+<fieldset data-step="6" hidden><legend style="font:800 20px Arial">Step 6 — Consultation</legend>
+<label class="fl">Preference (fiction)<select class="fl" id="b-when"><option value="">Choose…</option><option>Video call</option><option>Phone call</option><option>In person (fiction)</option></select></label>
+<label class="fl">Name (fictional)<input class="fl" id="b-name" maxlength="60" autocomplete="off" placeholder="e.g. Jordan Ellis"></label>
+<div class="fbtns"><button data-next="5" type="button">Back</button><button data-next="7" type="button" class="on">Review</button></div></fieldset>
+<fieldset data-step="7" hidden><legend style="font:800 20px Arial">Step 7 — Review</legend>
+<div id="b-out" aria-live="polite"></div>
+<div class="fbtns"><button data-next="6" type="button">Back</button><button id="b-submit" type="button" class="on">Submit sample</button><button id="b-reset" type="button">Reset</button></div></fieldset>
+<fieldset data-step="8" hidden><legend style="font:800 20px Arial">Step 8 — Filed (locally)</legend>
+<div id="b-done" aria-live="polite"></div>
+<div class="fbtns"><button id="b-again" type="button">Start over</button></div></fieldset>
+</div>
+<div class="rel"><a href="/examples/accounting/contact/">contact</a><a href="/examples/accounting/packages/">packages</a><a href="/examples/accounting/faq/">faq</a></div><p style="margin-top:30px"><a class="btn" href="/examples/accounting/onboarding/">Start onboarding</a></p></main>
+<footer class="site"><span>Agave Ledger · fictional accounting concept · Educational only; not professional advice.</span><nav aria-label="All Agave Ledger pages"><a href="/examples/accounting//">Home</a> <a href="/examples/accounting/services//">Services</a> <a href="/examples/accounting/bookkeeping//">Bookkeeping</a> <a href="/examples/accounting/reporting//">Reporting</a> <a href="/examples/accounting/tax-prep//">Tax prep</a> <a href="/examples/accounting/tax-planning//">Tax planning</a> <a href="/examples/accounting/payroll//">Payroll</a> <a href="/examples/accounting/ap-ar//">AP/AR</a> <a href="/examples/accounting/fractional-cfo//">CFO</a> <a href="/examples/accounting/cashflow//">Cash flow</a> <a href="/examples/accounting/advisory//">Advisory</a> <a href="/examples/accounting/startup//">Startups</a> <a href="/examples/accounting/small-business//">Small biz</a> <a href="/examples/accounting/industries//">Industries</a> <a href="/examples/accounting/lab//">Lab</a> <a href="/examples/accounting/onboarding//">Onboarding</a> <a href="/examples/accounting/packages//">Packages</a> <a href="/examples/accounting/resources//">Resources</a> <a href="/examples/accounting/about//">About</a> <a href="/examples/accounting/faq//">FAQ</a> <a href="/examples/accounting/contact//">Contact</a></nav></footer>
+<script>(function(){var nav=document.getElementById('nav'),m=document.querySelector('.menu-btn');if(m&&nav)m.addEventListener('click',function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));m.textContent=o?'☰':'×';nav.classList.toggle('open',!o);});var EX={cafe:{type:'Café / hospitality',size:'2–10',need:'Monthly bookkeeping',now:'Software, behind',rep:'Monthly'},contractor:{type:'Contractor / trades',size:'11–50',need:'Cleanup + ongoing',now:'Spreadsheets',rep:'Monthly'},studio:{type:'Design / professional studio',size:'Just me',need:'Tax preparation (info)',now:'Software, current',rep:'Quarterly'}};
+var DOCS=['prior-year-tax-return-2025.PDF (example)','jan-bank-statement.CSV (example)','payroll-summary-Q4.XLSX (example)','open-invoices-aging.PDF (example)'];
+var docState=DOCS.map(function(){return false});
+function bv(id){return (document.getElementById('b-'+id).value||'').trim();}
+function bgo(n){document.querySelectorAll('#onb fieldset').forEach(function(f){f.hidden=f.dataset.step!=String(n)});}
+document.querySelectorAll('#onb [data-next]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();bgo(b.dataset.next);});});
+document.querySelectorAll('[data-ex]').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('[data-ex]').forEach(function(x){x.classList.remove('on')});b.classList.add('on');var k=b.dataset.ex;if(EX[k]){document.getElementById('b-type').value=EX[k].type;document.getElementById('b-size').value=EX[k].size;document.getElementById('b-need').value=EX[k].need;document.getElementById('b-now').value=EX[k].now;document.getElementById('b-rep').value=EX[k].rep;}});});
+function renderDocs(){var box=document.getElementById('doc-list');if(!box)return;box.innerHTML=DOCS.map(function(d,i){return '<label style="display:block;padding:8px 0;font-size:14px"><input type="checkbox" data-di="'+i+'" '+(docState[i]?'checked':'')+' style="min-width:24px;min-height:24px;margin-right:10px;vertical-align:middle"> '+d+'</label>'}).join('');box.querySelectorAll('input').forEach(function(c){c.addEventListener('change',function(){docState[+c.dataset.di]=c.checked;});});}
+renderDocs();
+function bsummary(){
+var parts=[bv('type')||'—',bv('size')||'—',bv('need')||'—',bv('now')||'—',bv('rep')||'—',bv('when')||'—',bv('name')||'—'];
+var docs=docState.filter(Boolean).length;
+return 'Summary (not sent): '+parts.join(' · ')+' · checklist '+docs+'/'+DOCS.length+'. No sensitive data was collected — by design, this journey never asks for it.';
+}
+document.getElementById('b-submit').addEventListener('click',function(e){e.preventDefault();
+document.getElementById('b-out').innerHTML='<b>'+bsummary().replace(/</g,'&lt;')+'</b>';
+document.getElementById('b-done').innerHTML='<b>Filed locally as INQ synthetic.</b> A real practice would review fit, then reply. Nothing left this page.';
+bgo(8);});
+document.getElementById('b-reset').addEventListener('click',function(){['type','size','need','now','rep','when','name'].forEach(function(k){document.getElementById('b-'+k).value=''});docState=docState.map(function(){return false});renderDocs();document.getElementById('b-out').innerHTML='';bgo(1);});
+document.getElementById('b-again').addEventListener('click',function(){bgo(1);});
+bgo(1);
+})();</script></body></html>

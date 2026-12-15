@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><meta name="theme-color" content="#0a1628"><title>Monthly Bookkeeping — Agave Ledger (Fictional Concept)</title><link rel="canonical" href="https://www.deploylocal.app/examples/accounting/bookkeeping/"><link rel="icon" href="/examples/accounting/favicon.svg" type="image/svg+xml"><style>
+:root{--ink:#0a1628;--ink2:#101d33;--paper:#f4f2fa;--card:#ffffff;--tx:#eef2f8;--body:#a9b4c4;--muted:#7c8798;--line:#ffffff1e;--plin:#e2ddf0;--blue:#4da3ff;--mint:#7fd0a8;--gold:#e8b64c;--lav:#9a8fd0;--focus:#ff8f3d;--display:Arial,sans-serif;--mono:"Courier New",monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--ink);color:var(--tx);font:15.5px/1.65 var(--display)}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.concept{padding:9px 18px;text-align:center;font:700 10px/1.5 var(--display);letter-spacing:.15em;text-transform:uppercase;background:#000;color:#9cc4ff}
+.hoursbar{background:#000;color:var(--body);font:12px var(--display);padding:9px 5%;display:flex;gap:20px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.hoursbar b{color:var(--blue)}
+header.site{position:sticky;top:0;z-index:20;background:#0a1628f2;border-bottom:1px solid var(--line)}
+.navwrap{display:flex;align-items:center;gap:18px;padding:14px 5%;max-width:1500px;margin:auto}
+.brand{font:800 25px var(--display);letter-spacing:-.02em;text-decoration:none;color:var(--tx);white-space:nowrap}.brand span{color:var(--blue)}
+nav.main{display:flex;gap:0;margin-left:auto;flex-wrap:wrap}
+nav.main a{font:700 11px var(--display);letter-spacing:.09em;text-transform:uppercase;text-decoration:none;color:var(--body);padding:10px 9px}
+nav.main a.cta{background:var(--blue);color:#0a1628;border-radius:4px}
+.menu-btn{display:none;min-width:48px;min-height:48px;background:transparent;border:1px solid var(--line);border-radius:6px;font-size:20px;color:var(--tx)}
+main{max-width:1020px;margin:auto;padding:clamp(40px,6vw,90px) 6% 90px}
+.kick{font:700 11px var(--display);letter-spacing:.28em;color:var(--blue);text-transform:uppercase}
+h1{font:800 clamp(38px,6vw,76px)/1 var(--display);letter-spacing:-.025em;margin:10px 0 12px}
+h1 em{font-style:normal;color:var(--mint)}
+.lede{color:var(--body);max-width:62ch}
+.banner{margin:26px 0 0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.banner img{width:100%;height:clamp(200px,32vw,340px);object-fit:cover;display:block}
+.banner figcaption{padding:8px 14px;font:700 10.5px var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h2{font:800 clamp(22px,3vw,32px)/1.1 var(--display);letter-spacing:-.02em;margin:42px 0 8px}
+p,li{color:var(--body);font-size:15px;max-width:70ch}ul{padding-left:20px}
+.card{border:1px solid var(--line);border-radius:10px;background:var(--ink2);padding:24px;margin-top:18px}
+.card b{color:var(--tx)}
+.spec{font:11px/1.7 var(--mono);color:var(--muted);letter-spacing:.06em}
+.btn{display:inline-block;margin-top:22px;padding:14px 24px;background:var(--blue);color:#0a1628;font:800 12px var(--display);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border-radius:6px;border:0;cursor:pointer;min-height:50px}
+label.fl{display:block;font:700 12px var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--body);margin:14px 0 0}
+select.fl,input.fl,textarea.fl{width:100%;max-width:560px;background:#0a1628;border:1px solid var(--muted);border-radius:8px;padding:12px 14px;min-height:50px;margin-top:6px;font:15px var(--display);color:var(--tx)}
+.fbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.fbtns button{border:1px solid var(--muted);background:transparent;border-radius:999px;padding:10px 18px;font:700 12px var(--display);cursor:pointer;min-height:46px;color:var(--tx)}
+.fbtns button[aria-pressed="true"],.fbtns button.on{background:var(--blue);border-color:var(--blue);color:#0a1628}
+table.grid{width:100%;border-collapse:collapse;font-size:13px;margin-top:14px;font-variant-numeric:tabular-nums}
+table.grid th{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-align:left;padding:9px;border-bottom:1px solid var(--line)}
+table.grid td{padding:9px;border-bottom:1px solid #ffffff10;color:var(--body)}
+table.grid td b,table.grid td.num{color:var(--tx);text-align:right;white-space:nowrap}
+.rel{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.rel a{border:1px solid var(--muted);border-radius:999px;padding:10px 18px;font:700 12px var(--display);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--body)}
+footer.site{padding:28px 5%;border-top:1px solid var(--line);font:12.5px var(--display);color:var(--muted)}
+footer.site nav{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}
+footer.site a{color:var(--body)}
+@media(max-width:760px){nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--ink);flex-direction:column;padding:10px 5% 18px}nav.main.open{display:flex}.menu-btn{display:block}.card{overflow-x:auto}}
+</style></head><body>
+<div class="concept"><strong>Fictional concept</strong> · Agave Ledger · Educational only — not professional advice.</div>
+<div class="hoursbar"><span><b>Books close monthly</b> · Fictional practice</span><span>Agave Flats (fictional)</span></div>
+<header class="site"><div class="navwrap"><a class="brand" href="/examples/accounting/">AGAVE<span>/LEDGER</span></a><nav class="main" id="nav" aria-label="Agave Ledger sections"><a href="/examples/accounting/">Home</a><a href="/examples/accounting/services/">Services</a><a href="/examples/accounting/lab/">Lab</a><a href="/examples/accounting/reporting/">Reporting</a><a href="/examples/accounting/onboarding/">Onboarding</a><a href="/examples/accounting/packages/">Packages</a><a href="/examples/accounting/faq/" class="cta">FAQ</a></nav><button class="menu-btn" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">☰</button></div></header>
+<main><p class="kick">Record · Closes with checklists</p><h1>Every receipt, <em>placed.</em></h1><p class="lede">Transaction review, reconciliation discipline, missing-document flags. Watch September close itself below — then reopen it.</p><figure class="banner"><img src="/assets/omega/agave-ledger/ledger-still-life.jpg" alt="Ledger book, brass pen and paper (illustrated study)" loading="lazy"><figcaption>The tools · Illustrated study</figcaption></figure><h2>September close — Copper Canyon Outfitters (fiction)</h2><p>Complete tasks, reopen them, watch dependencies. A simulation: finishing here establishes nothing about real accuracy or compliance.</p>
+<div class="card"><p class="spec" id="close-prog" aria-live="polite"></p><div id="close-tasks"></div>
+<div class="fbtns"><button id="close-reset" type="button">Reopen month</button></div></div>
+<div class="rel"><a href="/examples/accounting/reporting/">reporting</a><a href="/examples/accounting/payroll/">payroll</a><a href="/examples/accounting/packages/">packages</a></div><p style="margin-top:30px"><a class="btn" href="/examples/accounting/onboarding/">Start onboarding</a></p></main>
+<footer class="site"><span>Agave Ledger · fictional accounting concept · Educational only; not professional advice.</span><nav aria-label="All Agave Ledger pages"><a href="/examples/accounting//">Home</a> <a href="/examples/accounting/services//">Services</a> <a href="/examples/accounting/bookkeeping//">Bookkeeping</a> <a href="/examples/accounting/reporting//">Reporting</a> <a href="/examples/accounting/tax-prep//">Tax prep</a> <a href="/examples/accounting/tax-planning//">Tax planning</a> <a href="/examples/accounting/payroll//">Payroll</a> <a href="/examples/accounting/ap-ar//">AP/AR</a> <a href="/examples/accounting/fractional-cfo//">CFO</a> <a href="/examples/accounting/cashflow//">Cash flow</a> <a href="/examples/accounting/advisory//">Advisory</a> <a href="/examples/accounting/startup//">Startups</a> <a href="/examples/accounting/small-business//">Small biz</a> <a href="/examples/accounting/industries//">Industries</a> <a href="/examples/accounting/lab//">Lab</a> <a href="/examples/accounting/onboarding//">Onboarding</a> <a href="/examples/accounting/packages//">Packages</a> <a href="/examples/accounting/resources//">Resources</a> <a href="/examples/accounting/about//">About</a> <a href="/examples/accounting/faq//">FAQ</a> <a href="/examples/accounting/contact//">Contact</a></nav></footer>
+<script>(function(){var nav=document.getElementById('nav'),m=document.querySelector('.menu-btn');if(m&&nav)m.addEventListener('click',function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));m.textContent=o?'☰':'×';nav.classList.toggle('open',!o);});var CT=[["Import September activity",false,[]],["Match receipts to transactions",false,[0]],["Reconcile bank balance",false,[0,1]],["Review AR aging",false,[1]],["Schedule AP payments",false,[1]],["Verify payroll totals (fiction)",false,[0]],["Draft owner report",false,[2,3,4,5]],["Owner review booked (fiction)",false,[6]]];
+function renderClose(){
+var done=CT.filter(function(c){return c[1]}).length;
+document.getElementById('close-prog').textContent='PROGRESS '+done+' / '+CT.length+(done===CT.length?' — MONTH CLOSED (SIMULATION)':'');
+document.getElementById('close-tasks').innerHTML=CT.map(function(c,i){var locked=c[2].some(function(d){return !CT[d][1]});return '<label style="display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid #ffffff10;font-size:14px;'+(locked?'opacity:.45':'')+'"><input type="checkbox" data-ct="'+i+'" '+(c[1]?'checked':'')+' '+(locked?'disabled':'')+' style="min-width:24px;min-height:24px;margin-top:2px"> <span>'+c[0]+(locked?' <i>(needs: '+c[2].map(function(d){return CT[d][0]}).join(', ')+')</i>':'')+'</span></label>'}).join('');
+document.querySelectorAll('#close-tasks input').forEach(function(box){box.addEventListener('change',function(){CT[+box.dataset.ct][1]=box.checked;renderClose();});});
+}
+document.getElementById('close-reset').addEventListener('click',function(){CT.forEach(function(c){c[1]=false});renderClose();});
+renderClose();
+})();</script></body></html>
