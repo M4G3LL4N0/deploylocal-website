@@ -1,0 +1,184 @@
+{
+  "viewport": "desktop",
+  "capturedAt": "2026-12-15T23:35:54.570Z",
+  "total": 22,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/coffee-shops/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x11/desktop/examples-coffee-shops.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/coffee-shops/menu/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x11/desktop/examples-coffee-shops-menu.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/coffee-shops/coffee/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x11/desktop/examples-coffee-shops-coffee.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/coffee-shops/brew/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x11/desktop/examples-coffee-shops-brew.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/coffee-shops/order/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x11/desktop/examples-coffee-shops-order.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/coffee-shops/subscribe/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x11/desktop/examples-coffee-shops-subscribe.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/coffee-shops/loyalty/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x11/desktop/examples-coffee-shops-loyalty.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/coffee-shops/events/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x11/desktop/examples-coffee-shops-events.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/coffee-shops/catering/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x11/desktop/examples-coffee-shops-catering.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/coffee-shops/wholesale/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x11/desktop/examples-coffee-shops-wholesale.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/coffee-shops/roastery/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x11/desktop/examples-coffee-shops-roastery.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/coffee-shops/about/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x11/desktop/examples-coffee-shops-about.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/coffee-shops/visit/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x11/desktop/examples-coffee-shops-visit.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/coffee-shops/contact/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x11/desktop/examples-coffee-shops-contact.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/coffee-shops/faq/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x11/desktop/examples-coffee-shops-faq.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/coffee-shops/journal/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x11/desktop/examples-coffee-shops-journal.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/coffee-shops/dashboard/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x11/desktop/examples-coffee-shops-dashboard.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/coffee-shops/calculator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x11/desktop/examples-coffee-shops-calculator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/coffee-shops/resources/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x11/desktop/examples-coffee-shops-resources.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/coffee-shops/concepts/warm-daylight.html",
+      "status": 200,
+      "screenshot": "screenshots/omega-x11/desktop/examples-coffee-shops-concepts-warm-daylight-html.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/coffee-shops/concepts/night-shift.html",
+      "status": 200,
+      "screenshot": "screenshots/omega-x11/desktop/examples-coffee-shops-concepts-night-shift-html.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/coffee-shops/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x11/desktop/industries-coffee-shops.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

@@ -1738,38 +1738,122 @@
       "id": "34",
       "industry": "coffee-shops",
       "group": "Hospitality",
-      "flagship": false,
-      "creativeThesis": "Artisan culture",
-      "suggestedSignatureInteraction": "Beverage collection and loyalty simulation",
+      "flagship": true,
+      "creativeThesis": "Warm daylight editorial: a neighborhood counter at 7:40, paper and ink, menu-led information design",
+      "provisionalConcept": "A-warm-daylight (founder retains choice; B night-shift preserved)",
+      "suggestedSignatureInteraction": "Dial-a-Cup brew lab + The Counter Ticket",
       "sourceRevision": null,
-      "creativeReferenceUrls": [],
-      "artDirection": "UNKNOWN",
-      "selectedComponents": [],
-      "componentProvenance": "UNKNOWN",
-      "visualAssets": [],
-      "assetProvenance": "UNKNOWN",
-      "websiteRoutes": [
-        "/industries/coffee-shops/",
-        "/examples/coffee-shops/"
+      "creativeReferenceUrls": [
+            "https://onyxcoffeelab.com/",
+            "https://www.stumptowncoffee.com/",
+            "https://counterculturecoffee.com/",
+            "https://www.scrolltide.co/components",
+            "https://ui.aceternity.com/components"
       ],
-      "sourceReconstruction": "PARTIAL",
-      "desktopScreenshot": "UNKNOWN",
-      "mobileScreenshot": "UNKNOWN",
-      "motionScreenshots": "UNKNOWN",
-      "interactionTests": "UNKNOWN",
-      "accessibility": "UNKNOWN",
-      "performance": "UNKNOWN",
-      "automationDemo": "UNKNOWN",
-      "financialCalculator": "UNKNOWN",
+      "artDirection": "docs/omega/art-direction/coffee-shops.md",
+      "selectedComponents": [
+            {
+                  "name": "Dial-a-Cup extraction lab",
+                  "inspiredBy": "original canvas + tasting vocabulary (Onyx/Counter Culture education framing, patterns only)",
+                  "licence": "original",
+                  "localPath": "site-source/examples/coffee-shops/brew/index.html",
+                  "why": "Grind/ratio/temp drive a live curve and cup profile"
+            },
+            {
+                  "name": "The Counter Ticket",
+                  "inspiredBy": "original paper-ticket motif",
+                  "licence": "original",
+                  "localPath": "site-source/examples/coffee-shops/order/index.html",
+                  "why": "Five option groups, live total, explicit simulated send"
+            },
+            {
+                  "name": "nine-stamp loyalty simulation",
+                  "inspiredBy": "original",
+                  "licence": "original",
+                  "localPath": "site-source/examples/coffee-shops/loyalty/index.html",
+                  "why": "Deterministic reward state, reset, no account"
+            },
+            {
+                  "name": "searchable bean library",
+                  "inspiredBy": "original",
+                  "licence": "original",
+                  "localPath": "site-source/examples/coffee-shops/coffee/index.html",
+                  "why": "Style filters plus text search over 9 coffees"
+            },
+            {
+                  "name": "owner order rail",
+                  "inspiredBy": "original",
+                  "licence": "original",
+                  "localPath": "site-source/examples/coffee-shops/dashboard/index.html",
+                  "why": "Queued → brewing → ready → picked up with live counters"
+            },
+            {
+                  "name": "capacity-honest café calculator",
+                  "inspiredBy": "original",
+                  "licence": "original",
+                  "localPath": "site-source/examples/coffee-shops/calculator/index.html",
+                  "why": "Revenue/labour/loyalty/fees separated; missing lines disclosed"
+            }
+      ],
+      "componentProvenance": "PASS (all original patterns; no third-party component installed or copied)",
+      "visualAssets": [
+            "assets/omega/commongrounds/hero-counter.jpg",
+            "assets/omega/commongrounds/espresso-pour.jpg",
+            "assets/omega/commongrounds/latte-still.jpg",
+            "assets/omega/commongrounds/pastry-case.jpg",
+            "assets/omega/commongrounds/roaster-drum.jpg",
+            "assets/omega/commongrounds/cupping-table.jpg",
+            "assets/omega/commongrounds/patio-morning.jpg"
+      ],
+      "assetProvenance": "docs/omega/commongrounds-assets.json",
+      "websiteRoutes": [
+            "/industries/coffee-shops/",
+            "/examples/coffee-shops/",
+            "/examples/coffee-shops/menu/",
+            "/examples/coffee-shops/coffee/",
+            "/examples/coffee-shops/brew/",
+            "/examples/coffee-shops/order/",
+            "/examples/coffee-shops/subscribe/",
+            "/examples/coffee-shops/loyalty/",
+            "/examples/coffee-shops/events/",
+            "/examples/coffee-shops/catering/",
+            "/examples/coffee-shops/wholesale/",
+            "/examples/coffee-shops/roastery/",
+            "/examples/coffee-shops/about/",
+            "/examples/coffee-shops/visit/",
+            "/examples/coffee-shops/contact/",
+            "/examples/coffee-shops/faq/",
+            "/examples/coffee-shops/journal/",
+            "/examples/coffee-shops/dashboard/",
+            "/examples/coffee-shops/calculator/",
+            "/examples/coffee-shops/resources/",
+            "/examples/coffee-shops/concepts/warm-daylight.html",
+            "/examples/coffee-shops/concepts/night-shift.html"
+      ],
+      "sourceReconstruction": "PASS (fictional build; no recovered assets used)",
+      "desktopScreenshot": "PASS (22 routes at 1440; screenshots/omega-x11/desktop)",
+      "mobileScreenshot": "PASS (22 routes at 390; screenshots/omega-x11/mobile)",
+      "motionScreenshots": "PASS (reveals and marquee verified in captures; reduced-motion static)",
+      "interactionTests": "PASS (13/13 in tools/test_coffee_interactions.mjs: menu tabs, ticket builder, brew lab, loyalty, event filter, bean explorer, subscription planner, calculator, dashboard rail, journal filter, form validation, mobile nav, 320-1920 width sweep)",
+      "accessibility": "PASS (axe 0 across 20 routes after contrast fixes)",
+      "performance": "PASS (0 console/page errors; 320-1920 zero overflow; system fonts; local imagery; no JS libraries)",
+      "automationDemo": "PASS (order ticket state machine + owner order rail, deterministic, local only)",
+      "financialCalculator": "PASS (café model separates revenue, labour, loyalty and card fees; missing lines disclosed; no guarantees)",
       "portfolioPreview": "PASS",
       "creativeScore": null,
-      "reviewerEvidence": "UNKNOWN",
+      "reviewerEvidence": "screenshots/omega-x11/ (desktop+mobile capture reports), artifacts/omega-x11-a11y.json, artifacts/omega-x11-interactions.json",
       "requiredCorrections": [],
-      "revisionHistory": [],
+      "revisionHistory": [
+            {
+                  "rev": "omega-x-11",
+                  "note": "Concept-A flagship: 19 pages, full menu, bean library, brew lab, ticket order, nine-stamp loyalty, events, catering, wholesale, roastery, owner rail, café calculator, resources; rebuilt showcase; competing Night Shift concept preserved",
+                  "evidence": "axe 0 on 20 routes; 13/13 interaction tests; 22 desktop + 22 mobile captures"
+            }
+      ],
       "previewDeployment": null,
       "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
-    },
+},
     {
       "id": "35",
       "industry": "catering",

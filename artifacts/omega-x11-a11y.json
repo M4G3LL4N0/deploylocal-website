@@ -1,0 +1,107 @@
+{
+  "checkedAt": "2026-12-15T23:35:10.971Z",
+  "routes": 20,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/coffee-shops/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/coffee-shops/menu/",
+      "violations": [],
+      "links": 25
+    },
+    {
+      "route": "/examples/coffee-shops/coffee/",
+      "violations": [],
+      "links": 25
+    },
+    {
+      "route": "/examples/coffee-shops/brew/",
+      "violations": [],
+      "links": 25
+    },
+    {
+      "route": "/examples/coffee-shops/order/",
+      "violations": [],
+      "links": 24
+    },
+    {
+      "route": "/examples/coffee-shops/subscribe/",
+      "violations": [],
+      "links": 26
+    },
+    {
+      "route": "/examples/coffee-shops/loyalty/",
+      "violations": [],
+      "links": 24
+    },
+    {
+      "route": "/examples/coffee-shops/events/",
+      "violations": [],
+      "links": 25
+    },
+    {
+      "route": "/examples/coffee-shops/catering/",
+      "violations": [],
+      "links": 25
+    },
+    {
+      "route": "/examples/coffee-shops/wholesale/",
+      "violations": [],
+      "links": 24
+    },
+    {
+      "route": "/examples/coffee-shops/roastery/",
+      "violations": [],
+      "links": 24
+    },
+    {
+      "route": "/examples/coffee-shops/about/",
+      "violations": [],
+      "links": 25
+    },
+    {
+      "route": "/examples/coffee-shops/visit/",
+      "violations": [],
+      "links": 25
+    },
+    {
+      "route": "/examples/coffee-shops/contact/",
+      "violations": [],
+      "links": 25
+    },
+    {
+      "route": "/examples/coffee-shops/faq/",
+      "violations": [],
+      "links": 25
+    },
+    {
+      "route": "/examples/coffee-shops/journal/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/coffee-shops/dashboard/",
+      "violations": [],
+      "links": 26
+    },
+    {
+      "route": "/examples/coffee-shops/calculator/",
+      "violations": [],
+      "links": 24
+    },
+    {
+      "route": "/examples/coffee-shops/resources/",
+      "violations": [],
+      "links": 26
+    },
+    {
+      "route": "/industries/coffee-shops/",
+      "violations": [],
+      "links": 21
+    }
+  ]
+}

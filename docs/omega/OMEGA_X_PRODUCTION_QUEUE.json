@@ -85,7 +85,10 @@
       "n": 11,
       "slug": "coffee-shops",
       "brand": "Common Grounds Coffee",
-      "status": "queued"
+      "status": "built-pending-acceptance",
+      "branch": "omega-x-11-coffee-shops",
+      "commit": null,
+      "concept": "A-warm-daylight-provisional"
     },
     {
       "n": 12,

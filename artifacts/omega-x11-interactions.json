@@ -1,0 +1,98 @@
+{
+  "checkedAt": "2026-12-15T23:32:01.701Z",
+  "passed": 13,
+  "total": 13,
+  "results": [
+    {
+      "name": "menu-tabs",
+      "route": "/examples/coffee-shops/menu/",
+      "pass": true,
+      "detail": "filter tab selected, espresso panel hidden",
+      "jsErrors": []
+    },
+    {
+      "name": "ticket-builder",
+      "route": "/examples/coffee-shops/order/",
+      "pass": true,
+      "detail": "3 choices -> $11.75, sent state, reset to $3.00",
+      "jsErrors": []
+    },
+    {
+      "name": "brew-lab",
+      "route": "/examples/coffee-shops/brew/",
+      "pass": true,
+      "detail": "body 62 -> 84 at 90 μm / 95°C",
+      "jsErrors": []
+    },
+    {
+      "name": "loyalty-card",
+      "route": "/examples/coffee-shops/loyalty/",
+      "pass": true,
+      "detail": "8 purchases -> reward, reset -> 0 of 9",
+      "jsErrors": []
+    },
+    {
+      "name": "event-filter",
+      "route": "/examples/coffee-shops/events/",
+      "pass": true,
+      "detail": "cupping filter shows 2 events, hides classes",
+      "jsErrors": []
+    },
+    {
+      "name": "bean-explorer",
+      "route": "/examples/coffee-shops/coffee/",
+      "pass": true,
+      "detail": "decaf -> 1 bean; search jasmine -> 1 bean",
+      "jsErrors": []
+    },
+    {
+      "name": "subscription-planner",
+      "route": "/examples/coffee-shops/subscribe/",
+      "pass": true,
+      "detail": "$75.21/mo -> $18.52/mo with 1 bag / 30 days",
+      "jsErrors": []
+    },
+    {
+      "name": "cafe-calculator",
+      "route": "/examples/coffee-shops/calculator/",
+      "pass": true,
+      "detail": "net $22,204 -> $37,785 at 300 orders/day (margin 92.3%)",
+      "jsErrors": []
+    },
+    {
+      "name": "dashboard-rail",
+      "route": "/examples/coffee-shops/dashboard/",
+      "pass": true,
+      "detail": "brewing order advanced; ready 1 -> 2",
+      "jsErrors": []
+    },
+    {
+      "name": "journal-filter",
+      "route": "/examples/coffee-shops/journal/",
+      "pass": true,
+      "detail": "brew filter shows 2 posts",
+      "jsErrors": []
+    },
+    {
+      "name": "contact-form-validation",
+      "route": "/examples/coffee-shops/contact/",
+      "pass": true,
+      "detail": "empty -> rejected; valid -> simulated success",
+      "jsErrors": []
+    },
+    {
+      "name": "mobile-nav",
+      "route": "/examples/coffee-shops/",
+      "pass": true,
+      "detail": "mobile nav opens at 390px with aria-expanded=true",
+      "jsErrors": []
+    },
+    {
+      "name": "width-sweep",
+      "route": "/examples/coffee-shops/order/",
+      "pass": true,
+      "detail": "no horizontal overflow at 320/390/430/768/1024/1440/1920",
+      "jsErrors": []
+    }
+  ]
+}

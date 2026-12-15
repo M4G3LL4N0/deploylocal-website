@@ -41,3 +41,6 @@ Concepts + captures, full site, automation + calculator, rebuilt showcase, manif
 
 ## 10 Landscaping (Verdegrove Studio; renamed from provisional Terrain Landscape Studio after conflict review)
 - Branch `omega-x-10-terrain-landscaping` — Concept A (Living Landscapes) provisional flagship, 21 pages, seasons, planner, library, materials, water lab, consultation, CRM, care manager, calculator, rebuilt showcase. Zero recovered UNKNOWN assets used. Founder retains concept choice. Acceptance PENDING. Subpage PNG captures pending (host memory pressure during session).
+
+## 11 Coffee Shops (Common Grounds Coffee)
+- Branch `omega-x-11-coffee-shops` — Concept A (Warm Daylight) provisional flagship, 19 pages, full menu, searchable bean library, Dial-a-Cup brew lab, The Counter Ticket order builder, nine-stamp loyalty simulation, filterable events, catering + wholesale forms, roastery, owner order rail, capacity-honest café calculator, resources. Zero recovered UNKNOWN assets used. Founder retains concept choice (Concept B Night Shift preserved). Acceptance PENDING.

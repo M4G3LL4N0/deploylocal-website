@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="The Common Grounds brew guide: a full Dial-a-Cup extraction lab, five methods with ratios and times, and a printable recipe table from a fictional café.">
+<meta name="theme-color" content="#f7f1e6">
+<title>Brew Lab &amp; Guides — Common Grounds Coffee | DeployLocal</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/coffee-shops/brew/">
+<link rel="icon" href="/examples/coffee-shops/favicon.svg">
+<link rel="stylesheet" href="/examples/coffee-shops/assets/grounds.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="announce" aria-hidden="true"><div class="track">
+  <span>Open 6:30a – 6p daily · Agave Flats</span><span><b>On bar today:</b> Huila washed · Oaxaca natural · House decaf</span><span>Order ahead · average pickup 8 minutes</span><span>Beans roasted Tuesday &amp; Friday</span>
+  <span>Open 6:30a – 6p daily · Agave Flats</span><span><b>On bar today:</b> Huila washed · Oaxaca natural · House decaf</span><span>Order ahead · average pickup 8 minutes</span><span>Beans roasted Tuesday &amp; Friday</span>
+</div></div>
+<header class="site-head">
+  <div class="navbar">
+    <a class="brand" href="/examples/coffee-shops/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M18 26h24v10c0 7-5.4 12-12 12s-12-5-12-12V26z" fill="#fffaf0" stroke="#231a13" stroke-width="3"/><path d="M42 28h4.5a5.5 5.5 0 0 1 0 11H42" fill="none" stroke="#231a13" stroke-width="3"/><path d="M23 21c-.8-2.6 1.6-3.4 1-6M31 21c-.8-2.6 1.6-3.4 1-6M39 21c-.8-2.6 1.6-3.4 1-6" fill="none" stroke="#231a13" stroke-width="2.4" stroke-linecap="round"/></svg></span><span class="word">Common Grounds<small>coffee · roastery</small></span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+    <nav class="nav-links" id="primary-navigation" aria-label="Primary">
+      <a href="/examples/coffee-shops/menu/">Menu</a>
+      <a href="/examples/coffee-shops/coffee/">Coffee</a>
+      <a href="/examples/coffee-shops/brew/" aria-current="page">Brew</a>
+      <a href="/examples/coffee-shops/events/">Events</a>
+      <a href="/examples/coffee-shops/visit/">Visit</a>
+      <a class="cta" href="/examples/coffee-shops/order/">Order ahead</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="band tight edge">
+    <div class="wrap">
+      <p class="eyebrow">Brew lab · educational only</p>
+      <h1 style="font-size:clamp(48px,8vw,104px)">Find your <em>extraction.</em></h1>
+      <p class="lede">Three variables move the cup: grind, ratio and temperature. Play with them here, then read the method notes below. This is a demonstration, not brewing or food-safety advice.</p>
+    </div>
+  </section>
+
+  <section class="band tight" aria-label="Dial-a-Cup brew lab">
+    <div class="wrap">
+      <div class="lab" data-brew-lab>
+        <div class="lab-controls">
+          <div class="field">
+            <label for="b-grind">Grind size <output data-grind-out>50 μm</output></label>
+            <input id="b-grind" type="range" min="10" max="100" value="50" data-grind>
+            <span class="hint">Finer presses the water through slower; coarser is brighter and thinner.</span>
+          </div>
+          <div class="field">
+            <label for="b-ratio">Ratio (coffee : water) <output data-ratio-out>1:15.5</output></label>
+            <input id="b-ratio" type="range" min="10" max="100" value="55" data-ratio>
+            <span class="hint">Lower ratio = stronger cup.</span>
+          </div>
+          <div class="field">
+            <label for="b-temp">Water temperature <output data-temp-out>93°C</output></label>
+            <input id="b-temp" type="range" min="30" max="100" value="65" data-temp>
+            <span class="hint">Hotter extracts faster; too hot can taste flat and bitter.</span>
+          </div>
+          <div class="ticket" style="box-shadow:none;background:var(--paper)">
+            <div class="t-head"><b>Recipe card</b><span>18 g dose</span></div>
+            <div class="t-row"><span>Dose</span><span data-dose>18 g</span></div>
+            <div class="t-row"><span>Water</span><span data-water>198 g</span></div>
+            <div class="t-row"><span>Target time</span><span data-brew-time>3.1 min</span></div>
+            <div class="t-foot">Illustrative numbers only. Not brewing, roasting or food-safety advice.</div>
+          </div>
+        </div>
+        <div class="lab-canvas">
+          <canvas width="760" height="210" aria-label="Extraction curve showing acidity, sweetness and body shifting with your settings"></canvas>
+          <div class="profile">
+            <div>Body <b data-p-body>62</b><div class="meter"><i data-p-body-meter style="width:62%"></i></div></div>
+            <div>Sweetness <b data-p-sweet>66</b><div class="meter"><i data-p-sweet-meter style="width:66%"></i></div></div>
+            <div>Acidity <b data-p-acid>52</b><div class="meter"><i data-p-acid-meter style="width:52%"></i></div></div>
+          </div>
+          <p class="form-note" style="margin:0">Read it like a balance scale: push sweetness up without flattening acidity, and keep body from burying both. Every combination is valid - some are just more interesting.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="methods-title">
+    <div class="wrap">
+      <div class="section-head"><div><p class="eyebrow">Five methods</p><h2 id="methods-title">The recipes we actually use.</h2></div><p>Ratios are starting points, not commandments. Change one variable at a time or you'll learn nothing and drink four bad cups.</p></div>
+      <div class="grid-3">
+        <article class="card"><span class="idx">01 · V60</span><h3>Pour-over</h3><p>18 g coffee, 300 g water, 92–94°C. Bloom 45 g for 40 s, then three pours. 3:00 total.</p><p class="mono" style="color:var(--clay);margin:0">1:16.5 · medium-fine</p></article>
+        <article class="card"><span class="idx">02 · Chemex</span><h3>Two-cup Chemex</h3><p>30 g coffee, 500 g water, 93°C. One long pour after the bloom. 5:30 total.</p><p class="mono" style="color:var(--clay);margin:0">1:16.5 · medium</p></article>
+        <article class="card"><span class="idx">03 · AeroPress</span><h3>Inverted AeroPress</h3><p>16 g coffee, 220 g water, 88°C. Stir, steep 1:30, press 30 s. Fine as-is, better with a paper filter.</p><p class="mono" style="color:var(--clay);margin:0">1:13.75 · fine</p></article>
+        <article class="card"><span class="idx">04 · Espresso</span><h3>Espresso</h3><p>18 g in, 36 g out, 25–28 s, 93°C. A 1:2 ratio; adjust grind for time, not for taste first.</p><p class="mono" style="color:var(--clay);margin:0">1:2 · very fine</p></article>
+        <article class="card"><span class="idx">05 · Cold brew</span><h3>Café cold brew</h3><p>100 g coffee, 700 g water, coarse grind, 18 hours in the fridge. Dilute 1:1 with water or milk.</p><p class="mono" style="color:var(--clay);margin:0">1:7 concentrate</p></article>
+        <article class="card dark"><span class="idx">Printable</span><h3 style="color:var(--cream)">Take the table with you.</h3><p>All five recipes, plus a blank dial-in sheet, in the resources library.</p><a class="more" href="/examples/coffee-shops/resources/" style="color:var(--marigold-2);border-color:var(--marigold-2)">Open resources</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band paper2 edge" aria-labelledby="trouble-title">
+    <div class="wrap split wide-left">
+      <div>
+        <p class="eyebrow">Troubleshooting</p>
+        <h2 id="trouble-title">When it tastes off.</h2>
+        <div style="margin-top:20px">
+          <details class="faq" open><summary>Sour, thin, finishes fast</summary><div class="answer"><p>Under-extracted. Grind finer, raise the temperature a little, or give it more time. Change one thing.</p></div></details>
+          <details class="faq"><summary>Bitter, drying, coats the tongue</summary><div class="answer"><p>Over-extracted. Grind coarser or drop the temperature two degrees. Check your water weight too - too little water concentrates everything.</p></div></details>
+          <details class="faq"><summary>Weak but bitter</summary><div class="answer"><p>Usually channeling rather than ratio: water found one path through the bed. Level the grounds, pour slower, and keep the bed flat.</p></div></details>
+          <details class="faq"><summary>Tastes like the bag smells, in a bad way</summary><div class="answer"><p>The coffee may simply be past its best. Rest espresso 7–14 days, filter 4–10, and keep the bag sealed and cool - never the fridge.</p></div></details>
+        </div>
+      </div>
+      <figure style="margin:0;border:1.5px solid var(--ink);padding:10px;background:var(--paper)">
+        <img src="/assets/omega/commongrounds/espresso-pour.jpg" width="1200" height="800" alt="Espresso pouring from a portafilter into a small cream cup">
+        <figcaption style="margin-top:8px;font:10px var(--mono);letter-spacing:.14em;text-transform:uppercase;display:flex;justify-content:space-between"><span>25 sec</span><span>36 g out</span></figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand"><span class="word">Common Grounds</span><p>A fictional neighborhood café and roastery in Agave Flats. Built as a DeployLocal industry demonstration - no real company, bookings, deliveries or payments.</p></div>
+      <div><h4>Café</h4><a href="/examples/coffee-shops/menu/">Menu</a><a href="/examples/coffee-shops/order/">Order ahead</a><a href="/examples/coffee-shops/coffee/">Beans</a><a href="/examples/coffee-shops/brew/">Brew guides</a><a href="/examples/coffee-shops/loyalty/">Coffee Club</a></div>
+      <div><h4>More</h4><a href="/examples/coffee-shops/events/">Events</a><a href="/examples/coffee-shops/catering/">Catering</a><a href="/examples/coffee-shops/wholesale/">Wholesale</a><a href="/examples/coffee-shops/journal/">Journal</a><a href="/examples/coffee-shops/resources/">Resources</a></div>
+      <div><h4>Studio</h4><a href="/examples/coffee-shops/dashboard/">Owner dashboard</a><a href="/examples/coffee-shops/calculator/">Café calculator</a><a href="/examples/coffee-shops/about/">About</a><a href="/examples/coffee-shops/visit/">Visit</a><a href="/examples/coffee-shops/faq/">FAQ</a><a href="/examples/coffee-shops/contact/">Contact</a></div>
+    </div>
+    <div class="legal"><span>© 2026 Common Grounds Coffee · fictional concept</span><span>No real orders, payments or deliveries · demonstration only</span></div>
+  </div>
+</footer>
+<script src="/examples/coffee-shops/assets/grounds.js" defer></script>
+</body>
+</html>

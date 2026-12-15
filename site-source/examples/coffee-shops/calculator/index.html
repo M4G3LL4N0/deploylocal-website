@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="A capacity-honest café calculator for Common Grounds Coffee: edit average ticket, orders, days, admin hours, wage rate and club members, and see revenue, labour, loyalty, fees and net separated line by line. No guarantees.">
+<meta name="theme-color" content="#f7f1e6">
+<title>Café Calculator — Common Grounds Coffee | DeployLocal</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/coffee-shops/calculator/">
+<link rel="icon" href="/examples/coffee-shops/favicon.svg">
+<link rel="stylesheet" href="/examples/coffee-shops/assets/grounds.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="announce" aria-hidden="true"><div class="track">
+  <span>Open 6:30a – 6p daily · Agave Flats</span><span><b>On bar today:</b> Huila washed · Oaxaca natural · House decaf</span><span>Order ahead · average pickup 8 minutes</span><span>Beans roasted Tuesday &amp; Friday</span>
+  <span>Open 6:30a – 6p daily · Agave Flats</span><span><b>On bar today:</b> Huila washed · Oaxaca natural · House decaf</span><span>Order ahead · average pickup 8 minutes</span><span>Beans roasted Tuesday &amp; Friday</span>
+</div></div>
+<header class="site-head">
+  <div class="navbar">
+    <a class="brand" href="/examples/coffee-shops/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M18 26h24v10c0 7-5.4 12-12 12s-12-5-12-12V26z" fill="#fffaf0" stroke="#231a13" stroke-width="3"/><path d="M42 28h4.5a5.5 5.5 0 0 1 0 11H42" fill="none" stroke="#231a13" stroke-width="3"/><path d="M23 21c-.8-2.6 1.6-3.4 1-6M31 21c-.8-2.6 1.6-3.4 1-6M39 21c-.8-2.6 1.6-3.4 1-6" fill="none" stroke="#231a13" stroke-width="2.4" stroke-linecap="round"/></svg></span><span class="word">Common Grounds<small>coffee · roastery</small></span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+    <nav class="nav-links" id="primary-navigation" aria-label="Primary">
+      <a href="/examples/coffee-shops/menu/">Menu</a>
+      <a href="/examples/coffee-shops/coffee/">Coffee</a>
+      <a href="/examples/coffee-shops/brew/">Brew</a>
+      <a href="/examples/coffee-shops/events/">Events</a>
+      <a href="/examples/coffee-shops/visit/">Visit</a>
+      <a class="cta" href="/examples/coffee-shops/order/">Order ahead</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="band tight edge">
+    <div class="wrap">
+      <p class="eyebrow">Café calculator · illustrative only</p>
+      <h1 style="font-size:clamp(48px,8vw,104px)">A café is <em>a margin.</em></h1>
+      <p class="lede">Edit the assumptions and watch the month separate into revenue, labour, loyalty and card fees. Every line is shown; nothing is guaranteed. This is a model, not a forecast or a quote.</p>
+    </div>
+  </section>
+
+  <section class="band tight" data-calculator>
+    <div class="wrap calc">
+      <div class="optgroup">
+        <h4>Assumptions</h4>
+        <div class="field"><label for="cal-ticket">Average ticket <span class="mono" style="float:right">$5.25</span></label><input id="cal-ticket" name="ticket" type="number" min="1" max="40" step="0.25" value="5.25"></div>
+        <div class="field"><label for="cal-orders">Orders per day</label><input id="cal-orders" name="orders" type="number" min="1" max="600" step="1" value="180"></div>
+        <div class="field"><label for="cal-days">Open days per week</label><input id="cal-days" name="days" type="number" min="1" max="7" step="1" value="6"></div>
+        <div class="field"><label for="cal-admin">Admin hours per week</label><input id="cal-admin" name="admin" type="number" min="0" max="60" step="1" value="8"></div>
+        <div class="field"><label for="cal-rate">Illustrative labour value / hour</label><input id="cal-rate" name="rate" type="number" min="10" max="80" step="1" value="24"></div>
+        <div class="field"><label for="cal-members">Coffee Club members</label><input id="cal-members" name="members" type="number" min="0" max="5000" step="10" value="210"></div>
+        <p class="form-note">Values stay in this page. Nothing is sent or stored. The card fee line assumes 2.9% + $0.10 per order; loyalty assumes $1.60 per member per month. Both are simplified and shown for what they are.</p>
+      </div>
+      <div class="out" aria-live="polite">
+        <p class="eyebrow" style="color:var(--marigold-2)">Illustrative month</p>
+        <div class="big" data-out="net">$0</div>
+        <p style="margin:0 0 16px;font:11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#cbbba8">Net after the lines below · not profit, not a promise</p>
+        <div class="row"><span>Revenue</span><span data-out="revenue">$0</span></div>
+        <div class="row"><span>Labour (admin hours)</span><span data-out="labour">$0</span></div>
+        <div class="row"><span>Loyalty (members)</span><span data-out="loyalty">$0</span></div>
+        <div class="row"><span>Card fees</span><span data-out="fees">$0</span></div>
+        <div class="row"><span>Net after these lines</span><span data-out="net2">$0</span></div>
+        <div class="row"><span>Margin on revenue</span><span data-out="margin">0%</span></div>
+        <div class="meter" style="margin:16px 0 10px"><i data-margin-bar style="width:0"></i></div>
+        <p class="note">Net here is revenue minus the three lines above. It is not profit: rent, ingredients, equipment, taxes, insurance and wages beyond admin hours are not modelled. Actual results vary enormously. This tool demonstrates an interface, not a business plan.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band paper2 edge" aria-labelledby="calc-notes">
+    <div class="wrap split">
+      <div><p class="eyebrow">Read it honestly</p><h2 id="calc-notes">What the model leaves out.</h2><p class="lede" style="font-size:17px">A calculator that hides its gaps is a sales tool. This one lists them.</p></div>
+      <div class="grid-2">
+        <div class="card"><span class="idx">Missing</span><h3>Rent &amp; build-out</h3><p>The biggest line at a real café, and not in this model. Use your own lease numbers.</p></div>
+        <div class="card"><span class="idx">Missing</span><h3>Ingredients</h3><p>Green coffee, milk, pastry flour, cups. Roughly a third of a real café's revenue, but it varies.</p></div>
+        <div class="card"><span class="idx">Simplified</span><h3>Labour</h3><p>Only admin hours are valued. Baristas are not; a real schedule would be.</p></div>
+        <div class="card"><span class="idx">Simplified</span><h3>Loyalty &amp; fees</h3><p>Two flat assumptions. Real interchange and redemption rates differ by country and provider.</p></div>
+        <div class="card dark"><span class="idx">Never</span><h3 style="color:var(--cream)">A guaranteed result</h3><p>No projection, no promise of savings, no "you could earn". The only guarantee is arithmetic.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand"><span class="word">Common Grounds</span><p>A fictional neighborhood café and roastery in Agave Flats. Built as a DeployLocal industry demonstration - no real company, bookings, deliveries or payments.</p></div>
+      <div><h4>Café</h4><a href="/examples/coffee-shops/menu/">Menu</a><a href="/examples/coffee-shops/order/">Order ahead</a><a href="/examples/coffee-shops/coffee/">Beans</a><a href="/examples/coffee-shops/brew/">Brew guides</a><a href="/examples/coffee-shops/loyalty/">Coffee Club</a></div>
+      <div><h4>More</h4><a href="/examples/coffee-shops/events/">Events</a><a href="/examples/coffee-shops/catering/">Catering</a><a href="/examples/coffee-shops/wholesale/">Wholesale</a><a href="/examples/coffee-shops/journal/">Journal</a><a href="/examples/coffee-shops/resources/">Resources</a></div>
+      <div><h4>Studio</h4><a href="/examples/coffee-shops/dashboard/">Owner dashboard</a><a href="/examples/coffee-shops/calculator/">Café calculator</a><a href="/examples/coffee-shops/about/">About</a><a href="/examples/coffee-shops/visit/">Visit</a><a href="/examples/coffee-shops/faq/">FAQ</a><a href="/examples/coffee-shops/contact/">Contact</a></div>
+    </div>
+    <div class="legal"><span>© 2026 Common Grounds Coffee · fictional concept</span><span>No real orders, payments or deliveries · demonstration only</span></div>
+  </div>
+</footer>
+<script src="/examples/coffee-shops/assets/grounds.js" defer></script>
+</body>
+</html>
