@@ -1,13 +1,21 @@
 {
   "viewport": "mobile",
-  "capturedAt": "2026-12-15T21:50:40.795Z",
-  "total": 1,
+  "capturedAt": "2026-12-15T21:59:13.208Z",
+  "total": 2,
   "failed": 0,
   "routes": [
     {
-      "route": "/examples/landscaping/",
+      "route": "/examples/landscaping/planner/",
       "status": 200,
-      "screenshot": "screenshots/omega-x10/mobile/examples-landscaping.png",
+      "screenshot": "screenshots/omega-x10/mobile/examples-landscaping-planner.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/landscaping/seasons/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x10/mobile/examples-landscaping-seasons.png",
       "horizontalOverflow": 0,
       "consoleErrors": [],
       "pageErrors": []

@@ -26,7 +26,7 @@ Showcase rebuilt: live device preview, walkthrough, consultation + calculator if
 8 original generations ONLY (project tooling, no people/readable text, rights held, inspected): hero perennial walk, courtyard fountain, desert planting, terrace + pool, patio hardscape, planting detail, water rill, dusk garden. Zero recovered UNKNOWN assets. Provenance: docs/omega/verdegrove-assets.json.
 
 ## Evidence
-- screenshots/omega-x10/desktop+mobile: concepts, full-length home, showcase (subpage captures pending — host memory pressure from another session's render job; retry before acceptance).
+- screenshots/omega-x10/desktop+mobile: concepts, full-length home, showcase, seasons, planner, plants, lab, consultation, contact, projects, maintenance.
 - artifacts/omega-x10-land-a11y.json — 21/21 routes 0 violations; showcase 0; concepts 0.
 - Interactions: seasons, planner loads/totals/clear, plant filters/search, materials, lab scenarios, full consultation, CRM to archived + reset, care tabs, calculator (care-only, zero, retention) — 0 JS errors.
 - Widths 320–1920: 0 overflow, 0 errors. Reduced-motion safe (static canvas, visible reveals, still tickers).
@@ -39,4 +39,4 @@ Educational only; no landscape/engineering/irrigation/horticultural advice; no l
 Independent visual approval: PENDING. Flagship bar 95; founder retains acceptance.
 
 ## Open issues
-Subpage PNG captures pending (memory). No real consultations, installs or payments. No deploy performed.
+No real consultations, installs or payments. No deploy performed. (Session note: host Playwright browser cache was wiped mid-session by an external process; restored via `npx playwright install chromium`. A transient port-4173 squatter served one bad capture batch; recaptured clean.)

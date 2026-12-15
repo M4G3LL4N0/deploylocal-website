@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-15T22:00:12.441Z",
+  "routes": 10,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/industries/hvac/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/industries/restaurants/",
+      "violations": [],
+      "links": 22
+    },
+    {
+      "route": "/industries/remodeling/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/industries/auto-detailing/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/industries/med-spas/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/industries/plumbing/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/industries/independent-hotels/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/industries/roofing/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/industries/accounting/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/industries/landscaping/",
+      "violations": [],
+      "links": 21
+    }
+  ]
+}
