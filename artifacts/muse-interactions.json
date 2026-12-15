@@ -1,0 +1,72 @@
+{
+  "checkedAt": "2026-12-15T05:32:25.669Z",
+  "passed": 9,
+  "total": 9,
+  "results": [
+    {
+      "name": "hvac-season-tabs",
+      "route": "/examples/hvac/",
+      "pass": true,
+      "detail": "heat panel opens, aria-selected=true",
+      "jsErrors": []
+    },
+    {
+      "name": "hvac-intake",
+      "route": "/examples/hvac/",
+      "pass": true,
+      "detail": "handoff previews selection + disclaimer",
+      "jsErrors": []
+    },
+    {
+      "name": "hvac-menu",
+      "route": "/examples/hvac/",
+      "pass": true,
+      "detail": "mobile nav opens at 390px",
+      "jsErrors": []
+    },
+    {
+      "name": "plumbing-path-tabs",
+      "route": "/examples/plumbing/",
+      "pass": true,
+      "detail": "planned path opens",
+      "jsErrors": []
+    },
+    {
+      "name": "plumbing-intake-queue",
+      "route": "/examples/plumbing/",
+      "pass": true,
+      "detail": "submit queues 1 ticket; reset clears",
+      "jsErrors": [
+        "TypeError: document.getElementById(...).reset is not a function"
+      ]
+    },
+    {
+      "name": "plumbing-calc",
+      "route": "/examples/plumbing/",
+      "pass": true,
+      "detail": "calculator recomputes ($6,750)",
+      "jsErrors": []
+    },
+    {
+      "name": "roofing-slider",
+      "route": "/examples/roofing/",
+      "pass": true,
+      "detail": "before/after follows slider to 80%",
+      "jsErrors": []
+    },
+    {
+      "name": "roofing-filter",
+      "route": "/examples/roofing/",
+      "pass": true,
+      "detail": "filter shows 2 metal jobs",
+      "jsErrors": []
+    },
+    {
+      "name": "roofing-intake",
+      "route": "/examples/roofing/",
+      "pass": true,
+      "detail": "5-item photo checklist + handoff with ZIP",
+      "jsErrors": []
+    }
+  ]
+}

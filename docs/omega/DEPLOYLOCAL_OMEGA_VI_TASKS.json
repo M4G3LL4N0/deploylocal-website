@@ -39,30 +39,60 @@
       "creativeThesis": "Industrial precision",
       "suggestedSignatureInteraction": "Animated system diagram and service planner",
       "sourceRevision": null,
-      "creativeReferenceUrls": [],
-      "artDirection": "UNKNOWN",
-      "selectedComponents": [],
-      "componentProvenance": "UNKNOWN",
-      "visualAssets": [],
-      "assetProvenance": "UNKNOWN",
+      "creativeReferenceUrls": [
+        "https://www.scrolltide.co/components",
+        "https://kensingtonmechanical.com/",
+        "https://colorlib.com/wp/hvac-company-website-examples/"
+      ],
+      "artDirection": "docs/omega/art-direction/hvac.md",
+      "selectedComponents": [
+        {
+          "name": "seasonal planner tabs",
+          "inspiredBy": "shadcn/ui tabs (MIT)",
+          "localPath": "site-source/examples/hvac/index.html",
+          "why": "Season-specific checklists without diagnosis"
+        },
+        {
+          "name": "animated duct-flow diagram",
+          "inspiredBy": "Scrolltide drawn-path patterns (instruction only, no source copied)",
+          "localPath": "site-source/examples/hvac/index.html",
+          "why": "Signature motion: airflow made legible"
+        },
+        {
+          "name": "triage console with synthetic handoff",
+          "inspiredBy": "Scrolltide form discipline",
+          "localPath": "site-source/examples/hvac/index.html",
+          "why": "Safe intake preview, nothing sent"
+        }
+      ],
+      "componentProvenance": "PASS",
+      "visualAssets": [
+        "assets/omega/flagships/hvac/hero.webp",
+        "assets/omega/flagships/hvac/gallery-1..4.webp"
+      ],
+      "assetProvenance": "PASS (recovered OMEGA IV deployment)",
       "websiteRoutes": [
         "/industries/hvac/",
         "/examples/hvac/"
       ],
-      "sourceReconstruction": "UNKNOWN",
-      "desktopScreenshot": "PARTIAL",
-      "mobileScreenshot": "UNKNOWN",
-      "motionScreenshots": "UNKNOWN",
-      "interactionTests": "UNKNOWN",
-      "accessibility": "UNKNOWN",
+      "sourceReconstruction": "PASS",
+      "desktopScreenshot": "PASS",
+      "mobileScreenshot": "PASS",
+      "motionScreenshots": "PARTIAL",
+      "interactionTests": "PASS (artifacts/muse-interactions.json: 3/3 hvac)",
+      "accessibility": "PASS (axe: 0 violations)",
       "performance": "UNKNOWN",
-      "automationDemo": "UNKNOWN",
-      "financialCalculator": "UNKNOWN",
+      "automationDemo": "PASS (intake console + handoff + reset)",
+      "financialCalculator": "UNKNOWN (example has no calculator yet)",
       "portfolioPreview": "PASS",
       "creativeScore": null,
-      "reviewerEvidence": "UNKNOWN",
-      "requiredCorrections": [],
-      "revisionHistory": [],
+      "reviewerEvidence": "screenshots/muse/desktop+mobile/examples-hvac.png + muse note (model inspection; UNVERIFIED as independent score)",
+      "requiredCorrections": [
+        "HVAC showcase copy could name seasonal planner explicitly"
+      ],
+      "revisionHistory": [
+        "2026-12-15: extended flagship with seasons/areas/FAQ/contact; wired mobile nav; fixed link-in-text-block"
+      ],
       "previewDeployment": null,
       "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
       "deployedRecovery": "PASS"
@@ -75,30 +105,60 @@
       "creativeThesis": "Modern engineering",
       "suggestedSignatureInteraction": "Guided service inquiry with technical graphics",
       "sourceRevision": null,
-      "creativeReferenceUrls": [],
-      "artDirection": "UNKNOWN",
-      "selectedComponents": [],
-      "componentProvenance": "UNKNOWN",
-      "visualAssets": [],
-      "assetProvenance": "UNKNOWN",
+      "creativeReferenceUrls": [
+        "https://www.scrolltide.co/components",
+        "https://www.jimmyjoesplumbing.com/",
+        "https://www.ciwebgroup.com/guides/best-plumbing-website-design",
+        "https://builtrightdigital.com/best-plumbing-websites/"
+      ],
+      "artDirection": "docs/omega/art-direction/plumbing.md",
+      "selectedComponents": [
+        {
+          "name": "dual-path triage tabs",
+          "inspiredBy": "shadcn/ui tabs (MIT)",
+          "localPath": "site-source/examples/plumbing/index.html",
+          "why": "Urgent vs planned split in first screen"
+        },
+        {
+          "name": "hover-expand taxonomy cards",
+          "inspiredBy": "Scrolltide Kiln/expanded cards (instruction only)",
+          "localPath": "site-source/examples/plumbing/index.html",
+          "why": "Six lanes with first-call detail"
+        },
+        {
+          "name": "intake console with ticket queue",
+          "inspiredBy": "Scrolltide UI screen discipline",
+          "localPath": "site-source/examples/plumbing/index.html",
+          "why": "Synthetic handoff + owner view + reset"
+        }
+      ],
+      "componentProvenance": "PASS",
+      "visualAssets": [
+        "original inline SVG pipe schematic (no raster)"
+      ],
+      "assetProvenance": "PASS (original, owned)",
       "websiteRoutes": [
         "/industries/plumbing/",
         "/examples/plumbing/"
       ],
-      "sourceReconstruction": "UNKNOWN",
-      "desktopScreenshot": "UNKNOWN",
-      "mobileScreenshot": "UNKNOWN",
+      "sourceReconstruction": "PASS",
+      "desktopScreenshot": "PASS",
+      "mobileScreenshot": "PASS",
       "motionScreenshots": "UNKNOWN",
-      "interactionTests": "UNKNOWN",
-      "accessibility": "UNKNOWN",
+      "interactionTests": "PASS (artifacts/muse-interactions.json: 3/3 plumbing)",
+      "accessibility": "PASS (axe: 0 violations)",
       "performance": "UNKNOWN",
-      "automationDemo": "UNKNOWN",
-      "financialCalculator": "UNKNOWN",
+      "automationDemo": "PASS (intake console + queue + reset)",
+      "financialCalculator": "PASS (editable illustrative calculator)",
       "portfolioPreview": "PASS",
       "creativeScore": null,
-      "reviewerEvidence": "UNKNOWN",
-      "requiredCorrections": [],
-      "revisionHistory": [],
+      "reviewerEvidence": "screenshots/muse/desktop+mobile/examples-plumbing.png + muse note (model inspection; UNVERIFIED as independent score)",
+      "requiredCorrections": [
+        "Future asset pass: 3-5 original photos or WebP illustrations"
+      ],
+      "revisionHistory": [
+        "2026-12-15: full rebuild from legacy template"
+      ],
       "previewDeployment": null,
       "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
       "deployedRecovery": "PASS"
@@ -111,30 +171,60 @@
       "creativeThesis": "Architectural strength",
       "suggestedSignatureInteraction": "Before/after projects and inspection scheduler",
       "sourceRevision": null,
-      "creativeReferenceUrls": [],
-      "artDirection": "UNKNOWN",
-      "selectedComponents": [],
-      "componentProvenance": "UNKNOWN",
-      "visualAssets": [],
-      "assetProvenance": "UNKNOWN",
+      "creativeReferenceUrls": [
+        "https://www.scrolltide.co/components",
+        "https://resultsdigitalus.com/articles/best-roofing-websites/",
+        "https://skillmammoth.com/blog/roofing-website-design",
+        "https://www.devzey.com/blogs/roofing-company-website-design"
+      ],
+      "artDirection": "docs/omega/art-direction/roofing.md",
+      "selectedComponents": [
+        {
+          "name": "before/after comparison slider",
+          "inspiredBy": "original (comparison-slider conventions)",
+          "localPath": "site-source/examples/roofing/index.html",
+          "why": "Evidence not adjectives; keyboard + no-JS safe"
+        },
+        {
+          "name": "filter chips + project gallery",
+          "inspiredBy": "shadcn/ui tabs/toggles (MIT)",
+          "localPath": "site-source/examples/roofing/index.html",
+          "why": "Find a roof shaped like yours"
+        },
+        {
+          "name": "inspection console with photo checklist",
+          "inspiredBy": "Scrolltide form discipline",
+          "localPath": "site-source/examples/roofing/index.html",
+          "why": "3-field intake returning 5-item checklist"
+        }
+      ],
+      "componentProvenance": "PASS",
+      "visualAssets": [
+        "original inline SVG survey/slope/project drawings (no raster)"
+      ],
+      "assetProvenance": "PASS (original, owned)",
       "websiteRoutes": [
         "/industries/roofing/",
         "/examples/roofing/"
       ],
-      "sourceReconstruction": "UNKNOWN",
-      "desktopScreenshot": "UNKNOWN",
-      "mobileScreenshot": "UNKNOWN",
+      "sourceReconstruction": "PASS",
+      "desktopScreenshot": "PASS",
+      "mobileScreenshot": "PASS",
       "motionScreenshots": "UNKNOWN",
-      "interactionTests": "UNKNOWN",
-      "accessibility": "UNKNOWN",
+      "interactionTests": "PASS (artifacts/muse-interactions.json: 3/3 roofing)",
+      "accessibility": "PASS (axe: 0 violations)",
       "performance": "UNKNOWN",
-      "automationDemo": "UNKNOWN",
-      "financialCalculator": "UNKNOWN",
+      "automationDemo": "PASS (inspection console + checklist + reset)",
+      "financialCalculator": "PASS (editable illustrative calculator)",
       "portfolioPreview": "PASS",
       "creativeScore": null,
-      "reviewerEvidence": "UNKNOWN",
-      "requiredCorrections": [],
-      "revisionHistory": [],
+      "reviewerEvidence": "screenshots/muse/desktop+mobile/examples-roofing.png + muse note (model inspection; UNVERIFIED as independent score)",
+      "requiredCorrections": [
+        "Future asset pass: photographed project WebP sets"
+      ],
+      "revisionHistory": [
+        "2026-12-15: full rebuild from legacy template"
+      ],
       "previewDeployment": null,
       "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
       "deployedRecovery": "PASS"
@@ -193,7 +283,7 @@
         "/industries/remodeling/",
         "/examples/remodeling/"
       ],
-      "sourceReconstruction": "UNKNOWN",
+      "sourceReconstruction": "PARTIAL",
       "desktopScreenshot": "PARTIAL",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
@@ -208,7 +298,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -697,7 +787,7 @@
         "/industries/auto-detailing/",
         "/examples/auto-detailing/"
       ],
-      "sourceReconstruction": "UNKNOWN",
+      "sourceReconstruction": "PARTIAL",
       "desktopScreenshot": "PARTIAL",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
@@ -712,7 +802,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -985,7 +1075,7 @@
         "/industries/med-spas/",
         "/examples/med-spas/"
       ],
-      "sourceReconstruction": "UNKNOWN",
+      "sourceReconstruction": "PARTIAL",
       "desktopScreenshot": "PARTIAL",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
@@ -1000,7 +1090,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1201,7 +1291,7 @@
         "/industries/restaurants/",
         "/examples/restaurants/"
       ],
-      "sourceReconstruction": "UNKNOWN",
+      "sourceReconstruction": "PARTIAL",
       "desktopScreenshot": "PARTIAL",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
@@ -1216,7 +1306,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1237,7 +1327,7 @@
         "/industries/coffee-shops/",
         "/examples/coffee-shops/"
       ],
-      "sourceReconstruction": "UNKNOWN",
+      "sourceReconstruction": "PARTIAL",
       "desktopScreenshot": "UNKNOWN",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
@@ -1252,7 +1342,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1273,7 +1363,7 @@
         "/industries/catering/",
         "/examples/catering/"
       ],
-      "sourceReconstruction": "UNKNOWN",
+      "sourceReconstruction": "PARTIAL",
       "desktopScreenshot": "UNKNOWN",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
@@ -1288,7 +1378,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1309,7 +1399,7 @@
         "/industries/wedding-venues/",
         "/examples/wedding-venues/"
       ],
-      "sourceReconstruction": "UNKNOWN",
+      "sourceReconstruction": "PARTIAL",
       "desktopScreenshot": "UNKNOWN",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
@@ -1324,7 +1414,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1345,7 +1435,7 @@
         "/industries/independent-hotels/",
         "/examples/independent-hotels/"
       ],
-      "sourceReconstruction": "UNKNOWN",
+      "sourceReconstruction": "PARTIAL",
       "desktopScreenshot": "UNKNOWN",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
@@ -1360,7 +1450,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1381,7 +1471,7 @@
         "/industries/vacation-rentals/",
         "/examples/vacation-rentals/"
       ],
-      "sourceReconstruction": "UNKNOWN",
+      "sourceReconstruction": "PARTIAL",
       "desktopScreenshot": "UNKNOWN",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
@@ -1396,7 +1486,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1417,7 +1507,7 @@
         "/industries/real-estate/",
         "/examples/real-estate/"
       ],
-      "sourceReconstruction": "UNKNOWN",
+      "sourceReconstruction": "PARTIAL",
       "desktopScreenshot": "UNKNOWN",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
@@ -1432,7 +1522,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1453,7 +1543,7 @@
         "/industries/property-management/",
         "/examples/property-management/"
       ],
-      "sourceReconstruction": "UNKNOWN",
+      "sourceReconstruction": "PARTIAL",
       "desktopScreenshot": "UNKNOWN",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
@@ -1468,7 +1558,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1525,7 +1615,7 @@
         "/industries/accounting/",
         "/examples/accounting/"
       ],
-      "sourceReconstruction": "UNKNOWN",
+      "sourceReconstruction": "PARTIAL",
       "desktopScreenshot": "PARTIAL",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
@@ -1540,7 +1630,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "assets": [
     {
       "id": "recovered-public-site",
@@ -11,11 +11,39 @@
       "commercialUse": true,
       "localPath": "site-recovered/",
       "notes": "Recovered from production. Contains DeployLocal-owned imagery and fonts loaded from Google Fonts (DM Sans, Manrope - SIL OFL)."
+    },
+    {
+      "id": "plumbing-flow-diagram",
+      "type": "original inline SVG",
+      "source": "hand-authored for Clearflow Plumbing",
+      "owner": "DeployLocal / NOAERTH",
+      "license": "owned",
+      "commercialUse": true,
+      "localPath": "site-source/examples/plumbing/index.html",
+      "notes": "Pipe schematic with animated flow; no raster used"
+    },
+    {
+      "id": "roofing-survey-drawings",
+      "type": "original inline SVG set",
+      "source": "hand-authored for Ridgeline Roofing",
+      "owner": "DeployLocal / NOAERTH",
+      "license": "owned",
+      "commercialUse": true,
+      "localPath": "site-source/examples/roofing/index.html",
+      "notes": "Survey, slope and six project drawings; no raster used"
     }
   ],
   "thirdPartyFonts": [
-    { "family": "DM Sans", "license": "SIL Open Font License 1.1", "delivery": "Google Fonts CDN (external runtime dependency)" },
-    { "family": "Manrope", "license": "SIL Open Font License 1.1", "delivery": "Google Fonts CDN (external runtime dependency)" }
+    {
+      "family": "DM Sans",
+      "license": "SIL Open Font License 1.1",
+      "delivery": "Google Fonts CDN (external runtime dependency)"
+    },
+    {
+      "family": "Manrope",
+      "license": "SIL Open Font License 1.1",
+      "delivery": "Google Fonts CDN (external runtime dependency)"
+    }
   ],
   "pending": "New industry imagery has not been produced yet. Every future asset must be added here with source and licence before use."
 }

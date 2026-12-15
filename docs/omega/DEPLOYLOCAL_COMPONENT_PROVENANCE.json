@@ -1,13 +1,121 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14",
-  "components": [],
+  "updatedAt": "2026-12-15",
+  "components": [
+    {
+      "industry": "hvac",
+      "patterns": [
+        {
+          "name": "seasonal planner tabs",
+          "inspiredBy": "shadcn/ui tabs",
+          "licence": "MIT",
+          "commercialUse": true,
+          "sourceRedistribution": true,
+          "localPath": "site-source/examples/hvac/index.html",
+          "why": "Season-specific checklists without diagnosis"
+        },
+        {
+          "name": "animated duct-flow diagram",
+          "inspiredBy": "Scrolltide drawn-path patterns (instruction only; no upstream source copied)",
+          "licence": "n/a (original)",
+          "commercialUse": true,
+          "sourceRedistribution": true,
+          "localPath": "site-source/examples/hvac/index.html",
+          "why": "Signature motion: airflow made legible"
+        }
+      ]
+    },
+    {
+      "industry": "plumbing",
+      "patterns": [
+        {
+          "name": "dual-path triage tabs",
+          "inspiredBy": "shadcn/ui tabs",
+          "licence": "MIT",
+          "commercialUse": true,
+          "sourceRedistribution": true,
+          "localPath": "site-source/examples/plumbing/index.html",
+          "why": "Urgent vs planned split in first screen"
+        },
+        {
+          "name": "hover-expand taxonomy cards",
+          "inspiredBy": "Scrolltide Kiln/expanded cards (instruction only; no upstream source copied)",
+          "licence": "n/a (original)",
+          "commercialUse": true,
+          "sourceRedistribution": true,
+          "localPath": "site-source/examples/plumbing/index.html",
+          "why": "Six lanes with first-call detail"
+        },
+        {
+          "name": "intake console with ticket queue",
+          "inspiredBy": "Scrolltide UI screen discipline",
+          "licence": "n/a (original)",
+          "commercialUse": true,
+          "sourceRedistribution": true,
+          "localPath": "site-source/examples/plumbing/index.html",
+          "why": "Synthetic handoff plus owner view plus reset"
+        }
+      ]
+    },
+    {
+      "industry": "roofing",
+      "patterns": [
+        {
+          "name": "before/after comparison slider",
+          "inspiredBy": "original implementation of comparison-slider conventions",
+          "licence": "n/a (original)",
+          "commercialUse": true,
+          "sourceRedistribution": true,
+          "localPath": "site-source/examples/roofing/index.html",
+          "why": "Evidence not adjectives; keyboard and no-JS safe"
+        },
+        {
+          "name": "filter chips plus project gallery",
+          "inspiredBy": "shadcn/ui tabs/toggles",
+          "licence": "MIT",
+          "commercialUse": true,
+          "sourceRedistribution": true,
+          "localPath": "site-source/examples/roofing/index.html",
+          "why": "Find a roof shaped like yours"
+        },
+        {
+          "name": "inspection console with photo checklist",
+          "inspiredBy": "Scrolltide form discipline",
+          "licence": "n/a (original)",
+          "commercialUse": true,
+          "sourceRedistribution": true,
+          "localPath": "site-source/examples/roofing/index.html",
+          "why": "Three-field intake returning five-item checklist"
+        }
+      ]
+    }
+  ],
   "vendoredInstructionSets": [
-    { "name": "scrolltide-ai-studio", "license": "MIT", "path": ".opencode/skills/_vendor/scrolltide/scrolltide-ai-studio" },
-    { "name": "scrolltide-shaders", "license": "MIT", "path": ".opencode/skills/_vendor/scrolltide/scrolltide-shaders" },
-    { "name": "scrolltide-components", "license": "MIT", "path": ".opencode/skills/_vendor/scrolltide/scrolltide-components" },
-    { "name": "scrolltide-sections", "license": "MIT", "path": ".opencode/skills/_vendor/scrolltide/scrolltide-sections" },
-    { "name": "scrolltide-ui", "license": "MIT", "path": ".opencode/skills/_vendor/scrolltide/scrolltide-ui" }
+    {
+      "name": "scrolltide-ai-studio",
+      "license": "MIT",
+      "path": ".opencode/skills/_vendor/scrolltide/scrolltide-ai-studio"
+    },
+    {
+      "name": "scrolltide-shaders",
+      "license": "MIT",
+      "path": ".opencode/skills/_vendor/scrolltide/scrolltide-shaders"
+    },
+    {
+      "name": "scrolltide-components",
+      "license": "MIT",
+      "path": ".opencode/skills/_vendor/scrolltide/scrolltide-components"
+    },
+    {
+      "name": "scrolltide-sections",
+      "license": "MIT",
+      "path": ".opencode/skills/_vendor/scrolltide/scrolltide-sections"
+    },
+    {
+      "name": "scrolltide-ui",
+      "license": "MIT",
+      "path": ".opencode/skills/_vendor/scrolltide/scrolltide-ui"
+    }
   ],
   "notes": "No premium UI components have been selected for any industry yet. Entries are added only after licence verification and actual integration."
 }
