@@ -32,3 +32,6 @@ Concepts + captures, full site, automation + calculator, rebuilt showcase, manif
 
 ## 07 Independent Hotels (Casa Ocotillo; renamed from provisional Aster House after conflict review)
 - Branch `omega-x-07-aster-house` — Concept A (Desert Reverie) provisional flagship, 19 pages, engine+7-state desk, revenue calculator, rebuilt showcase. Zero recovered UNKNOWN assets used. Founder retains concept choice. Acceptance PENDING.
+
+## 08 Roofing (Ironlark Roofing Co.; renamed from provisional Ridgeline Roofing after conflict review)
+- Branch `omega-x-08-ridgeline-roofing` — Concept A (Structural Authority) provisional flagship, 24 pages, visualizer, explorer, planner+8-state desk, calculator, rebuilt showcase. Zero recovered UNKNOWN assets used. Founder retains concept choice. Acceptance PENDING.

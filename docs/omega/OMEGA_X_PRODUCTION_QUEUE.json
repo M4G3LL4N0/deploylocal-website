@@ -63,8 +63,9 @@
     {
       "n": 8,
       "slug": "roofing",
-      "brand": "Ridgeline Roofing",
-      "status": "queued-prior-batch-1"
+      "brand": "Ironlark Roofing Co.",
+      "status": "built-pending-acceptance",
+      "concept": "A-structural-authority-provisional"
     },
     {
       "n": 9,

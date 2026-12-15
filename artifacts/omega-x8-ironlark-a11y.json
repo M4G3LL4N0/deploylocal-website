@@ -1,0 +1,127 @@
+{
+  "checkedAt": "2026-12-15T21:02:47.636Z",
+  "routes": 24,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/roofing/",
+      "violations": [],
+      "links": 47
+    },
+    {
+      "route": "/examples/roofing/residential/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/roofing/commercial/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/roofing/replacement/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/roofing/repair/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/roofing/inspection/",
+      "violations": [],
+      "links": 36
+    },
+    {
+      "route": "/examples/roofing/storm/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/roofing/maintenance/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/roofing/metal/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/roofing/shingles/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/roofing/tile-slate/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/roofing/flat/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/roofing/materials/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/roofing/visualizer/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/roofing/gallery/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/roofing/studies/seam-house/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/roofing/studies/slate-estate/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/roofing/studies/commercial-deck/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/roofing/process/",
+      "violations": [],
+      "links": 36
+    },
+    {
+      "route": "/examples/roofing/resources/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/roofing/areas/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/roofing/about/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/roofing/faq/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/roofing/contact/",
+      "violations": [],
+      "links": 35
+    }
+  ]
+}

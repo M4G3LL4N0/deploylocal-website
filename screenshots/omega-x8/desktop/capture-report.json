@@ -1,0 +1,40 @@
+{
+  "viewport": "desktop",
+  "capturedAt": "2026-12-15T21:03:33.290Z",
+  "total": 4,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/roofing/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x8/desktop/examples-roofing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/roofing/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x8/desktop/industries-roofing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/roofing/visualizer/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x8/desktop/examples-roofing-visualizer.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/roofing/contact/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x8/desktop/examples-roofing-contact.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

@@ -1,273 +1,290 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><meta name="description" content="Ridgeline Roofing — a fictional roofing concept. Before/after comparison, filterable project gallery, inspection intake. Nothing is booked or sent."><meta name="theme-color" content="#f4eee1"><title>Ridgeline Roofing — Roofing concept | DeployLocal</title><link rel="canonical" href="https://www.deploylocal.app/examples/roofing/"><link rel="icon" href="/examples/roofing/favicon.svg" type="image/svg+xml"><style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-:root{--paper:#f4eee1;--ink:#26221d;--accent:#a34a24;--accent-deep:#7e3719;--moss:#5c6650;--line:#ddd2bd;--card:#faf6ec;--wash:#e9dfc9;--focus:#7e3719}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.015em;margin:0 0 .5em;line-height:1.06}
-h1 i,h2 i{color:var(--accent-deep)}
-p{margin:0 0 1em}
-a{color:inherit}
-.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
-.kicker{font:700 11px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.22em;text-transform:uppercase;color:var(--accent-deep)}
-.disclosure{background:var(--ink);color:#e8ddc6;text-align:center;font-size:11px;letter-spacing:.1em;padding:9px 12px;text-transform:uppercase}
-.disclosure b{color:#e8a06c}
-.stickybar{position:sticky;top:0;z-index:30;background:#faf6ecf2;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.stickybar .wrap{display:flex;align-items:center;gap:16px;padding-top:12px;padding-bottom:12px}
-.brand{font-family:Georgia,serif;font-size:21px;text-decoration:none}
-.brand em{font-style:italic;color:var(--accent-deep)}
-nav.main{display:flex;gap:20px;font-size:13px;margin-left:auto}
-nav.main a{text-decoration:none;border-bottom:2px solid transparent;padding:4px 0}
-nav.main a:hover{border-color:var(--accent)}
-.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:13px;padding:13px 20px;border-radius:3px;border:0;cursor:pointer;min-height:48px}
-.btn:hover{background:var(--accent-deep)}
-.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
-.menu{display:none;background:none;border:1px solid var(--ink);border-radius:3px;min-width:48px;min-height:48px;font-size:20px;cursor:pointer;color:var(--ink)}
-a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
-.hero{border-bottom:1px solid var(--line)}
-.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,64px);align-items:center;padding-top:clamp(32px,5vw,72px);padding-bottom:clamp(32px,5vw,72px)}
-.hero h1{font-size:clamp(42px,5.4vw,72px)}
-.lede{font-size:clamp(15px,1.5vw,18px);color:#5a5347;max-width:46ch}
-.proofline{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;font:11px ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:#5a5347}
-.proofline span{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px}
-.survey{margin:0;border:1px solid var(--ink);border-radius:6px;background:var(--card);padding:16px}
-.survey svg{display:block;width:100%;height:auto}
-.survey figcaption{font:11px ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:#5a5347;padding-top:10px}
-.draw{fill:none;stroke:var(--accent);stroke-width:3;stroke-dasharray:1200;stroke-dashoffset:1200}
-.inview .draw{animation:draw 2.2s ease forwards}
-@keyframes draw{to{stroke-dashoffset:0}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.inview .draw{animation:none;stroke-dashoffset:0}*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
-.compare{margin-top:26px;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--card)}
-.compare .frames{position:relative;min-height:280px}
-.compare .frame{position:absolute;inset:0;display:grid;place-items:center}
-.compare .after{clip-path:inset(0 0 0 var(--pos,50%))}
-.compare .tag{position:absolute;top:12px;font:700 10px ui-monospace,Menlo,monospace;letter-spacing:.2em;background:#00000088;color:#fff;padding:6px 10px;border-radius:3px}
-.compare .tag.b{left:12px}.compare .tag.a{right:12px}
-.compare input[type=range]{width:calc(100% - 40px);margin:14px 20px;min-height:48px;accent-color:var(--accent);cursor:pointer}
-.compare .cap{font-size:12px;color:#5a5347;padding:0 20px 16px}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
-.step{border-top:3px solid var(--accent);padding-top:14px}
-.step b{display:block;font-size:13px}
-.step p{font-size:13.5px;color:#5a5347;margin:4px 0 0}
-.section{padding:clamp(52px,7vw,96px) 0;border-bottom:1px solid var(--line)}
-.section h2{font-size:clamp(30px,3.8vw,52px);max-width:22ch}
-.section .sub{color:#5a5347;max-width:62ch}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
-.chips button{border:1.5px solid var(--ink);background:transparent;border-radius:999px;padding:10px 18px;font-size:13px;font-weight:700;cursor:pointer;min-height:44px;color:var(--ink)}
-.chips button[aria-pressed="true"]{background:var(--ink);color:#fff}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
-.job{border:1px solid var(--ink);border-radius:6px;background:var(--card);overflow:hidden}
-.job svg{display:block;width:100%;height:auto}
-.job .jbody{padding:16px 18px}
-.job .jbody b{font-size:16px;font-family:Georgia,serif}
-.job .jbody p{font-size:13px;color:#5a5347;margin:6px 0 0}
-.job .jmeta{font:10px ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-deep);margin-bottom:8px}
-.job.hide{display:none}
-.vs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
-.vs div{border:1px solid var(--line);border-radius:6px;background:var(--card);padding:22px}
-.vs h3{font-size:20px}
-.vs ul{margin:10px 0 0;padding-left:18px;font-size:13.5px;color:#5a5347}
-.vs li{margin-bottom:6px}
-.console{border:1px solid var(--ink);border-radius:8px;background:#211d17;color:#ece2cb;margin-top:26px;overflow:hidden}
-.console .chead{padding:18px 24px;border-bottom:1px solid #4a4234;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
-.console .chead h3{color:#fff;font-size:22px;margin:0}
-.console form{padding:24px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
-.console label{font-size:12px;font-weight:700;display:block}
-.console select,.console input{display:block;width:100%;min-height:48px;margin-top:8px;padding:10px;background:#fff;color:var(--ink);border:1px solid #8d8271;border-radius:3px;font-size:14px}
-.console .actions{grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap}
-.handoff{grid-column:1/-1;background:#171410;border:1px solid #4a4234;border-radius:5px;padding:18px 20px;font-size:14px;display:none}
-.handoff.show{display:block}
-.handoff b{color:#e8a06c}
-.checklist{grid-column:1/-1;display:none;margin:0;padding-left:20px;font-size:13.5px;color:#d8cbae}
-.checklist.show{display:block}
-.checklist li{margin-bottom:6px}
-.areas{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:26px}
-.area{border:1px solid var(--line);background:var(--card);border-radius:5px;padding:16px;font-size:13px}
-.area b{display:block;font-size:14px}
-.area span{color:#5a5347}
-.calc{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:clamp(20px,3vw,36px);margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:26px}
-.calc label{font-size:12px;font-weight:700;display:block;margin-bottom:14px}
-.calc input{width:100%;min-height:48px;margin-top:8px;padding:10px;border:1px solid #8d8271;border-radius:3px;font-size:15px;background:#fff;color:var(--ink)}
-.calc .result{background:var(--wash);border-radius:6px;padding:22px;font-size:14px}
-.calc .result b{font-size:30px;font-family:Georgia,serif;display:block}
-.calc .fine{font-size:12px;color:#5a5347;margin-top:10px}
-.faq details{border-bottom:1px solid var(--line);padding:16px 0}
-.faq summary{cursor:pointer;font-weight:700;font-size:15px;list-style:none;display:flex;justify-content:space-between;gap:12px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary span{color:var(--accent-deep);font-weight:400}
-.faq details p{font-size:14px;color:#5a5347;max-width:70ch}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
-.contact-card{border:1px solid var(--line);border-radius:6px;background:var(--card);padding:24px}
-.contact-card p{font-size:14px;color:#5a5347}
-footer.site{background:var(--ink);color:#cfc3ab;font-size:12px}
-footer.site .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;padding-top:26px;padding-bottom:26px}
-footer.site a{color:#e8a06c}
-@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}.console form{grid-template-columns:1fr 1fr}.areas{grid-template-columns:1fr 1fr}.calc{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}}
-@media(max-width:640px){nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);flex-direction:column;padding:18px 6%;border-bottom:1px solid var(--line);z-index:30}nav.main.open{display:flex}.menu{display:block}.btn{margin-left:auto}.gallery{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.vs{grid-template-columns:1fr}.console form{grid-template-columns:1fr}.areas{grid-template-columns:1fr}}
-</style></head><body>
-<div class="disclosure"><b>Fictional concept</b> · Roofing demonstration · No real business, inspection, estimate or booking.</div>
-<header class="stickybar"><div class="wrap"><a class="brand" href="#top">Ridgeline <em>Roofing</em></a><nav class="main" id="nav" aria-label="Primary"><a href="#compare">Evidence</a><a href="#projects">Projects</a><a href="#inspect">Inspect</a><a href="#areas">Areas</a><a href="#faq">FAQ</a></nav><a class="btn" href="#inspect">Plan a sample inspection</a><button class="menu" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">☰</button></div></header>
-<main id="top">
-<section class="hero"><div class="wrap">
-<div><p class="kicker">Field journal · Maple County</p>
-<h1>A roof built for the <i>long view.</i></h1>
-<p class="lede">Repairs and replacements, shown rather than promised: measured drawings, captioned projects, and an inspection checklist you can preview before any human climbs a ladder.</p>
-<div class="proofline"><span>Photo checklist</span><span>Written scope</span><span>Repair-vs-replace framing</span></div>
-</div>
-<figure class="survey" id="surveyfig" aria-label="Measured roof survey drawing">
-<svg viewBox="0 0 560 400" role="img" aria-label="Original measured drawing of a roof survey">
-<rect x="0" y="0" width="560" height="400" fill="#faf6ec"/>
-<text x="24" y="32" font-family="monospace" font-size="11" letter-spacing="3" fill="#7e3719">SURVEY Nº 07 · RIDGE 8.4 M · PITCH 6:12</text>
-<g stroke="#26221d" stroke-width="2" fill="none">
-<path d="M80 300 L280 150 L480 300"/>
-<path d="M110 300 L280 172 L450 300" stroke-dasharray="6 6" opacity=".45"/>
-<path d="M80 300 H480 M200 300 V230 M360 300 V230"/>
-<path d="M140 330 H420" opacity=".4"/><path d="M140 322 V338 M420 322 V338" opacity=".4"/>
-</g>
-<path class="draw" d="M80 300 L280 150 L480 300"/>
-<g font-family="monospace" font-size="10" fill="#5a5347">
-<text x="272" y="140">ridge</text><text x="150" y="290">eave</text><text x="386" y="290">eave</text>
-<text x="150" y="352">span 12.6 m</text><text x="330" y="222">slope A</text>
-</g>
-<rect x="200" y="230" width="40" height="70" fill="#a34a24" opacity=".85"/>
-<text x="196" y="316" font-family="monospace" font-size="10" fill="#5a5347">vent</text>
-</svg>
-<figcaption>Original survey study · assessment belongs to a qualified roofer</figcaption>
-</figure>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="Ironlark Roofing Co. — a fictional architectural roofing concept. Metal, slate, tile and membrane with a material visualizer, exploded assembly explorer, inspection planner and value calculator. No real inspections, estimates or sales.">
+<meta name="theme-color" content="#16181c">
+<title>Ironlark Roofing Co. — Architectural Roofing Concept | DeployLocal</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/roofing/">
+<link rel="icon" href="/examples/roofing/favicon.svg" type="image/svg+xml">
+<style>
+:root{--bg:#16181c;--bg2:#101216;--card:#1c1f25;--ink:#f2f3f4;--body:#b9bdc6;--muted:#8e939b;--line:#ffffff1c;--org:#ff6a1f;--org-d:#b34a12;--steel:#c8ccd2;--focus:#6ea8ff;--display:Arial,Helvetica,sans-serif;--mono:"Courier New",monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--display)}
+a{color:inherit}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,textarea:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--org);color:#000;padding:10px 16px;z-index:99}
+.skip:focus{left:8px;top:8px}
+.concept{padding:9px 18px;text-align:center;font:700 10px/1.5 var(--display);letter-spacing:.15em;text-transform:uppercase;background:#000;color:#ffa25e}
+.concept strong{color:#fff}
+.stormbar{background:#4a0d0d;color:#fff;font:12.5px var(--display);padding:9px 5%;display:flex;gap:20px;flex-wrap:wrap}
+.stormbar a{color:#fff;font-weight:800}
+header.site{position:sticky;top:0;z-index:20;background:#16181cf2;border-bottom:1px solid var(--line)}
+.navwrap{display:flex;align-items:center;gap:18px;padding:14px 5%;max-width:1500px;margin:auto}
+.brand{font:800 26px var(--display);letter-spacing:-.02em;text-decoration:none;white-space:nowrap}.brand span{color:var(--org)}
+nav.main{display:flex;gap:0;margin-left:auto;flex-wrap:wrap}
+nav.main a{font:700 11px var(--display);letter-spacing:.09em;text-transform:uppercase;text-decoration:none;color:var(--body);padding:10px 9px;border-radius:4px}
+nav.main a:hover{color:var(--ink)}
+nav.main a.cta{background:var(--org);color:#16181c}
+.menu-btn{display:none;min-width:48px;min-height:48px;background:transparent;border:1px solid var(--line);border-radius:6px;font-size:20px;color:var(--ink)}
+.hero{position:relative;min-height:96vh;display:flex;align-items:flex-end;overflow:hidden}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero .gridlines{position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:72px 72px}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#16181c88 0%,#16181c00 40%,#16181cf5 94%);pointer-events:none}
+.hero-in{position:relative;z-index:1;padding:10vw 5% 7vw;max-width:1500px;width:100%}
+.kick{font:700 11px var(--display);letter-spacing:.32em;color:var(--org);text-transform:uppercase;margin:0 0 14px}
+h1{font:800 clamp(56px,10vw,150px)/0.9 var(--display);letter-spacing:-.045em;margin:0;color:#fff}
+h1 em{font-style:normal;color:transparent;-webkit-text-stroke:2px var(--steel)}
+.lede{color:var(--body);font-size:clamp(15px,1.4vw,18px);max-width:54ch}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:14px 26px;background:var(--org);color:#16181c;font:800 12px var(--display);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:1px solid var(--org);cursor:pointer;border-radius:2px}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.spec{font:11px/1.7 var(--mono);color:var(--muted);letter-spacing:.1em;margin-top:20px}
+.band{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
+.band div{padding:28px 30px;border-right:1px solid var(--line)}.band div:last-child{border-right:0}
+.band b{display:block;font:11px var(--mono);letter-spacing:.2em;color:var(--org);margin-bottom:10px;text-transform:uppercase}
+.band h2{font:800 23px var(--display);margin:0 0 6px}
+.band p{margin:0;color:var(--body);font-size:14px}
+section.block{max-width:1400px;margin:auto;padding:clamp(56px,7vw,110px) 6%}
+.eyebrow{font:700 11px var(--display);letter-spacing:.3em;color:var(--org);text-transform:uppercase;margin:0 0 10px}
+h2.big{font:800 clamp(38px,5.4vw,76px)/0.94 var(--display);letter-spacing:-.04em;margin:0 0 10px}
+h2.big em{font-style:normal;color:transparent;-webkit-text-stroke:1.5px var(--steel)}
+.sub{color:var(--body);max-width:70ch;margin:0}
+.rv{opacity:0;filter:blur(8px);transform:translateY(20px);transition:opacity .8s ease,filter .8s ease,transform .8s ease}
+.rv.in{opacity:1;filter:none;transform:none}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:30px}
+.svc a{border:1px solid var(--line);border-radius:8px;padding:24px;text-decoration:none;background:var(--card);display:block}
+.svc a:hover{border-color:var(--org)}
+.svc b{display:block;font:800 19px var(--display);margin:10px 0 6px}
+.svc span{font-size:14px;color:var(--body)}
+.svc .n{font:11px var(--mono);color:var(--org);letter-spacing:.2em}
+/* light study */
+.lightlab{margin-top:30px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+.lightlab .stage{position:relative;min-height:340px;background:linear-gradient(180deg,#1c1f25,#101216)}
+.lightlab svg{position:absolute;inset:0;width:100%;height:100%}
+.lightlab input[type=range]{width:100%;margin:0;display:block;accent-color:var(--org);min-height:52px;background:var(--bg2)}
+.lightlab .legend{display:flex;justify-content:space-between;gap:14px;padding:12px 18px;font:12.5px var(--display);color:var(--body);flex-wrap:wrap}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:28px}
+.gcard{margin:0;position:relative;overflow:hidden;border:1px solid var(--line);min-height:230px;background:#101216;border-radius:8px}
+.gcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.gcard:hover img{transform:scale(1.05)}
+.gcard figcaption{position:absolute;left:0;right:0;bottom:0;background:#16181cd9;color:var(--steel);font:700 10.5px var(--display);letter-spacing:.1em;text-transform:uppercase;padding:10px 12px;transform:translateY(102%);transition:transform .35s ease}
+.gcard:hover figcaption,.gcard:focus-within figcaption{transform:none}
+/* calculator */
+.calc{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:26px;margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.calc .inputs h3,.calc .outputs h3{font:800 20px var(--display);margin:0 0 4px}
+.calc label{display:block;font:700 11.5px var(--display);color:var(--body);margin:10px 0;text-transform:uppercase;letter-spacing:.05em}
+.calc input,.calc select{width:100%;background:#16181c;border:1px solid var(--muted);color:var(--ink);border-radius:6px;padding:12px 14px;min-height:50px;margin-top:6px;font:15px var(--display)}
+.calc .outputs{border:1px solid var(--org);border-radius:10px;background:#1d0f06;padding:22px;align-self:start}
+.calc .outputs dl{display:grid;grid-template-columns:1fr auto;gap:8px 18px;margin:0;font-size:14px}
+.calc .outputs dt{color:var(--body)}.calc .outputs dd{margin:0;font-weight:800;font-variant-numeric:tabular-nums}
+.fine{font-size:12px;color:var(--muted);margin-top:12px}
+details.faq{border-bottom:1px solid var(--line);padding:16px 0;max-width:820px}
+details.faq summary{cursor:pointer;font-weight:700;font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq p{color:var(--body);font-size:14.5px;max-width:70ch}
+.close{background:linear-gradient(135deg,#23262c,#ff6a1f 160%);text-align:center;padding:84px 22px}
+.close h2{font:800 clamp(38px,5.4vw,72px)/1 var(--display);margin:0 0 14px;letter-spacing:-.03em}
+footer.site{padding:30px 5%;border-top:1px solid var(--line);font:12.5px var(--display);color:var(--muted)}
+footer.site nav{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}
+footer.site a{color:var(--body)}
+@media(max-width:960px){.calc{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.gal{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;padding:10px 5% 18px;border-bottom:1px solid var(--line)}
+nav.main.open{display:flex}.menu-btn{display:block}
+.band,.svc,.gal{grid-template-columns:1fr}.band div{border-right:0;border-bottom:1px solid var(--line)}
+.lightlab .stage{min-height:280px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;filter:none;transform:none;transition:none}.hero canvas#seams{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept"><strong>Fictional concept</strong> · Ironlark Roofing Co. · Architectural protection · No real inspections, estimates or sales.</div>
+<div class="stormbar" role="note"><span><b>Storm damage?</b> Read first, climb never.</span><a href="/examples/roofing/storm/">Safe assessment guide →</a></div>
+<header class="site"><div class="navwrap">
+<a class="brand" href="/examples/roofing/">IRONLARK<span>.</span></a>
+<nav class="main" id="nav" aria-label="Ironlark sections"><a href="/examples/roofing/">Home</a><a href="/examples/roofing/residential/">Residential</a><a href="/examples/roofing/commercial/">Commercial</a><a href="/examples/roofing/visualizer/">Visualizer</a><a href="/examples/roofing/materials/">Materials</a><a href="/examples/roofing/process/">Process</a><a href="/examples/roofing/areas/">Areas</a><a href="/examples/roofing/faq/" class="cta">FAQ</a></nav>
+<button class="menu-btn" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">☰</button>
+</div></header>
+<main id="main">
+<section class="hero" aria-label="Structural authority"><canvas id="seams" aria-label="Procedural standing-seam animation"></canvas><div class="gridlines" style="position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:72px 72px" aria-hidden="true"></div><div class="hero-in" style="position:relative;z-index:1;padding:10vw 5% 7vw;max-width:1500px;width:100%">
+<p class="kick">Ironlark Roofing Co. · Fictional architectural protection</p>
+<h1>HELD <em>FAST.</em></h1>
+<p class="lede">Metal, slate, tile and membrane — assemblies drawn layer by layer, installed once, inspected honestly. Configure materials, explode the assembly, plan an inspection. Nothing here estimates or sells.</p>
+<div class="btnrow" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:26px"><a class="btn" href="/examples/roofing/visualizer/">Configure materials</a><a class="btn ghost" href="/examples/roofing/contact/">Request an inspection</a></div>
+<p class="spec">CONCEPT A · STRUCTURAL AUTHORITY · SEAM 16″ OC · GAUGE 24 · ILLUSTRATIVE FICTION</p>
 </div></section>
-
-<section class="section" id="compare"><div class="wrap">
-<p class="kicker">Evidence, not adjectives</p>
-<h2>Drag the line. <i>Read the roof.</i></h2>
-<p class="sub">One fictional slope, drawn twice: weathered, then renewed. Works with keyboard arrows; without scripts it rests at fifty-fifty.</p>
-<div class="compare" style="--pos:50%">
-<div class="frames">
-<div class="frame before"><svg viewBox="0 0 600 280" width="100%" role="img" aria-label="Illustration of a weathered roof slope"><rect width="600" height="280" fill="#cfc3ab"/><g stroke="#6b5f4c" stroke-width="4"><path d="M40 240 L300 80 L560 240"/></g><g fill="#8a7a5f"><rect x="150" y="170" width="34" height="22" transform="rotate(-24 167 181)"/><rect x="220" y="140" width="34" height="22" transform="rotate(-24 237 151)"/><rect x="300" y="112" width="34" height="22" transform="rotate(-24 317 123)"/></g><g stroke="#4e4638" stroke-width="3"><path d="M230 165 l40 12 M330 128 l36 10"/></g><text x="40" y="268" font-family="monospace" font-size="12" fill="#4e4638">WEATHERED · LIFTED TABS · STAINED VALLEY</text></svg><span class="tag b">Before</span></div>
-<div class="frame after"><svg viewBox="0 0 600 280" width="100%" role="img" aria-label="Illustration of a renewed roof slope"><rect width="600" height="280" fill="#5c6650"/><g stroke="#f4eee1" stroke-width="4"><path d="M40 240 L300 80 L560 240"/></g><g fill="none" stroke="#f4eee1" stroke-width="2" opacity=".8"><path d="M120 200 H480 M160 170 H440 M205 142 H395"/></g><text x="40" y="268" font-family="monospace" font-size="12" fill="#f4eee1">RENEWED · EVEN COURSES · CLEAR VALLEY</text></svg><span class="tag a">After</span></div>
+<div class="band" aria-label="Disciplines">
+<div><b>01 / RESIDENTIAL</b><h2>Homes, held</h2><p>Replacement, repair and inspection for fictional houses.</p></div>
+<div><b>02 / COMMERCIAL</b><h2>Decks, drained</h2><p>Membrane systems, drains mapped, ponding designed out.</p></div>
+<div><b>03 / INSPECT</b><h2>Evidence first</h2><p>Photo checklists and summaries before any scope.</p></div>
 </div>
-<input type="range" id="slider" min="0" max="100" value="50" aria-label="Reveal renewed roof">
-<p class="cap">Sample comparison of one fictional slope. Real assessments need eyes on the actual roof.</p>
+<!-- SERVICES -->
+<section class="block rv" aria-label="Services">
+<p class="eyebrow">Eleven scopes · Fictional</p>
+<h2 class="big">Start with <em>the roof.</em></h2>
+<p class="sub">Each scope explains what it covers and what only an on-roof visit decides. No diagnoses, no binding numbers, no climbing instructions.</p>
+<div class="svc">
+<a href="/examples/roofing/residential/"><span class="n">01</span><b>Residential</b><span>Homes: replacement, repair, inspection discipline.</span></a>
+<a href="/examples/roofing/commercial/"><span class="n">02</span><b>Commercial</b><span>Decks, drainage and maintenance routes.</span></a>
+<a href="/examples/roofing/replacement/"><span class="n">03</span><b>Replacement</b><span>When patching stops paying: full renewal.</span></a>
+<a href="/examples/roofing/repair/"><span class="n">04</span><b>Repair</b><span>Targeted fixes with honest limits stated.</span></a>
+<a href="/examples/roofing/inspection/"><span class="n">05</span><b>Inspection</b><span>Photo checklists and written summaries.</span></a>
+<a href="/examples/roofing/storm/"><span class="n">06</span><b>Storm assessment</b><span>Safe ground-level steps; climb never.</span></a>
+<a href="/examples/roofing/metal/"><span class="n">07</span><b>Metal</b><span>Standing seam, concealed clips, honest movement.</span></a>
+<a href="/examples/roofing/shingles/"><span class="n">08</span><b>Shingles</b><span>Architectural asphalt, courses true.</span></a>
+<a href="/examples/roofing/tile-slate/"><span class="n">09</span><b>Tile &amp; slate</b><span>Weight engineered, shadows built in.</span></a>
 </div>
-<div class="steps">
-<div class="step"><b>01 · Look</b><p>Captioned projects first — find a roof shaped like yours.</p></div>
-<div class="step"><b>02 · Preview</b><p>Run the inspection intake and get the photo checklist.</p></div>
-<div class="step"><b>03 · Human review</b><p>A real estimator confirms scope on the actual structure.</p></div>
+</section>
+<!-- LIGHT STUDY -->
+<section class="block rv" aria-label="Sun study" style="padding-top:0">
+<p class="eyebrow">Procedural study · Sun across the ridge</p>
+<h2 class="big">Light moves. <em>So does shadow.</em></h2>
+<p class="sub">Drag the hour. A roofline silhouette with progressing sun and shadows — an illustrative study of orientation, not an engineering simulation. Static image under reduced motion.</p>
+<div class="lightlab">
+<div class="stage"><svg viewBox="0 0 640 300" role="img" aria-label="Roofline silhouette with sun position"><rect x="0" y="0" width="640" height="300" fill="#1c1f25"/><g id="sun-g"><circle id="sun-disc" cx="320" cy="60" r="22" fill="none" stroke="#ff6a1f" stroke-width="3"/><path id="sun-arc" d="M60 250 A260 260 0 0 1 580 250" fill="none" stroke="#8e939b" stroke-dasharray="6 6"/></g><polygon id="roof-sil" points="60,250 220,130 420,130 580,250" fill="#101216" stroke="#c8ccd2" stroke-width="2"/><polygon id="roof-shadow" points="220,130 420,130 580,250 580,250" fill="#000" opacity=".45"/><text x="70" y="285" fill="#8e939b" font-family="monospace" font-size="12" letter-spacing="2">RIDGE · VENTED</text></svg></div>
+<label for="sun-range" style="display:block;padding:10px 18px 0;font:12px Arial;color:var(--body)">Hour of day (illustrative)</label>
+<input type="range" id="sun-range" min="6" max="20" value="12" step="1" aria-describedby="sun-read">
+<div class="legend"><span>6:00 — low east</span><span id="sun-read" style="font-family:monospace">12:00 · sun high</span><span>20:00 — low west</span></div>
 </div>
-</div></section>
-
-<section class="section" id="projects"><div class="wrap">
-<p class="kicker">Project journal</p>
-<h2>Three roofs, <i>told plainly.</i></h2>
-<p class="sub">Filter by material. Counts are honest: what you see is everything there is.</p>
-<div class="chips" role="group" aria-label="Filter projects by material">
-<button aria-pressed="true" data-f="all">All (6)</button>
-<button aria-pressed="false" data-f="shingle">Shingle (3)</button>
-<button aria-pressed="false" data-f="metal">Metal (2)</button>
-<button aria-pressed="false" data-f="flat">Flat (1)</button>
+</section>
+<!-- GALLERY -->
+<section class="block rv" aria-label="Studies" style="padding-top:0">
+<p class="eyebrow">Studies · Fictional properties</p>
+<h2 class="big">Geometry, <em>held still.</em></h2>
+<p class="sub">Illustrated architectural studies. Never claimed customer projects.</p>
+<div class="gal">
+<figure class="gcard" tabindex="0"><img src="/assets/omega/ironlark/house-metal-roof.jpg" alt="House with dark standing-seam metal roof at dusk (illustrated study)" loading="lazy"><figcaption>Study 01 · Metal house</figcaption></figure>
+<figure class="gcard" tabindex="0"><img src="/assets/omega/ironlark/seam-detail.jpg" alt="Standing-seam ribs in raking light (illustrated study)" loading="lazy"><figcaption>Detail · Seams</figcaption></figure>
+<figure class="gcard" tabindex="0"><img src="/assets/omega/ironlark/copper-detail.jpg" alt="Aged copper roofing with patina (illustrated study)" loading="lazy"><figcaption>Detail · Copper</figcaption></figure>
+<figure class="gcard" tabindex="0"><img src="/assets/omega/ironlark/flat-commercial.jpg" alt="Commercial membrane deck with drains (illustrated study)" loading="lazy"><figcaption>Study 03 · Deck</figcaption></figure>
 </div>
-<div class="gallery" id="gallery">
-<article class="job" data-m="shingle"><svg viewBox="0 0 400 220" role="img" aria-label="Drawing of a shingle gable roof"><rect width="400" height="220" fill="#e9dfc9"/><path d="M40 180 L200 70 L360 180" stroke="#26221d" stroke-width="6" fill="none"/><path d="M90 150 H310 M115 128 H285 M142 108 H258" stroke="#a34a24" stroke-width="4"/></svg><div class="jbody"><div class="jmeta">Shingle · Repair</div><b>Gable refresh, Elm Street</b><p>Lifted tabs re-set, valley cleared, two courses replaced. Fictional scope.</p></div></article>
-<article class="job" data-m="metal"><svg viewBox="0 0 400 220" role="img" aria-label="Drawing of a metal roof"><rect width="400" height="220" fill="#dfe4d6"/><path d="M40 180 L200 70 L360 180" stroke="#26221d" stroke-width="6" fill="none"/><path d="M120 150 V95 M160 128 V80 M200 108 V65 M240 128 V80 M280 150 V95" stroke="#5c6650" stroke-width="5"/></svg><div class="jbody"><div class="jmeta">Metal · Replacement</div><b>Standing seam, Hill Road</b><p>Full replacement study: seams, snow guards, vent boots. Fictional scope.</p></div></article>
-<article class="job" data-m="shingle"><svg viewBox="0 0 400 220" role="img" aria-label="Drawing of a shingle hip roof"><rect width="400" height="220" fill="#e9dfc9"/><path d="M60 180 L140 90 H260 L340 180" stroke="#26221d" stroke-width="6" fill="none"/><path d="M110 150 H290 M130 128 H270" stroke="#a34a24" stroke-width="4"/></svg><div class="jbody"><div class="jmeta">Shingle · Replacement</div><b>Hip roof, Orchard Lane</b><p>Tear-off study with deck notes and disposal plan. Fictional scope.</p></div></article>
-<article class="job" data-m="flat"><svg viewBox="0 0 400 220" role="img" aria-label="Drawing of a flat commercial roof"><rect width="400" height="220" fill="#d8d2c2"/><rect x="60" y="120" width="280" height="60" fill="none" stroke="#26221d" stroke-width="6"/><path d="M60 150 H340" stroke="#a34a24" stroke-width="4" stroke-dasharray="10 8"/><circle cx="300" cy="120" r="12" fill="none" stroke="#26221d" stroke-width="4"/></svg><div class="jbody"><div class="jmeta">Flat · Commercial study</div><b>Workshop roof, Mill Road</b><p>Drainage-first study: falls, outlets, membrane laps. Fictional scope.</p></div></article>
-<article class="job" data-m="metal"><svg viewBox="0 0 400 220" role="img" aria-label="Drawing of a metal porch roof"><rect width="400" height="220" fill="#dfe4d6"/><path d="M60 160 H340 M100 160 L140 90 H300 L340 160" stroke="#26221d" stroke-width="6" fill="none"/><path d="M160 160 V110 M200 160 V110 M240 160 V110" stroke="#5c6650" stroke-width="5"/></svg><div class="jbody"><div class="jmeta">Metal · Repair</div><b>Porch roof, Chapel Row</b><p>Fastener study and reseal plan for a low-slope porch. Fictional scope.</p></div></article>
-<article class="job" data-m="shingle"><svg viewBox="0 0 400 220" role="img" aria-label="Drawing of a shingle dormer roof"><rect width="400" height="220" fill="#e9dfc9"/><path d="M40 180 H360 M120 180 V100 H280 V180" stroke="#26221d" stroke-width="6" fill="none"/><path d="M120 100 L200 55 L280 100" stroke="#a34a24" stroke-width="5" fill="none"/></svg><div class="jbody"><div class="jmeta">Shingle · Repair</div><b>Dormer flashing, Pine Court</b><p>Flashing study where wall meets slope. Fictional scope.</p></div></article>
-</div>
-<div class="vs">
-<div><h3>Repair fits when…</h3><ul><li>Damage is local: a valley, a vent, a slope.</li><li>The deck is sound and the roof is mid-life.</li><li>You want years, not decades, before re-deciding.</li></ul></div>
-<div><h3>Replacement fits when…</h3><ul><li>Wear is general: granules, curling, many patches.</li><li>The deck needs work or ventilation is wrong.</li><li>You want one decision to last decades.</li></ul></div>
-</div>
-</div></section>
-
-<section class="section" id="inspect"><div class="wrap">
-<p class="kicker">Sample inspection intake</p>
-<h2>Get the <i>photo checklist.</i></h2>
-<p class="sub">Three fields. Runs only in this page — nothing is submitted or stored. A real inspection still needs a ladder and eyes.</p>
-<div class="console">
-<div class="chead"><h3>Inspection console</h3><span style="font-size:11px;letter-spacing:.14em">LOCAL SIMULATION · NOTHING SENT</span></div>
-<form id="intake">
-<label for="concern">What worries you?<select id="concern"><option>Stain on ceiling</option><option>Missing or lifted shingles</option><option>Old roof, planning ahead</option><option>Storm passed through</option></select></label>
-<label for="material">Roof material<select id="material"><option>Not sure</option><option>Asphalt shingle</option><option>Metal</option><option>Flat / membrane</option></select></label>
-<label for="zip">Area code (sample)<input id="zip" inputmode="numeric" maxlength="5" placeholder="e.g. 40210" value=""></label>
-<div class="actions"><button class="btn" type="submit">Preview sample checklist</button><button class="btn ghost" style="color:#fff;border-color:#e8a06c" type="button" id="reset">Reset demo</button></div>
-<div class="handoff" id="handoff" aria-live="polite"></div>
-<ol class="checklist" id="checklist"></ol>
-</form>
-</div>
-</div></section>
-
-<section class="section" id="areas"><div class="wrap">
-<p class="kicker">Service area</p>
-<h2>Maple County &amp; the ridge towns.</h2>
-<p class="sub">A fictional footprint. Real coverage is confirmed street by street.</p>
-<div class="areas">
-<div class="area"><b>Maple Falls</b><span>Home base · full service</span></div>
-<div class="area"><b>Ridgeview</b><span>Inspection rounds weekly</span></div>
-<div class="area"><b>Cinder Hollow</b><span>Planned work only</span></div>
-<div class="area"><b>Quarry Town</b><span>By referral</span></div>
-</div>
-</div></section>
-
-<section class="section" id="value"><div class="wrap">
-<p class="kicker">Illustrative economics</p>
-<h2>What tidy inspections could be worth.</h2>
-<p class="sub">Edit the assumptions. Illustrative only — an inspection business sells judgment, and no page can promise close rates.</p>
+<p style="margin-top:16px"><a class="btn ghost" href="/examples/roofing/gallery/">Open the gallery</a> <a class="btn ghost" href="/examples/roofing/visualizer/">Configure materials</a></p>
+</section>
+<!-- CALCULATOR -->
+<section class="block rv" id="calculator" aria-label="Business value calculator" style="padding-top:0">
+<p class="eyebrow">Financial value · Transparent assumptions</p>
+<h2 class="big">Count squares, <em>then dollars.</em></h2>
+<p class="sub">Repair and replacement tracked apart, capacity caps, signed-not-collected honesty. Illustrative only.</p>
 <div class="calc">
-<div>
-<label>Inspection requests / month<input id="c-req" type="number" value="40" min="0"></label>
-<label>Share arriving with photos + checklist (%)<input id="c-ready" type="number" value="30" min="0" max="100"></label>
-<label>Estimator hours saved per ready request<input id="c-hrs" type="number" value="1.5" min="0" step="0.5"></label>
-<label>Average replacement value ($)<input id="c-val" type="number" value="14000" min="0"></label>
+<div class="inputs">
+<label>Inquiries / month<input type="number" id="f-inq" value="40" min="0" max="2000"></label>
+<label>Inquiry → inspection %<input type="number" id="f-insp" value="55" min="0" max="100"></label>
+<label>Inspection attendance %<input type="number" id="f-att" value="88" min="0" max="100"></label>
+<label>Inspection → project %<input type="number" id="f-close" value="32" min="0" max="100"></label>
+<label>Replacement share % (rest repair)<input type="number" id="f-mix" value="35" min="0" max="100"></label>
+<label>Avg replacement $<input type="number" id="f-rep" value="18500" min="0" max="500000"></label>
+<label>Avg repair $<input type="number" id="f-fix" value="1450" min="0" max="100000"></label>
+<label>Replacement margin %<input type="number" id="f-mrep" value="34" min="0" max="100"></label>
+<label>Repair margin %<input type="number" id="f-mfix" value="58" min="0" max="100"></label>
+<label>Inspection capacity / month<input type="number" id="f-capinsp" value="60" min="0" max="2000"></label>
+<label>Install capacity / month<input type="number" id="f-capinst" value="8" min="0" max="500"></label>
+<label>Maintenance $ / month<input type="number" id="f-maint" value="900" min="0" max="200000"></label>
+<label>Admin hrs recovered<input type="number" id="f-hours" value="20" min="0" max="600"></label>
+<label>Hourly $<input type="number" id="f-rate" value="30" min="0" max="500"></label>
+<label>Avoidable $ / month<input type="number" id="f-waste" value="700" min="0" max="500000"></label>
+<label>Setup $<input type="number" id="f-setup" value="1800" min="0" max="1000000"></label>
+<label>Monthly $<input type="number" id="f-monthly" value="249" min="0" max="100000"></label>
 </div>
-<div class="result" aria-live="polite"><b id="c-out">0 h</b><span id="c-detail">estimator hours reorganized / month</span><p class="fine" id="c-note"></p><p class="fine">Hours reorganized are not cash saved. Revenue follows only if close rates hold — change every number.</p></div>
+<div class="outputs" aria-live="polite">
+<h3>Illustrative scenario</h3>
+<dl>
+<dt>Attended inspections / month</dt><dd id="o-insp" data-v="0">–</dd>
+<dt>Repair projects / month</dt><dd id="o-repairs" data-v="0">–</dd>
+<dt>Replacement projects / month</dt><dd id="o-replace" data-v="0">–</dd>
+<dt>Signed contract value / month</dt><dd id="o-rev" data-v="0">–</dd>
+<dt>Project contribution / month</dt><dd id="o-profit" data-v="0">–</dd>
+<dt>Capacity check</dt><dd id="o-cap">–</dd>
+<dt>Net / month</dt><dd id="o-net" data-v="0">–</dd>
+<dt>Annual</dt><dd id="o-annual" data-v="0">–</dd>
+<dt>Daily</dt><dd id="o-daily" data-v="0">–</dd>
+<dt>Break-even (projects / month)</dt><dd id="o-break">–</dd>
+<dt>Payback</dt><dd id="o-payback">–</dd>
+</dl>
+<p class="fine">Repair and replacement tracked apart with separate margins; maintenance added without double-counting jobs. Signed value is not collected cash. Capacity caps inspections and installs separately; overflow is backlog.</p>
 </div>
-</div></section>
-
-<section class="section faq" id="faq"><div class="wrap">
-<p class="kicker">Good questions</p>
-<h2>Before anyone climbs up.</h2>
-<details open><summary>Can a website assess my roof? <span>+</span></summary><p>No. It can organize what you have seen — stains, lifted tabs, age — so the estimator's first minutes are useful. Assessment needs the actual structure.</p></details>
-<details><summary>Repair or replace — how do people decide? <span>+</span></summary><p>Local damage on a sound, mid-life roof leans repair; general wear or deck trouble leans replacement. The comparator above frames it; a roofer decides it.</p></details>
-<details><summary>What photos help most? <span>+</span></summary><p>Run the intake: it returns a checklist (overall slope, valleys, vents, interior stain, gutter line). Take them from the ground — no climbing for a website.</p></details>
-<details><summary>Is anything I enter sent anywhere? <span>+</span></summary><p>No. The console runs locally; reset clears it.</p></details>
-</div></section>
-
-<section class="section" id="contact"><div class="wrap">
-<p class="kicker">Contact</p>
-<h2>Bring the checklist <i>to a roofer.</i></h2>
-<p class="sub">This concept has no office and no crew. A real listing leads with the estimator's name and a local number.</p>
-<div class="contact-grid">
-<div class="contact-card"><h3>For homeowners</h3><p>Take the photo checklist to any licensed local roofer with your roof's age and material. That preparation is the entire value of this page.</p></div>
-<div class="contact-card"><h3>For this concept</h3><p>A fictional DeployLocal demonstration. <a href="https://www.deploylocal.app/#contact">Discuss a site like this</a> — real business, verified details.</p></div>
 </div>
-</div></section>
+</section>
+<!-- FAQ -->
+<section class="block rv" aria-label="Questions" style="padding-top:0">
+<p class="eyebrow">Good questions</p>
+<h2 class="big">Before the <em>ladder.</em></h2>
+<details class="faq" open><summary>Will anyone climb my roof from this site? <span aria-hidden="true">+</span></summary><p>No. The planner renders a synthetic inspection row locally. Nothing is scheduled, assigned or estimated. <a href="/examples/roofing/faq/" style="color:var(--steel)">Full FAQ →</a></p></details>
+<details class="faq"><summary>Can I inspect it myself from these pages? <span aria-hidden="true">+</span></summary><p>Ground-level observation only — never climb, never touch damaged electrical or storm-torn structures. Call qualified help.</p></details>
+<details class="faq"><summary>Are the material prices real? <span aria-hidden="true">+</span></summary><p>No — illustrative cost categories only. Real numbers follow measurement and specification.</p></details>
+</section>
+<section class="close"><p class="kick" style="color:#5c2010">Fictional shop, real habits</p><h2>Held fast.</h2><a class="btn" style="background:#fff;border-color:#fff;color:#b34a12" href="/examples/roofing/contact/">Request an inspection</a></section>
 </main>
-<footer class="site"><div class="wrap"><span>Ridgeline Roofing · fictional portfolio concept</span><span>No real company, claims or customer stories.</span><a href="https://www.deploylocal.app/portfolio/">Back to portfolio</a></div></footer>
+<footer class="site"><span>Ironlark Roofing Co. · fictional architectural protection concept</span><nav aria-label="All Ironlark pages"><a href="/examples/roofing/">Home</a> <a href="/examples/roofing/residential/">Residential</a> <a href="/examples/roofing/commercial/">Commercial</a> <a href="/examples/roofing/replacement/">Replacement</a> <a href="/examples/roofing/repair/">Repair</a> <a href="/examples/roofing/inspection/">Inspection</a> <a href="/examples/roofing/storm/">Storm</a> <a href="/examples/roofing/maintenance/">Maintenance</a> <a href="/examples/roofing/metal/">Metal</a> <a href="/examples/roofing/shingles/">Shingles</a> <a href="/examples/roofing/tile-slate/">Tile &amp; slate</a> <a href="/examples/roofing/flat/">Flat</a> <a href="/examples/roofing/materials/">Materials</a> <a href="/examples/roofing/visualizer/">Visualizer</a> <a href="/examples/roofing/gallery/">Gallery</a> <a href="/examples/roofing/process/">Process</a> <a href="/examples/roofing/resources/">Resources</a> <a href="/examples/roofing/areas/">Areas</a> <a href="/examples/roofing/about/">About</a> <a href="/examples/roofing/faq/">FAQ</a> <a href="/examples/roofing/contact/">Contact</a></nav><span>Local-only simulation; nothing submitted, scheduled or charged.</span></footer>
 <script>
 (function(){
-var nav=document.getElementById('nav'),m=document.querySelector('.menu');
-m.addEventListener('click',function(){var o=nav.classList.toggle('open');m.setAttribute('aria-expanded',String(o));m.textContent=o?'×':'☰';m.setAttribute('aria-label',o?'Close navigation':'Open navigation');});
-var fig=document.getElementById('surveyfig');
-if('IntersectionObserver' in window&&fig){new IntersectionObserver(function(e){if(e[0].isIntersecting){fig.classList.add('inview');}}, {threshold:.3}).observe(fig);}else if(fig){fig.classList.add('inview');}
-var cmp=document.querySelector('.compare'),sl=document.getElementById('slider');
-function setPos(){cmp.style.setProperty('--pos',sl.value+'%');}
-sl.addEventListener('input',setPos);setPos();
-var chips=document.querySelectorAll('.chips button'),jobs=document.querySelectorAll('.job');
-chips.forEach(function(c){c.addEventListener('click',function(){
-chips.forEach(function(x){x.setAttribute('aria-pressed','false')});c.setAttribute('aria-pressed','true');
-jobs.forEach(function(j){j.classList.toggle('hide',c.dataset.f!=='all'&&j.dataset.m!==c.dataset.f);});});});
-document.getElementById('intake').addEventListener('submit',function(e){e.preventDefault();
-var c=document.getElementById('concern').value,mt=document.getElementById('material').value,z=document.getElementById('zip').value||'—';
-var h=document.getElementById('handoff');
-h.innerHTML='<b>Sample inspection '+('RG-'+Math.floor(1000+Math.random()*9000))+':</b> '+c+' · '+mt+' · area '+z+'. A real estimator would confirm on the structure. Nothing was sent.';
-h.classList.add('show');
-var cl=document.getElementById('checklist');cl.innerHTML='';
-['Whole slope from the ground, both sides','Close view of valleys and flashing','Vents, chimney and skylight edges','Interior stain with a ruler for scale','Gutter line and downspout outlets'].forEach(function(t){var li=document.createElement('li');li.textContent=t;cl.appendChild(li);});
-cl.classList.add('show');});
-document.getElementById('reset').addEventListener('click',function(){document.getElementById('intake').reset();setPos();document.getElementById('handoff').classList.remove('show');document.getElementById('checklist').classList.remove('show');});
-function calc(){var r=+document.getElementById('c-req').value||0,p=+document.getElementById('c-ready').value||0,hh=+document.getElementById('c-hrs').value||0,v=+document.getElementById('c-val').value||0;
-var ready=r*p/100;
-document.getElementById('c-out').textContent=(ready*hh).toFixed(1)+' h';
-document.getElementById('c-detail').textContent='estimator hours reorganized / month ('+ready.toFixed(0)+' ready requests)';
-document.getElementById('c-note').textContent='If ready requests closed 5 points better, that would be about $'+Math.round(ready*0.05*v).toLocaleString()+' illustrative pipeline / month.';}
-['c-req','c-ready','c-hrs','c-val'].forEach(function(id){document.getElementById(id).addEventListener('input',calc)});calc();
+var nav=document.getElementById('nav'),m=document.querySelector('.menu-btn');
+if(m&&nav)m.addEventListener('click',function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));m.textContent=o?'☰':'×';nav.classList.toggle('open',!o);});
+/* scroll reveal (original) */
+var rvEls=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.06});
+rvEls.forEach(function(el){io.observe(el)});}else{rvEls.forEach(function(el){el.classList.add('in')});}
+/* standing-seam drift (original canvas; fps-capped; static fallback) */
+var cv=document.getElementById('seams');
+try{
+if(cv&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&cv.getContext){
+var cx=cv.getContext('2d'),t=0,W,H,visible=true;
+function size(){var r=cv.parentElement.getBoundingClientRect();W=cv.width=Math.max(50,r.width);H=cv.height=Math.max(50,r.height);}
+size();addEventListener('resize',size);
+new IntersectionObserver(function(es){visible=es[0].isIntersecting;},{threshold:0}).observe(cv);
+var last=0;
+(function draw(now){requestAnimationFrame(draw);if(!visible)return;if(now-last<50)return;last=now;t+=0.02;cx.clearRect(0,0,W,H);var n=Math.max(8,Math.floor(W/130));for(var i=0;i<=n;i++){var x=i*(W/n)+Math.sin(t+i*0.8)*8;var g=cx.createLinearGradient(x-26,0,x+26,0);g.addColorStop(0,'rgba(200,204,210,0)');g.addColorStop(0.5,'rgba(200,204,210,'+(0.10+0.06*Math.sin(t*1.3+i))+')');g.addColorStop(1,'rgba(200,204,210,0)');cx.fillStyle=g;cx.fillRect(x-26,0,52,H);cx.fillStyle='rgba(255,106,31,0.5)';cx.fillRect(x-1,H*0.55+Math.sin(t*0.9+i)*H*0.04,2,H*0.2);}})(0);
+}}catch(e){}
+/* sun-path shadow progression (original; illustrative, not engineering) */
+var sun=document.getElementById('sun-range'),disc=document.getElementById('sun-disc'),shadow=document.getElementById('roof-shadow'),read=document.getElementById('sun-read');
+function sunUpdate(){
+if(!sun)return;var h=+sun.value,a=Math.PI*(h-6)/14;
+var x=60+520*(h-6)/14,y=250-190*Math.sin(a);
+if(disc){disc.setAttribute('cx',x);disc.setAttribute('cy',Math.max(y,40));}
+if(shadow){var dir=h<12?-1:1;shadow.setAttribute('points','220,130 420,130 '+(dir>0?'580,250 420,250':'60,250 220,250'));shadow.setAttribute('opacity',0.25+0.35*Math.abs(Math.cos(a)));}
+if(read){var hh=Math.floor(h),mm=(h-hh)*60;read.textContent=hh+':'+(mm?'30':'00')+' · '+(h<9?'low east':(h<16?'high':'low west'))+' (illustrative)';}
+}
+if(sun){sun.addEventListener('input',sunUpdate);sunUpdate();}
+/* number ticker (original; still frame under reduced motion) */
+function tick(el,to,fmt){
+var from=parseFloat(el.dataset.v||'0');el.dataset.v=to;
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=fmt(to);return;}
+var t0=null;
+function step(t){if(!t0)t0=t;var k=Math.min((t-t0)/450,1);el.textContent=fmt(from+(to-from)*k);if(k<1)requestAnimationFrame(step);}
+requestAnimationFrame(step);
+}
+function num(id){return parseFloat(document.getElementById(id).value)||0;}
+function money(n){return (n<0?'−':'')+'$'+Math.round(Math.abs(n)).toLocaleString('en-US');}
+['f-inq','f-insp','f-att','f-close','f-mix','f-rep','f-fix','f-mrep','f-mfix','f-capinsp','f-capinst','f-maint','f-hours','f-rate','f-waste','f-setup','f-monthly'].forEach(function(id){document.getElementById(id).addEventListener('input',biz);});
+function biz(){
+var inq=num('f-inq'),ci=num('f-insp')/100,att=num('f-att')/100,close=num('f-close')/100,mix=num('f-mix')/100,rep=num('f-rep'),fix=num('f-fix'),mrep=num('f-mrep')/100,mfix=num('f-mfix')/100,capI=num('f-capinsp'),capN=num('f-capinst'),mnt=num('f-maint'),hrs=num('f-hours'),rate=num('f-rate'),waste=num('f-waste'),setup=num('f-setup'),mo=num('f-monthly');
+var insp=Math.min(inq*ci*att,capI),projRaw=insp*close,nRep=projRaw*mix,nFix=projRaw*(1-mix);
+var capNote='';
+var scale=projRaw>capN&&projRaw>0?capN/projRaw:1;
+if(scale<1)capNote='Install-capped: '+projRaw.toFixed(1)+' wanted, '+capN+' fit — backlog, not revenue';
+nRep*=scale;nFix*=scale;
+var rev=nRep*rep+nFix*fix,profit=nRep*rep*mrep+nFix*fix*mfix+mnt,admin=hrs*rate;
+var net=profit+waste+admin-mo,annual=net*12;
+var perProj=(projRaw>0)?(profit/(nRep+nFix)||0):0,breakEv=perProj>0?(mo+setup/12)/perProj:Infinity;
+var pay=net>0?setup/net:Infinity;
+tick(document.getElementById('o-insp'),insp,function(n){return n.toFixed(1)+' / mo'});
+tick(document.getElementById('o-repairs'),nFix,function(n){return n.toFixed(2)+' / mo'});
+tick(document.getElementById('o-replace'),nRep,function(n){return n.toFixed(2)+' / mo'});
+tick(document.getElementById('o-rev'),rev,function(n){return money(n)+' signed / mo'});
+tick(document.getElementById('o-profit'),profit,function(n){return money(n)+' / mo'});
+document.getElementById('o-cap').textContent=capNote||('Within capacity (insp '+capI+'/mo, install '+capN+'/mo)');
+tick(document.getElementById('o-net'),net,function(n){return money(n)+' / mo'});
+tick(document.getElementById('o-annual'),annual,function(n){return money(n)+' / yr'});
+tick(document.getElementById('o-daily'),net/30,function(n){return money(n)+' net / day'});
+document.getElementById('o-break').textContent=isFinite(breakEv)?breakEv.toFixed(2)+' / mo':'—';
+document.getElementById('o-payback').textContent=isFinite(pay)?(pay<1?'under 1 month':pay.toFixed(1)+' months'):'no payback at these inputs';
+}
+biz();
 })();
-</script></body></html>
+</script>
+</body>
+</html>

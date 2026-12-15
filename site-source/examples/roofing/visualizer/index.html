@@ -1,0 +1,83 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><meta name="theme-color" content="#16181c"><title>Roof Visualizer — Ironlark Roofing Co. (Fictional Concept)</title><link rel="canonical" href="https://www.deploylocal.app/examples/roofing/visualizer/"><link rel="icon" href="/examples/roofing/favicon.svg" type="image/svg+xml"><style>
+:root{--bg:#16181c;--bg2:#101216;--card:#1c1f25;--ink:#f2f3f4;--body:#b9bdc6;--muted:#8e939b;--line:#ffffff1c;--org:#ff6a1f;--steel:#c8ccd2;--focus:#6ea8ff;--display:Arial,sans-serif;--mono:"Courier New",monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.65 var(--display)}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.concept{padding:9px 18px;text-align:center;font:700 10px/1.5 var(--display);letter-spacing:.15em;text-transform:uppercase;background:#000;color:#ffa25e}
+.hoursbar{background:#000;color:var(--body);font:12px var(--display);padding:9px 5%;display:flex;gap:20px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.hoursbar b{color:var(--org)}
+header.site{position:sticky;top:0;z-index:20;background:#16181cf2;border-bottom:1px solid var(--line)}
+.navwrap{display:flex;align-items:center;gap:18px;padding:14px 5%;max-width:1500px;margin:auto}
+.brand{font:800 26px var(--display);letter-spacing:-.02em;text-decoration:none;color:var(--ink);white-space:nowrap}.brand span{color:var(--org)}
+nav.main{display:flex;gap:0;margin-left:auto;flex-wrap:wrap}
+nav.main a{font:700 11px var(--display);letter-spacing:.09em;text-transform:uppercase;text-decoration:none;color:var(--body);padding:10px 9px}
+nav.main a.cta{background:var(--org);color:#16181c;border-radius:3px}
+.menu-btn{display:none;min-width:48px;min-height:48px;background:transparent;border:1px solid var(--line);border-radius:6px;font-size:20px;color:var(--ink)}
+main{max-width:1020px;margin:auto;padding:clamp(40px,6vw,90px) 6% 90px}
+.kick{font:700 11px var(--display);letter-spacing:.28em;color:var(--org);text-transform:uppercase}
+h1{font:800 clamp(38px,6vw,76px)/1 var(--display);letter-spacing:-.025em;margin:10px 0 12px}
+h1 em{font-style:normal;color:transparent;-webkit-text-stroke:1.5px var(--steel)}
+.lede{color:var(--body);max-width:62ch}
+.banner{margin:26px 0 0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.banner img{width:100%;height:clamp(220px,36vw,380px);object-fit:cover;display:block}
+.banner figcaption{padding:8px 14px;font:700 10.5px var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h2{font:800 clamp(22px,3vw,32px)/1.1 var(--display);letter-spacing:-.02em;margin:42px 0 8px}
+p,li{color:var(--body);font-size:15px;max-width:70ch}ul{padding-left:20px}
+.card{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:24px;margin-top:18px}
+.card b{color:var(--ink)}
+.spec{font:11px/1.7 var(--mono);color:var(--muted);letter-spacing:.08em}
+.warn{border:1.5px solid #c8102e;border-radius:10px;padding:18px 22px;background:#4a0d0d55;margin-top:18px}
+.warn b{color:#ffb3bd}
+.btn{display:inline-block;margin-top:22px;padding:14px 24px;background:var(--org);color:#16181c;font:800 12px var(--display);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border-radius:2px;border:0;cursor:pointer;min-height:50px}
+label.fl{display:block;font:700 12px var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--body);margin:14px 0 0}
+select.fl,input.fl,textarea.fl{width:100%;max-width:560px;background:#16181c;border:1px solid var(--muted);border-radius:6px;padding:12px 14px;min-height:50px;margin-top:6px;font:15px var(--display);color:var(--ink)}
+.fbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.fbtns button{border:1px solid var(--muted);background:transparent;border-radius:999px;padding:10px 18px;font:700 12px var(--display);cursor:pointer;min-height:46px;color:var(--ink)}
+.fbtns button[aria-pressed="true"],.fbtns button.on{background:var(--org);border-color:var(--org);color:#16181c}
+.rel{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.rel a{border:1px solid var(--muted);border-radius:999px;padding:10px 18px;font:700 12px var(--display);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--body)}
+footer.site{padding:28px 5%;border-top:1px solid var(--line);font:12.5px var(--display);color:var(--muted)}
+footer.site nav{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}
+footer.site a{color:var(--body)}
+@media(max-width:760px){nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;padding:10px 5% 18px}nav.main.open{display:flex}.menu-btn{display:block}}
+</style></head><body>
+<div class="concept"><strong>Fictional concept</strong> · Ironlark Roofing Co. · No real inspections, estimates or sales.</div>
+<div class="hoursbar"><span><b>Storm damage?</b> <a href="/examples/roofing/storm/" style="color:#fff">Read first, climb never →</a></span><span>Agave Flats &amp; valley towns (fictional)</span></div>
+<header class="site"><div class="navwrap"><a class="brand" href="/examples/roofing/">IRONLARK<span>.</span></a><nav class="main" id="nav" aria-label="Ironlark sections"><a href="/examples/roofing/">Home</a><a href="/examples/roofing/residential/">Residential</a><a href="/examples/roofing/commercial/">Commercial</a><a href="/examples/roofing/visualizer/">Visualizer</a><a href="/examples/roofing/materials/">Materials</a><a href="/examples/roofing/process/">Process</a><a href="/examples/roofing/areas/">Areas</a><a href="/examples/roofing/faq/" class="cta">FAQ</a></nav><button class="menu-btn" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">☰</button></div></header>
+<main><p class="kick">Configure · 3 styles × 5 materials × 4 colors × 3 lights</p><h1>See it <em>covered.</em></h1><p class="lede">Every selection redraws the study instantly — keyboard accessible, mobile friendly. Conceptual visualization, never a property preview.</p><h2>Configure the study</h2><p>Property style, material, color, light — every selection redraws the study. Conceptual visualization, never a property preview; suitability is site, code and pros.</p>
+<div class="card">
+<div class="fbtns" role="group" aria-label="Property style"><button data-v="style" data-k="modern" aria-pressed="true">Desert modern</button><button data-v="style" data-k="cottage" aria-pressed="false">Cottage</button><button data-v="style" data-k="commercial" aria-pressed="false">Commercial block</button></div>
+<div class="fbtns" role="group" aria-label="Material" style="margin-top:10px"><button data-v="mat" data-k="metal" aria-pressed="true">Standing seam</button><button data-v="mat" data-k="shingle" aria-pressed="false">Shingles</button><button data-v="mat" data-k="slate" aria-pressed="false">Slate</button><button data-v="mat" data-k="tile" aria-pressed="false">Tile</button><button data-v="mat" data-k="membrane" aria-pressed="false">Membrane</button></div>
+<div class="fbtns" role="group" aria-label="Color" style="margin-top:10px"><button data-v="color" data-k="charcoal" aria-pressed="true">Charcoal</button><button data-v="color" data-k="bronze" aria-pressed="false">Bronze</button><button data-v="color" data-k="sand" aria-pressed="false">Sand</button><button data-v="color" data-k="clay" aria-pressed="false">Clay</button></div>
+<div class="fbtns" role="group" aria-label="Light" style="margin-top:10px"><button data-v="light" data-k="morning" aria-pressed="true">Morning</button><button data-v="light" data-k="noon" aria-pressed="false">Noon</button><button data-v="light" data-k="dusk" aria-pressed="false">Dusk</button></div>
+</div>
+<div class="card" style="padding:12px"><svg id="viz" viewBox="0 0 640 380" role="img" aria-label="Conceptual roof visualization"><rect id="viz-sky" x="0" y="0" width="640" height="380" fill="#2a2f37"/><rect id="viz-ground" x="0" y="300" width="640" height="80" fill="#3a3f47"/><rect id="viz-walls" x="170" y="200" width="300" height="100" fill="#c9bfae"/><polygon id="viz-roof" points="150,200 320,110 490,200" fill="#2c2e33"/><g id="viz-seams" stroke="#c8ccd2" stroke-width="2" opacity=".55"></g><rect id="viz-tint" x="0" y="0" width="640" height="380" fill="#ff9a3c" opacity=".08"/></svg>
+<p class="spec" id="viz-read" aria-live="polite" style="padding:0 12px 12px">DESERT MODERN · STANDING SEAM · CHARCOAL · MORNING (STUDY)</p></div>
+<div class="card"><b>Honest limits:</b> colors shift with light; this study cannot show your roof, and no material suits every property. Real choices happen against real samples with a professional.</div>
+<div class="rel"><a href="/examples/roofing/materials/">materials</a><a href="/examples/roofing/metal/">metal</a><a href="/examples/roofing/gallery/">gallery</a></div><p style="margin-top:30px"><a class="btn" href="/examples/roofing/contact/">Request an inspection</a></p></main>
+<footer class="site"><span>Ironlark Roofing Co. · fictional concept · local-only; nothing submitted, scheduled or charged.</span><nav aria-label="All Ironlark pages"><a href="/examples/roofing//">Home</a> <a href="/examples/roofing/residential//">Residential</a> <a href="/examples/roofing/commercial//">Commercial</a> <a href="/examples/roofing/replacement//">Replacement</a> <a href="/examples/roofing/repair//">Repair</a> <a href="/examples/roofing/inspection//">Inspection</a> <a href="/examples/roofing/storm//">Storm</a> <a href="/examples/roofing/maintenance//">Maintenance</a> <a href="/examples/roofing/metal//">Metal</a> <a href="/examples/roofing/shingles//">Shingles</a> <a href="/examples/roofing/tile-slate//">Tile+slate</a> <a href="/examples/roofing/flat//">Flat</a> <a href="/examples/roofing/materials//">Materials</a> <a href="/examples/roofing/visualizer//">Visualizer</a> <a href="/examples/roofing/gallery//">Gallery</a> <a href="/examples/roofing/process//">Process</a> <a href="/examples/roofing/resources//">Resources</a> <a href="/examples/roofing/areas//">Areas</a> <a href="/examples/roofing/about//">About</a> <a href="/examples/roofing/faq//">FAQ</a> <a href="/examples/roofing/contact//">Contact</a></nav></footer>
+<script>(function(){var nav=document.getElementById('nav'),m=document.querySelector('.menu-btn');if(m&&nav)m.addEventListener('click',function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));m.textContent=o?'☰':'×';nav.classList.toggle('open',!o);});var V={style:'modern',mat:'metal',color:'charcoal',light:'morning'};
+var MATFILL={metal:{charcoal:'#2c2e33',bronze:'#6a4a28',sand:'#b8a67e',clay:'#8a4a30'},shingle:{charcoal:'#33363c',bronze:'#6a4a28',sand:'#b8a67e',clay:'#8a4a30'},slate:{charcoal:'#3a3f47',bronze:'#5c564a',sand:'#9a948a',clay:'#7a5c48'},tile:{charcoal:'#4a4a4e',bronze:'#6a4a28',sand:'#c2a878',clay:'#a8592f'},membrane:{charcoal:'#9aa3ab',bronze:'#8a7a5c',sand:'#c2b896',clay:'#9a7a5c'}};
+var LIGHTS={morning:{sky:'#2a2f37',tint:'#ff9a3c',op:.08},noon:{sky:'#3a4550',tint:'#fff2cc',op:.05},dusk:{sky:'#1c1a26',tint:'#ff6a1f',op:.16}};
+function drawViz(){
+var roof=document.getElementById('viz-roof'),seams=document.getElementById('viz-seams'),house=document.getElementById('viz-house');
+if(!roof)return;
+var st=V.style;
+if(st==='cottage'){roof.setAttribute('points','150,200 320,80 490,200');}
+else if(st==='commercial'){roof.setAttribute('points','150,200 150,170 490,170 490,200');}
+else{roof.setAttribute('points','150,200 320,110 490,200');}
+roof.setAttribute('fill',MATFILL[V.mat][V.color]);
+var s='';
+if(V.mat==='metal'){for(var x=170;x<480;x+=34)s+='<line x1="'+x+'" y1="190" x2="'+(x-24)+'" y2="120"/>';}
+else if(V.mat==='shingle'){for(var y=120;y<200;y+=16)s+='<line x1="150" y1="'+y+'" x2="490" y2="'+y+'"/>';}
+else if(V.mat==='slate'){for(var yy=120;yy<200;yy+=20)for(var xx=150;xx<490;xx+=28)s+='<rect x="'+xx+'" y="'+yy+'" width="26" height="18" fill="none"/>';}
+else if(V.mat==='tile'){for(var xxx=160;xxx<490;xxx+=30)s+='<path d="M'+xxx+',200 Q'+(xxx+15)+',150 '+(xxx+30)+',200" fill="none"/>';}
+else{for(var d=0;d<5;d++)s+='<circle cx="'+(200+d*60)+'" cy="160" r="8" fill="none"/>';}
+seams.innerHTML=s;
+var L=LIGHTS[V.light];
+document.getElementById('viz-sky').setAttribute('fill',L.sky);
+var tint=document.getElementById('viz-tint');tint.setAttribute('fill',L.tint);tint.setAttribute('opacity',L.op);
+document.getElementById('viz-read').textContent=(st+' · '+V.mat+' · '+V.color+' · '+V.light+' (study)').toUpperCase();
+}
+document.querySelectorAll('[data-v]').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('[data-v="'+b.dataset.v+'"]').forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');V[b.dataset.v]=b.dataset.k;drawViz();});});
+drawViz();
+})();</script></body></html>
