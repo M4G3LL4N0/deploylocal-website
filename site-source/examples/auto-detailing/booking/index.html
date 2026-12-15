@@ -1,0 +1,98 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><meta name="theme-color" content="#060607"><title>Booking & Consultation — Obsidian Automotive (Fictional Concept)</title><link rel="canonical" href="https://www.deploylocal.app/examples/auto-detailing/booking/"><link rel="icon" href="/examples/auto-detailing/favicon.svg" type="image/svg+xml"><style>
+:root{--bg:#060607;--bg2:#0b0b0d;--card:#101014;--ink:#ececef;--body:#b9bdc6;--muted:#8e939b;--line:#ffffff1e;--red:#c8102e;--silver:#c9ccd3;--focus:#6ea8ff;--display:Arial,sans-serif;--mono:"Courier New",monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.65 var(--display)}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.concept{padding:9px 18px;text-align:center;font:700 10px/1.5 var(--display);letter-spacing:.15em;text-transform:uppercase;background:#000;color:#ff8f9d}
+.hoursbar{background:#000;color:var(--body);font:12px var(--display);padding:9px 5%;display:flex;gap:20px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.hoursbar b{color:var(--red)}
+header.site{position:sticky;top:0;z-index:20;background:#060607f2;border-bottom:1px solid var(--line)}
+.navwrap{display:flex;align-items:center;gap:18px;padding:14px 5%;max-width:1500px;margin:auto}
+.brand{font:800 26px var(--display);letter-spacing:-.02em;text-decoration:none;color:var(--ink);white-space:nowrap}.brand span{color:var(--red)}
+nav.main{display:flex;gap:0;margin-left:auto;flex-wrap:wrap}
+nav.main a{font:700 11px var(--display);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--body);padding:10px 9px}
+nav.main a.cta{background:var(--red);color:#fff;border-radius:3px}
+.menu-btn{display:none;min-width:48px;min-height:48px;background:transparent;border:1px solid var(--line);border-radius:6px;font-size:20px;color:var(--ink)}
+main{max-width:1020px;margin:auto;padding:clamp(40px,6vw,90px) 6% 90px}
+.kick{font:700 11px var(--display);letter-spacing:.28em;color:var(--red);text-transform:uppercase}
+h1{font:800 clamp(38px,6vw,76px)/1 var(--display);letter-spacing:-.025em;margin:10px 0 12px}
+h1 em{font-style:normal;color:var(--silver)}
+.lede{color:var(--body);max-width:62ch}
+.banner{margin:26px 0 0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.banner img{width:100%;height:clamp(220px,36vw,380px);object-fit:cover;display:block}
+.banner figcaption{padding:8px 14px;font:700 10.5px var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h2{font:800 clamp(22px,3vw,32px)/1.1 var(--display);letter-spacing:-.02em;margin:42px 0 8px}
+p,li{color:var(--body);font-size:15px;max-width:70ch}ul{padding-left:20px}
+.card{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:24px;margin-top:18px}
+.card b{color:var(--ink)}
+.spec{font:11px/1.7 var(--mono);color:var(--muted);letter-spacing:.08em}
+.btn{display:inline-block;margin-top:22px;padding:14px 24px;background:var(--red);color:#fff;font:800 12px var(--display);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border-radius:2px;border:0;cursor:pointer;min-height:50px}
+label.fl{display:block;font:700 12px var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--body);margin:14px 0 0}
+select.fl,input.fl,textarea.fl{width:100%;max-width:560px;background:#060607;border:1px solid var(--muted);border-radius:6px;padding:12px 14px;min-height:50px;margin-top:6px;font:15px var(--display);color:var(--ink)}
+.fbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.fbtns button{border:1px solid var(--muted);background:transparent;border-radius:999px;padding:10px 18px;font:700 12px var(--display);cursor:pointer;min-height:46px;color:var(--ink)}
+.fbtns button[aria-pressed="true"],.fbtns button.on{background:var(--red);border-color:var(--red);color:#fff}
+.rel{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.rel a{border:1px solid var(--muted);border-radius:999px;padding:10px 18px;font:700 12px var(--display);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--body)}
+footer.site{padding:28px 5%;border-top:1px solid var(--line);font:12.5px var(--display);color:var(--muted)}
+footer.site nav{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}
+footer.site a{color:var(--body)}
+@media(max-width:760px){nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;padding:10px 5% 18px}nav.main.open{display:flex}.menu-btn{display:block}}
+.kick,.eyebrow,.spec,.svc .n,.strip b,.hoursbar b,.dash th,.hostbox th,th{color:#ff7b8a !important}/*obsidian-a11y*/</style></head><body>
+<div class="concept"><strong>Fictional concept</strong> · Obsidian Automotive · No real bookings, coatings or sales.</div>
+<div class="hoursbar"><span><b>Inspection only</b> · Tue–Sat (fictional)</span><span>Agave Flats studio (fictional)</span></div>
+<header class="site"><div class="navwrap"><a class="brand" href="/examples/auto-detailing/">OBSIDIAN<span>.</span></a><nav class="main" id="nav" aria-label="Obsidian sections"><a href="/examples/auto-detailing/">Home</a><a href="/examples/auto-detailing/paint-correction/">Correction</a><a href="/examples/auto-detailing/ceramic-coating/">Coating</a><a href="/examples/auto-detailing/paint-protection-film/">Film</a><a href="/examples/auto-detailing/gallery/">Gallery</a><a href="/examples/auto-detailing/packages/">Packages</a><a href="/examples/auto-detailing/studio/">Studio</a><a href="/examples/auto-detailing/faq/" class="cta">FAQ</a></nav><button class="menu-btn" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">☰</button></div></header>
+<main><p class="kick">Configurator · Then a human</p><h1>Configure, <em>then inspect.</em></h1><p class="lede">Seven choices to an illustrative scope, then a sample appointment request with a synthetic CRM row. Quotes follow inspection — never a web form. Nothing here is sent or scheduled.</p><h2>Protection configurator — seven choices to a recommendation</h2><p>Answer seven questions. The studio logic below recommends a scope — illustrative guidance, never a quote. Real scopes follow in-person inspection with paint-depth readings.</p>
+<div class="card" id="config">
+<label class="fl" for="g-cat">1 · Vehicle category<select class="fl" id="g-cat"><option value="">Choose…</option><option>Daily coupe / sedan</option><option>SUV / truck</option><option>Exotic / collector</option></select></label>
+<label class="fl" for="g-goal">2 · Primary objective<select class="fl" id="g-goal"><option value="">Choose…</option><option>Reset for daily driving</option><option>Show-level gloss</option><option>Long-term protection</option><option>Pre-sale presentation</option></select></label>
+<label class="fl" for="g-zone">3 · Where?<select class="fl" id="g-zone"><option value="">Choose…</option><option>Exterior paint</option><option>Interior cabin</option><option>Both, whole car</option></select></label>
+<label class="fl" for="g-paint">4 · Paint condition<select class="fl" id="g-paint"><option value="">Choose…</option><option>New / near-new</option><option>Swirled daily driver</option><option>Dull, needs rescue (fiction)</option><option>Unknown — inspect it</option></select></label>
+<label class="fl" for="g-protect">5 · Desired protection<select class="fl" id="g-protect"><option value="">Choose…</option><option>Beading for years (coating)</option><option>Armor vs chips (film)</option><option>Both, layered</option><option>Just a reset for now</option></select></label>
+<label class="fl" for="g-maint">6 · Maintenance after<select class="fl" id="g-maint"><option value="">Choose…</option><option>Coating-safe plan</option><option>Occasional visits</option><option>I wash it myself (guide me)</option></select></label>
+<label class="fl" for="g-add">7 · Add-ons<select class="fl" id="g-add"><option>Wheels-off detail</option><option>Engine bay (fiction-safe)</option><option>Headlight restoration</option><option>None</option></select></label>
+<div class="fbtns"><button id="g-go" type="button" class="on">Recommend my scope (sample)</button><button id="g-clear" type="button">Reset</button></div>
+<div id="g-out" style="margin-top:14px" aria-live="polite"></div>
+</div>
+<h2>Concierge — appointment requests, synthetic CRM</h2><div class="card"><p style="font:11px Arial;color:#8e939b">SYNTHETIC INQUIRIES · MISSING INFO FLAGGED · THIS BROWSER ONLY · NOTHING SENT OR SCHEDULED</p>
+<label class="fl" for="q-name">Name (fictional)</label><input class="fl" id="q-name" maxlength="60" autocomplete="off" placeholder="e.g. Jordan Ellis">
+<div class="fbtns"><button id="q-file" type="button" class="on">File request from configurator (sample)</button></div>
+<div id="q-out" style="margin-top:12px" aria-live="polite"></div>
+<table style="width:100%;font:13px Arial;border-collapse:collapse;margin-top:12px" aria-label="Sample inquiries"><thead><tr><th style="text-align:left;color:#c8102e;font-size:10.5px;letter-spacing:.12em">REQUEST</th><th style="text-align:left;color:#c8102e;font-size:10.5px;letter-spacing:.12em">SCOPE</th><th style="text-align:left;color:#c8102e;font-size:10.5px;letter-spacing:.12em">STATUS</th></tr></thead><tbody id="crm"></tbody></table>
+<div class="fbtns"><button id="crm-advance" type="button">Advance desk</button><button id="crm-assign" type="button">Assign consultation</button><button id="crm-reset" type="button">Reset desk</button></div></div>
+<div class="rel"><a href="/examples/auto-detailing/packages/">packages</a><a href="/examples/auto-detailing/faq/">faq</a><a href="/examples/auto-detailing/contact/">contact</a></div><p style="margin-top:30px"><a class="btn" href="/examples/auto-detailing/booking/">Book an inspection</a></p></main>
+<footer class="site"><span>Obsidian Automotive · fictional concept · local-only; nothing submitted, booked, coated or charged.</span><nav aria-label="All Obsidian pages"><a href="/examples/auto-detailing//">Home</a> <a href="/examples/auto-detailing/full-detail//">Full</a> <a href="/examples/auto-detailing/interior-detail//">Interior</a> <a href="/examples/auto-detailing/exterior-detail//">Exterior</a> <a href="/examples/auto-detailing/paint-correction//">Correction</a> <a href="/examples/auto-detailing/ceramic-coating//">Coating</a> <a href="/examples/auto-detailing/paint-protection-film//">Film</a> <a href="/examples/auto-detailing/maintenance//">Maintenance</a> <a href="/examples/auto-detailing/gallery//">Gallery</a> <a href="/examples/auto-detailing/packages//">Packages</a> <a href="/examples/auto-detailing/care-guide//">Care guide</a> <a href="/examples/auto-detailing/studio//">Studio</a> <a href="/examples/auto-detailing/booking//">Booking</a> <a href="/examples/auto-detailing/faq//">FAQ</a> <a href="/examples/auto-detailing/contact//">Contact</a></nav></footer>
+<script>(function(){var nav=document.getElementById('nav'),m=document.querySelector('.menu-btn');if(m&&nav)m.addEventListener('click',function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));m.textContent=o?'☰':'×';nav.classList.toggle('open',!o);});function gv(id){return (document.getElementById('g-'+id).value||'').trim();}
+var lastRec='';
+document.getElementById('g-go').addEventListener('click',function(){
+var cat=gv('cat'),goal=gv('goal'),zone=gv('zone'),paint=gv('paint'),prot=gv('protect'),maint=gv('maint'),add=gv('add');
+var out=document.getElementById('g-out');
+if(!cat||!goal||!zone||!paint||!prot||!maint){out.innerHTML='<b>Unfinished:</b> answer every question — a real studio cannot scope from blanks.';lastRec='';return;}
+var rec=[];
+if(zone!=='Interior cabin')rec.push('Decon wash + inspection with readings');
+if(paint==='Swirled daily driver'||paint==='Dull, needs rescue (fiction)')rec.push(paint==='Dull, needs rescue (fiction)'?'Multi-stage correction':'Single-stage correction');
+else if(zone!=='Interior cabin')rec.push('Gloss-enhancement pass');
+if(prot==='Beading for years (coating)'||prot==='Both, layered')rec.push('Ceramic coating + aftercare plan');
+if(prot==='Armor vs chips (film)'||prot==='Both, layered')rec.push('PPF: full front'+(cat==='Exotic / collector'?' (consider full body)':''));
+if(zone!=='Exterior paint')rec.push('Cabin reset: leather, textiles, glass');
+if(maint==='Coating-safe plan')rec.push('Maintenance plan enrollment');
+if(maint==='I wash it myself (guide me)')rec.push('Care-guide walkthrough');
+if(add!=='None')rec.push('Add-on: '+add);
+lastRec=rec.join(' · ');
+out.innerHTML='<b>Recommended scope (illustrative, not a quote):</b> '+lastRec.replace(/</g,'&lt;')+'<br>Real scopes follow in-person inspection. File it below to see the concierge side.';});
+document.getElementById('g-clear').addEventListener('click',function(){['cat','goal','zone','paint','protect','maint'].forEach(function(k){document.getElementById('g-'+k).value=''});document.getElementById('g-add').selectedIndex=0;document.getElementById('g-out').innerHTML='';lastRec='';});
+function loadC(){try{return JSON.parse(localStorage.getItem('obs_crm')||'[]')}catch(e){return[]}}
+function saveC(d){try{localStorage.setItem('obs_crm',JSON.stringify(d))}catch(e){}}
+var STS=['new','reviewed','consult assigned','estimate queued','follow-up ready'];
+function renderC(){var d=loadC(),tb=document.getElementById('crm');
+tb.innerHTML=d.length?d.map(function(x,i){return '<tr><td><b>REQ-'+(400+i*13)+'</b><br>'+x.name+'</td><td>'+x.scope+(x.miss?' <b>· Missing: '+x.miss+'</b>':'')+'</td><td><b>'+STS[Math.min(x.st,4)]+'</b></td></tr>'}).join(''):'<tr><td colspan="3" style="color:#8e939b">Desk is empty — configure a scope and file a sample request.</td></tr>';}
+document.getElementById('q-file').addEventListener('click',function(){
+var n=(document.getElementById('q-name').value||'').trim()||'(unnamed)';
+var miss=[];if(!lastRec)miss.push('configurator scope');
+var scope=lastRec||'(no scope configured yet)';
+document.getElementById('q-out').innerHTML='<b>Summary (not sent):</b> '+n.replace(/</g,'&lt;')+' — '+scope.replace(/</g,'&lt;').slice(0,160)+(miss.length?'<br><b>Missing for a real review: '+miss.join(', ')+'.</b>':'<br>Complete enough for a first inspection (in fiction).');
+var d=loadC();d.push({name:n.replace(/</g,'&lt;').slice(0,30),scope:scope.replace(/</g,'&lt;').slice(0,160),miss:miss.join(', '),st:0});saveC(d);renderC();});
+document.getElementById('crm-advance').addEventListener('click',function(){var d=loadC();d.forEach(function(x){if(x.st<4)x.st++});saveC(d);renderC();});
+document.getElementById('crm-assign').addEventListener('click',function(){var d=loadC();d.forEach(function(x){if(x.st<2)x.st=2});saveC(d);renderC();});
+document.getElementById('crm-reset').addEventListener('click',function(){saveC([]);renderC();});
+renderC();
+})();</script></body></html>

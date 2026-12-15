@@ -1,0 +1,40 @@
+{
+  "viewport": "desktop",
+  "capturedAt": "2026-12-15T20:13:59.257Z",
+  "total": 4,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/auto-detailing/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x4/desktop/examples-auto-detailing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/auto-detailing/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x4/desktop/industries-auto-detailing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-detailing/paint-correction/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x4/desktop/examples-auto-detailing-paint-correction.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-detailing/booking/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x4/desktop/examples-auto-detailing-booking.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "checkedAt": "2026-12-15T20:13:32.171Z",
+  "routes": 17,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/auto-detailing/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/auto-detailing/full-detail/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/auto-detailing/interior-detail/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/auto-detailing/exterior-detail/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/auto-detailing/paint-correction/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/auto-detailing/ceramic-coating/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/auto-detailing/paint-protection-film/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/auto-detailing/maintenance/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/auto-detailing/gallery/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/auto-detailing/studies/midnight-coupe/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/auto-detailing/studies/cabin-reset/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/auto-detailing/packages/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/auto-detailing/care-guide/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/auto-detailing/studio/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/auto-detailing/booking/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/auto-detailing/faq/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/auto-detailing/contact/",
+      "violations": [],
+      "links": 28
+    }
+  ]
+}

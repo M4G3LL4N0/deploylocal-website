@@ -844,33 +844,104 @@
       "industry": "auto-detailing",
       "group": "Automotive",
       "flagship": true,
-      "creativeThesis": "Cinematic motorsport luxury",
+      "creativeThesis": "Black Velocity: obsidian, graphite, silver, controlled crimson \u2014 performance and precision",
       "suggestedSignatureInteraction": "Paint comparison with premium photography",
       "sourceRevision": null,
-      "creativeReferenceUrls": [],
-      "artDirection": "UNKNOWN",
-      "selectedComponents": [],
-      "componentProvenance": "UNKNOWN",
-      "visualAssets": [],
-      "assetProvenance": "UNKNOWN",
+      "creativeReferenceUrls": [
+        "https://www.porsche.com/",
+        "https://brightscaling.com/auto-detailing",
+        "https://21st.dev/",
+        "https://www.scrolltide.co/components",
+        "https://ui.aceternity.com/components",
+        "https://magicui.design/docs/components"
+      ],
+      "artDirection": "docs/omega/muse/auto-detailing.md",
+      "selectedComponents": [
+        {
+          "name": "cinematic hero (light-sweep canvas + type reveal)",
+          "inspiredBy": "Scrolltide cinematic storytelling (instruction only, original code)",
+          "localPath": "site-source/examples/auto-detailing/index.html",
+          "why": "Brand in one screen, static without motion"
+        },
+        {
+          "name": "correction laboratory (procedural swirl canvas + gloss readout)",
+          "inspiredBy": "original procedural simulation",
+          "localPath": "site-source/examples/auto-detailing/paint-correction/index.html",
+          "why": "Teaches correction discipline without fake before/afters"
+        },
+        {
+          "name": "7-choice protection configurator",
+          "inspiredBy": "Porsche Build + shadcn form discipline (patterns only, original code)",
+          "localPath": "site-source/examples/auto-detailing/booking/index.html",
+          "why": "Illustrative scope, never a quote"
+        },
+        {
+          "name": "direction-aware gallery + studies",
+          "inspiredBy": "Aceternity Direction Aware Hover (instruction only, original code)",
+          "localPath": "site-source/examples/auto-detailing/gallery/index.html",
+          "why": "Filterable fictional studies"
+        },
+        {
+          "name": "concierge CRM + 15-input calculator",
+          "inspiredBy": "original",
+          "localPath": "site-source/examples/auto-detailing/booking/index.html",
+          "why": "Missing-info flags, assignments, capacity-capped math"
+        }
+      ],
+      "componentProvenance": "PASS",
+      "visualAssets": [
+        "assets/omega/flagships/auto-detailing/hero.webp",
+        "assets/omega/flagships/auto-detailing/gallery-1..4.webp",
+        "assets/omega/obsidian/hero-vehicle.jpg",
+        "assets/omega/obsidian/paint-macro.jpg",
+        "assets/omega/obsidian/interior-wide.jpg",
+        "assets/omega/obsidian/wheel-brake.jpg",
+        "assets/omega/obsidian/coating-app.jpg",
+        "assets/omega/obsidian/water-beading.jpg",
+        "assets/omega/obsidian/studio-bay.jpg",
+        "assets/omega/obsidian/film-install.jpg"
+      ],
+      "assetProvenance": "MIXED: 5 recovered (licence UNKNOWN, fictional-concept reuse only) + 8 original generations (rights held). See docs/omega/obsidian-assets.json",
       "websiteRoutes": [
         "/industries/auto-detailing/",
-        "/examples/auto-detailing/"
+        "/examples/auto-detailing/",
+        "/examples/auto-detailing/full-detail/",
+        "/examples/auto-detailing/interior-detail/",
+        "/examples/auto-detailing/exterior-detail/",
+        "/examples/auto-detailing/paint-correction/",
+        "/examples/auto-detailing/ceramic-coating/",
+        "/examples/auto-detailing/paint-protection-film/",
+        "/examples/auto-detailing/maintenance/",
+        "/examples/auto-detailing/gallery/",
+        "/examples/auto-detailing/studies/midnight-coupe/",
+        "/examples/auto-detailing/studies/cabin-reset/",
+        "/examples/auto-detailing/packages/",
+        "/examples/auto-detailing/care-guide/",
+        "/examples/auto-detailing/studio/",
+        "/examples/auto-detailing/booking/",
+        "/examples/auto-detailing/faq/",
+        "/examples/auto-detailing/contact/"
       ],
-      "sourceReconstruction": "PARTIAL",
-      "desktopScreenshot": "PARTIAL",
-      "mobileScreenshot": "UNKNOWN",
-      "motionScreenshots": "UNKNOWN",
-      "interactionTests": "UNKNOWN",
-      "accessibility": "UNKNOWN",
-      "performance": "UNKNOWN",
-      "automationDemo": "UNKNOWN",
-      "financialCalculator": "UNKNOWN",
+      "sourceReconstruction": "PASS",
+      "desktopScreenshot": "PASS",
+      "mobileScreenshot": "PASS",
+      "motionScreenshots": "PASS",
+      "interactionTests": "PASS (lab scrub, filters, configurator+validation, CRM, calculator; 0 JS errors)",
+      "accessibility": "PASS (axe 0 across 17 routes + showcase + concepts)",
+      "performance": "PASS (0 console errors; 320-1920 zero overflow; system fonts; lazy images; canvas offscreen-safe)",
+      "automationDemo": "PASS (configurator + concierge CRM, deterministic, reset)",
+      "financialCalculator": "PASS (15 inputs, no double-counting, verified recompute)",
       "portfolioPreview": "PASS",
       "creativeScore": null,
-      "reviewerEvidence": "UNKNOWN",
+      "reviewerEvidence": "screenshots/omega-x4/, artifacts/omega-x4-obsidian-a11y.json, artifacts/omega-x4-showcase-a11y.json",
       "requiredCorrections": [],
-      "revisionHistory": [],
+      "revisionHistory": [
+        {
+          "rev": "omega-x-04",
+          "note": "Concept-A flagship: 16 pages, lab, configurator, gallery, concierge, calculator, rebuilt showcase",
+          "evidence": "rendered captures + axe + interaction tests"
+        }
+      ],
       "previewDeployment": null,
       "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"

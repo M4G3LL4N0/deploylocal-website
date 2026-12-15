@@ -1,0 +1,24 @@
+{
+  "viewport": "mobile",
+  "capturedAt": "2026-12-15T20:14:02.598Z",
+  "total": 2,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/auto-detailing/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x4/mobile/examples-auto-detailing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/auto-detailing/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x4/mobile/industries-auto-detailing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

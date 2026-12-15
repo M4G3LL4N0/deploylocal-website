@@ -1,0 +1,29 @@
+{
+  "checkedAt": "2026-12-15T20:13:52.479Z",
+  "routes": 3,
+  "totalViolations": 1,
+  "results": [
+    {
+      "route": "/industries/auto-detailing/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/examples/auto-detailing/concepts/black-velocity.html",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 4
+        }
+      ],
+      "links": 5
+    },
+    {
+      "route": "/examples/auto-detailing/concepts/precision-atelier.html",
+      "violations": [],
+      "links": 5
+    }
+  ]
+}

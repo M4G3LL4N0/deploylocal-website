@@ -20,3 +20,6 @@ Concepts + captures, full site, automation + calculator, rebuilt showcase, manif
 
 ## 03 Remodeling (Forma Studio)
 - Branch `omega-x-03-forma-studio` — Concept A (Material & Light) flagship, 16 pages, planner + qualification CRM, material library, transformation explorer, capacity-honest calculator, rebuilt showcase. Acceptance PENDING.
+
+## 04 Auto Detailing (Obsidian Automotive)
+- Branch `omega-x-04-obsidian-automotive` — Concept A (Black Velocity) provisional flagship, 16 pages, correction lab, configurator, gallery, concierge CRM, calculator, rebuilt showcase. Founder retains concept choice. Acceptance PENDING.
