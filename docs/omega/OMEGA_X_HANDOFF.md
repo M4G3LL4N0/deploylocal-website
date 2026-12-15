@@ -26,3 +26,6 @@ Concepts + captures, full site, automation + calculator, rebuilt showcase, manif
 
 ## 05 Med Spas (Serein Skin Studio)
 - Branch `omega-x-05-serein-skin-studio` — Concept A (Quiet Ritual) provisional flagship, 17 pages, explorer, skin diagram, concierge+desk, membership, calculator, rebuilt showcase. Founder retains concept choice. Acceptance PENDING.
+
+## 06 Plumbing (Clearflow)
+- Branch `omega-x-06-clearflow-plumbing` — Concept A (Fluid Intelligence) provisional flagship, 18 pages, Living Water technique, explorer, planner+7-state desk, 2 calculators, rebuilt showcase. Zero recovered UNKNOWN assets used. Founder retains concept choice. Acceptance PENDING.

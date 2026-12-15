@@ -1,0 +1,40 @@
+{
+  "viewport": "desktop",
+  "capturedAt": "2026-12-15T20:38:24.619Z",
+  "total": 4,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/plumbing/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x6/desktop/examples-plumbing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/plumbing/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x6/desktop/industries-plumbing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/plumbing/explorer/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x6/desktop/examples-plumbing-explorer.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/plumbing/contact/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x6/desktop/examples-plumbing-contact.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

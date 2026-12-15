@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Concept A — Fluid Intelligence · Clearflow (Fictional)</title><style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 Arial,sans-serif;background:#04121f;color:#eef6fb}
+.hud{padding:8px 18px;font:700 10px/1.4 Arial;letter-spacing:.16em;background:#020a12;color:#5ec8e8;text-transform:uppercase}
+header{position:absolute;top:34px;left:0;right:0;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:0 5%}
+.brand{font:800 28px Arial;letter-spacing:-.02em;color:#fff}.brand span{color:#5ec8e8}
+nav a{font:700 11px Arial;letter-spacing:.22em;text-transform:uppercase;color:#eef6fb;margin-left:24px;text-decoration:none}
+.hero{position:relative;min-height:96vh;display:flex;align-items:flex-end;overflow:hidden;background:linear-gradient(180deg,#04121f,#07273d 70%,#04121f)}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#04121f88 0%,#04121f00 40%,#04121ff2 92%)}
+.copy{position:relative;z-index:1;padding:9vw 5%;max-width:960px}
+.kick{font:700 11px Arial;letter-spacing:.34em;color:#5ec8e8;text-transform:uppercase}
+h1{font:800 clamp(56px,10vw,140px)/0.92 Arial;letter-spacing:-.04em;margin:12px 0;color:#fff}
+h1 em{font-style:normal;color:transparent;-webkit-text-stroke:2px #5ec8e8}
+.lede{color:#b9d4e2;max-width:50ch;font-size:17px}
+.btn{display:inline-block;margin:10px 10px 0 0;padding:16px 34px;background:#0b6fa0;color:#fff;font:800 12px Arial;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border-radius:2px}
+.btn.ghost{background:transparent;color:#fff;border:1px solid #ffffff55}
+.spec{font:11px "Courier New",monospace;letter-spacing:.1em;color:#5ec8e8;margin-top:18px}
+.band{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #ffffff1c;background:#03101b}
+.band div{padding:30px;border-right:1px solid #ffffff1c}.band div:last-child{border-right:0}
+.band b{display:block;font:11px "Courier New",monospace;letter-spacing:.2em;color:#5ec8e8;margin-bottom:10px}
+.band h2{font:800 24px Arial;margin:0 0 6px;color:#fff}
+.band p{margin:0;color:#b9d4e2;font-size:14px}
+@media(max-width:760px){.band{grid-template-columns:1fr}.band div{border-right:0;border-bottom:1px solid #ffffff1c}nav a{margin-left:12px}}
+@media(prefers-reduced-motion:reduce){.hero canvas{display:none}}
+</style></head><body>
+<div class="hud">Concept A prototype · Fluid Intelligence · Fictional — no service</div>
+<header><div class="brand">CLEARFLOW<span>.</span></div><nav><a href="#water">Water</a><a href="#flow">Flow</a><a href="#book">Book</a></nav></header>
+<main><section class="hero"><canvas id="caustics" aria-label="Procedural water caustics animation"></canvas><div class="copy">
+<p class="kick">Clearflow Plumbing · Water engineering (fictional)</p>
+<h1>FLUID <em>INTELLIGENCE.</em></h1>
+<p class="lede">Leaks found, drains cleared, heaters sized, water filtered. A fictional water-engineering studio where every request becomes a clear summary — and every emergency gets a human, fast.</p>
+<p><a class="btn" href="#book">Request service</a><a class="btn ghost" href="#flow">See how it flows</a></p>
+<p class="spec">SUPPLY → HEAT → FIXTURE → DRAIN — ILLUSTRATIVE FICTION</p>
+</div></section>
+<section class="band" id="flow"><div><b>01 / FIND</b><h2>Leaks &amp; detection</h2><p>Visible drips to hidden lines; meters read before walls open.</p></div><div><b>02 / CLEAR</b><h2>Drains &amp; sewer</h2><p>Camera first, then the right clearing method — never blind.</p></div><div><b>03 / HEAT</b><h2>Water heaters</h2><p>Tank and tankless, sized to the household, not the shelf.</p></div></section></main>
+<script>(function(){var cv=document.getElementById('caustics');try{if(cv&&!matchMedia('(prefers-reduced-motion: reduce)').matches){var cx=cv.getContext('2d'),t=0,W,H;function size(){var r=cv.parentElement.getBoundingClientRect();W=cv.width=Math.max(50,r.width);H=cv.height=Math.max(50,r.height);}size();addEventListener('resize',size);var rip=[];cv.parentElement.addEventListener('pointermove',function(e){if(rip.length<14){var r=cv.getBoundingClientRect();rip.push({x:e.clientX-r.left,y:e.clientY-r.top,r:6,a:.5});}});(function draw(){t+=0.012;cx.clearRect(0,0,W,H);cx.lineWidth=1.1;for(var i=0;i<26;i++){cx.beginPath();for(var x=0;x<=W;x+=18){var y=H*0.15+i*H*0.032+Math.sin(x*0.012+t*(1+i*0.03)+i*1.7)*14+Math.sin(x*0.03-t*1.4+i)*7;x?cx.lineTo(x,y):cx.moveTo(x,y);}cx.strokeStyle='rgba(94,200,232,'+(0.10+0.08*Math.sin(t+i))+')';cx.stroke();}for(var j=rip.length-1;j>=0;j--){var p=rip[j];p.r+=3.2;p.a-=0.012;if(p.a<=0){rip.splice(j,1);continue;}cx.beginPath();cx.arc(p.x/H*H,p.y,p.r,0,7);cx.strokeStyle='rgba(160,225,245,'+p.a+')';cx.lineWidth=1.4;cx.stroke();}requestAnimationFrame(draw);})();}}catch(e){}})();</script>
+</body></html>

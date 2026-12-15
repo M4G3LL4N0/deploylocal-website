@@ -50,7 +50,8 @@
       "n": 6,
       "slug": "plumbing",
       "brand": "Clearflow Plumbing",
-      "status": "queued-prior-batch-1"
+      "status": "built-pending-acceptance",
+      "concept": "A-fluid-intelligence-provisional"
     },
     {
       "n": 7,

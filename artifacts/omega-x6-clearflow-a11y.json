@@ -1,0 +1,97 @@
+{
+  "checkedAt": "2026-12-15T20:37:55.192Z",
+  "routes": 18,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/plumbing/",
+      "violations": [],
+      "links": 49
+    },
+    {
+      "route": "/examples/plumbing/residential/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/plumbing/commercial/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/plumbing/emergency/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/plumbing/leak-detection/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/plumbing/drain-sewer/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/plumbing/water-heaters/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/plumbing/filtration/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/plumbing/fixtures/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/plumbing/repiping/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/plumbing/kitchen-bath/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/plumbing/maintenance/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/plumbing/explorer/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/plumbing/areas/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/plumbing/about/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/plumbing/resources/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/plumbing/faq/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/plumbing/contact/",
+      "violations": [],
+      "links": 32
+    }
+  ]
+}

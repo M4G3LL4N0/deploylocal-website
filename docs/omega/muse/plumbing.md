@@ -1,30 +1,39 @@
-# Muse note — Plumbing (Clearflow Plumbing)
+# Muse note — Plumbing (Clearflow) · OMEGA X 06
 
 ## Thesis
-Editorial water-and-stone: a print-like service journal where water flow is the wayfinding metaphor.
+Fluid Intelligence: cobalt, ice, deep ink — supply → heat → fixture → drain, every drop accounted for.
+Provisional candidate A over an Engineered-Flow Concept B; founder retains choice; both preserved.
 
 ## References (inspected 2026-12-15)
-- https://www.scrolltide.co/components — hover-expand cards (Kiln), step accordions; adapted as taxonomy cards + dual-path tabs. Original code, no upstream source copied.
-- https://www.jimmyjoesplumbing.com/ — full service taxonomy in nav, emergency/planned split, Valleywide area language, schedule + phone side by side; adopted taxonomy-first IA and dual-path intake (fictionalized).
-- https://www.ciwebgroup.com/guides/best-plumbing-website-design — decision system per service + planning pricing support; adopted per-lane detail rows + editable planning calculator.
-- https://builtrightdigital.com/best-plumbing-websites/ — light pages, repeated contact path; adopted single-file build, CTA in three depths.
+- https://www.grohe.com/ — four pillars (Quality/Technology/Design/Sustainability), room guides, pro resources for installers/architects, inspiration libraries; adopted pillar-like scope clarity, room-first organization, pro-resource thinking (no imagery, copy or branding copied).
+- Premium Plumbing Tampa Bay (search-result profile: service taxonomy heaters/leaks/drains/sewer/quality/fixtures/commercial; flat-rate-before-work; area pages); adopted taxonomy depth, no-price-promises discipline (listed as search-level, patterns only).
+- https://www.ciwebgroup.com/guides/best-plumbing-website-design (search-level: service depth needs distinct pages).
+- Prior: jimmyjoesplumbing (taxonomy-first IA, emergency/planned split — Batch-1 note), Scrolltide components/shaders, Aceternity, Magic UI, shadcn, React Bits, Codrops, 60fps, 21st.dev.
+- Land-book 403 / SiteInspire 429 (all sessions); recorded unavailable.
 
-## What changed this session
-Full rebuild of legacy template (7.8 KB generic page) into a complete concept: utility bar, sticky header, hero with animated pipe-flow SVG responding to triage tabs, emergency/planned dual path, 6-lane hover-expand taxonomy, intake console with ticket queue + reset (owner view), service areas, illustrative economics calculator, FAQ, contact, footer.
+## Concepts (both rendered, screenshots/omega-x6/)
+- CONCEPT A — Fluid Intelligence: cobalt/ice/ink, Swiss type, caustics + ripples canvas. axe 0.
+- CONCEPT B — Engineered Flow: navy/copper, technical line drawing, CSS-animated flow. axe 0 after mobile fixes.
+- Provisional: A (founder's conditional preference; water graphics executed as caustic filaments + pointer ripples).
 
-## Components (2+ premium)
-1. Dual-path triage tabs — inspired by shadcn/ui tabs (MIT); original code.
-2. Hover-expand service taxonomy cards — inspired by Scrolltide Kiln/expanded-cards (instruction only); original code.
-3. Intake console with deterministic ticket queue — inspired by Scrolltide UI screen discipline (numbers reconcile, labelled simulation).
+## What changed
+18 pages: home + residential/commercial/emergency/leak-detection/drain-sewer/water-heaters/filtration/fixtures/repiping/kitchen-bath/maintenance/explorer/areas/about/resources/faq/contact. Sitemap 176 URLs.
+Preserved from Batch-1 (restyled, not dictated): emergency/planned dual path, taxonomy depth, intake console, planning calculator.
+Signatures: Living Water hero (caustic filaments + pointer ripples, 30fps cap, offscreen pause, static fallback — genuinely new technique, not a recolor); animated SVG house system + 7 keyboard explorer buttons; 6-step planner with emergency escalation + 7-state dispatcher CRM (urgency flags, missing-info, reset; localStorage); direction-aware materials gallery; efficiency educator (visible formulas, units, zero-guards); 13-input business model (maintenance annualized apart, capacity caps, tickers); maintenance comparison (nonbinding); reveals + mobile nav.
+Showcase rebuilt: live device preview, walkthrough, planner + calculators iframes, proposal preview, new-tab full site.
 
 ## Assets
-All original inline SVG (pipe schematic, no raster available for plumbing). No stock, no hotlinks. Commercial use: owned.
+Zero recovered WebP used (deliberate: prior UNKNOWN-licence problem not carried forward). 8 original generations (project tooling, no people/text/brands, inspected, plausible installations, rights held): kitchen faucet, bathroom fixtures, copper manifold, water stream, mechanical room, droplet macro, filtration unit, commercial plant. Provenance: docs/omega/clearflow-assets.json.
 
 ## Evidence
-- screenshots/muse/desktop+mobile/examples-plumbing.png
-- artifacts/muse-plumbing-a11y.json — 0 violations; contrast audit 0 failing nodes
-- artifacts/muse-interactions.json — path tabs, intake queue + reset, calculator PASS
-- Rendered inspection performed by model; creative score: UNVERIFIED.
+- screenshots/omega-x6/desktop+mobile: concepts, full-length home, showcase, explorer, contact.
+- artifacts/omega-x6-clearflow-a11y.json — 18/18 routes 0 violations; showcase + concepts 0.
+- Interactions: explorer nodes, emergency path (guidance + URGENT flag → completed(sim)), efficiency zeros + normal (96 gal/day, 35,040/yr, $210/yr hand-verified), business zero-conv/cap edge cases, capacity message — 0 JS errors.
+- Widths 320–1920 (home/contact/explorer): 0 overflow, 0 errors. Reduced-motion safe (static canvas, visible reveals, CSS flow off).
+- Before: Batch-1 single-page examples/plumbing @ d21448e (replaced; functionality preserved in spirit).
+
+## Rubric self-check (no invented scores)
+Independent visual approval: PENDING. Flagship bar 95; founder retains acceptance.
 
 ## Open issues
-No photographic assets for plumbing (none exist in recovery). A future asset pass could add 3–5 original photos or WebP illustrations.
+No real dispatch, estimates, bookings or payments. Efficiency savings illustrative, never guaranteed. No deploy performed.

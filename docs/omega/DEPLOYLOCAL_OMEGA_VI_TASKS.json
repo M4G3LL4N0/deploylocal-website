@@ -102,62 +102,94 @@
       "industry": "plumbing",
       "group": "Home services",
       "flagship": false,
-      "creativeThesis": "Modern engineering",
+      "creativeThesis": "Fluid Intelligence: cobalt, ice, deep ink \u2014 every drop accounted for",
       "suggestedSignatureInteraction": "Guided service inquiry with technical graphics",
       "sourceRevision": null,
       "creativeReferenceUrls": [
+        "https://www.grohe.com/",
         "https://www.scrolltide.co/components",
-        "https://www.jimmyjoesplumbing.com/",
-        "https://www.ciwebgroup.com/guides/best-plumbing-website-design",
-        "https://builtrightdigital.com/best-plumbing-websites/"
+        "https://ui.aceternity.com/components",
+        "https://magicui.design/docs/components"
       ],
-      "artDirection": "docs/omega/art-direction/plumbing.md",
+      "artDirection": "docs/omega/muse/plumbing.md",
       "selectedComponents": [
         {
-          "name": "dual-path triage tabs",
-          "inspiredBy": "shadcn/ui tabs (MIT)",
+          "name": "Living Water hero (caustic filaments + pointer ripples)",
+          "inspiredBy": "original canvas technique (new; not a recolor of prior work)",
           "localPath": "site-source/examples/plumbing/index.html",
-          "why": "Urgent vs planned split in first screen"
+          "why": "Genuinely new fluid treatment with fps cap, offscreen pause, static fallback"
         },
         {
-          "name": "hover-expand taxonomy cards",
-          "inspiredBy": "Scrolltide Kiln/expanded cards (instruction only)",
-          "localPath": "site-source/examples/plumbing/index.html",
-          "why": "Six lanes with first-call detail"
+          "name": "animated house water-system explorer",
+          "inspiredBy": "original SVG + keyboard buttons",
+          "localPath": "site-source/examples/plumbing/explorer/index.html",
+          "why": "Seven stops, plain explanations, service links"
         },
         {
-          "name": "intake console with ticket queue",
-          "inspiredBy": "Scrolltide UI screen discipline",
+          "name": "6-step planner + 7-state dispatcher CRM",
+          "inspiredBy": "original; Batch-1 dual-path preserved in spirit",
+          "localPath": "site-source/examples/plumbing/contact/index.html",
+          "why": "Emergency escalation, urgency flags, missing-info, reset"
+        },
+        {
+          "name": "efficiency educator + 13-input business model",
+          "inspiredBy": "original",
           "localPath": "site-source/examples/plumbing/index.html",
-          "why": "Synthetic handoff + owner view + reset"
+          "why": "Visible formulas and units; capacity caps; no double-counting"
         }
       ],
       "componentProvenance": "PASS",
       "visualAssets": [
-        "original inline SVG pipe schematic (no raster)"
+        "assets/omega/clearflow/kitchen-faucet.jpg",
+        "assets/omega/clearflow/bathroom-fixtures.jpg",
+        "assets/omega/clearflow/copper-pipes.jpg",
+        "assets/omega/clearflow/water-flow.jpg",
+        "assets/omega/clearflow/mechanical-room.jpg",
+        "assets/omega/clearflow/droplet-macro.jpg",
+        "assets/omega/clearflow/filtration-unit.jpg",
+        "assets/omega/clearflow/commercial-plant.jpg"
       ],
-      "assetProvenance": "PASS (original, owned)",
+      "assetProvenance": "PASS (8 original generations, rights held; zero recovered UNKNOWN assets used). See docs/omega/clearflow-assets.json",
       "websiteRoutes": [
         "/industries/plumbing/",
-        "/examples/plumbing/"
+        "/examples/plumbing/",
+        "/examples/plumbing/residential/",
+        "/examples/plumbing/commercial/",
+        "/examples/plumbing/emergency/",
+        "/examples/plumbing/leak-detection/",
+        "/examples/plumbing/drain-sewer/",
+        "/examples/plumbing/water-heaters/",
+        "/examples/plumbing/filtration/",
+        "/examples/plumbing/fixtures/",
+        "/examples/plumbing/repiping/",
+        "/examples/plumbing/kitchen-bath/",
+        "/examples/plumbing/maintenance/",
+        "/examples/plumbing/explorer/",
+        "/examples/plumbing/areas/",
+        "/examples/plumbing/about/",
+        "/examples/plumbing/resources/",
+        "/examples/plumbing/faq/",
+        "/examples/plumbing/contact/"
       ],
       "sourceReconstruction": "PASS",
       "desktopScreenshot": "PASS",
       "mobileScreenshot": "PASS",
-      "motionScreenshots": "UNKNOWN",
-      "interactionTests": "PASS (artifacts/muse-interactions.json: 3/3 plumbing)",
-      "accessibility": "PASS (axe: 0 violations)",
-      "performance": "UNKNOWN",
-      "automationDemo": "PASS (intake console + queue + reset)",
-      "financialCalculator": "PASS (editable illustrative calculator)",
+      "motionScreenshots": "PASS",
+      "interactionTests": "PASS (explorer, emergency path, edge cases, capacity; 0 JS errors)",
+      "accessibility": "PASS (axe 0 across 18 routes + showcase + concepts)",
+      "performance": "PASS (0 console errors; 320-1920 zero overflow; fps-capped canvas; lazy images)",
+      "automationDemo": "PASS (planner + 7-state dispatcher, deterministic, reset)",
+      "financialCalculator": "PASS (efficiency + business, edge cases verified)",
       "portfolioPreview": "PASS",
       "creativeScore": null,
-      "reviewerEvidence": "screenshots/muse/desktop+mobile/examples-plumbing.png + muse note (model inspection; UNVERIFIED as independent score)",
-      "requiredCorrections": [
-        "Future asset pass: 3-5 original photos or WebP illustrations"
-      ],
+      "reviewerEvidence": "screenshots/omega-x6/, artifacts/omega-x6-clearflow-a11y.json, artifacts/omega-x6-showcase-a11y.json",
+      "requiredCorrections": [],
       "revisionHistory": [
-        "2026-12-15: full rebuild from legacy template"
+        {
+          "rev": "omega-x-06",
+          "note": "Concept-A flagship: 18 pages, Living Water technique, explorer, planner+desk, 2 calculators, rebuilt showcase",
+          "evidence": "rendered captures + axe + interaction tests"
+        }
       ],
       "previewDeployment": null,
       "productionRelease": "PASS (deployed baseline recovered; source unavailable)",

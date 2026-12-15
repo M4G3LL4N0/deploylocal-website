@@ -1,0 +1,96 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><meta name="theme-color" content="#04121f"><title>Service Request & Contact — Clearflow Plumbing (Fictional Concept)</title><link rel="canonical" href="https://www.deploylocal.app/examples/plumbing/contact/"><link rel="icon" href="/examples/plumbing/favicon.svg" type="image/svg+xml"><style>
+:root{--bg:#04121f;--bg2:#03101b;--card:#082032;--ink:#eef6fb;--body:#b9d4e2;--muted:#7fa3b8;--line:#ffffff1e;--aqua:#5ec8e8;--aqua-d:#0b6fa0;--focus:#ffd166;--display:Arial,sans-serif;--mono:"Courier New",monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.65 var(--display)}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.concept{padding:9px 18px;text-align:center;font:700 10px/1.5 var(--display);letter-spacing:.15em;text-transform:uppercase;background:#020a12;color:#a0e1f5}
+.hoursbar{background:#020a12;color:var(--body);font:12px var(--display);padding:9px 5%;display:flex;gap:20px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.hoursbar b{color:var(--aqua)}
+header.site{position:sticky;top:0;z-index:20;background:#04121ff2;border-bottom:1px solid var(--line)}
+.navwrap{display:flex;align-items:center;gap:18px;padding:14px 5%;max-width:1500px;margin:auto}
+.brand{font:800 26px var(--display);letter-spacing:-.02em;text-decoration:none;color:var(--ink);white-space:nowrap}.brand span{color:var(--aqua)}
+nav.main{display:flex;gap:0;margin-left:auto;flex-wrap:wrap}
+nav.main a{font:700 11px var(--display);letter-spacing:.09em;text-transform:uppercase;text-decoration:none;color:var(--body);padding:10px 9px}
+nav.main a.cta{background:var(--aqua-d);color:#fff;border-radius:3px}
+.menu-btn{display:none;min-width:48px;min-height:48px;background:transparent;border:1px solid var(--line);border-radius:6px;font-size:20px;color:var(--ink)}
+main{max-width:1020px;margin:auto;padding:clamp(40px,6vw,90px) 6% 90px}
+.kick{font:700 11px var(--display);letter-spacing:.28em;color:var(--aqua);text-transform:uppercase}
+h1{font:800 clamp(38px,6vw,76px)/1 var(--display);letter-spacing:-.025em;margin:10px 0 12px}
+h1 em{font-style:normal;color:transparent;-webkit-text-stroke:1.5px var(--aqua)}
+.lede{color:var(--body);max-width:62ch}
+.banner{margin:26px 0 0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.banner img{width:100%;height:clamp(220px,36vw,380px);object-fit:cover;display:block}
+.banner figcaption{padding:8px 14px;font:700 10.5px var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h2{font:800 clamp(22px,3vw,32px)/1.1 var(--display);letter-spacing:-.02em;margin:42px 0 8px}
+p,li{color:var(--body);font-size:15px;max-width:70ch}ul{padding-left:20px}
+.card{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:24px;margin-top:18px}
+.card b{color:var(--ink)}
+.spec{font:11px/1.7 var(--mono);color:var(--muted);letter-spacing:.08em}
+.warn{border:1.5px solid #c8102e;border-radius:10px;padding:18px 22px;background:#4a0d0d55;margin-top:18px}
+.warn b{color:#ffb3bd}
+.btn{display:inline-block;margin-top:22px;padding:14px 24px;background:var(--aqua-d);color:#fff;font:800 12px var(--display);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border-radius:2px;border:0;cursor:pointer;min-height:50px}
+label.fl{display:block;font:700 12px var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--body);margin:14px 0 0}
+select.fl,input.fl,textarea.fl{width:100%;max-width:560px;background:#04121f;border:1px solid var(--muted);border-radius:6px;padding:12px 14px;min-height:50px;margin-top:6px;font:15px var(--display);color:var(--ink)}
+.fbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.fbtns button{border:1px solid var(--muted);background:transparent;border-radius:999px;padding:10px 18px;font:700 12px var(--display);cursor:pointer;min-height:46px;color:var(--ink)}
+.fbtns button[aria-pressed="true"],.fbtns button.on{background:var(--aqua-d);border-color:var(--aqua-d);color:#fff}
+.rel{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.rel a{border:1px solid var(--muted);border-radius:999px;padding:10px 18px;font:700 12px var(--display);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--body)}
+footer.site{padding:28px 5%;border-top:1px solid var(--line);font:12.5px var(--display);color:var(--muted)}
+footer.site nav{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}
+footer.site a{color:var(--body)}
+@media(max-width:760px){nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;padding:10px 5% 18px}nav.main.open{display:flex}.menu-btn{display:block}}
+</style></head><body>
+<div class="concept"><strong>Fictional concept</strong> · Clearflow Plumbing · No real dispatch, estimates or sales.</div>
+<div class="hoursbar"><span><b>Urgent?</b> <a href="/examples/plumbing/emergency/" style="color:#fff">What to do first →</a></span><span>Agave Flats &amp; valley towns (fictional)</span></div>
+<header class="site"><div class="navwrap"><a class="brand" href="/examples/plumbing/">CLEARFLOW<span>.</span></a><nav class="main" id="nav" aria-label="Clearflow sections"><a href="/examples/plumbing/">Home</a><a href="/examples/plumbing/residential/">Residential</a><a href="/examples/plumbing/commercial/">Commercial</a><a href="/examples/plumbing/emergency/">Emergency</a><a href="/examples/plumbing/explorer/">Explorer</a><a href="/examples/plumbing/maintenance/">Maintenance</a><a href="/examples/plumbing/areas/">Areas</a><a href="/examples/plumbing/faq/" class="cta">FAQ</a></nav><button class="menu-btn" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">☰</button></div></header>
+<main><p class="kick">Planner · Then a human</p><h1>Tell it <em>plainly.</em></h1><p class="lede">Six steps to a structured summary with emergency escalation and a synthetic dispatcher desk. Nothing is diagnosed, estimated or dispatched.</p><h2>Service planner — six steps to a summary</h2><p>Category, details, preference, review. Emergency scenarios escalate to human-first guidance. Nothing is diagnosed, estimated or dispatched.</p>
+<div class="card" id="planner">
+<div class="steps" aria-hidden="true" style="font:700 11px Arial;letter-spacing:.08em;color:#7fa3b8"><span><b>1</b> Category</span> → <span><b>2</b> Detail</span> → <span><b>3</b> Home</span> → <span><b>4</b> Timing</span> → <span><b>5</b> Name</span> → <span><b>6</b> Review</span></div>
+<fieldset data-step="1"><legend style="font:800 22px Arial">Step 1 — Category</legend>
+<label class="fl">What is this about?<select class="fl" id="p-cat"><option value="">Choose…</option><option>Visible water leak</option><option>Drainage concern</option><option>Water heating issue</option><option>Water quality inquiry</option><option>Fixture installation</option><option>Preventive maintenance</option><option>Commercial service</option><option>Renovation project</option><option>Emergency: active flow / hazard</option></select></label>
+<div class="fbtns"><button data-next="2" type="button" class="on">Continue</button></div></fieldset>
+<fieldset data-step="2" hidden><legend style="font:800 22px Arial">Step 2 — Detail</legend>
+<label class="fl">What are you seeing?<select class="fl" id="p-detail"><option value="">Choose…</option><option>Drip at a fixture</option><option>Water where it should not be</option><option>Slow / gurgling drain</option><option>No hot water</option><option>Strange water taste / color</option><option>New fixture to install</option><option>Planning / maintenance</option></select></label>
+<div class="fbtns"><button data-next="1" type="button">Back</button><button data-next="3" type="button" class="on">Continue</button></div></fieldset>
+<fieldset data-step="3" hidden><legend style="font:800 22px Arial">Step 3 — Home context</legend>
+<label class="fl">Home<select class="fl" id="p-home"><option value="">Choose…</option><option>Single-family</option><option>Condo / townhome</option><option>Small commercial building</option></select></label>
+<div class="fbtns"><button data-next="2" type="button">Back</button><button data-next="4" type="button" class="on">Continue</button></div></fieldset>
+<fieldset data-step="4" hidden><legend style="font:800 22px Arial">Step 4 — Timing</legend>
+<label class="fl">Preference (fiction)<select class="fl" id="p-when"><option value="">Choose…</option><option>As soon as possible (fiction)</option><option>This week (fiction)</option><option>Planning ahead</option></select></label>
+<div class="fbtns"><button data-next="3" type="button">Back</button><button data-next="5" type="button" class="on">Continue</button></div></fieldset>
+<fieldset data-step="5" hidden><legend style="font:800 22px Arial">Step 5 — Name</legend>
+<label class="fl">Name (fictional)<input class="fl" id="p-name" maxlength="60" autocomplete="off" placeholder="e.g. Jordan Ellis"></label>
+<div class="fbtns"><button data-next="4" type="button">Back</button><button data-next="6" type="button" class="on">Review summary</button></div></fieldset>
+<fieldset data-step="6" hidden><legend style="font:800 22px Arial">Step 6 — Review and file</legend>
+<div id="p-out" aria-live="polite"></div><div id="p-safe"></div>
+<div class="fbtns"><button data-next="5" type="button">Back</button><button id="p-submit" type="button" class="on">File sample request</button><button id="p-reset" type="button">Reset</button></div></fieldset>
+</div>
+<h2>Dispatcher desk — synthetic service CRM</h2><div class="card"><p style="font:11px Arial;color:#7fa3b8">SYNTHETIC REQUESTS · URGENCY FLAGGED · THIS BROWSER ONLY · NO DISPATCH · NO MESSAGES</p><table style="width:100%;font:13px Arial;border-collapse:collapse" aria-label="Sample requests"><thead><tr><th style="text-align:left;color:#5ec8e8;font-size:10.5px;letter-spacing:.12em">REQUEST</th><th style="text-align:left;color:#5ec8e8;font-size:10.5px;letter-spacing:.12em">SUMMARY</th><th style="text-align:left;color:#5ec8e8;font-size:10.5px;letter-spacing:.12em">STATUS</th></tr></thead><tbody id="crm"></tbody></table><div class="fbtns"><button id="crm-advance" type="button">Advance desk</button><button id="crm-reset" type="button">Reset desk</button></div></div>
+<div class="rel"><a href="/examples/plumbing/emergency/">emergency</a><a href="/examples/plumbing/faq/">faq</a><a href="/examples/plumbing/areas/">areas</a></div><p style="margin-top:30px"><a class="btn" href="/examples/plumbing/contact/">Request service</a></p></main>
+<footer class="site"><span>Clearflow Plumbing · fictional concept · local-only; nothing submitted, dispatched or charged.</span><nav aria-label="All Clearflow pages"><a href="/examples/plumbing//">Home</a> <a href="/examples/plumbing/residential//">Residential</a> <a href="/examples/plumbing/commercial//">Commercial</a> <a href="/examples/plumbing/emergency//">Emergency</a> <a href="/examples/plumbing/leak-detection//">Leaks</a> <a href="/examples/plumbing/drain-sewer//">Drains</a> <a href="/examples/plumbing/water-heaters//">Heaters</a> <a href="/examples/plumbing/filtration//">Filtration</a> <a href="/examples/plumbing/fixtures//">Fixtures</a> <a href="/examples/plumbing/repiping//">Repiping</a> <a href="/examples/plumbing/kitchen-bath//">Kitchen+Bath</a> <a href="/examples/plumbing/maintenance//">Maintenance</a> <a href="/examples/plumbing/explorer//">Explorer</a> <a href="/examples/plumbing/areas//">Areas</a> <a href="/examples/plumbing/about//">About</a> <a href="/examples/plumbing/resources//">Resources</a> <a href="/examples/plumbing/faq//">FAQ</a> <a href="/examples/plumbing/contact//">Contact</a></nav></footer>
+<script>(function(){var nav=document.getElementById('nav'),m=document.querySelector('.menu-btn');if(m&&nav)m.addEventListener('click',function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));m.textContent=o?'☰':'×';nav.classList.toggle('open',!o);});function pv(id){return (document.getElementById('p-'+id).value||'').trim();}
+function go(n){document.querySelectorAll('#planner fieldset').forEach(function(f){f.hidden=f.dataset.step!=String(n)});}
+document.querySelectorAll('#planner [data-next]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();go(b.dataset.next);});});
+function isEmergency(){var c=pv('cat'),d=pv('detail');return c.indexOf('Emergency')===0||d==='Water where it should not be';}
+document.getElementById('p-cat').addEventListener('change',function(){
+var box=document.getElementById('p-safe');
+if(pv('cat').indexOf('Emergency')===0){box.innerHTML='<div class="warn" role="alert"><b>If water is flowing now:</b> shut the main valve if you safely can, kill power to wet areas, and call a licensed emergency plumber immediately. For gas smells or sewage: leave the area and call emergency services or your utility from safety. This demo cannot dispatch help.</div>';}
+else{box.innerHTML='';}
+});
+function loadC(){try{return JSON.parse(localStorage.getItem('clear_crm')||'[]')}catch(e){return[]}}
+function saveC(d){try{localStorage.setItem('clear_crm',JSON.stringify(d))}catch(e){}}
+var STS=['new','review','scheduling request','assigned','estimate prep','follow-up','completed (sim)'];
+function renderC(){var d=loadC(),tb=document.getElementById('crm');
+tb.innerHTML=d.length?d.map(function(x,i){return '<tr><td><b>CF-'+(900+i*13)+'</b><br>'+x.name+(x.urgent?' <b>· URGENT (sim)</b>':'')+'</td><td>'+x.sum+(x.miss?' <b>· Missing: '+x.miss+'</b>':'')+'</td><td><b>'+STS[Math.min(x.st,6)]+'</b></td></tr>'}).join(''):'<tr><td colspan="3" style="color:#7fa3b8">Desk is empty — complete the planner and file a sample request.</td></tr>';}
+document.getElementById('p-submit').addEventListener('click',function(e){e.preventDefault();
+var c=pv('cat'),d=pv('detail'),h=pv('home'),w=pv('when'),n=pv('name')||'(unnamed)';
+var miss=[];if(!c)miss.push('category');if(!d)miss.push('detail');if(!h)miss.push('home context');if(!w)miss.push('timing');
+var urg=isEmergency();
+var sum=(c||'—')+' · '+(d||'—')+' · '+(h||'—')+' · '+(w||'—');
+document.getElementById('p-out').innerHTML='<b>Summary (not sent, not dispatched):</b> '+sum.replace(/</g,'&lt;')+(miss.length?'<br><b>Missing for a real review: '+miss.join(', ')+'.</b>':'<br>Complete enough for a first review (in fiction).')+(urg?'<br><b>Emergency path:</b> a real request would route to a human immediately — see the <a href="/examples/plumbing/emergency/" style="color:#a0e1f5">emergency guidance</a>.':'');
+var dd=loadC();dd.push({name:n.replace(/</g,'&lt;').slice(0,30),sum:sum.replace(/</g,'&lt;').slice(0,170),miss:miss.join(', '),urgent:urg,st:0});saveC(dd);renderC();});
+document.getElementById('p-reset').addEventListener('click',function(){['cat','detail','home','when','name'].forEach(function(k){document.getElementById('p-'+k).value=''});document.getElementById('p-out').innerHTML='';document.getElementById('p-safe').innerHTML='';go(1);});
+document.getElementById('crm-advance').addEventListener('click',function(){var d=loadC();d.forEach(function(x){if(x.st<6)x.st++});saveC(d);renderC();});
+document.getElementById('crm-reset').addEventListener('click',function(){saveC([]);renderC();});
+renderC();go(1);
+})();</script></body></html>
