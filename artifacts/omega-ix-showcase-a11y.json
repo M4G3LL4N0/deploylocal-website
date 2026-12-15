@@ -1,0 +1,36 @@
+{
+  "checkedAt": "2026-12-15T19:16:00.414Z",
+  "routes": 3,
+  "totalViolations": 2,
+  "results": [
+    {
+      "route": "/industries/hvac/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 15
+        }
+      ],
+      "links": 21
+    },
+    {
+      "route": "/examples/hvac/concepts/concept-a.html",
+      "violations": [],
+      "links": 1
+    },
+    {
+      "route": "/examples/hvac/concepts/concept-b.html",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 3
+        }
+      ],
+      "links": 5
+    }
+  ]
+}

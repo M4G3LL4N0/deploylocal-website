@@ -1,0 +1,24 @@
+{
+  "viewport": "desktop",
+  "capturedAt": "2026-12-15T19:16:03.633Z",
+  "total": 2,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/industries/hvac/",
+      "status": 200,
+      "screenshot": "screenshots/omega-ix/desktop/industries-hvac.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/hvac/maintenance/",
+      "status": 200,
+      "screenshot": "screenshots/omega-ix/desktop/examples-hvac-maintenance.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

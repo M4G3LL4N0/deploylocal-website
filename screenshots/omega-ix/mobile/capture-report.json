@@ -1,0 +1,16 @@
+{
+  "viewport": "mobile",
+  "capturedAt": "2026-12-15T19:16:55.125Z",
+  "total": 1,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/hvac/",
+      "status": 200,
+      "screenshot": "screenshots/omega-ix/mobile/examples-hvac.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}
