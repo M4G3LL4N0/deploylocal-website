@@ -1278,33 +1278,72 @@
       "industry": "restaurants",
       "group": "Hospitality",
       "flagship": true,
-      "creativeThesis": "Cinematic culinary editorial",
+      "creativeThesis": "Neighborhood editorial: readable menu, hours on the door, separate door for big nights",
       "suggestedSignatureInteraction": "Interactive menu and simulated reservations",
       "sourceRevision": null,
-      "creativeReferenceUrls": [],
-      "artDirection": "UNKNOWN",
-      "selectedComponents": [],
-      "componentProvenance": "UNKNOWN",
-      "visualAssets": [],
-      "assetProvenance": "UNKNOWN",
+      "creativeReferenceUrls": [
+        "https://www.elevenmadisonpark.com/",
+        "https://primidigital.com/best-restaurant-websites/",
+        "https://www.scrolltide.co/components"
+      ],
+      "artDirection": "docs/omega/muse/restaurants.md",
+      "selectedComponents": [
+        {
+          "name": "interactive menu explorer (course tabs + dietary filters)",
+          "inspiredBy": "Scrolltide Hover List + shadcn Tabs discipline (instruction only, original code)",
+          "localPath": "site-source/examples/restaurants/index.html",
+          "why": "Readable HTML menu with filters, never a PDF"
+        },
+        {
+          "name": "reservation availability grid + host-book ledger",
+          "inspiredBy": "Scrolltide Neon Stay booking-calendar idea (instruction only, original code)",
+          "localPath": "site-source/examples/restaurants/index.html",
+          "why": "Deterministic sample booking with 9+ escalation and state machine"
+        },
+        {
+          "name": "covers-based value calculator",
+          "inspiredBy": "original",
+          "localPath": "site-source/examples/restaurants/index.html",
+          "why": "Revenue vs contribution vs rescued no-shows vs time, break-even, payback"
+        }
+      ],
+      "componentProvenance": "PASS",
+      "visualAssets": [
+        "assets/omega/flagships/restaurants/hero.webp",
+        "assets/omega/flagships/restaurants/gallery-1..4.webp"
+      ],
+      "assetProvenance": "PASS (recovered OMEGA IV deployment; inspected 2026-12-15)",
       "websiteRoutes": [
         "/industries/restaurants/",
-        "/examples/restaurants/"
+        "/examples/restaurants/",
+        "/examples/restaurants/menu/",
+        "/examples/restaurants/reservations/",
+        "/examples/restaurants/private-events/",
+        "/examples/restaurants/catering/",
+        "/examples/restaurants/our-story/",
+        "/examples/restaurants/visit/",
+        "/examples/restaurants/contact/"
       ],
-      "sourceReconstruction": "PARTIAL",
-      "desktopScreenshot": "PARTIAL",
-      "mobileScreenshot": "UNKNOWN",
-      "motionScreenshots": "UNKNOWN",
-      "interactionTests": "UNKNOWN",
-      "accessibility": "UNKNOWN",
-      "performance": "UNKNOWN",
-      "automationDemo": "UNKNOWN",
-      "financialCalculator": "UNKNOWN",
+      "sourceReconstruction": "PASS",
+      "desktopScreenshot": "PASS",
+      "mobileScreenshot": "PASS",
+      "motionScreenshots": "PASS",
+      "interactionTests": "PASS (menu filters, reservation flow, 9+ routing, host advance, calculator; 0 JS errors)",
+      "accessibility": "PASS (axe 0 across 8 routes + showcase + 2 concepts)",
+      "performance": "PASS (0 console errors; 320-1920 zero overflow; system font stack, no external requests)",
+      "automationDemo": "PASS (sample booking + host book, deterministic, reset)",
+      "financialCalculator": "PASS (9 inputs, verified recompute)",
       "portfolioPreview": "PASS",
       "creativeScore": null,
-      "reviewerEvidence": "UNKNOWN",
+      "reviewerEvidence": "screenshots/omega-x/, artifacts/omega-x-restaurants-a11y.json, artifacts/omega-x-showcase-a11y.json",
       "requiredCorrections": [],
-      "revisionHistory": [],
+      "revisionHistory": [
+        {
+          "rev": "omega-x-02",
+          "note": "Concept-A flagship rebuild: 8 pages, reservation demo + host book, calculator, rebuilt showcase",
+          "evidence": "rendered captures + axe + interaction tests"
+        }
+      ],
       "previewDeployment": null,
       "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"

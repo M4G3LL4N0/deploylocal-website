@@ -1,0 +1,32 @@
+{
+  "viewport": "desktop",
+  "capturedAt": "2026-12-15T19:32:53.874Z",
+  "total": 3,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/restaurants/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x/desktop/examples-restaurants.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/restaurants/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x/desktop/industries-restaurants.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/restaurants/menu/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x/desktop/examples-restaurants-menu.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}
