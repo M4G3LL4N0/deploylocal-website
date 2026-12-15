@@ -1,0 +1,19 @@
+# OMEGA X HANDOFF — running record
+
+## Program
+48 individually commissioned demonstration websites. No bulk generation, no shared visual templates, absolute deployment freeze (no Vercel/Cloudflare deploys, no main merges, no production changes). GPT Work handles agency platform + backend after all 48.
+
+## Branches
+- Portfolio integration: `integration/omega-vii` @ `7a01cae` (remote verified; untouched this phase).
+- Creative branches (isolated, one per industry):
+  - `omega-ix-apex-climate` @ `c344c0a` — 01 HVAC, built, **acceptance PENDING**.
+  - `omega-x-02-restaurants` @ `779e60b` — 02 Restaurants, built, **acceptance PENDING**.
+
+## Queue
+Machine state: `docs/omega/OMEGA_X_PRODUCTION_QUEUE.json`. Next assignment: **03 Remodeling (Forma Studio)** — do not start until the founder clears the review gate (HVAC and/or Restaurants acceptance).
+
+## Per-industry package (each branch)
+Concepts + captures, full site, automation + calculator, rebuilt showcase, manifest row, provenance note, test evidence, commit + push + ls-remote verification.
+
+## Evidence locations (this Mac worktree; PNGs gitignored by repo policy)
+`~/deploylocal-muse-worktree/screenshots/omega-ix/` (HVAC) and `screenshots/omega-x/` (concepts + restaurants); axe/interaction artifacts in `artifacts/` (committed).
