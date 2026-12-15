@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-12-15T04:01:06.467Z",
+  "ready": false,
+  "checks": [
+    {
+      "name": "manifest covers 48 industries",
+      "ok": true,
+      "detail": "48/48"
+    },
+    {
+      "name": "desktop captures exist",
+      "ok": true,
+      "detail": "16 routes, 0 failed"
+    },
+    {
+      "name": "mobile captures exist",
+      "ok": true,
+      "detail": "16 routes, 0 failed"
+    },
+    {
+      "name": "route validation",
+      "ok": false,
+      "detail": "108 dead links, 0 metadata issues"
+    },
+    {
+      "name": "48/48 desktop full-page captures",
+      "ok": false,
+      "detail": "16/103 deployed routes"
+    },
+    {
+      "name": "48/48 mobile full-page captures",
+      "ok": false,
+      "detail": "16/103 deployed routes"
+    },
+    {
+      "name": "source reconstruction complete",
+      "ok": false,
+      "detail": "production source not recovered"
+    },
+    {
+      "name": "independent creative approval",
+      "ok": false,
+      "detail": "no independent reviewer available in this session"
+    },
+    {
+      "name": "privacy and terms routes resolve",
+      "ok": false,
+      "detail": "/privacy and /terms return 404 in production"
+    }
+  ]
+}

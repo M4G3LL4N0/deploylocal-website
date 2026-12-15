@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-14",
+  "reviewer": "OpenCode / SubQ Savant 1.4 Free (single agent; no independent council available in this session)",
+  "resources": [
+    {
+      "name": "scrolltide-ai-studio",
+      "source": "https://github.com/scrolltide/ai-studio-skill",
+      "owner": "Scrolltide",
+      "revision": "main @ 2026-12-14 clone",
+      "license": "MIT (instructions); library builds All rights reserved",
+      "commercialUse": true,
+      "sourceRedistribution": "instructions yes; library builds no",
+      "dependencies": "none for instructions; upstream tools/*.mjs use Node",
+      "networkBehavior": "library builds download assets at use time; not used here",
+      "installedAs": ".opencode/skills/_vendor/scrolltide/scrolltide-ai-studio",
+      "notes": "Excluded library/*.md except INDEX.md."
+    },
+    {
+      "name": "scrolltide-shaders",
+      "source": "https://github.com/scrolltide/shaders-skill",
+      "owner": "Scrolltide",
+      "revision": "main @ 2026-12-14 clone",
+      "license": "MIT",
+      "commercialUse": true,
+      "sourceRedistribution": true,
+      "installedAs": ".opencode/skills/_vendor/scrolltide/scrolltide-shaders"
+    },
+    {
+      "name": "scrolltide-components",
+      "source": "https://github.com/scrolltide/components-skill",
+      "owner": "Scrolltide",
+      "revision": "main @ 2026-12-14 clone",
+      "license": "MIT",
+      "commercialUse": true,
+      "sourceRedistribution": true,
+      "installedAs": ".opencode/skills/_vendor/scrolltide/scrolltide-components"
+    },
+    {
+      "name": "scrolltide-sections",
+      "source": "https://github.com/scrolltide/sections-skill",
+      "owner": "Scrolltide",
+      "revision": "main @ 2026-12-14 clone",
+      "license": "MIT (instructions); drop-a-line build All rights reserved",
+      "commercialUse": true,
+      "sourceRedistribution": "instructions yes; drop-a-line build no",
+      "installedAs": ".opencode/skills/_vendor/scrolltide/scrolltide-sections",
+      "notes": "Excluded library/drop-a-line.md."
+    },
+    {
+      "name": "scrolltide-ui",
+      "source": "https://github.com/scrolltide/ui-skill",
+      "owner": "Scrolltide",
+      "revision": "main @ 2026-12-14 clone",
+      "license": "MIT",
+      "commercialUse": true,
+      "sourceRedistribution": true,
+      "installedAs": ".opencode/skills/_vendor/scrolltide/scrolltide-ui"
+    },
+    {
+      "name": "deploylocal-website",
+      "source": "https://github.com/M4G3LL4N0/deploylocal-website",
+      "owner": "NOAERTH / M4G3LL4N0",
+      "revision": "d794795",
+      "license": "private project",
+      "installedAs": "site/"
+    },
+    {
+      "name": "deploylocal",
+      "source": "https://github.com/M4G3LL4N0/deploylocal",
+      "owner": "NOAERTH / M4G3LL4N0",
+      "revision": "81567bf",
+      "license": "private project",
+      "notes": "Next.js sales/outreach app (Stripe, Supabase). Not the static public site."
+    },
+    {
+      "name": "playwright",
+      "source": "https://github.com/microsoft/playwright",
+      "license": "Apache-2.0",
+      "installedAs": "node_modules/playwright",
+      "notes": "Browser automation used for deterministic capture."
+    }
+  ],
+  "notEnabled": [
+    {
+      "name": "frontend-inspo-mcp",
+      "source": "https://github.com/notsointresting/frontend-inspo-mcp",
+      "reason": "Not enabled: source/permissions not reviewed in this session; MCP servers receive workspace context."
+    }
+  ]
+}

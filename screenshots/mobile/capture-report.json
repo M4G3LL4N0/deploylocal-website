@@ -1,0 +1,142 @@
+{
+  "viewport": "mobile",
+  "capturedAt": "2026-12-15T04:00:19.704Z",
+  "total": 16,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/home.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [
+        "Blocked script execution in 'http://127.0.0.1:4173/examples/hvac/' because the document's frame is sandboxed and the 'allow-scripts' permission is not set.",
+        "Blocked script execution in 'http://127.0.0.1:4173/examples/restaurants/' because the document's frame is sandboxed and the 'allow-scripts' permission is not set.",
+        "Blocked script execution in 'http://127.0.0.1:4173/examples/law-firms/' because the document's frame is sandboxed and the 'allow-scripts' permission is not set."
+      ],
+      "pageErrors": []
+    },
+    {
+      "route": "/portfolio/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/portfolio.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "pageErrors": []
+    },
+    {
+      "route": "/pricing/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/pricing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/automation-lab/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/automation-lab.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/remodeling/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-remodeling.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/hvac/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-hvac.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-detailing/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-auto-detailing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/restaurants/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-restaurants.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/med-spas/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-med-spas.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/accounting/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/examples-accounting.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/remodeling/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-remodeling.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/hvac/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-hvac.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/auto-detailing/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-auto-detailing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/restaurants/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-restaurants.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/med-spas/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-med-spas.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/accounting/",
+      "status": 200,
+      "screenshot": "screenshots/mobile/industries-accounting.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

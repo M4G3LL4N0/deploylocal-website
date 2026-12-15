@@ -1,0 +1,440 @@
+{
+  "checkedAt": "2026-12-15T04:00:27.632Z",
+  "pages": 109,
+  "deadLinks": [
+    {
+      "page": "automation-lab/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "automation-lab/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "help/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "help/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/accounting/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/accounting/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/appliance-repair/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/appliance-repair/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/architecture/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/architecture/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/auto-detailing/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/auto-detailing/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/auto-repair/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/auto-repair/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/barbershops/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/barbershops/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/catering/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/catering/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/cleaning/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/cleaning/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/coffee-shops/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/coffee-shops/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/commercial-construction/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/commercial-construction/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/dentistry/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/dentistry/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/dog-training/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/dog-training/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/e-commerce/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/e-commerce/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/electrical/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/electrical/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/fitness/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/fitness/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/flooring/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/flooring/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/garage-doors/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/garage-doors/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/hair-salons/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/hair-salons/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/handyman/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/handyman/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/hvac/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/hvac/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/independent-hotels/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/independent-hotels/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/insurance/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/insurance/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/landscaping/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/landscaping/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/laundromats/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/laundromats/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/law-firms/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/law-firms/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/locksmith/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/locksmith/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/med-spas/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/med-spas/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/mobile-mechanics/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/mobile-mechanics/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/moving/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/moving/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/nail-salons/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/nail-salons/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/painting/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/painting/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/pest-control/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/pest-control/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/pet-grooming/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/pet-grooming/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/photography/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/photography/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/plumbing/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/plumbing/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/pool-services/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/pool-services/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/property-management/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/property-management/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/real-estate/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/real-estate/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/remodeling/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/remodeling/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/restaurants/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/restaurants/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/retail/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/retail/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/roofing/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/roofing/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/solar-installation/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/solar-installation/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/staffing/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/staffing/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/towing/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/towing/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/vacation-rentals/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/vacation-rentals/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/veterinary-practices/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/veterinary-practices/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "industries/wedding-venues/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "industries/wedding-venues/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "portfolio/index.html",
+      "target": "/privacy"
+    },
+    {
+      "page": "portfolio/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "pricing/index.html",
+      "target": "/terms"
+    },
+    {
+      "page": "pricing/index.html",
+      "target": "/privacy"
+    }
+  ],
+  "metadataIssues": [],
+  "pass": false
+}
