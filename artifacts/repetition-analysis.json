@@ -1,0 +1,1069 @@
+{
+  "analyzedAt": "2026-12-14",
+  "method": "Jaccard similarity over ordered top-level section signatures; shared stylesheets; heading counts",
+  "exampleCount": 48,
+  "highSimilarityPairs_ge_0.8": 152,
+  "topSimilarPairs": [
+    {
+      "a": "accounting",
+      "b": "dentistry",
+      "similarity": 1.0
+    },
+    {
+      "a": "accounting",
+      "b": "e-commerce",
+      "similarity": 1.0
+    },
+    {
+      "a": "accounting",
+      "b": "insurance",
+      "similarity": 1.0
+    },
+    {
+      "a": "accounting",
+      "b": "law-firms",
+      "similarity": 1.0
+    },
+    {
+      "a": "accounting",
+      "b": "retail",
+      "similarity": 1.0
+    },
+    {
+      "a": "accounting",
+      "b": "staffing",
+      "similarity": 1.0
+    },
+    {
+      "a": "accounting",
+      "b": "veterinary-practices",
+      "similarity": 1.0
+    },
+    {
+      "a": "appliance-repair",
+      "b": "architecture",
+      "similarity": 1.0
+    },
+    {
+      "a": "appliance-repair",
+      "b": "commercial-construction",
+      "similarity": 1.0
+    },
+    {
+      "a": "appliance-repair",
+      "b": "flooring",
+      "similarity": 1.0
+    },
+    {
+      "a": "appliance-repair",
+      "b": "handyman",
+      "similarity": 1.0
+    },
+    {
+      "a": "appliance-repair",
+      "b": "locksmith",
+      "similarity": 1.0
+    },
+    {
+      "a": "appliance-repair",
+      "b": "painting",
+      "similarity": 1.0
+    },
+    {
+      "a": "appliance-repair",
+      "b": "pool-services",
+      "similarity": 1.0
+    },
+    {
+      "a": "architecture",
+      "b": "commercial-construction",
+      "similarity": 1.0
+    },
+    {
+      "a": "architecture",
+      "b": "flooring",
+      "similarity": 1.0
+    },
+    {
+      "a": "architecture",
+      "b": "handyman",
+      "similarity": 1.0
+    },
+    {
+      "a": "architecture",
+      "b": "locksmith",
+      "similarity": 1.0
+    },
+    {
+      "a": "architecture",
+      "b": "painting",
+      "similarity": 1.0
+    },
+    {
+      "a": "architecture",
+      "b": "pool-services",
+      "similarity": 1.0
+    },
+    {
+      "a": "auto-detailing",
+      "b": "auto-repair",
+      "similarity": 1.0
+    },
+    {
+      "a": "auto-detailing",
+      "b": "mobile-mechanics",
+      "similarity": 1.0
+    },
+    {
+      "a": "auto-detailing",
+      "b": "solar-installation",
+      "similarity": 1.0
+    },
+    {
+      "a": "auto-repair",
+      "b": "mobile-mechanics",
+      "similarity": 1.0
+    },
+    {
+      "a": "auto-repair",
+      "b": "solar-installation",
+      "similarity": 1.0
+    }
+  ],
+  "sharedStylesheets": [],
+  "perIndustry": {
+    "accounting": {
+      "sections": [
+        "header",
+        "nav#nav",
+        "main#top",
+        "section.hero",
+        "div.hero-art",
+        "section.content#services",
+        "section.content#approach",
+        "section.content#sample",
+        "div.panel",
+        "section.content",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "See the shape of your business."
+      ],
+      "headingCount": 5,
+      "images": 0
+    },
+    "appliance-repair": {
+      "sections": [
+        "header",
+        "nav#main-nav",
+        "main",
+        "section.hero",
+        "div.hero-copy",
+        "section.section#services",
+        "section.section#approach",
+        "section.section#sample",
+        "section.section",
+        "footer.footer"
+      ],
+      "css": [],
+      "h1": [
+        "Get the kitchen back in rhythm."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "architecture": {
+      "sections": [
+        "header",
+        "nav#main-nav",
+        "main",
+        "section.hero",
+        "div.hero-copy",
+        "section.section#services",
+        "section.section#approach",
+        "section.section#sample",
+        "section.section",
+        "footer.footer"
+      ],
+      "css": [],
+      "h1": [
+        "Space shaped around real life."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "auto-detailing": {
+      "sections": [
+        "header",
+        "nav",
+        "main",
+        "section.hero",
+        "section.section#services",
+        "section.section#process",
+        "section.section#sample",
+        "section.section",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "A finish worth slowing down for."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "auto-repair": {
+      "sections": [
+        "header",
+        "nav",
+        "main",
+        "section.hero",
+        "section.section#services",
+        "section.section#process",
+        "section.section#sample",
+        "section.section",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "Good care for the miles ahead."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "barbershops": {
+      "sections": [
+        "header",
+        "nav#nav",
+        "main#top",
+        "section.hero",
+        "section#services",
+        "section.feature-band#experience",
+        "section#sample",
+        "section",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "A good cut. A familiar place."
+      ],
+      "headingCount": 5,
+      "images": 0
+    },
+    "catering": {
+      "sections": [
+        "header",
+        "nav#nav",
+        "main#top",
+        "section.hero",
+        "section.section#offer",
+        "section.band#experience",
+        "section.last",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "A table that brings everyone in."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "cleaning": {
+      "sections": [
+        "header",
+        "nav#site-nav",
+        "main",
+        "section.hero",
+        "div.hero-copy",
+        "section.section#services",
+        "section.section#process",
+        "section.section#try",
+        "section.section",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "Come home to clear space."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "coffee-shops": {
+      "sections": [
+        "header",
+        "nav#nav",
+        "main#top",
+        "section.hero",
+        "section.section#offer",
+        "section.band#experience",
+        "section.last",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "A good start close by."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "commercial-construction": {
+      "sections": [
+        "header",
+        "nav#main-nav",
+        "main",
+        "section.hero",
+        "div.hero-copy",
+        "section.section#services",
+        "section.section#approach",
+        "section.section#sample",
+        "section.section",
+        "footer.footer"
+      ],
+      "css": [],
+      "h1": [
+        "Built for the work ahead."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "dentistry": {
+      "sections": [
+        "header",
+        "nav#nav",
+        "main#top",
+        "section.hero",
+        "div.hero-art",
+        "section.content#services",
+        "section.content#approach",
+        "section.content#sample",
+        "div.panel",
+        "section.content",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "A more considered dental visit."
+      ],
+      "headingCount": 5,
+      "images": 0
+    },
+    "dog-training": {
+      "sections": [
+        "header",
+        "nav#nav",
+        "main#top",
+        "section.hero",
+        "section#offer",
+        "section.band#approach",
+        "section#sample",
+        "section",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "Better days, built together."
+      ],
+      "headingCount": 5,
+      "images": 0
+    },
+    "e-commerce": {
+      "sections": [
+        "header",
+        "nav#nav",
+        "main#top",
+        "section.hero",
+        "div.hero-art",
+        "section.content#services",
+        "section.content#approach",
+        "section.content#sample",
+        "div.panel",
+        "section.content",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "A thoughtful shop, wherever you are."
+      ],
+      "headingCount": 5,
+      "images": 0
+    },
+    "electrical": {
+      "sections": [
+        "header",
+        "nav",
+        "main",
+        "section.hero",
+        "section.section#services",
+        "section.section#approach",
+        "section.section#sample",
+        "section.section",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "Powering the next thing."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "fitness": {
+      "sections": [
+        "header",
+        "nav#nav",
+        "main#top",
+        "section.hero",
+        "section#services",
+        "section.feature-band#experience",
+        "section#sample",
+        "section",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "Find your way into a stronger routine."
+      ],
+      "headingCount": 5,
+      "images": 0
+    },
+    "flooring": {
+      "sections": [
+        "header",
+        "nav#main-nav",
+        "main",
+        "section.hero",
+        "div.hero-copy",
+        "section.section#services",
+        "section.section#approach",
+        "section.section#sample",
+        "section.section",
+        "footer.footer"
+      ],
+      "css": [],
+      "h1": [
+        "Start with what\u2019s underfoot."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "garage-doors": {
+      "sections": [
+        "header",
+        "nav#nav-main",
+        "main",
+        "section.hero",
+        "section.section#services",
+        "section.section#process",
+        "section.section#sample",
+        "section.section",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "A smoother way in and out."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "hair-salons": {
+      "sections": [
+        "header",
+        "nav#nav",
+        "main#top",
+        "section.hero",
+        "section#offer",
+        "section.band#approach",
+        "section#sample",
+        "section",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "Good hair starts with a good conversation."
+      ],
+      "headingCount": 5,
+      "images": 0
+    },
+    "handyman": {
+      "sections": [
+        "header",
+        "nav#main-nav",
+        "main",
+        "section.hero",
+        "div.hero-copy",
+        "section.section#services",
+        "section.section#approach",
+        "section.section#sample",
+        "section.section",
+        "footer.footer"
+      ],
+      "css": [],
+      "h1": [
+        "The small fixes that make home feel right."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "hvac": {
+      "sections": [
+        "header",
+        "nav",
+        "main",
+        "section.hero",
+        "section.section#services",
+        "section.section#approach",
+        "section.section#sample",
+        "section.section",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "Comfort, tuned to your home."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "independent-hotels": {
+      "sections": [
+        "header",
+        "nav#nav",
+        "main#top",
+        "section.hero",
+        "section.section#offer",
+        "section.band#experience",
+        "section.last",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "A stay with a sense of place."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "insurance": {
+      "sections": [
+        "header",
+        "nav#nav",
+        "main#top",
+        "section.hero",
+        "div.hero-art",
+        "section.content#services",
+        "section.content#approach",
+        "section.content#sample",
+        "div.panel",
+        "section.content",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "Coverage starts with the right questions."
+      ],
+      "headingCount": 5,
+      "images": 0
+    },
+    "landscaping": {
+      "sections": [
+        "header",
+        "nav#nav-main",
+        "main",
+        "section.hero",
+        "section.section#services",
+        "section.section#process",
+        "section.section#sample",
+        "section.section",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "A little more room to breathe."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "laundromats": {
+      "sections": [
+        "header",
+        "nav#site-nav",
+        "main",
+        "section.hero",
+        "div.hero-copy",
+        "section.section#services",
+        "section.section#process",
+        "section.section#try",
+        "section.section",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "Laundry day, made lighter."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "law-firms": {
+      "sections": [
+        "header",
+        "nav#nav",
+        "main#top",
+        "section.hero",
+        "div.hero-art",
+        "section.content#services",
+        "section.content#approach",
+        "section.content#sample",
+        "div.panel",
+        "section.content",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "A considered first conversation."
+      ],
+      "headingCount": 5,
+      "images": 0
+    },
+    "locksmith": {
+      "sections": [
+        "header",
+        "nav#main-nav",
+        "main",
+        "section.hero",
+        "div.hero-copy",
+        "section.section#services",
+        "section.section#approach",
+        "section.section#sample",
+        "section.section",
+        "footer.footer"
+      ],
+      "css": [],
+      "h1": [
+        "A little peace of mind, right on time."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "med-spas": {
+      "sections": [
+        "header",
+        "nav#nav",
+        "main#top",
+        "section.hero",
+        "section#offer",
+        "section.band#approach",
+        "section#sample",
+        "section",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "Thoughtful care, with you in control."
+      ],
+      "headingCount": 5,
+      "images": 0
+    },
+    "mobile-mechanics": {
+      "sections": [
+        "header",
+        "nav",
+        "main",
+        "section.hero",
+        "section.section#services",
+        "section.section#process",
+        "section.section#sample",
+        "section.section",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "Skilled service, wherever you\u2019re parked."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "moving": {
+      "sections": [
+        "header",
+        "nav#site-nav",
+        "main",
+        "section.hero",
+        "div.hero-copy",
+        "section.section#services",
+        "section.section#process",
+        "section.section#try",
+        "section.section",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "A move with fewer loose ends."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "nail-salons": {
+      "sections": [
+        "header",
+        "nav#nav",
+        "main#top",
+        "section.hero",
+        "section#services",
+        "section.feature-band#experience",
+        "section#sample",
+        "section",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "Color and care, on your terms."
+      ],
+      "headingCount": 5,
+      "images": 0
+    },
+    "painting": {
+      "sections": [
+        "header",
+        "nav#main-nav",
+        "main",
+        "section.hero",
+        "div.hero-copy",
+        "section.section#services",
+        "section.section#approach",
+        "section.section#sample",
+        "section.section",
+        "footer.footer"
+      ],
+      "css": [],
+      "h1": [
+        "Color, with a clear plan."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "pest-control": {
+      "sections": [
+        "header",
+        "nav#nav-main",
+        "main",
+        "section.hero",
+        "section.section#services",
+        "section.section#process",
+        "section.section#sample",
+        "section.section",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "Know what\u2019s moving in."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "pet-grooming": {
+      "sections": [
+        "header",
+        "nav#nav",
+        "main#top",
+        "section.hero",
+        "section#offer",
+        "section.band#approach",
+        "section#sample",
+        "section",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "A good day for a fresh start."
+      ],
+      "headingCount": 5,
+      "images": 0
+    },
+    "photography": {
+      "sections": [
+        "header",
+        "nav#nav",
+        "main#top",
+        "section.hero",
+        "section#services",
+        "section.feature-band#experience",
+        "section#sample",
+        "section",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "Keep the feeling, not just the date."
+      ],
+      "headingCount": 5,
+      "images": 0
+    },
+    "plumbing": {
+      "sections": [
+        "header",
+        "nav",
+        "main",
+        "section.hero",
+        "section.section#services",
+        "section.section#approach",
+        "section.section#sample",
+        "section.section",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "Good work. Clear answers."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "pool-services": {
+      "sections": [
+        "header",
+        "nav#main-nav",
+        "main",
+        "section.hero",
+        "div.hero-copy",
+        "section.section#services",
+        "section.section#approach",
+        "section.section#sample",
+        "section.section",
+        "footer.footer"
+      ],
+      "css": [],
+      "h1": [
+        "Make the water the easy part."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "property-management": {
+      "sections": [
+        "header",
+        "nav#nav",
+        "main#top",
+        "section.hero",
+        "section.section#offer",
+        "section.band#experience",
+        "section.last",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "Good places well looked after."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "real-estate": {
+      "sections": [
+        "header",
+        "nav#nav",
+        "main#top",
+        "section.hero",
+        "section.section#offer",
+        "section.band#experience",
+        "section.last",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "A better way to find your next place."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "remodeling": {
+      "sections": [
+        "header",
+        "nav#nav-main",
+        "main",
+        "section.hero",
+        "section.section#services",
+        "section.section#process",
+        "section.section#sample",
+        "section.section",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "Make room for better living."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "restaurants": {
+      "sections": [
+        "header",
+        "nav#nav",
+        "main#top",
+        "section.hero",
+        "section.section#offer",
+        "section.band#experience",
+        "section.last",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "Pull up a chair."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "retail": {
+      "sections": [
+        "header",
+        "nav#nav",
+        "main#top",
+        "section.hero",
+        "div.hero-art",
+        "section.content#services",
+        "section.content#approach",
+        "section.content#sample",
+        "div.panel",
+        "section.content",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "Useful things, chosen with care."
+      ],
+      "headingCount": 5,
+      "images": 0
+    },
+    "roofing": {
+      "sections": [
+        "header",
+        "nav",
+        "main",
+        "section.hero",
+        "section.section#services",
+        "section.section#approach",
+        "section.section#sample",
+        "section.section",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "A roof built for the long view."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "solar-installation": {
+      "sections": [
+        "header",
+        "nav",
+        "main",
+        "section.hero",
+        "section.section#services",
+        "section.section#process",
+        "section.section#sample",
+        "section.section",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "A clearer view of your energy options."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "staffing": {
+      "sections": [
+        "header",
+        "nav#nav",
+        "main#top",
+        "section.hero",
+        "div.hero-art",
+        "section.content#services",
+        "section.content#approach",
+        "section.content#sample",
+        "div.panel",
+        "section.content",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "Good work starts with the right match."
+      ],
+      "headingCount": 5,
+      "images": 0
+    },
+    "towing": {
+      "sections": [
+        "header",
+        "nav#site-nav",
+        "main",
+        "section.hero",
+        "div.hero-copy",
+        "section.section#services",
+        "section.section#process",
+        "section.section#try",
+        "section.section",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "A steady hand on a hard day."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "vacation-rentals": {
+      "sections": [
+        "header",
+        "nav#nav",
+        "main#top",
+        "section.hero",
+        "section.section#offer",
+        "section.band#experience",
+        "section.last",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "Find your own pace away."
+      ],
+      "headingCount": 8,
+      "images": 0
+    },
+    "veterinary-practices": {
+      "sections": [
+        "header",
+        "nav#nav",
+        "main#top",
+        "section.hero",
+        "div.hero-art",
+        "section.content#services",
+        "section.content#approach",
+        "section.content#sample",
+        "div.panel",
+        "section.content",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "Care for every kind of family member."
+      ],
+      "headingCount": 5,
+      "images": 0
+    },
+    "wedding-venues": {
+      "sections": [
+        "header",
+        "nav#nav",
+        "main#top",
+        "section.hero",
+        "section.section#offer",
+        "section.band#experience",
+        "section.last",
+        "footer"
+      ],
+      "css": [],
+      "h1": [
+        "A place for the day you\u2019ll remember."
+      ],
+      "headingCount": 8,
+      "images": 0
+    }
+  },
+  "note": "Structural similarity is a screen, not a verdict. Confirm with rendered contact sheets."
+}

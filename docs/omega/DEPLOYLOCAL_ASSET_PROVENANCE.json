@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-14",
+  "assets": [
+    {
+      "id": "recovered-public-site",
+      "type": "deployed HTML/CSS/JS/imagery",
+      "source": "https://www.deploylocal.app",
+      "owner": "DeployLocal / NOAERTH",
+      "license": "owned",
+      "commercialUse": true,
+      "localPath": "site-recovered/",
+      "notes": "Recovered from production. Contains DeployLocal-owned imagery and fonts loaded from Google Fonts (DM Sans, Manrope - SIL OFL)."
+    }
+  ],
+  "thirdPartyFonts": [
+    { "family": "DM Sans", "license": "SIL Open Font License 1.1", "delivery": "Google Fonts CDN (external runtime dependency)" },
+    { "family": "Manrope", "license": "SIL Open Font License 1.1", "delivery": "Google Fonts CDN (external runtime dependency)" }
+  ],
+  "pending": "New industry imagery has not been produced yet. Every future asset must be added here with source and licence before use."
+}

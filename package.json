@@ -5,13 +5,20 @@
   "description": "DeployLocal OMEGA VI creative production workspace",
   "scripts": {
     "serve:recovered": "python3 -m http.server 4173 --directory site-recovered",
-    "capture:desktop": "node tools/capture.mjs --viewport desktop",
-    "capture:mobile": "node tools/capture.mjs --viewport mobile",
+    "capture:desktop": "node tools/capture.mjs --viewport desktop --routes all",
+    "capture:mobile": "node tools/capture.mjs --viewport mobile --routes all",
     "capture:contact-sheets": "node tools/contact_sheets.mjs",
     "validate:routes": "node tools/validate_routes.mjs",
-    "audit:release": "node tools/audit_release.mjs"
+    "audit:release": "node tools/audit_release.mjs",
+    "analyze:repetition": "python3 tools/analyze_repetition.py",
+    "build:manifest": "python3 tools/build_manifest.py",
+    "mirror:site": "python3 tools/mirror_site.py",
+    "vendor:skills": "bash tools/vendor_scrolltide_skills.sh /tmp/skillrev",
+    "test:accessibility": "node tools/test_pages.mjs --routes all",
+    "test:accessibility:flagship": "node tools/test_pages.mjs --routes flagship"
   },
-  "dependencies": {
+  "devDependencies": {
+    "axe-core": "^4.14.1",
     "playwright": "^1.66.0"
   }
 }

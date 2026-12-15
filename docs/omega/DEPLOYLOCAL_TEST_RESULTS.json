@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-14",
+  "results": {
+    "mirror": { "status": "PASS", "detail": "103 sitemap routes; 165 resources; /privacy and /terms returned 404 in production" },
+    "playwrightLaunch": { "status": "PASS", "detail": "Chromium headless shell 160.0.8195.19" },
+    "desktopCaptures": { "status": "PARTIAL", "artifact": "screenshots/desktop/capture-report.json" },
+    "mobileCaptures": { "status": "PARTIAL", "artifact": "screenshots/mobile/capture-report.json" },
+    "routeValidation": { "status": "FAIL", "artifact": "artifacts/route-validation.json", "detail": "108 dead references to /privacy and /terms (54 pages each)" },
+    "repetitionAnalysis": { "status": "FAIL", "artifact": "artifacts/repetition-analysis.json", "detail": "152 pairs >= 0.8 structural similarity" },
+    "accessibility": { "status": "UNKNOWN", "detail": "not yet run" },
+    "performance": { "status": "UNKNOWN", "detail": "Lighthouse not yet run" },
+    "interactionTests": { "status": "UNKNOWN", "detail": "not yet implemented" },
+    "releaseAudit": { "status": "FAIL", "artifact": "artifacts/release-audit.json", "detail": "release not ready" }
+  }
+}

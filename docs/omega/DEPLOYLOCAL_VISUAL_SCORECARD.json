@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-14",
+  "rubric": {
+    "visualArtDirection": 20,
+    "compositionAndLayout": 15,
+    "brandOriginality": 15,
+    "typographyAndReadability": 10,
+    "photographyAndGraphics": 10,
+    "responsiveExperience": 10,
+    "functionalityAndConversion": 10,
+    "motionAndInteraction": 5,
+    "accessibilityAndPerformance": 5,
+    "total": 100,
+    "publicationTarget": 90,
+    "flagshipTarget": 95
+  },
+  "scores": [],
+  "scoringStatus": "UNVERIFIED",
+  "reason": "No industry has rendered evidence reviewed against its reference board yet. Scores are only recorded with an evidence path and specific observations; none are invented.",
+  "requiredReviewer": "vision-capable independent reviewer",
+  "evidenceAvailable": "screenshots/desktop + screenshots/mobile full-page captures (see capture-report.json)"
+}

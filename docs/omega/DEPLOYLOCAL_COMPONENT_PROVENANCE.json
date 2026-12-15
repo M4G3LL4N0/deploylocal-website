@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-14",
+  "components": [],
+  "vendoredInstructionSets": [
+    { "name": "scrolltide-ai-studio", "license": "MIT", "path": ".opencode/skills/_vendor/scrolltide/scrolltide-ai-studio" },
+    { "name": "scrolltide-shaders", "license": "MIT", "path": ".opencode/skills/_vendor/scrolltide/scrolltide-shaders" },
+    { "name": "scrolltide-components", "license": "MIT", "path": ".opencode/skills/_vendor/scrolltide/scrolltide-components" },
+    { "name": "scrolltide-sections", "license": "MIT", "path": ".opencode/skills/_vendor/scrolltide/scrolltide-sections" },
+    { "name": "scrolltide-ui", "license": "MIT", "path": ".opencode/skills/_vendor/scrolltide/scrolltide-ui" }
+  ],
+  "notes": "No premium UI components have been selected for any industry yet. Entries are added only after licence verification and actual integration."
+}
