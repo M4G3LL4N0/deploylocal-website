@@ -270,33 +270,103 @@
       "industry": "remodeling",
       "group": "Home services",
       "flagship": true,
-      "creativeThesis": "Luxury editorial",
+      "creativeThesis": "Material & Light: limestone, oak and sun \u2014 one studio from sketch to walkthrough",
       "suggestedSignatureInteraction": "Cinematic project imagery and transformation gallery",
       "sourceRevision": null,
-      "creativeReferenceUrls": [],
-      "artDirection": "UNKNOWN",
-      "selectedComponents": [],
-      "componentProvenance": "UNKNOWN",
-      "visualAssets": [],
-      "assetProvenance": "UNKNOWN",
+      "creativeReferenceUrls": [
+        "https://pipelineon.com/blog/best-remodeling-websites",
+        "https://60fps.design/",
+        "https://www.scrolltide.co/components",
+        "https://ui.aceternity.com/components",
+        "https://magicui.design/docs/components",
+        "https://reactbits.dev/",
+        "https://tympanus.net/codrops/"
+      ],
+      "artDirection": "docs/omega/muse/remodeling.md",
+      "selectedComponents": [
+        {
+          "name": "filterable project portfolio + documented studies",
+          "inspiredBy": "PipelineOn room-portfolio pattern; original code",
+          "localPath": "site-source/examples/remodeling/projects/index.html",
+          "why": "Problem, scope, what stayed per project"
+        },
+        {
+          "name": "transformation explorer (drag-handle illustrative compare)",
+          "inspiredBy": "Aceternity Compare/slider discipline (instruction only, original code)",
+          "localPath": "site-source/examples/remodeling/index.html",
+          "why": "Muted study vs warm concept, labeled illustrative"
+        },
+        {
+          "name": "filterable material library",
+          "inspiredBy": "original",
+          "localPath": "site-source/examples/remodeling/materials/index.html",
+          "why": "Stone, wood, tile, metal, light, house colors"
+        },
+        {
+          "name": "7-step planner + qualification CRM",
+          "inspiredBy": "Scrolltide Step Accordion + form discipline (instruction only, original code)",
+          "localPath": "site-source/examples/remodeling/planning/index.html",
+          "why": "Validation, missing-info flags, advance/assign/reset"
+        },
+        {
+          "name": "capacity-honest calculator with tickers",
+          "inspiredBy": "Magic UI Number Ticker + 60fps count-up (instruction only, original code)",
+          "localPath": "site-source/examples/remodeling/index.html",
+          "why": "Capacity caps, signed-not-collected revenue"
+        }
+      ],
+      "componentProvenance": "PASS",
+      "visualAssets": [
+        "assets/omega/flagships/remodeling/hero.webp",
+        "assets/omega/flagships/remodeling/gallery-1..4.webp",
+        "assets/omega/forma/primary-suite.jpg",
+        "assets/omega/forma/dining-room.jpg",
+        "assets/omega/forma/cabinetry-detail.jpg",
+        "assets/omega/forma/tile-detail.jpg",
+        "assets/omega/forma/lighting-detail.jpg",
+        "assets/omega/forma/entryway.jpg",
+        "assets/omega/forma/vanity-detail.jpg"
+      ],
+      "assetProvenance": "MIXED: 5 recovered (licence UNKNOWN, fictional-concept reuse only) + 7 original generations (rights held). See docs/omega/forma-assets.json",
       "websiteRoutes": [
         "/industries/remodeling/",
-        "/examples/remodeling/"
+        "/examples/remodeling/",
+        "/examples/remodeling/projects/",
+        "/examples/remodeling/kitchen/",
+        "/examples/remodeling/bathroom/",
+        "/examples/remodeling/whole-home/",
+        "/examples/remodeling/additions/",
+        "/examples/remodeling/outdoor/",
+        "/examples/remodeling/projects/casa-sol/",
+        "/examples/remodeling/projects/casa-piedra/",
+        "/examples/remodeling/projects/casa-ramada/",
+        "/examples/remodeling/materials/",
+        "/examples/remodeling/process/",
+        "/examples/remodeling/about/",
+        "/examples/remodeling/planning/",
+        "/examples/remodeling/faq/",
+        "/examples/remodeling/contact/"
       ],
-      "sourceReconstruction": "PARTIAL",
-      "desktopScreenshot": "PARTIAL",
-      "mobileScreenshot": "UNKNOWN",
-      "motionScreenshots": "UNKNOWN",
-      "interactionTests": "UNKNOWN",
-      "accessibility": "UNKNOWN",
-      "performance": "UNKNOWN",
-      "automationDemo": "UNKNOWN",
-      "financialCalculator": "UNKNOWN",
+      "sourceReconstruction": "PASS",
+      "desktopScreenshot": "PASS",
+      "mobileScreenshot": "PASS",
+      "motionScreenshots": "PASS",
+      "interactionTests": "PASS (slider, filters, accordion, full planner + missing-info, CRM, contact, calculator cap; 0 JS errors)",
+      "accessibility": "PASS (axe 0 across 16 routes + showcase)",
+      "performance": "PASS (0 console errors; 320-1920 zero overflow; system fonts; lazy images)",
+      "automationDemo": "PASS (planner + qualification desk, deterministic, reset)",
+      "financialCalculator": "PASS (11 inputs, capacity + cash-timing honesty, verified recompute)",
       "portfolioPreview": "PASS",
       "creativeScore": null,
-      "reviewerEvidence": "UNKNOWN",
+      "reviewerEvidence": "screenshots/omega-x3/, artifacts/omega-x3-remodeling-a11y.json, artifacts/omega-x3-showcase-a11y.json",
       "requiredCorrections": [],
-      "revisionHistory": [],
+      "revisionHistory": [
+        {
+          "rev": "omega-x-03",
+          "note": "Concept-A flagship: 16 pages, planner+CRM, materials, transformation explorer, calculator, rebuilt showcase",
+          "evidence": "rendered captures + axe + interaction tests"
+        }
+      ],
       "previewDeployment": null,
       "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
@@ -1278,33 +1348,93 @@
       "industry": "restaurants",
       "group": "Hospitality",
       "flagship": true,
-      "creativeThesis": "Cinematic culinary editorial",
+      "creativeThesis": "Fire & Earth: cinematic culinary editorial, cooked by oak fire",
       "suggestedSignatureInteraction": "Interactive menu and simulated reservations",
       "sourceRevision": null,
-      "creativeReferenceUrls": [],
-      "artDirection": "UNKNOWN",
-      "selectedComponents": [],
-      "componentProvenance": "UNKNOWN",
-      "visualAssets": [],
-      "assetProvenance": "UNKNOWN",
+      "creativeReferenceUrls": [
+        "https://www.elevenmadisonpark.com/",
+        "https://primidigital.com/best-restaurant-websites/",
+        "https://www.scrolltide.co/components",
+        "https://tympanus.net/codrops/",
+        "https://reactbits.dev/",
+        "https://ui.aceternity.com/components",
+        "https://magicui.design/docs/components",
+        "https://godly.website/"
+      ],
+      "artDirection": "docs/omega/muse/restaurants.md",
+      "selectedComponents": [
+        {
+          "name": "direction-aware ember gallery + scroll blur-fade",
+          "inspiredBy": "Acetnity Direction Aware Hover + Magic UI Blur Fade (instruction only, original code)",
+          "localPath": "site-source/examples/restaurants/index.html",
+          "why": "Image-reveal editorial motion over recovered photography"
+        },
+        {
+          "name": "concierge desk unifying reservations, inquiries, tickets",
+          "inspiredBy": "Scrolltide Neon Stay booking idea (instruction only, original code)",
+          "localPath": "site-source/examples/restaurants/index.html",
+          "why": "One synthetic ledger across pages via localStorage"
+        },
+        {
+          "name": "simulated ordering with kitchen pass",
+          "inspiredBy": "original",
+          "localPath": "site-source/examples/restaurants/catering/index.html",
+          "why": "Cart builder, ticket states, no cooking or charging"
+        },
+        {
+          "name": "12-input value model with animated tickers",
+          "inspiredBy": "Magic UI Number Ticker (instruction only, original code)",
+          "localPath": "site-source/examples/restaurants/index.html",
+          "why": "Dine-in, orders, events, waste, hours kept separate"
+        }
+      ],
+      "componentProvenance": "PASS",
+      "visualAssets": [
+        "assets/omega/flagships/restaurants/hero.webp",
+        "assets/omega/flagships/restaurants/gallery-1..4.webp"
+      ],
+      "assetProvenance": "PASS (recovered OMEGA IV deployment; inspected 2026-12-15)",
       "websiteRoutes": [
         "/industries/restaurants/",
-        "/examples/restaurants/"
+        "/examples/restaurants/",
+        "/examples/restaurants/seasonal-menu/",
+        "/examples/restaurants/lunch/",
+        "/examples/restaurants/dinner/",
+        "/examples/restaurants/drinks/",
+        "/examples/restaurants/story/",
+        "/examples/restaurants/chef/",
+        "/examples/restaurants/private-dining/",
+        "/examples/restaurants/events/",
+        "/examples/restaurants/reservations/",
+        "/examples/restaurants/catering/",
+        "/examples/restaurants/visit/",
+        "/examples/restaurants/faq/"
       ],
-      "sourceReconstruction": "PARTIAL",
-      "desktopScreenshot": "PARTIAL",
-      "mobileScreenshot": "UNKNOWN",
-      "motionScreenshots": "UNKNOWN",
-      "interactionTests": "UNKNOWN",
-      "accessibility": "UNKNOWN",
-      "performance": "UNKNOWN",
-      "automationDemo": "UNKNOWN",
-      "financialCalculator": "UNKNOWN",
+      "sourceReconstruction": "PASS",
+      "desktopScreenshot": "PASS",
+      "mobileScreenshot": "PASS",
+      "motionScreenshots": "PASS",
+      "interactionTests": "PASS (menu filters, reservation+concierge incl. cross-page inquiry, ordering+tickets, calculator; 0 JS errors)",
+      "accessibility": "PASS (axe 0 across 17 site routes + showcase + 4 concepts)",
+      "performance": "PASS (0 console errors; 320-1920 zero overflow; system font stack, no external requests)",
+      "automationDemo": "PASS (sample booking + host book, deterministic, reset)",
+      "financialCalculator": "PASS (9 inputs, verified recompute)",
       "portfolioPreview": "PASS",
       "creativeScore": null,
-      "reviewerEvidence": "UNKNOWN",
+      "reviewerEvidence": "screenshots/omega-x2/, screenshots/omega-x/, artifacts/omega-x2-restaurants-a11y.json, artifacts/omega-x2-showcase-a11y.json",
       "requiredCorrections": [],
-      "revisionHistory": [],
+      "revisionHistory": [
+        {
+          "rev": "omega-x-02",
+          "note": "Concept-A flagship rebuild: 8 pages, reservation demo + host book, calculator, rebuilt showcase",
+          "evidence": "rendered captures + axe + interaction tests"
+        },
+        {
+          "rev": "omega-x-02b",
+          "note": "Project 002 Fire & Earth: 14 pages, private-dining inquiry, simulated ordering, extended calculator, rebuilt showcase",
+          "evidence": "rendered captures + axe + interaction tests"
+        }
+      ],
       "previewDeployment": null,
       "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"

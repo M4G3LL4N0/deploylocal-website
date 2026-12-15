@@ -1,0 +1,87 @@
+{
+  "checkedAt": "2026-12-15T20:04:01.854Z",
+  "routes": 16,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/remodeling/",
+      "violations": [],
+      "links": 40
+    },
+    {
+      "route": "/examples/remodeling/projects/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/remodeling/kitchen/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/remodeling/bathroom/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/remodeling/whole-home/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/remodeling/additions/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/remodeling/outdoor/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/remodeling/projects/casa-sol/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/remodeling/projects/casa-piedra/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/remodeling/projects/casa-ramada/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/remodeling/materials/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/remodeling/process/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/remodeling/about/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/remodeling/planning/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/remodeling/faq/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/remodeling/contact/",
+      "violations": [],
+      "links": 29
+    }
+  ]
+}

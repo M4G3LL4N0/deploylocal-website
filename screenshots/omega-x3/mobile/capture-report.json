@@ -1,0 +1,16 @@
+{
+  "viewport": "mobile",
+  "capturedAt": "2026-12-15T20:06:05.351Z",
+  "total": 1,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/remodeling/concepts/monograph.html",
+      "status": 200,
+      "screenshot": "screenshots/omega-x3/mobile/examples-remodeling-concepts-monograph-html.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

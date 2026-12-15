@@ -1,0 +1,40 @@
+{
+  "viewport": "desktop",
+  "capturedAt": "2026-12-15T20:04:26.977Z",
+  "total": 4,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/remodeling/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x3/desktop/examples-remodeling.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/remodeling/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x3/desktop/industries-remodeling.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/remodeling/planning/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x3/desktop/examples-remodeling-planning.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/remodeling/materials/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x3/desktop/examples-remodeling-materials.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

@@ -11,10 +11,10 @@
       "n": 1,
       "slug": "hvac",
       "brand": "Apex Climate",
-      "status": "rebuilt-pending-acceptance",
-      "branch": "omega-x-01b-apex-cinematic",
+      "status": "built-pending-acceptance",
+      "branch": "omega-ix-apex-climate",
       "commit": "c344c0a9323c24a92545fa8640c39abd831a87cd",
-      "concept": "B-cinematic-comfort-founder-selected"
+      "concept": "A-industrial-precision"
     },
     {
       "n": 2,
@@ -29,7 +29,8 @@
       "n": 3,
       "slug": "remodeling",
       "brand": "Forma Studio",
-      "status": "queued"
+      "status": "built-pending-acceptance",
+      "concept": "A-material-light"
     },
     {
       "n": 4,
