@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-12-15T18:58:11.862Z",
+  "routes": 2,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/privacy",
+      "violations": [],
+      "links": 8
+    },
+    {
+      "route": "/terms",
+      "violations": [],
+      "links": 5
+    }
+  ]
+}

@@ -131,6 +131,29 @@ await test('sitemap-has-industries-hub', '/sitemap.xml', async p => {
   if (!txt.includes('deploylocal.app/industries/</loc>')) throw new Error('industries hub missing from sitemap');
   return 'industries hub present in sitemap';
 });
+await test('privacy-route', '/privacy', async p => {
+  const title = await p.title();
+  const body = await p.textContent('main, body');
+  if (!/privacy/i.test(title)) throw new Error('wrong title: ' + title);
+  if (!/privacy notice/i.test(body)) throw new Error('policy content missing');
+  return `200, title="${title}", policy body present`;
+});
+await test('terms-route', '/terms', async p => {
+  const title = await p.title();
+  const body = await p.textContent('main, body');
+  if (!/terms/i.test(title)) throw new Error('wrong title: ' + title);
+  if (!/terms of service/i.test(body)) throw new Error('terms content missing');
+  return `200, title="${title}", terms body present`;
+});
+await test('footer-policy-links-resolve', '/', async p => {
+  const hrefs = await p.evaluate(() => [...document.querySelectorAll('footer a')].map(a => a.getAttribute('href')).filter(h => h && /privacy|terms/.test(h)));
+  if (!hrefs.includes('/privacy') || !hrefs.includes('/terms')) throw new Error('footer links: ' + hrefs.join(','));
+  for (const h of ['/privacy', '/terms']) {
+    const r = await p.goto('http://127.0.0.1:4184' + h);
+    if (!r || r.status() !== 200) throw new Error(h + ' did not resolve');
+  }
+  return 'footer links /privacy + /terms both resolve 200';
+});
 await test('demos-noindexed', '/demos/voltworks/', async p => {
   const robots = await p.getAttribute('meta[name="robots"]', 'content');
   if (!robots || !robots.includes('noindex')) throw new Error('demos page indexable: ' + robots);

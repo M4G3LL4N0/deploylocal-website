@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-15T06:00:02.980Z",
-  "passed": 12,
-  "total": 12,
+  "checkedAt": "2026-12-15T18:57:14.419Z",
+  "passed": 15,
+  "total": 15,
   "results": [
     {
       "name": "portfolio-renders-cards",
@@ -78,6 +78,27 @@
       "route": "/sitemap.xml",
       "pass": true,
       "detail": "industries hub present in sitemap",
+      "jsErrors": []
+    },
+    {
+      "name": "privacy-route",
+      "route": "/privacy",
+      "pass": true,
+      "detail": "200, title=\"Privacy Notice — DeployLocal\", policy body present",
+      "jsErrors": []
+    },
+    {
+      "name": "terms-route",
+      "route": "/terms",
+      "pass": true,
+      "detail": "200, title=\"Terms of Service — DeployLocal\", terms body present",
+      "jsErrors": []
+    },
+    {
+      "name": "footer-policy-links-resolve",
+      "route": "/",
+      "pass": true,
+      "detail": "footer links /privacy + /terms both resolve 200",
       "jsErrors": []
     },
     {

@@ -1,13 +1,21 @@
 {
   "viewport": "desktop",
-  "capturedAt": "2026-12-15T05:59:42.659Z",
-  "total": 1,
+  "capturedAt": "2026-12-15T18:57:28.013Z",
+  "total": 2,
   "failed": 0,
   "routes": [
     {
-      "route": "/industries/",
+      "route": "/privacy",
       "status": 200,
-      "screenshot": "screenshots/repairs/desktop/industries.png",
+      "screenshot": "screenshots/repairs/desktop/privacy.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/terms",
+      "status": 200,
+      "screenshot": "screenshots/repairs/desktop/terms.png",
       "horizontalOverflow": 0,
       "consoleErrors": [],
       "pageErrors": []
