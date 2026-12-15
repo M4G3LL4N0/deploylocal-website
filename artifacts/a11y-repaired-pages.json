@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-12-15T05:56:08.705Z",
+  "routes": 7,
+  "totalViolations": 1,
+  "results": [
+    {
+      "route": "/404",
+      "violations": [],
+      "links": 8
+    },
+    {
+      "route": "/demos/voltworks/",
+      "violations": [],
+      "links": 10
+    },
+    {
+      "route": "/demos/forma/",
+      "violations": [],
+      "links": 10
+    },
+    {
+      "route": "/demos/apex-climate/",
+      "violations": [],
+      "links": 10
+    },
+    {
+      "route": "/demos/clearflow/",
+      "violations": [],
+      "links": 10
+    },
+    {
+      "route": "/demos/ridgeline/",
+      "violations": [],
+      "links": 10
+    },
+    {
+      "route": "/demos/terrain/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 7
+        }
+      ],
+      "links": 10
+    }
+  ]
+}

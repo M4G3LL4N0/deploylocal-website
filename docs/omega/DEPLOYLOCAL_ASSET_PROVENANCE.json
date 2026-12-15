@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "assets": [
     {
       "id": "recovered-public-site",
@@ -11,11 +11,29 @@
       "commercialUse": true,
       "localPath": "site-recovered/",
       "notes": "Recovered from production. Contains DeployLocal-owned imagery and fonts loaded from Google Fonts (DM Sans, Manrope - SIL OFL)."
+    },
+    {
+      "id": "unsplash-demo-heroes-localized",
+      "type": "photography (6 JPEG, 1800x1200, progressive)",
+      "source": "https://unsplash.com (Unsplash License; downloaded from the exact URLs the site already hotlinked)",
+      "owner": "respective photographers via Unsplash",
+      "license": "Unsplash License (free use incl. commercial; attribution kept in demo footers)",
+      "commercialUse": true,
+      "localPath": "site-source/assets/vendor/unsplash/photo-*.jpg",
+      "notes": "Replaces fragile images.unsplash.com hotlinks; same bytes the pages referenced. Verified JPEG decode + dimensions."
     }
   ],
   "thirdPartyFonts": [
-    { "family": "DM Sans", "license": "SIL Open Font License 1.1", "delivery": "Google Fonts CDN (external runtime dependency)" },
-    { "family": "Manrope", "license": "SIL Open Font License 1.1", "delivery": "Google Fonts CDN (external runtime dependency)" }
+    {
+      "family": "DM Sans",
+      "license": "SIL Open Font License 1.1",
+      "delivery": "Google Fonts CDN (external runtime dependency)"
+    },
+    {
+      "family": "Manrope",
+      "license": "SIL Open Font License 1.1",
+      "delivery": "Google Fonts CDN (external runtime dependency)"
+    }
   ],
   "pending": "New industry imagery has not been produced yet. Every future asset must be added here with source and licence before use."
 }

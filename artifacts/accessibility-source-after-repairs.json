@@ -1,0 +1,524 @@
+{
+  "checkedAt": "2026-12-15T05:54:32.000Z",
+  "routes": 102,
+  "totalViolations": 1,
+  "results": [
+    {
+      "route": "/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/portfolio/",
+      "violations": [],
+      "links": 22
+    },
+    {
+      "route": "/automation-lab/",
+      "violations": [],
+      "links": 12
+    },
+    {
+      "route": "/pricing/",
+      "violations": [],
+      "links": 12
+    },
+    {
+      "route": "/help/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 1
+        }
+      ],
+      "links": 32
+    },
+    {
+      "route": "/industries/hvac/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/hvac/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/plumbing/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/plumbing/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/roofing/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/roofing/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/electrical/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/electrical/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/remodeling/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/remodeling/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/landscaping/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/landscaping/",
+      "violations": [],
+      "links": 9
+    },
+    {
+      "route": "/industries/pest-control/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/pest-control/",
+      "violations": [],
+      "links": 9
+    },
+    {
+      "route": "/industries/garage-doors/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/garage-doors/",
+      "violations": [],
+      "links": 9
+    },
+    {
+      "route": "/industries/pool-services/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/pool-services/",
+      "violations": [],
+      "links": 9
+    },
+    {
+      "route": "/industries/locksmith/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/locksmith/",
+      "violations": [],
+      "links": 9
+    },
+    {
+      "route": "/industries/handyman/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/handyman/",
+      "violations": [],
+      "links": 9
+    },
+    {
+      "route": "/industries/appliance-repair/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/appliance-repair/",
+      "violations": [],
+      "links": 9
+    },
+    {
+      "route": "/industries/flooring/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/flooring/",
+      "violations": [],
+      "links": 9
+    },
+    {
+      "route": "/industries/painting/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/painting/",
+      "violations": [],
+      "links": 9
+    },
+    {
+      "route": "/industries/architecture/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/architecture/",
+      "violations": [],
+      "links": 9
+    },
+    {
+      "route": "/industries/commercial-construction/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/commercial-construction/",
+      "violations": [],
+      "links": 9
+    },
+    {
+      "route": "/industries/solar-installation/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/solar-installation/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/auto-repair/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/auto-repair/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/auto-detailing/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/auto-detailing/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/mobile-mechanics/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/mobile-mechanics/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/towing/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/towing/",
+      "violations": [],
+      "links": 9
+    },
+    {
+      "route": "/industries/cleaning/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/cleaning/",
+      "violations": [],
+      "links": 9
+    },
+    {
+      "route": "/industries/moving/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/moving/",
+      "violations": [],
+      "links": 9
+    },
+    {
+      "route": "/industries/laundromats/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/laundromats/",
+      "violations": [],
+      "links": 9
+    },
+    {
+      "route": "/industries/pet-grooming/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/pet-grooming/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/dog-training/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/dog-training/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/med-spas/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/med-spas/",
+      "violations": [],
+      "links": 11
+    },
+    {
+      "route": "/industries/hair-salons/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/hair-salons/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/barbershops/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/barbershops/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/nail-salons/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/nail-salons/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/fitness/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/fitness/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/photography/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/photography/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/restaurants/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/restaurants/",
+      "violations": [],
+      "links": 8
+    },
+    {
+      "route": "/industries/coffee-shops/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/coffee-shops/",
+      "violations": [],
+      "links": 8
+    },
+    {
+      "route": "/industries/catering/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/catering/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/wedding-venues/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/wedding-venues/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/independent-hotels/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/independent-hotels/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/vacation-rentals/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/vacation-rentals/",
+      "violations": [],
+      "links": 9
+    },
+    {
+      "route": "/industries/real-estate/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/real-estate/",
+      "violations": [],
+      "links": 10
+    },
+    {
+      "route": "/industries/property-management/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/property-management/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/law-firms/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/law-firms/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/accounting/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/accounting/",
+      "violations": [],
+      "links": 10
+    },
+    {
+      "route": "/industries/dentistry/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/dentistry/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/veterinary-practices/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/veterinary-practices/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/insurance/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/insurance/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/staffing/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/staffing/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/retail/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/retail/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/e-commerce/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/e-commerce/",
+      "violations": [],
+      "links": 7
+    }
+  ]
+}

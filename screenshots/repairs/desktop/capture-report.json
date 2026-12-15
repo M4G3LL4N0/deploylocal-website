@@ -1,0 +1,16 @@
+{
+  "viewport": "desktop",
+  "capturedAt": "2026-12-15T05:59:42.659Z",
+  "total": 1,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/industries/",
+      "status": 200,
+      "screenshot": "screenshots/repairs/desktop/industries.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

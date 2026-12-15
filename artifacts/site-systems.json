@@ -1,0 +1,91 @@
+{
+  "checkedAt": "2026-12-15T06:00:02.980Z",
+  "passed": 12,
+  "total": 12,
+  "results": [
+    {
+      "name": "portfolio-renders-cards",
+      "route": "/portfolio/",
+      "pass": true,
+      "detail": "6 cards rendered",
+      "jsErrors": []
+    },
+    {
+      "name": "portfolio-search-filters",
+      "route": "/portfolio/",
+      "pass": true,
+      "detail": "1 cards for \"roofing\"; count=\"1 of 48 concepts\"",
+      "jsErrors": []
+    },
+    {
+      "name": "portfolio-card-links",
+      "route": "/portfolio/",
+      "pass": true,
+      "detail": "no raw markup; 6 new-tab demo links",
+      "jsErrors": []
+    },
+    {
+      "name": "portfolio-show-all",
+      "route": "/portfolio/",
+      "pass": true,
+      "detail": "6 -> 48 cards",
+      "jsErrors": []
+    },
+    {
+      "name": "autolab-tabs",
+      "route": "/automation-lab/",
+      "pass": true,
+      "detail": "booking tab selected; panel display=grid",
+      "jsErrors": []
+    },
+    {
+      "name": "autolab-reception-sim",
+      "route": "/automation-lab/",
+      "pass": true,
+      "detail": "gas-safety + hot branches answer safely",
+      "jsErrors": []
+    },
+    {
+      "name": "autolab-booking-sim",
+      "route": "/automation-lab/",
+      "pass": true,
+      "detail": "booking preview echoes service + fictional disclaimer",
+      "jsErrors": []
+    },
+    {
+      "name": "autolab-restaurant-math",
+      "route": "/automation-lab/",
+      "pass": true,
+      "detail": "order total $8.00 reconciles with $8 item; not placed",
+      "jsErrors": []
+    },
+    {
+      "name": "autolab-estimate-no-price",
+      "route": "/automation-lab/",
+      "pass": true,
+      "detail": "estimate defers price to written proposal",
+      "jsErrors": []
+    },
+    {
+      "name": "pricing-ctas",
+      "route": "/pricing/",
+      "pass": true,
+      "detail": "4 contact CTAs",
+      "jsErrors": []
+    },
+    {
+      "name": "sitemap-has-industries-hub",
+      "route": "/sitemap.xml",
+      "pass": true,
+      "detail": "industries hub present in sitemap",
+      "jsErrors": []
+    },
+    {
+      "name": "demos-noindexed",
+      "route": "/demos/voltworks/",
+      "pass": true,
+      "detail": "robots=noindex,nofollow; hero=/assets/vendor/unsplash/photo-1741388222137-c0d3007ec173.jpg",
+      "jsErrors": []
+    }
+  ]
+}
