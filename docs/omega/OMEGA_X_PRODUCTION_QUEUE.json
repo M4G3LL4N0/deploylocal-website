@@ -77,8 +77,9 @@
     {
       "n": 10,
       "slug": "landscaping",
-      "brand": "Terrain",
-      "status": "queued"
+      "brand": "Verdegrove Studio",
+      "status": "built-pending-acceptance",
+      "concept": "A-living-landscapes-provisional"
     },
     {
       "n": 11,

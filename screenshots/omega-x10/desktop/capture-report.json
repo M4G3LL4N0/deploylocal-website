@@ -1,0 +1,16 @@
+{
+  "viewport": "desktop",
+  "capturedAt": "2026-12-15T21:54:15.917Z",
+  "total": 1,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/landscaping/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x10/desktop/examples-landscaping.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

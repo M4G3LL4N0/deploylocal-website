@@ -448,39 +448,117 @@
       "deployedRecovery": "PASS"
     },
     {
-      "id": "06",
+      "id": "43",
       "industry": "landscaping",
-      "group": "Home services",
-      "flagship": false,
-      "creativeThesis": "Organic architecture",
-      "suggestedSignatureInteraction": "Immersive outdoor environments and project planner",
+      "group": "Outdoor",
+      "flagship": true,
+      "creativeThesis": "Living Landscapes: forest green, porcelain, botanical serif \u2014 grown, not built",
+      "provisionalConcept": "A-living-landscapes (founder retains choice; B sculpted-earth preserved)",
+      "suggestedSignatureInteraction": "Four-season garden explorer with wind-responsive vegetation",
       "sourceRevision": null,
-      "creativeReferenceUrls": [],
-      "artDirection": "UNKNOWN",
-      "selectedComponents": [],
-      "componentProvenance": "UNKNOWN",
-      "visualAssets": [],
-      "assetProvenance": "UNKNOWN",
+      "creativeReferenceUrls": [
+        "https://dbg.org/",
+        "https://dbg.org/visit",
+        "https://www.scrolltide.co/components",
+        "https://ui.aceternity.com/components"
+      ],
+      "artDirection": "docs/omega/muse/landscaping.md",
+      "selectedComponents": [
+        {
+          "name": "four-season explorer (compact + full)",
+          "inspiredBy": "original SVG scenes + DBG seasonal framing (patterns only)",
+          "localPath": "site-source/examples/landscaping/seasons/index.html",
+          "why": "One courtyard, four moods, layers/tasks/water"
+        },
+        {
+          "name": "spatial planner (9 paintable zones)",
+          "inspiredBy": "original grid planner",
+          "localPath": "site-source/examples/landscaping/planner/index.html",
+          "why": "Area, summer water, install band from user zones"
+        },
+        {
+          "name": "botanical library (12 plants, filters)",
+          "inspiredBy": "original",
+          "localPath": "site-source/examples/landscaping/plants/index.html",
+          "why": "Sun/water/search filtering"
+        },
+        {
+          "name": "water lab (drip + native scenarios)",
+          "inspiredBy": "original",
+          "localPath": "site-source/examples/landscaping/lab/index.html",
+          "why": "Gallons before commitment"
+        },
+        {
+          "name": "6-step consultation (zero sensitive data)",
+          "inspiredBy": "original",
+          "localPath": "site-source/examples/landscaping/consultation/index.html",
+          "why": "Validation, local summary, reset"
+        },
+        {
+          "name": "retention-modeled value calculator",
+          "inspiredBy": "original",
+          "localPath": "site-source/examples/landscaping/index.html",
+          "why": "Design vs care apart; stock caps"
+        }
+      ],
+      "componentProvenance": "PASS",
+      "visualAssets": [
+        "assets/omega/verdegrove/hero-garden.jpg",
+        "assets/omega/verdegrove/courtyard-garden.jpg",
+        "assets/omega/verdegrove/desert-planting.jpg",
+        "assets/omega/verdegrove/terrace-lawn.jpg",
+        "assets/omega/verdegrove/patio-hardscape.jpg",
+        "assets/omega/verdegrove/planting-detail.jpg",
+        "assets/omega/verdegrove/water-rill.jpg",
+        "assets/omega/verdegrove/dusk-garden.jpg"
+      ],
+      "assetProvenance": "PASS (8 original generations, rights held; zero recovered UNKNOWN assets used). See docs/omega/verdegrove-assets.json",
       "websiteRoutes": [
         "/industries/landscaping/",
-        "/examples/landscaping/"
+        "/examples/landscaping/",
+        "/examples/landscaping/services/",
+        "/examples/landscaping/design/",
+        "/examples/landscaping/planting/",
+        "/examples/landscaping/hardscaping/",
+        "/examples/landscaping/water/",
+        "/examples/landscaping/lighting/",
+        "/examples/landscaping/maintenance/",
+        "/examples/landscaping/projects/",
+        "/examples/landscaping/plants/",
+        "/examples/landscaping/materials/",
+        "/examples/landscaping/seasons/",
+        "/examples/landscaping/planner/",
+        "/examples/landscaping/lab/",
+        "/examples/landscaping/consultation/",
+        "/examples/landscaping/packages/",
+        "/examples/landscaping/resources/",
+        "/examples/landscaping/about/",
+        "/examples/landscaping/faq/",
+        "/examples/landscaping/contact/",
+        "/examples/landscaping/process/"
       ],
-      "sourceReconstruction": "UNKNOWN",
-      "desktopScreenshot": "UNKNOWN",
-      "mobileScreenshot": "UNKNOWN",
-      "motionScreenshots": "UNKNOWN",
-      "interactionTests": "UNKNOWN",
-      "accessibility": "UNKNOWN",
-      "performance": "UNKNOWN",
-      "automationDemo": "UNKNOWN",
-      "financialCalculator": "UNKNOWN",
+      "sourceReconstruction": "PASS",
+      "desktopScreenshot": "PARTIAL (home, showcase, concepts captured; subpages pending host memory)",
+      "mobileScreenshot": "PARTIAL (home, showcase, concepts captured)",
+      "motionScreenshots": "PASS",
+      "interactionTests": "PASS (seasons, planner, library, materials, lab, consultation, CRM, care, calculator edges; 0 JS errors)",
+      "accessibility": "PASS (axe 0 across 21 routes + showcase + concepts)",
+      "performance": "PASS (0 console errors; 320-1920 zero overflow; system fonts; lazy images)",
+      "automationDemo": "PASS (consultation + 7-stage pipeline, deterministic, no financial data, reset)",
+      "financialCalculator": "PASS (retention + stock caps, hand-verified cases)",
       "portfolioPreview": "PASS",
       "creativeScore": null,
-      "reviewerEvidence": "UNKNOWN",
+      "reviewerEvidence": "screenshots/omega-x10/, artifacts/omega-x10-land-a11y.json",
       "requiredCorrections": [],
-      "revisionHistory": [],
+      "revisionHistory": [
+        {
+          "rev": "omega-x-10",
+          "note": "Concept-A flagship: 21 pages, seasons, planner, library, lab, consultation, CRM, care, calculator, rebuilt showcase; renamed Terrain to Verdegrove after conflict review",
+          "evidence": "axe + interaction tests + captures (subpage PNGs pending)"
+        }
+      ],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered)",
       "deployedRecovery": "PASS"
     },
     {

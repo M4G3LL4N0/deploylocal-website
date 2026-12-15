@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-12-15T21:43:53.952Z",
+  "routes": 2,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/landscaping/concepts/living-landscapes",
+      "violations": [],
+      "links": 5
+    },
+    {
+      "route": "/examples/landscaping/concepts/sculpted-earth",
+      "violations": [],
+      "links": 5
+    }
+  ]
+}

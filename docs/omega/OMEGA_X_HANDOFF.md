@@ -38,3 +38,6 @@ Concepts + captures, full site, automation + calculator, rebuilt showcase, manif
 
 ## 09 Accounting (Agave Ledger; renamed from provisional Alder & Co after conflict review)
 - Branch `omega-x-09-alder-accounting` — Concept B (Financial Intelligence) provisional flagship, 21 pages, statement, lab, dashboard, onboarding, close, CRM, calculator, rebuilt showcase. Zero recovered UNKNOWN assets used. Founder retains concept choice. Acceptance PENDING.
+
+## 10 Landscaping (Verdegrove Studio; renamed from provisional Terrain Landscape Studio after conflict review)
+- Branch `omega-x-10-terrain-landscaping` — Concept A (Living Landscapes) provisional flagship, 21 pages, seasons, planner, library, materials, water lab, consultation, CRM, care manager, calculator, rebuilt showcase. Zero recovered UNKNOWN assets used. Founder retains concept choice. Acceptance PENDING. Subpage PNG captures pending (host memory pressure during session).

@@ -1,0 +1,64 @@
+{
+  "checkedAt": "2026-12-15T21:48:59.242Z",
+  "routes": 10,
+  "totalViolations": 1,
+  "results": [
+    {
+      "route": "/examples/landscaping/seasons/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/planner/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/lab/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/consultation/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/packages/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/resources/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/about/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/faq/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/contact/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 1
+        }
+      ],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/process/",
+      "violations": [],
+      "links": 33
+    }
+  ]
+}
