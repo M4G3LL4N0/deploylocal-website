@@ -15,6 +15,7 @@
     "omegaIVStatusDocs": "NOT FOUND",
     "authoritativePublicArtifact": "https://www.deploylocal.app (recovered into site-recovered/)",
     "recoveredRoutes": 103,
+    "deploymentSourceRecovered": "dpl_CzawCcLWXRSkb4RPapuB54zoPtVU - 238 files, 0 failures",
     "recoveredResources": 165,
     "authoritativeVercelProject": "noaerth/deploylocal",
     "knownGitRepositories": [
@@ -26,9 +27,9 @@
     "total": 48,
     "flagships": 6,
     "pass": 48,
-    "partial": 6,
+    "partial": 13,
     "blocked": 0,
-    "unknownSourceReconstruction": 48
+    "unknownSourceReconstruction": 35
   },
   "industries": [
     {
@@ -49,8 +50,8 @@
         "/industries/hvac/",
         "/examples/hvac/"
       ],
-      "sourceReconstruction": "UNKNOWN",
-      "desktopScreenshot": "PARTIAL",
+      "sourceReconstruction": "PARTIAL",
+      "desktopScreenshot": "PASS",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
       "interactionTests": "UNKNOWN",
@@ -64,7 +65,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -100,7 +101,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -136,7 +137,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -172,7 +173,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -193,8 +194,8 @@
         "/industries/remodeling/",
         "/examples/remodeling/"
       ],
-      "sourceReconstruction": "UNKNOWN",
-      "desktopScreenshot": "PARTIAL",
+      "sourceReconstruction": "PARTIAL",
+      "desktopScreenshot": "PASS",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
       "interactionTests": "UNKNOWN",
@@ -208,7 +209,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -244,7 +245,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -280,7 +281,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -316,7 +317,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -352,7 +353,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -388,7 +389,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -424,7 +425,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -460,7 +461,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -496,7 +497,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -532,7 +533,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -568,7 +569,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -604,7 +605,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -640,7 +641,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -676,7 +677,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -697,8 +698,8 @@
         "/industries/auto-detailing/",
         "/examples/auto-detailing/"
       ],
-      "sourceReconstruction": "UNKNOWN",
-      "desktopScreenshot": "PARTIAL",
+      "sourceReconstruction": "PARTIAL",
+      "desktopScreenshot": "PASS",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
       "interactionTests": "UNKNOWN",
@@ -712,7 +713,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -748,7 +749,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -784,7 +785,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -820,7 +821,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -856,7 +857,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -892,7 +893,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -928,7 +929,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -964,7 +965,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -985,8 +986,8 @@
         "/industries/med-spas/",
         "/examples/med-spas/"
       ],
-      "sourceReconstruction": "UNKNOWN",
-      "desktopScreenshot": "PARTIAL",
+      "sourceReconstruction": "PARTIAL",
+      "desktopScreenshot": "PASS",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
       "interactionTests": "UNKNOWN",
@@ -1000,7 +1001,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1036,7 +1037,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1072,7 +1073,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1108,7 +1109,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1144,7 +1145,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1180,7 +1181,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1201,8 +1202,8 @@
         "/industries/restaurants/",
         "/examples/restaurants/"
       ],
-      "sourceReconstruction": "UNKNOWN",
-      "desktopScreenshot": "PARTIAL",
+      "sourceReconstruction": "PARTIAL",
+      "desktopScreenshot": "PASS",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
       "interactionTests": "UNKNOWN",
@@ -1216,7 +1217,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1237,7 +1238,7 @@
         "/industries/coffee-shops/",
         "/examples/coffee-shops/"
       ],
-      "sourceReconstruction": "UNKNOWN",
+      "sourceReconstruction": "PARTIAL",
       "desktopScreenshot": "UNKNOWN",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
@@ -1252,7 +1253,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1273,7 +1274,7 @@
         "/industries/catering/",
         "/examples/catering/"
       ],
-      "sourceReconstruction": "UNKNOWN",
+      "sourceReconstruction": "PARTIAL",
       "desktopScreenshot": "UNKNOWN",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
@@ -1288,7 +1289,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1309,7 +1310,7 @@
         "/industries/wedding-venues/",
         "/examples/wedding-venues/"
       ],
-      "sourceReconstruction": "UNKNOWN",
+      "sourceReconstruction": "PARTIAL",
       "desktopScreenshot": "UNKNOWN",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
@@ -1324,7 +1325,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1345,7 +1346,7 @@
         "/industries/independent-hotels/",
         "/examples/independent-hotels/"
       ],
-      "sourceReconstruction": "UNKNOWN",
+      "sourceReconstruction": "PARTIAL",
       "desktopScreenshot": "UNKNOWN",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
@@ -1360,7 +1361,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1381,7 +1382,7 @@
         "/industries/vacation-rentals/",
         "/examples/vacation-rentals/"
       ],
-      "sourceReconstruction": "UNKNOWN",
+      "sourceReconstruction": "PARTIAL",
       "desktopScreenshot": "UNKNOWN",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
@@ -1396,7 +1397,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1417,7 +1418,7 @@
         "/industries/real-estate/",
         "/examples/real-estate/"
       ],
-      "sourceReconstruction": "UNKNOWN",
+      "sourceReconstruction": "PARTIAL",
       "desktopScreenshot": "UNKNOWN",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
@@ -1432,7 +1433,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1453,7 +1454,7 @@
         "/industries/property-management/",
         "/examples/property-management/"
       ],
-      "sourceReconstruction": "UNKNOWN",
+      "sourceReconstruction": "PARTIAL",
       "desktopScreenshot": "UNKNOWN",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
@@ -1468,7 +1469,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1504,7 +1505,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1525,8 +1526,8 @@
         "/industries/accounting/",
         "/examples/accounting/"
       ],
-      "sourceReconstruction": "UNKNOWN",
-      "desktopScreenshot": "PARTIAL",
+      "sourceReconstruction": "PARTIAL",
+      "desktopScreenshot": "PASS",
       "mobileScreenshot": "UNKNOWN",
       "motionScreenshots": "UNKNOWN",
       "interactionTests": "UNKNOWN",
@@ -1540,7 +1541,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1576,7 +1577,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1612,7 +1613,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1648,7 +1649,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1684,7 +1685,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1720,7 +1721,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     },
     {
@@ -1756,7 +1757,7 @@
       "requiredCorrections": [],
       "revisionHistory": [],
       "previewDeployment": null,
-      "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+      "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
       "deployedRecovery": "PASS"
     }
   ]

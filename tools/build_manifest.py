@@ -65,6 +65,13 @@ INDUSTRIES = [
 
 FLAGSHIPS = {"remodeling", "hvac", "auto-detailing", "restaurants", "med-spas", "accounting"}
 
+# Recovered from the OMEGA IV Vercel deployment dpl_CzawCcLWXRSkb4RPapuB54zoPtVU.
+# These have newer, redesigned source than production, but no creative review
+# has been performed on them yet.
+RECONSTRUCTED = {"remodeling", "hvac", "auto-detailing", "restaurants", "med-spas",
+                 "accounting", "catering", "coffee-shops", "independent-hotels",
+                 "property-management", "real-estate", "vacation-rentals", "wedding-venues"}
+
 
 def main():
     items = []
@@ -84,8 +91,8 @@ def main():
             "visualAssets": [],
             "assetProvenance": "UNKNOWN",
             "websiteRoutes": [f"/industries/{slug}/", f"/examples/{slug}/"],
-            "sourceReconstruction": "UNKNOWN",
-            "desktopScreenshot": "PARTIAL" if slug in FLAGSHIPS else "UNKNOWN",
+            "sourceReconstruction": "PARTIAL" if slug in RECONSTRUCTED else "UNKNOWN",
+            "desktopScreenshot": "PASS" if slug in FLAGSHIPS else "UNKNOWN",
             "mobileScreenshot": "UNKNOWN",
             "motionScreenshots": "UNKNOWN",
             "interactionTests": "UNKNOWN",
@@ -99,7 +106,7 @@ def main():
             "requiredCorrections": [],
             "revisionHistory": [],
             "previewDeployment": None,
-            "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
+            "productionRelease": "PASS (deployed baseline recovered; source recovered for 13 redesigned examples)",
             "deployedRecovery": "PASS",
         })
 
@@ -115,6 +122,7 @@ def main():
             "omegaIVStatusDocs": "NOT FOUND",
             "authoritativePublicArtifact": "https://www.deploylocal.app (recovered into site-recovered/)",
             "recoveredRoutes": 103,
+            "deploymentSourceRecovered": "dpl_CzawCcLWXRSkb4RPapuB54zoPtVU - 238 files, 0 failures",
             "recoveredResources": 165,
             "authoritativeVercelProject": "noaerth/deploylocal",
             "knownGitRepositories": [
@@ -126,9 +134,9 @@ def main():
             "total": len(items),
             "flagships": sum(1 for x in items if x["flagship"]),
             "pass": sum(1 for x in items if x["productionRelease"].startswith("PASS")),
-            "partial": sum(1 for x in items if x["desktopScreenshot"] == "PARTIAL"),
+            "partial": sum(1 for x in items if x["sourceReconstruction"] == "PARTIAL"),
             "blocked": 0,
-            "unknownSourceReconstruction": len(items),
+            "unknownSourceReconstruction": sum(1 for x in items if x["sourceReconstruction"] == "UNKNOWN"),
         },
         "industries": items,
     }

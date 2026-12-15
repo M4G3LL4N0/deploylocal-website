@@ -54,11 +54,16 @@ npm run capture:mobile
 npm run capture:contact-sheets
 npm run validate:routes      # dead links / missing assets
 npm run audit:release        # release gate summary
+node tools/capture.mjs --viewport desktop --routes all --site site-source
+node tools/test_pages.mjs --site site-source --routes all
 ```
 
 ## Layout
 
-- `site-recovered/` - authoritative deployed public artifact recovered from
+- `site-source/` - recovered website source (deployment root, 238 files from
+  Vercel deployment dpl_CzawCcLWXRSkb4RPapuB54zoPtVU). Edit here.
+- `deployment-recovery/` - byte-exact recovery with hashes; never edit.
+- `site-recovered/` - deployed public artifact mirrored from
   https://www.deploylocal.app (103 routes, 165 resources).
 - `site/` - clone of the GitHub repository of record
   (M4G3LL4N0/deploylocal-website).
