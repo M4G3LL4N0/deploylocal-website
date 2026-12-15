@@ -1,0 +1,1079 @@
+{
+  "checkedAt": "2026-12-15T04:52:13.316Z",
+  "routes": 101,
+  "totalViolations": 81,
+  "results": [
+    {
+      "route": "/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 45
+        }
+      ],
+      "links": 31
+    },
+    {
+      "route": "/portfolio/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 16
+        }
+      ],
+      "links": 22
+    },
+    {
+      "route": "/automation-lab/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 4
+        }
+      ],
+      "links": 12
+    },
+    {
+      "route": "/pricing/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 2
+        }
+      ],
+      "links": 12
+    },
+    {
+      "route": "/help/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 4
+        }
+      ],
+      "links": 7
+    },
+    {
+      "route": "/industries/hvac/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/hvac/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/plumbing/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/plumbing/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/roofing/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 12
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/roofing/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/electrical/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/electrical/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/remodeling/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/remodeling/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 8
+        }
+      ],
+      "links": 7
+    },
+    {
+      "route": "/industries/landscaping/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 12
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/landscaping/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 10
+        }
+      ],
+      "links": 9
+    },
+    {
+      "route": "/industries/pest-control/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/pest-control/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 6
+        }
+      ],
+      "links": 9
+    },
+    {
+      "route": "/industries/garage-doors/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/garage-doors/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 8
+        }
+      ],
+      "links": 9
+    },
+    {
+      "route": "/industries/pool-services/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 12
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/pool-services/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 3
+        }
+      ],
+      "links": 9
+    },
+    {
+      "route": "/industries/locksmith/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/locksmith/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 3
+        }
+      ],
+      "links": 9
+    },
+    {
+      "route": "/industries/handyman/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 12
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/handyman/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 9
+    },
+    {
+      "route": "/industries/appliance-repair/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 12
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/appliance-repair/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 3
+        }
+      ],
+      "links": 9
+    },
+    {
+      "route": "/industries/flooring/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/flooring/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 5
+        }
+      ],
+      "links": 9
+    },
+    {
+      "route": "/industries/painting/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/painting/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 17
+        }
+      ],
+      "links": 9
+    },
+    {
+      "route": "/industries/architecture/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 12
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/architecture/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 3
+        }
+      ],
+      "links": 9
+    },
+    {
+      "route": "/industries/commercial-construction/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/commercial-construction/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 3
+        }
+      ],
+      "links": 9
+    },
+    {
+      "route": "/industries/solar-installation/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 12
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/solar-installation/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/auto-repair/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 12
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/auto-repair/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/auto-detailing/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/auto-detailing/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/mobile-mechanics/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/mobile-mechanics/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/towing/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 12
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/towing/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 3
+        }
+      ],
+      "links": 9
+    },
+    {
+      "route": "/industries/cleaning/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/cleaning/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 8
+        }
+      ],
+      "links": 9
+    },
+    {
+      "route": "/industries/moving/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 12
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/moving/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 3
+        }
+      ],
+      "links": 9
+    },
+    {
+      "route": "/industries/laundromats/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 12
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/laundromats/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 8
+        }
+      ],
+      "links": 9
+    },
+    {
+      "route": "/industries/pet-grooming/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/pet-grooming/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 3
+        }
+      ],
+      "links": 7
+    },
+    {
+      "route": "/industries/dog-training/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/dog-training/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/med-spas/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/med-spas/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 16
+        }
+      ],
+      "links": 11
+    },
+    {
+      "route": "/industries/hair-salons/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/hair-salons/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 3
+        }
+      ],
+      "links": 7
+    },
+    {
+      "route": "/industries/barbershops/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 12
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/barbershops/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/nail-salons/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 12
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/nail-salons/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/fitness/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/fitness/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/photography/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/photography/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/restaurants/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/restaurants/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 8
+    },
+    {
+      "route": "/industries/coffee-shops/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/coffee-shops/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 5
+        }
+      ],
+      "links": 8
+    },
+    {
+      "route": "/industries/catering/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 12
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/catering/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 2
+        }
+      ],
+      "links": 7
+    },
+    {
+      "route": "/industries/wedding-venues/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 12
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/wedding-venues/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 6
+        }
+      ],
+      "links": 7
+    },
+    {
+      "route": "/industries/independent-hotels/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/independent-hotels/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 15
+        }
+      ],
+      "links": 7
+    },
+    {
+      "route": "/industries/vacation-rentals/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/vacation-rentals/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 13
+        }
+      ],
+      "links": 9
+    },
+    {
+      "route": "/industries/real-estate/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 12
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/real-estate/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 12
+        }
+      ],
+      "links": 10
+    },
+    {
+      "route": "/industries/property-management/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/property-management/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 14
+        }
+      ],
+      "links": 7
+    },
+    {
+      "route": "/industries/law-firms/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 12
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/law-firms/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/accounting/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/accounting/",
+      "violations": [],
+      "links": 10
+    },
+    {
+      "route": "/industries/dentistry/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/dentistry/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/veterinary-practices/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/veterinary-practices/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 2
+        }
+      ],
+      "links": 7
+    },
+    {
+      "route": "/industries/insurance/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 12
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/insurance/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/staffing/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/staffing/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/retail/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 12
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/retail/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/industries/e-commerce/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 12
+        }
+      ],
+      "links": 15
+    },
+    {
+      "route": "/examples/e-commerce/",
+      "violations": [],
+      "links": 7
+    }
+  ]
+}

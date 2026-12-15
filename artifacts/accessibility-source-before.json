@@ -1,0 +1,113 @@
+{
+  "checkedAt": "2026-12-15T04:47:54.080Z",
+  "routes": 10,
+  "totalViolations": 8,
+  "results": [
+    {
+      "route": "/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 45
+        }
+      ],
+      "links": 31
+    },
+    {
+      "route": "/portfolio/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 16
+        }
+      ],
+      "links": 22
+    },
+    {
+      "route": "/pricing/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 2
+        }
+      ],
+      "links": 12
+    },
+    {
+      "route": "/automation-lab/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 4
+        }
+      ],
+      "links": 12
+    },
+    {
+      "route": "/examples/remodeling/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 8
+        }
+      ],
+      "links": 7
+    },
+    {
+      "route": "/examples/hvac/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/examples/auto-detailing/",
+      "violations": [],
+      "links": 7
+    },
+    {
+      "route": "/examples/restaurants/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 11
+        }
+      ],
+      "links": 8
+    },
+    {
+      "route": "/examples/med-spas/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 16
+        }
+      ],
+      "links": 11
+    },
+    {
+      "route": "/examples/accounting/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 15
+        }
+      ],
+      "links": 10
+    }
+  ]
+}

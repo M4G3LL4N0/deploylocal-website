@@ -1,0 +1,12 @@
+{
+  "checkedAt": "2026-12-15T04:52:32.024Z",
+  "routes": 1,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/accounting/",
+      "violations": [],
+      "links": 10
+    }
+  ]
+}

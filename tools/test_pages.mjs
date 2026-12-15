@@ -12,10 +12,11 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const axeSource = fs.readFileSync(path.join(ROOT, 'node_modules/axe-core/axe.min.js'), 'utf8');
-const SITE = path.join(ROOT, 'site-recovered');
 const PORT = 4174;
 const args = process.argv.slice(2);
 const get = (f, d) => (args.indexOf(f) >= 0 ? args[args.indexOf(f) + 1] : d);
+const SITE = path.resolve(ROOT, get('--site', 'site-recovered'));
+const OUTFILE = path.resolve(ROOT, get('--out', 'artifacts/accessibility.json'));
 const routesArg = get('--routes', 'flagship');
 
 const FLAGSHIPS = ['/', '/portfolio/', '/pricing/', '/automation-lab/',
@@ -24,6 +25,7 @@ const FLAGSHIPS = ['/', '/portfolio/', '/pricing/', '/automation-lab/',
 
 function routes() {
   if (routesArg === 'flagship') return FLAGSHIPS;
+  if (routesArg !== 'all') return routesArg.split(',').map(s => s.trim()).filter(Boolean);
   const xml = fs.readFileSync(path.join(SITE, 'sitemap.xml'), 'utf8');
   return [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => new URL(m[1]).pathname)
     .filter(p => !p.startsWith('/privacy') && !p.startsWith('/terms'));
@@ -61,5 +63,5 @@ await browser.close();
 server.close();
 const total = results.reduce((n, r) => n + r.violations.length, 0);
 fs.mkdirSync(path.join(ROOT, 'artifacts'), { recursive: true });
-fs.writeFileSync(path.join(ROOT, 'artifacts', 'accessibility.json'), JSON.stringify({ checkedAt: new Date().toISOString(), routes: results.length, totalViolations: total, results }, null, 2));
+fs.writeFileSync(OUTFILE, JSON.stringify({ checkedAt: new Date().toISOString(), routes: results.length, totalViolations: total, results }, null, 2));
 console.log(`\n${results.length} routes, ${total} violation types`);

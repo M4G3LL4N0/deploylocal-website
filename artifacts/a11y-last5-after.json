@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-12-15T04:59:14.893Z",
+  "routes": 5,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/landscaping/",
+      "violations": [],
+      "links": 9
+    },
+    {
+      "route": "/examples/handyman/",
+      "violations": [],
+      "links": 9
+    },
+    {
+      "route": "/examples/flooring/",
+      "violations": [],
+      "links": 9
+    },
+    {
+      "route": "/examples/painting/",
+      "violations": [],
+      "links": 9
+    }
+  ]
+}
