@@ -1,0 +1,32 @@
+{
+  "viewport": "desktop",
+  "capturedAt": "2026-12-15T19:56:57.481Z",
+  "total": 3,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/hvac/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x1b/desktop/examples-hvac.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/hvac/heating/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x1b/desktop/examples-hvac-heating.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/hvac/contact/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x1b/desktop/examples-hvac-contact.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

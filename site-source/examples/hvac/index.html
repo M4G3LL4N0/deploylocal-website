@@ -4,210 +4,220 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,follow">
-<meta name="description" content="Apex Climate — a fictional heating and cooling company concept. Interactive system guide, seasonal planner, sample intake, automation demo and value calculator. No real services, diagnosis or dispatch.">
-<meta name="theme-color" content="#0b1114">
-<title>Apex Climate — Heating &amp; Cooling Concept | DeployLocal</title>
+<meta name="description" content="Apex Climate — a fictional premium home-comfort concept. Sunlit rooms, quiet systems, a visual system guide, seasonal planning, sample intake, automation demo and value calculator. No real services, diagnosis or dispatch.">
+<meta name="theme-color" content="#faf6ef">
+<title>Apex Climate — Home Comfort Concept | DeployLocal</title>
 <link rel="canonical" href="https://www.deploylocal.app/examples/hvac/">
 <link rel="icon" href="/examples/hvac/favicon.svg" type="image/svg+xml">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Apex Climate — Heating &amp; Cooling Concept">
-<meta property="og:description" content="Fictional HVAC concept: system guide, seasonal planner, sample intake, automation demo, value calculator.">
 <style>
 :root{
---ink:#e8f1f3;--paper:#0b1114;--panel:#0e1519;--panel2:#111b20;--body:#aebfc2;--muted:#8fa2a6;
---line:#2b3a40;--accent:#8fe3e6;--accent-ink:#0b1416;--focus:#8de1e5;--warn:#f0b46a;
---display:"Arial Narrow",Arial,Helvetica,sans-serif;--sans:Arial,Helvetica,sans-serif;--mono:"Courier New",monospace;
+--paper:#faf6ef;--paper2:#f4ecdd;--card:#fffdf8;--ink:#24312c;--body:#4c5a52;--muted:#6b766e;--line:#e3d7c0;
+--amber:#a8621f;--amber-soft:#e9c88f;--ember:#c25e2e;--focus:#1f6feb;
+--display:Georgia,"Times New Roman",serif;--sans:Arial,Helvetica,sans-serif;--mono:"Courier New",monospace;
 }
 *{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}
-body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.6 var(--sans)}
-a{color:inherit}button,select,input,textarea{font:inherit}
-a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
-.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:#000;padding:10px 16px;z-index:99}
+body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.7 var(--display)}
+a{color:inherit}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,textarea:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:99;font-family:var(--sans)}
 .skip:focus{left:8px;top:8px}
-.concept{padding:9px 18px;text-align:center;font:700 10px/1.5 var(--sans);letter-spacing:.15em;text-transform:uppercase;background:#080d0f;color:#c7d9dc;border-bottom:1px solid var(--line)}
-.concept strong{color:var(--accent)}
-header.site{position:sticky;top:0;z-index:20;background:#0b1114ee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.navwrap{display:flex;align-items:center;gap:20px;padding:14px 5%;max-width:1500px;margin:auto}
-.brand{font:800 21px var(--display);letter-spacing:.01em;text-decoration:none;white-space:nowrap}.brand span{color:var(--accent)}
-nav.main{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
-nav.main a{font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;text-decoration:none;color:var(--body);padding:10px 11px;border-radius:4px}
+.concept{padding:9px 18px;text-align:center;font:700 10px/1.5 var(--sans);letter-spacing:.15em;text-transform:uppercase;background:#24312c;color:#f3e4c8}
+.concept strong{color:#ffd9a0}
+header.site{position:sticky;top:0;z-index:20;background:#faf6eff2;border-bottom:1px solid var(--line)}
+.navwrap{display:flex;align-items:center;gap:20px;padding:16px 5%;max-width:1400px;margin:auto}
+.brand{font:italic 700 24px var(--display);text-decoration:none;white-space:nowrap;color:var(--ink)}.brand span{color:var(--amber)}
+nav.main{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap}
+nav.main a{font:11px var(--sans);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--body);padding:10px 10px;border-radius:4px}
 nav.main a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
-nav.main a.cta{background:var(--accent);color:var(--accent-ink);font-weight:800}
-.menu{display:none;min-width:48px;min-height:48px;background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:6px;font-size:20px}
-.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
-.hero canvas#therm{position:absolute;inset:0;width:100%;height:100%;opacity:.5}
-.hero-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;min-height:640px}
-.hero-copy{padding:7vw 6% 6vw;background-image:linear-gradient(#ffffff07 1px,transparent 1px),linear-gradient(90deg,#ffffff07 1px,transparent 1px);background-size:46px 46px;border-right:1px dashed var(--line)}
-.kicker{font:700 11px var(--sans);letter-spacing:.24em;color:var(--accent);text-transform:uppercase;margin:0 0 14px}
-h1{font:800 clamp(54px,7.4vw,112px)/.92 var(--display);letter-spacing:-.015em;margin:0;text-transform:uppercase}
-h1 em{font-style:normal;color:transparent;-webkit-text-stroke:2px var(--accent)}
-.lede{max-width:46ch;color:var(--body);font-size:clamp(15px,1.3vw,18px)}
-.btnrow{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:14px 24px;background:var(--accent);color:var(--accent-ink);font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:1px solid var(--accent);cursor:pointer;border-radius:3px}
-.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
-.spec{font:11px/1.7 var(--mono);color:var(--muted);letter-spacing:.08em}
-.hero-fig{margin:0;position:relative;min-height:520px}
-.hero-fig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.72) contrast(1.04)}
-.hero-fig figcaption{position:absolute;left:0;bottom:0;padding:10px 14px;background:#0b1114dd;font:11px var(--mono);letter-spacing:.12em;color:#c7d9dc}
-.sheet{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line)}
-.sheet div{padding:30px;border-right:1px solid var(--line)}.sheet div:last-child{border-right:0}
-.sheet b{display:block;font:11px var(--mono);letter-spacing:.2em;color:var(--accent);margin-bottom:10px}
-.sheet h2{font:800 24px var(--display);margin:0 0 6px;text-transform:uppercase}
-.sheet p{margin:0;color:var(--body);font-size:14px}
-section.block{padding:clamp(60px,8vw,120px) 6%;max-width:1500px;margin:auto}
-.eyebrow{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin:0 0 12px}
-h2.big{font:800 clamp(34px,4.6vw,66px)/1 var(--display);letter-spacing:-.01em;margin:0 0 12px;text-transform:uppercase}
-.sub{color:var(--body);max-width:70ch;margin:0 0 8px}
-/* system explorer */
+nav.main a.cta{background:var(--ink);color:var(--paper);font-weight:800}
+.menu{display:none;min-width:48px;min-height:48px;background:transparent;border:1.5px solid var(--line);color:var(--ink);border-radius:6px;font-size:20px}
+/* hero — slow scene crossfade */
+.hero{position:relative;overflow:hidden;background:var(--paper2)}
+.scenes{position:relative;min-height:88vh}
+.scene{position:absolute;inset:0;opacity:0;transition:opacity 2.4s ease}
+.scene.on{opacity:1}
+.scene img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.scene::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#faf6ef22 0%,#faf6ef00 35%,#faf6efee 96%)}
+.hero-copy{position:relative;z-index:1;max-width:1400px;margin:auto;padding:12vh 6% 9vh;max-width:1400px}
+.hero-copy .frame{background:#faf6efdd;border:1px solid var(--line);border-radius:14px;padding:clamp(28px,4vw,56px);max-width:640px}
+.kicker{font:700 11px var(--sans);letter-spacing:.3em;color:var(--amber);text-transform:uppercase;margin:0 0 14px}
+h1{font:400 clamp(46px,6.6vw,96px)/1.04 var(--display);margin:0;letter-spacing:-.01em}
+h1 em{font-style:italic;color:var(--amber)}
+.lede{color:var(--body);font-style:italic;font-size:clamp(16px,1.4vw,19px);max-width:44ch}
+.btnrow{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:14px 26px;background:var(--ink);color:var(--paper);font:700 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border-radius:999px;border:1px solid var(--ink);cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink)}
+.spec{font:11px/1.7 var(--mono);color:var(--muted);letter-spacing:.06em}
+section.block{max-width:1280px;margin:auto;padding:clamp(64px,8vw,120px) 6%}
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--amber);margin:0 0 12px;font-family:var(--sans)}
+h2.big{font:400 clamp(34px,4.4vw,62px)/1.06 var(--display);margin:0 0 12px;letter-spacing:-.01em}
+h2.big em{font-style:italic;color:var(--amber)}
+.sub{color:var(--body);font-style:italic;max-width:68ch;margin:0}
+/* reveal on scroll */
+.rv{opacity:0;filter:blur(8px);transform:translateY(20px);transition:opacity .9s ease,filter .9s ease,transform .9s ease}
+.rv.in{opacity:1;filter:none;transform:none}
+/* chapters */
+.chapters{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:34px;border-top:1px solid var(--line)}
+.chapters div{padding:30px 28px 10px;border-right:1px solid var(--line)}.chapters div:last-child{border-right:0}
+.chapters b{display:block;font:700 11px var(--sans);letter-spacing:.24em;color:var(--amber);margin-bottom:10px;text-transform:uppercase}
+.chapters h3{font:italic 400 25px var(--display);margin:0 0 6px}
+.chapters p{margin:0;color:var(--body);font-size:15px;font-style:italic}
+/* explorer */
 .explorer{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;margin-top:34px}
-.sysnav{display:grid;gap:10px}
-.sysnav button{text-align:left;background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:16px 18px;cursor:pointer;min-height:56px}
-.sysnav button[aria-selected="true"]{border-color:var(--accent);background:var(--panel2)}
-.sysnav button b{display:block;font:800 15px var(--display);letter-spacing:.04em;text-transform:uppercase}
-.sysnav button span{font-size:13px;color:var(--body)}
-.sysstage{border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:26px}
-.sysstage h3{font:800 24px var(--display);margin:0 0 8px;text-transform:uppercase}
-.sysstage p{color:var(--body);font-size:14.5px;max-width:62ch}
-.sysstage ul{color:var(--body);font-size:14px;max-width:62ch}
-.sysstage a{color:var(--accent)}
+.sysnav{display:grid;gap:10px;align-content:start}
+.sysnav button{text-align:left;background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:12px;padding:18px 20px;cursor:pointer;min-height:56px;font-family:var(--display)}
+.sysnav button[aria-selected="true"]{border-color:var(--amber);box-shadow:0 0 0 1px var(--amber)}
+.sysnav button b{display:block;font:italic 400 19px var(--display)}
+.sysnav button span{font-size:13px;color:var(--body);font-style:italic}
+.sysstage{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:30px}
+.sysstage h3{font:italic 400 27px var(--display);margin:0 0 8px}
+.sysstage p{color:var(--body);font-size:15px;max-width:60ch}
+.sysstage ul{color:var(--body);font-size:14.5px;max-width:60ch}
+.sysstage a{color:var(--amber)}
 svg.wire{width:100%;height:auto;display:block;margin-top:14px}
-.flow{stroke-dasharray:16 14;animation:fl 1.5s linear infinite}
+.flow{stroke-dasharray:16 14;animation:fl 2.2s linear infinite}
 @keyframes fl{to{stroke-dashoffset:-30}}
 /* seasons */
-.seasons{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#0d1418}
+.seasons{background:var(--paper2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .tabs{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 0}
-.tabs button{background:transparent;border:1.5px solid #3d545b;color:var(--ink);border-radius:999px;padding:12px 24px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;min-height:50px}
-.tabs button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.panel{display:none;margin-top:20px;border:1px solid var(--line);border-radius:8px;padding:28px;background:var(--panel)}
+.tabs button{background:transparent;border:1.5px solid var(--muted);border-radius:999px;padding:12px 24px;font:700 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;cursor:pointer;min-height:50px;color:var(--ink)}
+.tabs button[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.panel{display:none;margin-top:20px;border:1px solid var(--line);border-radius:12px;padding:28px;background:var(--card)}
 .panel.open{display:block}
-.panel h3{font:800 24px var(--display);margin:0 0 8px;text-transform:uppercase}
-.panel ul{color:var(--body);font-size:14.5px;max-width:72ch}
+.panel h3{font:italic 400 24px var(--display);margin:0 0 8px}
+.panel ul{color:var(--body);font-size:15px;max-width:70ch}
 /* services */
 .svc{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}
-.svc a{border:1px solid var(--line);border-radius:8px;padding:26px;text-decoration:none;background:var(--panel);display:block}
-.svc a:hover{border-color:var(--accent)}
-.svc b{display:block;font:800 19px var(--display);text-transform:uppercase;margin:10px 0 6px}
-.svc span{font-size:14px;color:var(--body)}
-.svc .n{font:11px var(--mono);color:var(--accent);letter-spacing:.2em}
+.svc a{border:1px solid var(--line);border-radius:12px;padding:26px;text-decoration:none;background:var(--card);display:block;transition:transform .35s ease,box-shadow .35s ease}
+.svc a:hover{transform:translateY(-3px);box-shadow:0 14px 30px #24312c22}
+.svc b{display:block;font:italic 400 20px var(--display);margin:10px 0 6px}
+.svc span{font-size:14px;color:var(--body);font-style:italic}
+.svc .n{font:700 11px var(--sans);color:var(--amber);letter-spacing:.2em}
 /* gallery */
-.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:30px}
-.gal figure{margin:0;position:relative;overflow:hidden;border:1px solid var(--line);min-height:230px}
-.gal img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75)}
-.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:8px 10px;background:#0b1114d9;font:10.5px var(--mono);letter-spacing:.1em;color:#d7e6e8}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:30px}
+.gal figure{margin:0;position:relative;overflow:hidden;border:1px solid var(--line);border-radius:12px;min-height:230px;background:var(--paper2)}
+.gal img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:9px 12px;background:#faf6efea;font:700 10.5px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--body)}
 /* wizard */
-.wizard{border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:30px;margin-top:30px;max-width:860px}
-.steps{display:flex;gap:8px;margin:0 0 22px;font:11px var(--mono);letter-spacing:.1em;color:var(--muted)}
-.steps b{color:var(--accent)}
+.wizard{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:30px;margin-top:30px;max-width:880px}
+.steps{display:flex;gap:8px;margin:0 0 22px;font:11px var(--sans);letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+.steps b{color:var(--amber)}
 .wizard fieldset{border:0;padding:0;margin:0 0 18px}
-.wizard legend{font:800 20px var(--display);text-transform:uppercase;margin-bottom:12px}
-.wizard label{display:block;margin:10px 0;font-size:14.5px;color:var(--body)}
-.wizard select,.wizard input,.wizard textarea{width:100%;max-width:520px;background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:13px 14px;min-height:50px;margin-top:6px}
+.wizard legend{font:italic 400 22px var(--display);margin-bottom:12px}
+.wizard label{display:block;margin:10px 0;font-size:15px;color:var(--body);font-style:italic}
+.wizard select,.wizard input,.wizard textarea{width:100%;max-width:520px;background:#fff;border:1.5px solid var(--muted);border-radius:8px;padding:13px 14px;min-height:50px;margin-top:6px;font:15px var(--sans);color:var(--ink)}
 .wizard .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
-.safety{border:1px solid var(--warn);border-radius:8px;padding:18px 20px;background:#241a0d;color:#f4d9ae;font-size:14.5px;margin-top:16px}
-.result{border:1px dashed var(--accent);border-radius:8px;padding:20px;margin-top:18px;font-size:14.5px;color:var(--body)}
+.safety{border:1.5px solid var(--ember);border-radius:10px;padding:18px 20px;background:#c25e2e12;font-size:15px;margin-top:16px;color:var(--ink)}
+.result{border:1.5px dashed var(--amber);border-radius:10px;padding:20px;margin-top:18px;font-size:15px;color:var(--body);font-style:italic}
 .result b{color:var(--ink)}
 /* dashboard */
-.dash{border:1px solid var(--line);border-radius:10px;background:#0d1417;padding:28px;margin-top:26px}.dash{overflow-x:auto}.dash table{min-width:600px}img,svg{max-width:100%}
-.dash table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:14px}
-.dash th{font:11px var(--mono);letter-spacing:.14em;color:var(--accent);text-align:left;padding:10px;border-bottom:1px solid var(--line)}
-.dash td{padding:10px;border-bottom:1px solid #1c282d;color:var(--body);vertical-align:top}
+.dash{border:1px solid var(--line);border-radius:14px;background:#f4ecdd;padding:28px;margin-top:26px;overflow-x:auto}
+.dash table{width:100%;border-collapse:collapse;font-size:13.5px;font-family:var(--sans);margin-top:14px;min-width:600px}
+.dash th{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);text-align:left;padding:10px;border-bottom:1px solid var(--line)}
+.dash td{padding:10px;border-bottom:1px solid var(--line);color:var(--body);vertical-align:top}
 .dash td b{color:var(--ink)}
 .pipe{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
-.pipe span{font:10.5px var(--mono);letter-spacing:.08em;padding:8px 12px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
-.pipe span.on{border-color:var(--accent);color:var(--accent)}
-.simnote{font:11.5px var(--mono);color:var(--muted);letter-spacing:.04em}
+.pipe span{font:700 10.5px var(--sans);letter-spacing:.08em;padding:8px 14px;border:1px solid var(--muted);border-radius:999px;color:var(--muted);text-transform:uppercase}
+.pipe span.on{border-color:var(--amber);color:var(--amber)}
+.simnote{font:11.5px var(--sans);color:var(--muted);letter-spacing:.03em}
 /* calculator */
 .calc{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:28px}
-.calc .inputs{border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:26px}
-.calc label{display:block;font-size:13.5px;color:var(--body);margin:14px 0}
-.calc input{width:100%;background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:12px 14px;min-height:50px;margin-top:6px}
-.calc .outputs{border:1px solid var(--accent);border-radius:10px;background:var(--panel2);padding:26px}
-.calc .outputs dl{display:grid;grid-template-columns:1fr auto;gap:8px 18px;margin:0;font-size:14.5px}
-.calc .outputs dt{color:var(--body)}.calc .outputs dd{margin:0;font-weight:800;font-variant-numeric:tabular-nums}
-.calc .fine{font-size:12.5px;color:var(--muted);margin-top:14px}
-/* plans */
+.calc .inputs{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:26px}
+.calc label{display:block;font:700 12px var(--sans);color:var(--body);margin:13px 0;text-transform:uppercase;letter-spacing:.05em}
+.calc input{width:100%;background:#fff;border:1.5px solid var(--muted);color:var(--ink);border-radius:8px;padding:12px 14px;min-height:50px;margin-top:6px;font:15px var(--sans)}
+.calc .outputs{border:1px solid var(--amber);border-radius:14px;background:var(--ink);color:#f4e7d0;padding:26px}
+.calc .outputs dl{display:grid;grid-template-columns:1fr auto;gap:8px 18px;margin:0;font-family:var(--sans);font-size:14.5px}
+.calc .outputs dt{color:#cdb894}.calc .outputs dd{margin:0;font-weight:800;font-variant-numeric:tabular-nums}
+.calc .fine{font-size:12.5px;color:#cdb894;margin-top:14px;font-style:italic;font-family:var(--display)}
+/* plans, towns, faq */
 .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
-.plan{border:1px solid var(--line);border-radius:10px;padding:28px;background:var(--panel)}
-.plan.hot{border-color:var(--accent)}
-.plan h3{font:800 22px var(--display);margin:0;text-transform:uppercase}
-.plan .ill{font:11px var(--mono);color:var(--accent);letter-spacing:.12em}
-.plan ul{color:var(--body);font-size:14px;padding-left:18px}
+.plan{border:1px solid var(--line);border-radius:12px;padding:28px;background:var(--card)}
+.plan.hot{border-color:var(--amber);box-shadow:0 0 0 1px var(--amber)}
+.plan h3{font:italic 400 23px var(--display);margin:0}
+.plan .ill{font:700 11px var(--sans);color:var(--amber);letter-spacing:.12em;text-transform:uppercase}
+.plan ul{color:var(--body);font-size:14.5px;padding-left:18px;font-style:italic}
 .plan li{margin-bottom:7px}
-/* towns, faq, about */
 .towns{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:26px}
-.town{border:1px solid var(--line);border-radius:6px;padding:18px;font-size:13.5px;color:var(--body)}
-.town b{display:block;color:var(--ink);font-size:15px;margin-bottom:4px}
+.town{border:1px solid var(--line);border-radius:10px;padding:18px;font-size:14px;color:var(--body);font-style:italic;background:var(--card)}
+.town b{display:block;color:var(--ink);font-size:16px;margin-bottom:4px;font-style:normal}
 details.faq{border-bottom:1px solid var(--line);padding:16px 0;max-width:820px}
-details.faq summary{cursor:pointer;font-weight:700;font-size:15.5px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.faq summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:12px}
 details.faq summary::-webkit-details-marker{display:none}
-details.faq p{color:var(--body);font-size:14.5px;max-width:70ch}
-.close{background:var(--accent);color:var(--accent-ink);text-align:center;padding:80px 22px}
-.close h2{font:800 clamp(38px,5.6vw,72px)/1 var(--display);margin:0 0 14px;text-transform:uppercase}
-footer.site{padding:30px 6%;border-top:1px solid var(--line);display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--muted)}
+details.faq p{color:var(--body);font-size:15px;max-width:70ch;font-style:italic}
+.close{background:linear-gradient(135deg,#f4e3c2,#e9c88f 55%,#d99a4e);color:#24312c;text-align:center;padding:84px 22px}
+.close h2{font:400 clamp(38px,5.4vw,72px)/1 var(--display);margin:0 0 14px}
+.close h2 em{color:#7a4a12}
+footer.site{padding:30px 6%;border-top:1px solid var(--line);display:flex;gap:18px;flex-wrap:wrap;font:12.5px var(--sans);color:var(--muted)}
 footer.site a{color:var(--body)}
 @media(max-width:960px){.explorer,.calc{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.gal{grid-template-columns:1fr 1fr}.plans{grid-template-columns:1fr}.towns{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){
-nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:#0b1114;flex-direction:column;padding:10px 5% 18px;border-bottom:1px solid var(--line)}
+nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);flex-direction:column;padding:10px 5% 18px;border-bottom:1px solid var(--line)}
 nav.main.open{display:flex}.menu{display:block}
-.hero-grid{grid-template-columns:1fr}.hero-fig{min-height:320px}.sheet{grid-template-columns:1fr}.sheet div{border-right:0;border-bottom:1px solid var(--line)}
-.svc{grid-template-columns:1fr}.gal{grid-template-columns:1fr}.towns{grid-template-columns:1fr}
+.svc,.gal,.towns{grid-template-columns:1fr}.scenes{min-height:92vh}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.flow{animation:none}.hero canvas#therm{display:none}}
-</style>
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.flow{animation:none}.rv{opacity:1;filter:none;transform:none;transition:none}.scene{transition:none}}
+.frame .kicker{color:#7a4a12 !important}.frame .spec{color:#4c5a52 !important}footer.site span{color:#4c5a52 !important}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="concept"><strong>Fictional concept</strong> · Apex Climate · Heating and cooling · No real services, business claims, reviews, licences or transactions.</div>
+<div class="concept"><strong>Fictional concept</strong> · Apex Climate · Cinematic Comfort · No real services, business claims or transactions.</div>
 <header class="site"><div class="navwrap">
-<a class="brand" href="/examples/hvac/">APEX<span>CLIMATE</span></a>
-<nav class="main" id="nav" aria-label="Apex Climate sections">
-<a href="/examples/hvac/">Home</a><a href="/examples/hvac/heating/">Heating</a><a href="/examples/hvac/air-conditioning/">Cooling</a><a href="/examples/hvac/indoor-air-quality/">Air quality</a><a href="/examples/hvac/maintenance/">Maintenance</a><a href="/examples/hvac/commercial/">Commercial</a><a href="/examples/hvac/about/">About</a><a href="/examples/hvac/service-areas/">Areas</a><a href="/examples/hvac/resources/">Resources</a><a href="/examples/hvac/contact/" class="cta">Request service</a>
-</nav>
+<a class="brand" href="/examples/hvac/">Apex <span>Climate</span></a>
+<nav class="main" id="nav" aria-label="Apex Climate sections"><a href="/examples/hvac/">Home</a><a href="/examples/hvac/heating/">Heating</a><a href="/examples/hvac/air-conditioning/">Cooling</a><a href="/examples/hvac/indoor-air-quality/">Air quality</a><a href="/examples/hvac/maintenance/">Maintenance</a><a href="/examples/hvac/commercial/">Commercial</a><a href="/examples/hvac/about/">About</a><a href="/examples/hvac/service-areas/">Areas</a><a href="/examples/hvac/resources/">Resources</a><a href="/examples/hvac/contact/" class="cta">Request service</a></nav>
 <button class="menu" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">☰</button>
 </div></header>
 <main id="main">
 <!-- HERO -->
 <section class="hero" aria-label="Introduction">
-<canvas id="therm" aria-hidden="true"></canvas>
-<div class="hero-grid"><div class="hero-copy">
-<p class="kicker">Apex Climate · Home systems, made legible</p>
-<h1>Comfort is <em>engineered.</em></h1>
-<p class="lede">Cooling, heating and air movement work as one system. This fictional concept helps a homeowner read the equipment, note what changed, and hand a clear summary to a licensed professional. No diagnosis happens here.</p>
-<div class="btnrow"><a class="btn" href="#request">Start a sample request</a><a class="btn ghost" href="#explorer">Explore the system</a></div>
-<p class="spec" style="margin-top:24px">DWG-AC-01 · REV D · TOL ±0.5°F · STATIC ≤0.5″ WC · FILTER PER UNIT LABEL</p>
+<div class="scenes" id="scenes">
+<div class="scene on"><img src="/assets/omega/apex-cinematic/hero-living.jpg" alt="Sunlit contemporary living room with linen sofa, oak floors and a discreet ceiling vent" fetchpriority="high"></div>
+<div class="scene"><img src="/assets/omega/apex-cinematic/bedroom-calm.jpg" alt="Serene bedroom in soft daylight with natural linen bedding" loading="lazy"></div>
+<div class="scene"><img src="/assets/omega/apex-cinematic/commercial-lobby.jpg" alt="Bright small-office lounge with plants and daylight" loading="lazy"></div>
 </div>
-<figure class="hero-fig"><img src="/assets/omega/flagships/hvac/hero.webp" alt="Technician reviewing a heat pump beside a desert home" fetchpriority="high"><figcaption>FIG 01 — CONDENSER STUDY · FICTIONAL</figcaption></figure></div>
+<div class="hero-copy"><div class="frame">
+<p class="kicker">Apex Climate · Comfort, tuned to your home</p>
+<h1>Evenings stay <em>exactly</em> as you left them.</h1>
+<p class="lede">Cooling, heating and quiet air, tuned to the rooms you actually live in. This fictional concept helps you read your home and hand a clear summary to a licensed professional. No diagnosis happens here.</p>
+<div class="btnrow"><a class="btn" href="#request">Start a sample request</a><a class="btn alt" href="#explorer">Explore the system</a></div>
+<p class="spec" style="margin:14px 0 0">CINEMATIC COMFORT · SCENES 01–03 · NATURAL LIGHT ONLY</p>
+</div></div>
 </section>
-<div class="sheet" aria-label="System index">
-<div><b>01 / COOLING</b><h2>Split &amp; packaged</h2><p>Supply temperatures, coil condition, refrigerant symptoms — observed, never diagnosed here.</p></div>
-<div><b>02 / HEATING</b><h2>Furnace &amp; heat pump</h2><p>Heat rise, ignition behavior, carbon-monoxide safety checks belong to instruments and pros.</p></div>
-<div><b>03 / AIRFLOW</b><h2>Ducts &amp; returns</h2><p>Static pressure, filter age, crushed returns. Most “equipment failures” start in the duct.</p></div>
+<!-- CHAPTERS -->
+<section class="block rv" aria-label="Comfort chapters" style="padding-bottom:0">
+<p class="eyebrow">Three quiet chapters</p>
+<h2 class="big">Comfort is a <em>slow camera move.</em></h2>
+<div class="chapters">
+<div><b>Morning</b><h3>The afternoon room</h3><p>Which rooms lag behind on hot afternoons, and by roughly how much.</p></div>
+<div><b>Evening</b><h3>The night shift</h3><p>Heating that holds without roaring — set-backs a thermostat understands.</p></div>
+<div><b>Night</b><h3>The quiet air</h3><p>Returns kept clear, filters changed, the house breathing easily.</p></div>
 </div>
+</section>
 <!-- EXPLORER -->
-<section class="block" id="explorer" aria-label="Interactive system visualization">
-<p class="eyebrow">Signature · Interactive system map</p>
-<h2 class="big">Touch the system.<br>Learn its language.</h2>
+<section class="block rv" id="explorer" aria-label="Interactive system visualization">
+<p class="eyebrow">Signature · The system, made visible</p>
+<h2 class="big">Touch the system.<br><em>Learn its language.</em></h2>
 <p class="sub">Select a component to see what it does, what a homeowner can safely observe, and what belongs to a licensed technician. Nothing here diagnoses equipment.</p>
 <div class="explorer">
 <div class="sysnav" role="tablist" aria-label="System components">
-<button role="tab" aria-selected="true" data-sys="condenser"><b>Outdoor unit</b><span>Condenser · rejects heat to the yard air</span></button>
-<button role="tab" aria-selected="false" data-sys="airhandler"><b>Air handler</b><span>Filter · coil · blower in one cabinet</span></button>
-<button role="tab" aria-selected="false" data-sys="ducts"><b>Duct loop</b><span>Supply and return paths through the house</span></button>
-<button role="tab" aria-selected="false" data-sys="thermostat"><b>Thermostat</b><span>The sensor and schedule the system obeys</span></button>
+<button role="tab" aria-selected="true" data-sys="condenser"><b>Outdoor unit</b><span>Quiet condenser · rejects heat to the garden air</span></button>
+<button role="tab" aria-selected="false" data-sys="airhandler"><b>Air handler</b><span>Filter · coil · blower in one calm cabinet</span></button>
+<button role="tab" aria-selected="false" data-sys="ducts"><b>Duct loop</b><span>Supply and return paths through the home</span></button>
+<button role="tab" aria-selected="false" data-sys="thermostat"><b>Thermostat</b><span>The sensor and schedule the home obeys</span></button>
 </div>
 <div class="sysstage" aria-live="polite">
 <h3 id="sys-title">Outdoor unit</h3>
 <p id="sys-body">The condenser moves heat outside. A homeowner can safely observe: clearance around the unit, bent fins, ice on the lineset, and whether the fan runs when cooling is called.</p>
 <ul id="sys-list"><li>Keep leaves, grass and stored items two feet clear.</li><li>Note ice, loud new noises, or a fan that never starts.</li><li>Refrigerant, capacitors and contactors belong to a licensed tech.</li></ul>
-<svg class="wire" viewBox="0 0 640 190" role="img" aria-label="Airflow loop diagram"><path d="M40 95 H600" stroke="#2b3a40" stroke-width="24" fill="none" stroke-linecap="round"/><path class="flow" id="flowline" d="M40 95 H600" stroke="#8fe3e6" stroke-width="24" fill="none" stroke-linecap="round" opacity=".8"/><rect x="255" y="45" width="130" height="100" fill="#0b1114" stroke="#8fe3e6"/><text x="320" y="92" text-anchor="middle" fill="#e8f1f3" font-family="monospace" font-size="14" letter-spacing="2">AIR HANDLER</text><text x="320" y="114" text-anchor="middle" fill="#8fa2a6" font-family="monospace" font-size="10" letter-spacing="2">FILTER·COIL·BLOWER</text><text x="52" y="55" fill="#8fa2a6" font-family="monospace" font-size="11" letter-spacing="2">RETURN</text><text x="530" y="55" fill="#8fa2a6" font-family="monospace" font-size="11" letter-spacing="2">SUPPLY</text></svg>
-<p class="spec" id="sys-mode-note">MODE: COOLING LOOP · ANIMATION STOPS UNDER REDUCED MOTION · <a href="/examples/hvac/air-conditioning/">Cooling page →</a></p>
+<svg class="wire" viewBox="0 0 640 190" role="img" aria-label="Airflow loop diagram"><path d="M40 95 H600" stroke="#e3d7c0" stroke-width="24" fill="none" stroke-linecap="round"/><path class="flow" id="flowline" d="M40 95 H600" stroke="#c25e2e" stroke-width="24" fill="none" stroke-linecap="round" opacity=".75"/><rect x="255" y="45" width="130" height="100" fill="#fffdf8" stroke="#a8621f"/><text x="320" y="92" text-anchor="middle" fill="#24312c" font-family="Georgia,serif" font-style="italic" font-size="15">Air handler</text><text x="320" y="114" text-anchor="middle" fill="#6b766e" font-family="monospace" font-size="10" letter-spacing="2">FILTER · COIL · BLOWER</text><text x="52" y="55" fill="#6b766e" font-family="monospace" font-size="11" letter-spacing="2">RETURN</text><text x="530" y="55" fill="#6b766e" font-family="monospace" font-size="11" letter-spacing="2">SUPPLY</text></svg>
+<p class="spec" id="sys-mode-note">MODE: COOLING LOOP · THERMAL DRIFT BELOW · <a href="/examples/hvac/air-conditioning/" style="color:var(--amber)">Cooling page →</a></p>
+<canvas id="therm" aria-label="Gentle thermal drift visualization" style="width:100%;height:120px;display:block;margin-top:10px;border:1px solid var(--line);border-radius:10px"></canvas>
 </div>
 </div>
 </section>
 <!-- SEASONS -->
-<section class="seasons" aria-label="Seasonal maintenance planner"><div class="block" style="padding-top:clamp(56px,7vw,100px);padding-bottom:clamp(56px,7vw,100px)">
+<section class="seasons" aria-label="Seasonal maintenance planner"><div class="block rv" style="padding-top:clamp(56px,7vw,100px);padding-bottom:clamp(56px,7vw,100px)">
 <p class="eyebrow">Seasonal planner</p>
-<h2 class="big">Right work, right month.</h2>
+<h2 class="big">Right warmth, <em>right month.</em></h2>
 <p class="sub">The shoulder weeks are the cheapest time to plan. Pick a season to see what to note before anyone rolls a truck.</p>
 <div class="tabs" role="tablist" aria-label="Seasons">
 <button role="tab" aria-selected="true" data-season="cool" id="tab-cool" aria-controls="panel-cool">Cooling season</button>
@@ -219,76 +229,76 @@ nav.main.open{display:flex}.menu{display:block}
 <div class="panel" id="panel-shoulder" role="tabpanel" aria-labelledby="tab-shoulder"><h3>Shoulder weeks: plan, don't react.</h3><ul><li>The quiet months are when maintenance is cheapest to schedule and easiest to get.</li><li>List every small annoyance from last season while you still remember it.</li><li>Decide filter size and spare count once; write them on the unit in marker.</li><li>Planning usually covers maintenance scope, access notes and a written record to hand the technician.</li></ul></div>
 </div></section>
 <!-- SERVICES -->
-<section class="block" aria-label="Services">
+<section class="block rv" aria-label="Services">
 <p class="eyebrow">Services · Fictional scope</p>
-<h2 class="big">Nine pages, one system.</h2>
+<h2 class="big">Nine rooms, <em>one system.</em></h2>
 <p class="sub">Each page explains what the equipment does, what to observe, and what to ask a licensed contractor. Nothing is bookable; every path ends in a written summary you carry to a pro.</p>
 <div class="svc">
 <a href="/examples/hvac/heating/"><span class="n">01</span><b>Heating</b><span>Furnaces and heat pumps: heat rise, ignition behavior, safety checks.</span></a>
 <a href="/examples/hvac/air-conditioning/"><span class="n">02</span><b>Air conditioning</b><span>Split and packaged cooling: airflow first, refrigerant never guessed.</span></a>
 <a href="/examples/hvac/indoor-air-quality/"><span class="n">03</span><b>Indoor air quality</b><span>Filtration, humidity and ventilation — what filters can and cannot do.</span></a>
 <a href="/examples/hvac/maintenance/"><span class="n">04</span><b>Maintenance</b><span>Two visits a year in fiction: what each covers and how to compare plans.</span></a>
-<a href="/examples/hvac/commercial/"><span class="n">05</span><b>Commercial</b><span>Rooftop units and changeovers for small buildings and shops.</span></a>
-<a href="/examples/hvac/about/"><span class="n">06</span><b>About</b><span>A fictional shop with a real habit: name the dispatcher, write it down.</span></a>
-<a href="/examples/hvac/service-areas/"><span class="n">07</span><b>Service areas</b><span>High desert and the valley towns — a fictional footprint, honestly drawn.</span></a>
+<a href="/examples/hvac/commercial/"><span class="n">05</span><b>Commercial</b><span>Bright lobbies and small buildings kept quietly comfortable.</span></a>
+<a href="/examples/hvac/about/"><span class="n">06</span><b>About</b><span>A fictional atelier with a real habit: name the dispatcher, write it down.</span></a>
+<a href="/examples/hvac/service-areas/"><span class="n">07</span><b>Service areas</b><span>High desert &amp; the valley towns — a fictional footprint, honestly drawn.</span></a>
 <a href="/examples/hvac/resources/"><span class="n">08</span><b>Resources</b><span>Filter sizes, thermostat placement, questions to ask any contractor.</span></a>
 <a href="/examples/hvac/contact/"><span class="n">09</span><b>Contact &amp; requests</b><span>The guided sample request: five steps to a summary, nothing dispatched.</span></a>
 </div>
 </section>
 <!-- GALLERY -->
-<section class="block" aria-label="Project gallery" style="padding-top:0">
-<p class="eyebrow">Field gallery · Fictional studies</p>
-<h2 class="big">Work you can read.</h2>
-<p class="sub">Recovered flagship photography, reused with provenance. Alt text describes each study; no client, address or outcome is claimed.</p>
+<section class="block rv" aria-label="Comfort studies" style="padding-top:0">
+<p class="eyebrow">Comfort studies · Fictional</p>
+<h2 class="big">Rooms that <em>hold their temperature.</em></h2>
+<p class="sub">Original comfort photography made for this concept, plus quiet engineering. No client, address or outcome is claimed.</p>
 <div class="gal">
-<figure><img src="/assets/omega/flagships/hvac/gallery-1.webp" alt="Fictional study: rooftop condenser row at midday" loading="lazy"><figcaption>STUDY 01 — ROOFTOP ROW</figcaption></figure>
-<figure><img src="/assets/omega/flagships/hvac/gallery-2.webp" alt="Fictional study: technician gauges on a service call" loading="lazy"><figcaption>STUDY 02 — SERVICE REVIEW</figcaption></figure>
-<figure><img src="/assets/omega/flagships/hvac/gallery-3.webp" alt="Fictional study: duct run inside a mechanical space" loading="lazy"><figcaption>STUDY 03 — DUCT RUN</figcaption></figure>
-<figure><img src="/assets/omega/flagships/hvac/gallery-4.webp" alt="Fictional study: air handler cabinet in a utility room" loading="lazy"><figcaption>STUDY 04 — AIR HANDLER</figcaption></figure>
+<figure><img src="/assets/omega/apex-cinematic/bedroom-calm.jpg" alt="Serene bedroom in soft daylight with natural linen bedding" loading="lazy"><figcaption>Sleep, undisturbed</figcaption></figure>
+<figure><img src="/assets/omega/apex-cinematic/vent-detail.jpg" alt="Linear ceiling air diffuser in white plaster with soft window shadows" loading="lazy"><figcaption>The quiet vent</figcaption></figure>
+<figure><img src="/assets/omega/apex-cinematic/heat-pump-exterior.jpg" alt="Minimal heat pump beside a stucco home with desert landscaping" loading="lazy"><figcaption>Outside, unheard</figcaption></figure>
+<figure><img src="/assets/omega/apex-cinematic/air-handler-closet.jpg" alt="Neat mechanical closet with air handler and tidy ducts" loading="lazy"><figcaption>Order, behind doors</figcaption></figure>
 </div>
 </section>
 <!-- REQUEST WIZARD -->
-<section class="block" id="request" aria-label="Guided service request" style="padding-top:0">
+<section class="block rv" id="request" aria-label="Guided service request" style="padding-top:0">
 <p class="eyebrow">Guided request · Deterministic simulation</p>
-<h2 class="big">Five steps to a summary.</h2>
+<h2 class="big">Five steps to <em>a summary.</em></h2>
 <p class="sub">This wizard runs entirely in this page. It validates input, escalates anything hazardous, and renders a handoff summary plus a synthetic business-side lead below. Nothing is sent, stored, booked or dispatched.</p>
 <div class="wizard" id="wizard">
-<div class="steps" aria-hidden="true"><span><b>1</b> SYSTEM</span><span>→ <b>2</b> SYMPTOM</span><span>→ <b>3</b> DETAIL</span><span>→ <b>4</b> TIMING</span><span>→ <b>5</b> REVIEW</span></div>
+<div class="steps" aria-hidden="true"><span><b>1</b> System</span><span>→ <b>2</b> Symptom</span><span>→ <b>3</b> Detail</span><span>→ <b>4</b> Timing</span><span>→ <b>5</b> Review</span></div>
 <fieldset data-step="1"><legend>Step 1 — Which system?</legend>
 <label>System<select id="w-system"><option value="">Choose…</option><option>Cooling — won't cool / weak airflow</option><option>Heating — won't heat / uneven rooms</option><option>Heat pump — icing or aux heat always on</option><option>Air quality — dust, humidity, odors (non-gas)</option><option>Maintenance — fictional tune-up planning</option></select></label>
 <div class="row"><button class="btn" data-next="2">Continue</button></div></fieldset>
 <fieldset data-step="2" hidden><legend>Step 2 — What are you noticing?</legend>
-<label>Symptom<select id="w-symptom"><option value="">Choose…</option><option value="noc décédée">Warm air from vents on a hot day</option><option value="noise">New loud noise (grinding, screeching, banging)</option><option value="uneven">Some rooms far behind others</option><option value="smell-gas">Smell of gas or rotten eggs near equipment</option><option value="smell-burn">Burning or electrical smell</option><option value="water">Water pooling near indoor unit</option><option value="planning">No problem — planning maintenance</option></select></label>
-<div class="row"><button class="btn ghost" data-next="1">Back</button><button class="btn" data-next="3">Continue</button></div></fieldset>
+<label>Symptom<select id="w-symptom"><option value="">Choose…</option><option value="warm">Warm air from vents on a hot day</option><option value="noise">New loud noise (grinding, screeching, banging)</option><option value="uneven">Some rooms far behind others</option><option value="smell-gas">Smell of gas or rotten eggs near equipment</option><option value="smell-burn">Burning or electrical smell</option><option value="water">Water pooling near indoor unit</option><option value="planning">No problem — planning maintenance</option></select></label>
+<div class="row"><button class="btn alt" data-next="1">Back</button><button class="btn" data-next="3">Continue</button></div></fieldset>
 <fieldset data-step="3" hidden><legend>Step 3 — Context a tech would ask for</legend>
 <label>System age<select id="w-age"><option value="">Choose…</option><option>Under 5 years</option><option>5–10 years</option><option>Over 10 years</option><option>Unknown</option></select></label>
 <label>Filter last changed<select id="w-filter"><option value="">Choose…</option><option>Within the last month</option><option>1–3 months ago</option><option>Over 3 months / unknown</option></select></label>
-<label>Anything else (optional)<textarea id="w-notes" rows="2" maxlength="400" placeholder="e.g. spare bedroom 4°F warmer since July"></textarea></label>
-<div class="row"><button class="btn ghost" data-next="2">Back</button><button class="btn" data-next="4">Continue</button></div></fieldset>
+<label>Anything else (optional)<textarea id="w-notes" rows="2" maxlength="400" placeholder="e.g. spare bedroom warmer since July"></textarea></label>
+<div class="row"><button class="btn alt" data-next="2">Back</button><button class="btn" data-next="4">Continue</button></div></fieldset>
 <fieldset data-step="4" hidden><legend>Step 4 — Timing</legend>
 <label>Preferred window<select id="w-window"><option value="">Choose…</option><option>Weekday morning</option><option>Weekday afternoon</option><option>Weekend (fictional availability)</option></select></label>
 <label>Contact name (fictional)<input id="w-name" maxlength="60" placeholder="e.g. Jordan Ellis" autocomplete="off"></label>
-<div class="row"><button class="btn ghost" data-next="3">Back</button><button class="btn" data-next="5">Review summary</button></div></fieldset>
+<div class="row"><button class="btn alt" data-next="3">Back</button><button class="btn" data-next="5">Review summary</button></div></fieldset>
 <fieldset data-step="5" hidden><legend>Step 5 — Review &amp; create sample lead</legend>
 <div class="result" id="w-result" aria-live="polite">Complete the steps above to preview the handoff wording.</div>
 <div id="w-safety"></div>
-<div class="row"><button class="btn ghost" data-next="4">Back</button><button class="btn" id="w-submit">Create sample lead</button><button class="btn ghost" id="w-reset" type="button">Reset demo</button></div>
+<div class="row"><button class="btn alt" data-next="4">Back</button><button class="btn" id="w-submit">Create sample lead</button><button class="btn alt" id="w-reset" type="button">Reset demo</button></div>
 </fieldset>
 </div>
 <!-- DASHBOARD -->
 <div class="dash" id="dashboard" aria-label="Business-side demonstration dashboard">
 <p class="eyebrow">Business side · Synthetic lead queue</p>
-<h3 style="font:800 26px var(--display);margin:0;text-transform:uppercase">Dispatcher view — sample only.</h3>
+<h3 style="font:italic 400 26px var(--display);margin:0">The quiet desk — sample only.</h3>
 <p class="simnote">DETERMINISTIC SIMULATION · SEEDED ID LEAD-XXXX · NO REAL CUSTOMER · NO DISPATCH · NO MESSAGES SENT</p>
-<div class="pipe" id="pipe" aria-label="Pipeline stages"><span data-stage="new">NEW</span><span data-stage="qualified">QUALIFIED</span><span data-stage="scheduled">SCHEDULING REQUESTED</span><span data-stage="handoff">STAFF HANDOFF</span><span data-stage="followup">FOLLOW-UP PREP</span></div>
+<div class="pipe" id="pipe" aria-label="Pipeline stages"><span data-stage="new">New</span><span data-stage="qualified">Qualified</span><span data-stage="scheduled">Scheduling requested</span><span data-stage="handoff">Staff handoff</span><span data-stage="followup">Follow-up prep</span></div>
 <table aria-label="Sample leads"><thead><tr><th>Lead</th><th>Summary</th><th>Qualification</th><th>Next action</th></tr></thead><tbody id="leads"><tr><td colspan="4" style="color:var(--muted)">No sample leads yet — complete the wizard above and choose “Create sample lead”.</td></tr></tbody></table>
-<div class="row" style="display:flex;gap:10px;margin-top:16px;flex-wrap:wrap"><button class="btn ghost" id="dash-advance" type="button">Advance pipeline</button><button class="btn ghost" id="dash-reset" type="button">Reset dashboard</button></div>
+<div class="row" style="display:flex;gap:10px;margin-top:16px;flex-wrap:wrap"><button class="btn alt" id="dash-advance" type="button">Advance pipeline</button><button class="btn alt" id="dash-reset" type="button">Reset dashboard</button></div>
 </div>
 </section>
 <!-- CALCULATOR -->
-<section class="block" id="calculator" aria-label="Business value calculator" style="padding-top:0">
+<section class="block rv" id="calculator" aria-label="Business value calculator" style="padding-top:0">
 <p class="eyebrow">Financial value · Editable illustration</p>
-<h2 class="big">What would better intake be worth?</h2>
+<h2 class="big">What would calmer <em>bookings be worth?</em></h2>
 <p class="sub">Adjust the assumptions. The math runs locally and labels revenue, profit and recovered time separately. Illustrative only — never a guarantee.</p>
 <div class="calc">
 <div class="inputs">
@@ -303,67 +313,81 @@ nav.main.open{display:flex}.menu{display:block}
 </div>
 <div class="outputs" aria-live="polite">
 <dl>
-<dt>Jobs / month from new inquiries</dt><dd id="o-jobs">–</dd>
-<dt>Revenue / month</dt><dd id="o-rev">–</dd>
-<dt>Gross profit / month</dt><dd id="o-profit">–</dd>
-<dt>Admin time recovered / month</dt><dd id="o-time">–</dd>
-<dt>Admin cost value / month</dt><dd id="o-admin">–</dd>
-<dt>Net monthly benefit</dt><dd id="o-net">–</dd>
-<dt>Annual benefit</dt><dd id="o-annual">–</dd>
+<dt>Jobs / month from new inquiries</dt><dd id="o-jobs" data-v="0">–</dd>
+<dt>Revenue / month</dt><dd id="o-rev" data-v="0">–</dd>
+<dt>Gross profit / month</dt><dd id="o-profit" data-v="0">–</dd>
+<dt>Admin time recovered / month</dt><dd id="o-time" data-v="0">–</dd>
+<dt>Admin cost value / month</dt><dd id="o-admin" data-v="0">–</dd>
+<dt>Net monthly benefit</dt><dd id="o-net" data-v="0">–</dd>
+<dt>Annual benefit</dt><dd id="o-annual" data-v="0">–</dd>
 <dt>Break-even (jobs to cover costs)</dt><dd id="o-break">–</dd>
 <dt>Payback period</dt><dd id="o-payback">–</dd>
-<dt>Daily illustrative impact</dt><dd id="o-daily">–</dd>
+<dt>Daily illustrative impact</dt><dd id="o-daily" data-v="0">–</dd>
 </dl>
 <p class="fine">Revenue ≠ profit: revenue is jobs × job value; profit applies your margin; admin value prices recovered hours at your hourly cost, which is cash only if hours convert to work or avoided hires. One year of monthly fees is counted against first-year payback.</p>
 </div>
 </div>
 </section>
 <!-- PLANS -->
-<section class="block" aria-label="Maintenance plan comparison" style="padding-top:0">
+<section class="block rv" aria-label="Maintenance plan comparison" style="padding-top:0">
 <p class="eyebrow">Maintenance · Fictional comparison</p>
-<h2 class="big">Compare plans honestly.</h2>
+<h2 class="big">Care, <em>season after season.</em></h2>
 <p class="sub">Fictional tiers for illustration. A real plan lists what each visit includes, its price, and how to cancel — ask for all three in writing.</p>
 <div class="plans">
-<div class="plan"><h3>Essential</h3><p class="ill">ILLUSTRATIVE · 1 VISIT/YR</p><ul><li>Filter change with size recorded</li><li>Outdoor coil rinse and clearance check</li><li>Thermostat schedule review</li><li>Written visit notes</li></ul></div>
-<div class="plan hot"><h3>Seasonal</h3><p class="ill">ILLUSTRATIVE · 2 VISITS/YR</p><ul><li>Everything in Essential</li><li>Pre-cooling and pre-heating reviews</li><li>Condensate line flush</li><li>Priority fictional scheduling window</li></ul></div>
-<div class="plan"><h3>Whole-home</h3><p class="ill">ILLUSTRATIVE · 2 VISITS + IAQ</p><ul><li>Everything in Seasonal</li><li>Humidity and ventilation review</li><li>Duct visual walkthrough notes</li><li>Annual summary for your records</li></ul></div>
+<div class="plan"><h3>Essential</h3><p class="ill">Illustrative · 1 visit / yr</p><ul><li>Filter change with size recorded</li><li>Outdoor coil rinse and clearance check</li><li>Thermostat schedule review</li><li>Written visit notes</li></ul></div>
+<div class="plan hot"><h3>Seasonal</h3><p class="ill">Illustrative · 2 visits / yr</p><ul><li>Everything in Essential</li><li>Pre-cooling and pre-heating reviews</li><li>Condensate line flush</li><li>Priority fictional scheduling window</li></ul></div>
+<div class="plan"><h3>Whole-home</h3><p class="ill">Illustrative · 2 visits + IAQ</p><ul><li>Everything in Seasonal</li><li>Humidity and ventilation review</li><li>Duct visual walkthrough notes</li><li>Annual summary for your records</li></ul></div>
 </div>
 </section>
 <!-- AREAS -->
-<section class="block" aria-label="Service areas" style="padding-top:0">
+<section class="block rv" aria-label="Service areas" style="padding-top:0">
 <p class="eyebrow">Service area · Fictional</p>
-<h2 class="big">High desert &amp; the valley towns.</h2>
-<p class="sub">A fictional footprint. A real shop names its towns and means them. <a href="/examples/hvac/service-areas/" style="color:var(--accent)">Full areas page →</a></p>
+<h2 class="big">High desert &amp; <em>the valley towns.</em></h2>
+<p class="sub">A fictional footprint. A real shop names its towns and means them. <a href="/examples/hvac/service-areas/" style="color:var(--amber)">Full areas page →</a></p>
 <div class="towns"><div class="town"><b>Agave Flats</b>Home base · weekday visits</div><div class="town"><b>Copper Wash</b>Mon / Wed rounds</div><div class="town"><b>Paloverde</b>Planned work only</div><div class="town"><b>Old Mission</b>By referral</div></div>
 </section>
 <!-- FAQ -->
-<section class="block" aria-label="Questions" style="padding-top:0">
+<section class="block rv" aria-label="Questions" style="padding-top:0">
 <p class="eyebrow">Good questions</p>
-<h2 class="big">Before anyone rolls a truck.</h2>
+<h2 class="big">Before anyone <em>rolls a truck.</em></h2>
 <details class="faq" open><summary>Can this page tell me what's wrong? <span aria-hidden="true">+</span></summary><p>No. It organizes what you noticed — rooms, sounds, timing — so a technician's first minutes count. Diagnosis needs instruments and the actual equipment.</p></details>
 <details class="faq"><summary>What should I write down before calling? <span aria-hidden="true">+</span></summary><p>System type, approximate age, which rooms misbehave, filter size, and what changed recently. The wizard above shows the shape of that summary.</p></details>
-<details class="faq"><summary>Is my request sent anywhere? <span aria-hidden="true">+</span></summary><p>No. It renders a preview on this page only; nothing is collected, stored, booked or dispatched. See <a href="/examples/hvac/resources/" style="color:var(--accent)">Resources</a> for what a real intake asks.</p></details>
+<details class="faq"><summary>Is my request sent anywhere? <span aria-hidden="true">+</span></summary><p>No. It renders a preview on this page only; nothing is collected, stored, booked or dispatched. See <a href="/examples/hvac/resources/" style="color:var(--amber)">Resources</a> for what a real intake asks.</p></details>
 <details class="faq"><summary>What does maintenance cost? <span aria-hidden="true">+</span></summary><p>This concept invents no prices. A real shop prints its visit fee and what the visit includes — borrow that habit when you compare bids.</p></details>
 </section>
-<section class="close"><p class="kicker" style="color:#315256">Good service starts with context</p><h2>One clear next step.</h2><a class="btn" style="background:#102024;border-color:#102024;color:#fff" href="/examples/hvac/contact/">Open the sample request</a></section>
+<section class="close"><p class="kicker" style="color:#7a4a12">Good service starts with context</p><h2>One clear <em>next step.</em></h2><a class="btn" style="background:#24312c;border-color:#24312c;color:#faf6ef" href="/examples/hvac/contact/">Open the sample request</a></section>
 </main>
-<footer class="site"><span>Apex Climate · fictional Heating and cooling concept</span><a href="https://www.deploylocal.app/portfolio/">Back to DeployLocal portfolio</a><span>Local-only simulation; nothing is submitted or stored.</span></footer>
+<footer class="site"><span>Apex Climate · fictional Cinematic Comfort concept</span><a href="https://www.deploylocal.app/portfolio/">Back to DeployLocal portfolio</a><span>Local-only simulation; nothing is submitted or stored.</span></footer>
 <script>
 (function(){
 var nav=document.getElementById('nav'),m=document.querySelector('.menu');
 if(m&&nav){m.addEventListener('click',function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));m.textContent=o?'☰':'×';nav.classList.toggle('open',!o);});}
-// thermal canvas shimmer
+/* scene crossfade (film-inspired, original; still frame under reduced motion) */
+var scenes=document.querySelectorAll('#scenes .scene'),si=0;
+if(scenes.length>1&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+setInterval(function(){scenes[si].classList.remove('on');si=(si+1)%scenes.length;scenes[si].classList.add('on');},7000);}
+/* scroll reveal (original) */
+var rvEls=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.06});
+rvEls.forEach(function(el){io.observe(el)});}else{rvEls.forEach(function(el){el.classList.add('in')});}
+/* thermal drift canvas (original 2D; warm palette; looped; hidden under reduced motion) */
 var cv=document.getElementById('therm');
 try{
 if(cv&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
 var cx=cv.getContext('2d'),t=0,W,H;
-function size(){var r=cv.parentElement.getBoundingClientRect();W=cv.width=r.width;H=cv.height=r.height;}
+function size(){var r=cv.getBoundingClientRect();W=cv.width=Math.max(50,r.width);H=cv.height=120;}
 size();addEventListener('resize',size);
-(function draw(){t+=.008;cx.clearRect(0,0,W,H);
-for(var i=0;i<5;i++){cx.beginPath();for(var x=0;x<=W;x+=24){var y=H*.25+i*H*.12+Math.sin(x*.008+t*(1+i*.2))*16; x?cx.lineTo(x,y):cx.moveTo(x,y);}cx.strokeStyle='rgba(143,227,230,'+(0.16-i*0.025)+')';cx.lineWidth=2;cx.stroke();}
+function blob(x,y,r,c1){var g=cx.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,c1);g.addColorStop(1,'rgba(194,94,46,0)');cx.fillStyle=g;cx.beginPath();cx.arc(x,y,r,0,7);cx.fill();}
+(function draw(){t+=0.008;cx.clearRect(0,0,W,H);
+cx.fillStyle='#f7efe0';cx.fillRect(0,0,W,H);
+var n=4;
+for(var i=0;i<n;i++){var x=W*(0.14+0.24*i)+Math.sin(t*(1+i*0.2)+i*2)*W*0.05;var y=H*0.55+Math.cos(t*(0.8+i*0.15)+i)*H*0.22;blob(x,y,H*(0.55+i*0.1),'rgba(232,164,76,'+(0.20-i*0.03)+')');}
+blob(W*0.5+Math.sin(t*0.7)*W*0.08,H*0.5,H*0.4,'rgba(194,94,46,0.12)');
 requestAnimationFrame(draw);})();
-}}catch(e){}
-// system explorer
+}else if(cv){cv.style.display='none';}
+}catch(e){}
+/* system explorer */
 var SYS={
 condenser:{t:'Outdoor unit',b:'The condenser moves heat outside. A homeowner can safely observe: clearance around the unit, bent fins, ice on the lineset, and whether the fan runs when cooling is called.',l:['Keep leaves, grass and stored items two feet clear.','Note ice, loud new noises, or a fan that never starts.','Refrigerant, capacitors and contactors belong to a licensed tech.']},
 airhandler:{t:'Air handler',b:'Filter, coil and blower in one cabinet. Most comfort complaints end here: a choked filter or a weak blower starves every room equally.',l:['Read the filter size off the frame; write it on the unit.','Listen for rattles that started recently — note when.','Coil cleaning and electrical work belong to a pro.']},
@@ -374,21 +398,21 @@ var sBtns=document.querySelectorAll('.sysnav button');
 sBtns.forEach(function(b){b.addEventListener('click',function(){sBtns.forEach(function(x){x.setAttribute('aria-selected','false')});b.setAttribute('aria-selected','true');var d=SYS[b.dataset.sys];document.getElementById('sys-title').textContent=d.t;document.getElementById('sys-body').textContent=d.b;document.getElementById('sys-list').innerHTML=d.l.map(function(i){return '<li>'+i+'</li>'}).join('');});});
 // seasons
 var tabs=document.querySelectorAll('.tabs button');
-tabs.forEach(function(t){t.addEventListener('click',function(){tabs.forEach(function(x){x.setAttribute('aria-selected','false')});t.setAttribute('aria-selected','true');document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('open')});document.getElementById('panel-'+t.dataset.season).classList.add('open');var f=document.getElementById('flowline');if(f){f.style.opacity=t.dataset.season==='cool'?'0.8':'0.35';}});});
+tabs.forEach(function(t){t.addEventListener('click',function(){tabs.forEach(function(x){x.setAttribute('aria-selected','false')});t.setAttribute('aria-selected','true');document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('open')});document.getElementById('panel-'+t.dataset.season).classList.add('open');var f=document.getElementById('flowline');if(f){f.style.opacity=t.dataset.season==='cool'?'0.75':'0.3';}});});
 // wizard
-var order=['system','symptom','age','filter','window','name','notes'];
 function val(id){return (document.getElementById('w-'+id).value||'').trim();}
 function go(n){document.querySelectorAll('.wizard fieldset').forEach(function(f){f.hidden=f.dataset.step!=String(n)});var h=document.querySelector('.wizard fieldset[data-step="'+n+'"] legend');if(h){h.setAttribute('tabindex','-1');h.focus();}}
 document.querySelectorAll('[data-next]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();go(b.dataset.next);});});
-function hazard(){var s=val('symptom');return s.indexOf('gas')>=0?'gas':(s.indexOf('Burning')>=0?'burn':'');}
-document.getElementById('w-symptom').addEventListener('change',function(){
+function hazard(){var s=val('symptom');return s==='smell-gas'?'gas':(s==='smell-burn'?'burn':'');}
+var symSel=document.getElementById('w-symptom');
+symSel.addEventListener('change',function(){
 var h=hazard(),box=document.getElementById('w-safety');
 if(h==='gas'){box.innerHTML='<div class="safety" role="alert"><b>Safety first — possible gas hazard.</b> Leave the area, avoid switches and flames, and from a safe place contact your gas utility or emergency services. Do not wait on a website form. This demo cannot help with emergencies.</div>';}
 else if(h==='burn'){box.innerHTML='<div class="safety" role="alert"><b>Possible electrical hazard.</b> If safe, turn the system off at the thermostat and keep clear. Contact a licensed professional or emergency services for anything hot, smoking or sparking. This demo cannot dispatch help.</div>';}
 else{box.innerHTML='';}
 });
 function summary(){
-var parts=[val('system')||'system not chosen',val('symptom')||'symptom not chosen','age: '+(val('age')||'—'),'filter: '+(val('filter')||'—'),'window: '+(val('window')||'—'),'name: '+(val('name')||'—')];
+var parts=[val('system')||'system not chosen',val('symptom')?symSel.options[symSel.selectedIndex].text:'symptom not chosen','age: '+(val('age')||'—'),'filter: '+(val('filter')||'—'),'window: '+(val('window')||'—'),'name: '+(val('name')||'—')];
 if(val('notes'))parts.push('notes: '+val('notes'));
 return 'Sample handoff — '+parts.join(' · ')+'. This is not a diagnosis or dispatch.';
 }
@@ -396,7 +420,7 @@ var leads=[],stage=0,stages=['new','qualified','scheduled','handoff','followup']
 function qual(){
 var hz=hazard();if(hz)return hz==='gas'?'ESCALATED — gas hazard; human + utility immediately':'ESCALATED — burning smell; human review immediately';
 if(!val('system')||!val('symptom')||!val('window'))return 'INCOMPLETE — missing system, symptom or timing';
-if(val('symptom').indexOf('planning')>=0)return 'QUALIFIED — maintenance planning; fictional scheduling window fits';
+if(val('symptom')==='planning')return 'QUALIFIED — maintenance planning; fictional scheduling window fits';
 return 'QUALIFIED — symptom + context complete; ready for human review';
 }
 function nextAction(q){return q.indexOf('ESCALATED')===0?'Call utility / emergency services from safety; no booking.':(q.indexOf('INCOMPLETE')===0?'Ask for the missing fields before any scheduling.':'Offer fictional window '+val('window')+'; prepare equipment-age and filter notes for the tech.');}
@@ -414,27 +438,35 @@ document.getElementById('dash-advance').addEventListener('click',function(){if(s
 function resetAll(){leads=[];stage=0;renderDash();['system','symptom','age','filter','window','name','notes'].forEach(function(k){var el=document.getElementById('w-'+k);if(el)el.value='';});document.getElementById('w-result').textContent='Complete the steps above to preview the handoff wording.';document.getElementById('w-safety').innerHTML='';go(1);}
 document.getElementById('dash-reset').addEventListener('click',resetAll);
 document.getElementById('w-reset').addEventListener('click',function(e){e.preventDefault();resetAll();});
-// calculator
-var C=['inq','conv','job','margin','min','rate','setup','monthly'];
-function num(id){return parseFloat(document.getElementById('c-'+id).value)||0;}
-function money(n){return '$'+Math.round(n).toLocaleString('en-US');}
+/* number ticker (original; still frame under reduced motion) */
+function tick(el,to,fmt){
+var from=parseFloat(el.dataset.v||'0');el.dataset.v=to;
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=fmt(to);return;}
+var t0=null;
+function step(t){if(!t0)t0=t;var k=Math.min((t-t0)/450,1);el.textContent=fmt(from+(to-from)*k);if(k<1)requestAnimationFrame(step);}
+requestAnimationFrame(step);
+}
+function num(id){return parseFloat(document.getElementById(id).value)||0;}
+function money(n){return (n<0?'−':'')+'$'+Math.round(Math.abs(n)).toLocaleString('en-US');}
+function moneyPlain(n){return '$'+Math.round(n).toLocaleString('en-US');}
+['inq','conv','job','margin','min','rate','setup','monthly'].forEach(function(k){document.getElementById('c-'+k).addEventListener('input',calc);});
 function calc(){
-var inq=num('inq'),conv=num('conv')/100,job=num('job'),m=num('margin')/100,mins=num('min'),rate=num('rate'),setup=num('setup'),mo=num('monthly');
+var inq=num('c-inq'),conv=num('c-conv')/100,job=num('c-job'),m=num('c-margin')/100,mins=num('c-min'),rate=num('c-rate'),setup=num('c-setup'),mo=num('c-monthly');
 var jobs=inq*conv,rev=jobs*job,profit=rev*m,hrs=inq*mins/60,admin=hrs*rate,net=profit+admin-mo,annual=net*12;
-var perJob=job*m+mins/60*rate,brk=perJob>0?(mo+ (setup/12))/perJob:Infinity;
+var perJob=job*m+mins/60*rate,brk=perJob>0?(mo+(setup/12))/perJob:Infinity;
 var pay=net>0?setup/net:Infinity;
-document.getElementById('o-jobs').textContent=jobs.toFixed(1)+' / mo';
-document.getElementById('o-rev').textContent=money(rev)+' / mo';
-document.getElementById('o-profit').textContent=money(profit)+' / mo';
-document.getElementById('o-time').textContent=hrs.toFixed(1)+' hrs / mo';
-document.getElementById('o-admin').textContent=money(admin)+' / mo';
-document.getElementById('o-net').textContent=(net<0?'−':'')+money(Math.abs(net))+' / mo';
-document.getElementById('o-annual').textContent=(annual<0?'−':'')+money(Math.abs(annual))+' / yr';
+tick(document.getElementById('o-jobs'),jobs,function(n){return n.toFixed(1)+' / mo'});
+tick(document.getElementById('o-rev'),rev,function(n){return money(n)+' / mo'});
+tick(document.getElementById('o-profit'),profit,function(n){return money(n)+' / mo'});
+tick(document.getElementById('o-time'),hrs,function(n){return n.toFixed(1)+' hrs / mo'});
+tick(document.getElementById('o-admin'),admin,function(n){return money(n)+' / mo'});
+tick(document.getElementById('o-net'),net,function(n){return money(n)+' / mo'});
+tick(document.getElementById('o-annual'),annual,function(n){return money(n)+' / yr'});
 document.getElementById('o-break').textContent=isFinite(brk)?brk.toFixed(1)+' jobs / mo':'—';
 document.getElementById('o-payback').textContent=isFinite(pay)?(pay<1?'under 1 month':pay.toFixed(1)+' months'):'no payback at these inputs';
-document.getElementById('o-daily').textContent=money(net/30)+' net / day (illustrative)';
+tick(document.getElementById('o-daily'),net/30,function(n){return money(n)+' net / day (illustrative)'});
 }
-C.forEach(function(k){document.getElementById('c-'+k).addEventListener('input',calc);});calc();
+calc();
 })();
 </script>
 </body>

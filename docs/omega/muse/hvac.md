@@ -42,3 +42,12 @@ Direction, composition, typography, responsive, functionality, motion, a11y, per
 
 ## Open issues
 Fonts are system stack by design (no external requests). Concept prototypes are noindex and excluded from sitemap. Production deploy not performed.
+
+## Revision 01b — Cinematic Comfort (founder-selected Concept B)
+Branch `omega-x-01b-apex-cinematic` from `c344c0a`. Concept A preserved untouched on `omega-ix-apex-climate`.
+- Restyled all 10 pages to warm editorial: cream paper, spruce ink, copper accents, serif display, generous whitespace. All functionality retained (explorer, duct diagram, planner, 5-step wizard + gas/burn escalation, dashboard, 8-input calculator with animated tickers, plans, towns, FAQ, mobile nav, reduced-motion).
+- Signature motion (original code, Scrolltide film/shader discipline as instruction only): 3-scene hero crossfade (7s, still frame under reduced motion), scroll blur-fade reveals, 2D canvas thermal drift (looped, hidden under reduced motion), animated SVG airflow loop.
+- Imagery: 6 original AI-generated comfort studies (project image tooling, gemini-nano-banana-3, no people, no text, full rights held by project): hero living room, bedroom, heat-pump exterior, vent detail, commercial lobby, mechanical closet. Inspected 2026-12-15; honest captions; no third-party photos; Vercel recovery NOT used as licence evidence.
+- Evidence: screenshots/omega-x1b/ (concepts, full-length home, showcase, secondary), artifacts/omega-x1b-full-a11y.json (13/13 routes 0 violations), interaction test (explorer, seasons, gas escalation, full wizard to LEAD-1004, pipeline, calculator recompute; 0 JS errors), widths 320-1920 zero overflow, reduced-motion verified.
+- Incident: the two new concept prototype files vanished from the working tree mid-session (cause undetermined); recreated from authored content and re-verified before commit.
+- Visual acceptance: PENDING.

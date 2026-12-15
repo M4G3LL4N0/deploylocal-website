@@ -1,0 +1,86 @@
+{
+  "checkedAt": "2026-12-15T19:56:27.104Z",
+  "routes": 13,
+  "totalViolations": 2,
+  "results": [
+    {
+      "route": "/examples/hvac/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 4
+        }
+      ],
+      "links": 28
+    },
+    {
+      "route": "/examples/hvac/heating/",
+      "violations": [],
+      "links": 16
+    },
+    {
+      "route": "/examples/hvac/air-conditioning/",
+      "violations": [],
+      "links": 16
+    },
+    {
+      "route": "/examples/hvac/indoor-air-quality/",
+      "violations": [],
+      "links": 16
+    },
+    {
+      "route": "/examples/hvac/maintenance/",
+      "violations": [],
+      "links": 16
+    },
+    {
+      "route": "/examples/hvac/commercial/",
+      "violations": [],
+      "links": 16
+    },
+    {
+      "route": "/examples/hvac/about/",
+      "violations": [],
+      "links": 16
+    },
+    {
+      "route": "/examples/hvac/service-areas/",
+      "violations": [],
+      "links": 16
+    },
+    {
+      "route": "/examples/hvac/resources/",
+      "violations": [],
+      "links": 16
+    },
+    {
+      "route": "/examples/hvac/contact/",
+      "violations": [],
+      "links": 17
+    },
+    {
+      "route": "/industries/hvac/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/examples/hvac/concepts/fire-earth.html",
+      "violations": [],
+      "links": 5
+    },
+    {
+      "route": "/examples/hvac/concepts/seasonal-table.html",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 8
+        }
+      ],
+      "links": 5
+    }
+  ]
+}

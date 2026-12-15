@@ -1,0 +1,24 @@
+{
+  "viewport": "mobile",
+  "capturedAt": "2026-12-15T19:57:01.098Z",
+  "total": 2,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/hvac/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x1b/mobile/examples-hvac.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/hvac/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x1b/mobile/industries-hvac.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}
