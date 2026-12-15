@@ -1,13 +1,13 @@
 {
   "viewport": "desktop",
-  "capturedAt": "2026-12-15T05:28:10.300Z",
+  "capturedAt": "2026-12-15T05:29:52.241Z",
   "total": 1,
   "failed": 0,
   "routes": [
     {
-      "route": "/examples/plumbing/",
+      "route": "/examples/roofing/",
       "status": 200,
-      "screenshot": "screenshots/muse/desktop/examples-plumbing.png",
+      "screenshot": "screenshots/muse/desktop/examples-roofing.png",
       "horizontalOverflow": 0,
       "consoleErrors": [],
       "pageErrors": []
