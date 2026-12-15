@@ -18,7 +18,7 @@ beyond its evidence.
 | Authoritative Vercel project identified | `noaerth/deploylocal` → www.deploylocal.app |
 | Authoritative Git repositories identified | `M4G3LL4N0/deploylocal-website` (d794795), `M4G3LL4N0/deploylocal` (81567bf) |
 | Public site recovered | `site-recovered/` - 103 routes, 165 resources |
-| Browser infrastructure resolved | Playwright + Chromium 160, captures running |
+| Browser infrastructure resolved | Playwright + Chromium 160; 101 desktop + 101 mobile full-page captures, 90 scroll-checkpoint captures |
 | Creative skills reviewed and vendored | 5 Scrolltide MIT instruction sets, attributed |
 | DeployLocal skill collection | 10 skills in `.opencode/skills/` |
 | Deterministic tooling | mirror, capture, route validation, contact sheets, repetition analysis, release audit, manifest builder |
