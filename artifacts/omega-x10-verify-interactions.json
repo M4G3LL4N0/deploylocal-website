@@ -1,0 +1,56 @@
+{
+  "checkedAt": "2026-12-15T23:58:06.495Z",
+  "passed": 7,
+  "total": 7,
+  "results": [
+    {
+      "name": "home-seasons",
+      "route": "/examples/landscaping/",
+      "pass": true,
+      "detail": "season switch changes the scene description",
+      "jsErrors": []
+    },
+    {
+      "name": "planner-paint",
+      "route": "/examples/landscaping/planner/",
+      "pass": true,
+      "detail": "paint updates totals; clear resets",
+      "jsErrors": []
+    },
+    {
+      "name": "plant-search",
+      "route": "/examples/landscaping/plants/",
+      "pass": true,
+      "detail": "search \"sage\" -> SHOWING 0 / 12 · FICTIONAL PALETTE",
+      "jsErrors": []
+    },
+    {
+      "name": "water-lab",
+      "route": "/examples/landscaping/lab/",
+      "pass": true,
+      "detail": "native scenario recomputes water output",
+      "jsErrors": []
+    },
+    {
+      "name": "consultation-flow",
+      "route": "/examples/landscaping/consultation/",
+      "pass": true,
+      "detail": "summary reviewed; filing: Filed locally as VQ synthetic. A real studio would reply with visit no",
+      "jsErrors": []
+    },
+    {
+      "name": "project-filter",
+      "route": "/examples/landscaping/projects/",
+      "pass": true,
+      "detail": "filter narrows 6 -> 2 projects",
+      "jsErrors": []
+    },
+    {
+      "name": "home-calculator",
+      "route": "/examples/landscaping/",
+      "pass": true,
+      "detail": "rate change recomputes net $261 / mo -> $523 / mo",
+      "jsErrors": []
+    }
+  ]
+}

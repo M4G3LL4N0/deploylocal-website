@@ -1,0 +1,127 @@
+{
+  "checkedAt": "2026-12-15T23:52:38.085Z",
+  "routes": 24,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/landscaping/",
+      "violations": [],
+      "links": 42
+    },
+    {
+      "route": "/examples/landscaping/about/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/consultation/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/contact/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/design/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/faq/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/hardscaping/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/lab/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/lighting/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/maintenance/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/materials/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/packages/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/planner/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/planting/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/plants/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/process/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/projects/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/resources/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/seasons/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/services/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/landscaping/water/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/industries/landscaping/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/examples/landscaping/concepts/living-landscapes.html",
+      "violations": [],
+      "links": 5
+    },
+    {
+      "route": "/examples/landscaping/concepts/sculpted-earth.html",
+      "violations": [],
+      "links": 5
+    }
+  ]
+}

@@ -1,9 +1,105 @@
 {
   "viewport": "mobile",
-  "capturedAt": "2026-12-15T21:59:13.208Z",
-  "total": 2,
+  "capturedAt": "2026-12-15T23:54:51.660Z",
+  "total": 24,
   "failed": 0,
   "routes": [
+    {
+      "route": "/examples/landscaping/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x10/mobile/examples-landscaping.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/landscaping/about/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x10/mobile/examples-landscaping-about.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/landscaping/consultation/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x10/mobile/examples-landscaping-consultation.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/landscaping/contact/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x10/mobile/examples-landscaping-contact.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/landscaping/design/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x10/mobile/examples-landscaping-design.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/landscaping/faq/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x10/mobile/examples-landscaping-faq.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/landscaping/hardscaping/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x10/mobile/examples-landscaping-hardscaping.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/landscaping/lab/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x10/mobile/examples-landscaping-lab.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/landscaping/lighting/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x10/mobile/examples-landscaping-lighting.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/landscaping/maintenance/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x10/mobile/examples-landscaping-maintenance.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/landscaping/materials/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x10/mobile/examples-landscaping-materials.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/landscaping/packages/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x10/mobile/examples-landscaping-packages.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
     {
       "route": "/examples/landscaping/planner/",
       "status": 200,
@@ -13,9 +109,89 @@
       "pageErrors": []
     },
     {
+      "route": "/examples/landscaping/planting/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x10/mobile/examples-landscaping-planting.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/landscaping/plants/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x10/mobile/examples-landscaping-plants.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/landscaping/process/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x10/mobile/examples-landscaping-process.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/landscaping/projects/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x10/mobile/examples-landscaping-projects.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/landscaping/resources/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x10/mobile/examples-landscaping-resources.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
       "route": "/examples/landscaping/seasons/",
       "status": 200,
       "screenshot": "screenshots/omega-x10/mobile/examples-landscaping-seasons.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/landscaping/services/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x10/mobile/examples-landscaping-services.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/landscaping/water/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x10/mobile/examples-landscaping-water.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/landscaping/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x10/mobile/industries-landscaping.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/landscaping/concepts/living-landscapes.html",
+      "status": 200,
+      "screenshot": "screenshots/omega-x10/mobile/examples-landscaping-concepts-living-landscapes-html.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/landscaping/concepts/sculpted-earth.html",
+      "status": 200,
+      "screenshot": "screenshots/omega-x10/mobile/examples-landscaping-concepts-sculpted-earth-html.png",
       "horizontalOverflow": 0,
       "consoleErrors": [],
       "pageErrors": []
