@@ -1,0 +1,70 @@
+{
+  "project": "OMEGA X Project 026 — Vesperlight Photography (photography)",
+  "originalProvisionalBrand": "Stillform Photography",
+  "nameConflictReview": {
+    "provisional": "Stillform Photography",
+    "evidence": "Web search found existing Stillform photography businesses: stillform-studio.framer.website and stillform.media (Edmonton). Rejected as collision risk.",
+    "selected": "Vesperlight Photography",
+    "result": "No obvious photography studio collision found for Vesperlight; not trademark clearance."
+  },
+  "images": [
+    {
+      "file": "site-source/assets/omega/stillform/built-01.jpg",
+      "series": "Built Environments",
+      "method": "tools.generate_image sequential (openrouter/google/gemini-nano-banana-3)",
+      "rights": "tool-generated; provider terms not independently verified",
+      "dimensions_px": [
+        1152,
+        864
+      ],
+      "bytes": 643845,
+      "inspection": "VISUAL QA PENDING (model cannot view images)",
+      "usage": "archive, exhibition, series/built-environments, prints"
+    },
+    {
+      "file": "site-source/assets/omega/stillform/human-form-01.jpg",
+      "series": "Human Form",
+      "method": "tools.generate_image sequential (openrouter/google/gemini-nano-banana-3)",
+      "rights": "tool-generated; provider terms not independently verified",
+      "dimensions_px": [
+        864,
+        1152
+      ],
+      "bytes": 596571,
+      "inspection": "VISUAL QA PENDING (model cannot view images)",
+      "usage": "/examples/photography/archive/, /exhibition/, series/human-form, lab, prints"
+    },
+    {
+      "file": "site-source/assets/omega/stillform/object-01.jpg",
+      "series": "The Everyday Object",
+      "method": "tools.generate_image sequential (openrouter/google/gemini-nano-banana-3)",
+      "rights": "tool-generated; provider terms not independently verified",
+      "dimensions_px": [
+        1152,
+        864
+      ],
+      "bytes": 487278,
+      "inspection": "VISUAL QA PENDING (model cannot view images)",
+      "usage": "archive, exhibition, series/everyday-object, prints"
+    },
+    {
+      "file": "site-source/assets/omega/stillform/territory-01.jpg",
+      "series": "Open Territory",
+      "method": "tools.generate_image sequential (openrouter/google/gemini-nano-banana-3)",
+      "rights": "tool-generated; provider terms not independently verified",
+      "dimensions_px": [
+        1344,
+        756
+      ],
+      "bytes": 719645,
+      "inspection": "VISUAL QA PENDING (model cannot view images)",
+      "usage": "archive, exhibition, series/open-territory"
+    }
+  ],
+  "generationLog": {
+    "successes": 4,
+    "failures": 1,
+    "failureReason": "Insufficient credits on 5th sequential request (movement-01.jpg)",
+    "note": "3 images generated during Project 026 turn (human-form, built, object, territory); attempt for movement failed credits. Target 24-36 across six series NOT met. Series movement and quiet-details have no image. Status IMPLEMENTED — PHOTOGRAPHY CAMPAIGN INCOMPLETE."
+  }
+}

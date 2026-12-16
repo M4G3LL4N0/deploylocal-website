@@ -1,0 +1,320 @@
+{
+  "viewport": "desktop",
+  "capturedAt": "2026-12-16T23:06:14.992Z",
+  "total": 39,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/photography/about/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-about.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/archive/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-archive.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/booking/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-booking.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/brief/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-brief.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/calculator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-calculator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/concepts/art-of-seeing/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-concepts-art-of-seeing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/concepts/contact-sheet/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-concepts-contact-sheet.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/contact/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-contact.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/estimator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-estimator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/exhibition/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-exhibition.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/faq/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-faq.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/journal/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-journal.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/lab/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-lab.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/ops/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-ops.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/philosophy/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-philosophy.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/portal/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-portal.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/prints/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-prints.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/projects/glass-pavilion/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-projects-glass-pavilion.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/projects/human-form-portrait/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-projects-human-form-portrait.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/projects/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-projects.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/projects/quiet-surfaces/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-projects-quiet-surfaces.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/projects/territory-lines/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-projects-territory-lines.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/proofing/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-proofing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/series/built-environments/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-series-built-environments.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/series/everyday-object/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-series-everyday-object.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/series/human-form/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-series-human-form.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/series/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-series.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/series/movement/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-series-movement.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/series/open-territory/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-series-open-territory.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/series/quiet-details/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-series-quiet-details.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/services/architectural/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-services-architectural.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/services/brand-campaign/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-services-brand-campaign.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/services/commercial/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-services-commercial.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/services/editorial/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-services-editorial.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/services/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-services.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/services/portrait/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-services-portrait.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/photography/services/product/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/examples-photography-services-product.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/photography/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x26/desktop/desktop/industries-photography.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "checkedAt": "2026-12-16T23:05:20.603Z",
+  "routes": 39,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/photography/about/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/photography/archive/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/photography/booking/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/photography/brief/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/photography/calculator/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/photography/concepts/art-of-seeing/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/photography/concepts/contact-sheet/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/photography/contact/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/photography/estimator/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/photography/exhibition/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/photography/faq/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/photography/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/photography/journal/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/photography/lab/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/photography/ops/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/photography/philosophy/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/photography/portal/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/photography/prints/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/photography/projects/glass-pavilion/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/photography/projects/human-form-portrait/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/photography/projects/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/photography/projects/quiet-surfaces/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/photography/projects/territory-lines/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/photography/proofing/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/photography/series/built-environments/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/photography/series/everyday-object/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/photography/series/human-form/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/photography/series/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/photography/series/movement/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/photography/series/open-territory/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/photography/series/quiet-details/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/photography/services/architectural/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/photography/services/brand-campaign/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/photography/services/commercial/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/photography/services/editorial/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/photography/services/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/photography/services/portrait/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/photography/services/product/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/industries/photography/",
+      "violations": [],
+      "links": 3
+    }
+  ]
+}
