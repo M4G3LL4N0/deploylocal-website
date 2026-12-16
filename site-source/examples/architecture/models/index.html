@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="A procedural pavilion rendered live in raw WebGL: orbit, viewpoints, exploded layers, materials, sun. Zero downloads, zero dependencies.">
+<meta name="theme-color" content="#111110">
+<title>Model gallery — Court House N°1 | Maquette — fictional architecture studio</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/architecture/models/">
+<link rel="icon" href="/examples/architecture/favicon.svg">
+<link rel="stylesheet" href="/examples/architecture/assets/maquette.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Model gallery — Court House N°1 — Maquette (fictional)">
+<meta property="og:description" content="A procedural pavilion rendered live in raw WebGL: orbit, viewpoints, exploded layers, materials, sun. Zero downloads, zero dependencies."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="rule-bar"><b>N°17 — fictional studio</b> · no real buildings, clients, licenses or commissions</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/architecture/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" fill="none" stroke="#111110" stroke-width="3"/><rect x="14" y="14" width="12" height="12" fill="#d94f1e"/></svg><span><span class="wm">ma<em>quette</em></span><small>architecture · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/architecture/models/">Models</a><a href="/examples/architecture/archive/">Archive</a><a href="/examples/architecture/studio/">Studio</a><a href="/examples/architecture/research/">Journal</a><a class="cta" href="/examples/architecture/consultation/">Consult</a></nav></div></header><main id="main"><section class="block"><div class="wrap"><p class="kick">Signature · live geometry</p><h1>Court House <em>N°1.</em></h1>
+<p class="lede">Plinth, two bars, roof plane, column grid, court walls, glazing — generated in code, lit per-frame, orbiting under your pointer. Conceptual massing only: no structure, no codes, no measurements.</p></div></section>
+<section class="block"><div class="wrap"><div class="grid2"><div><canvas class="glview" id="GLV" role="img" aria-label="Interactive 3D pavilion model. Drag to orbit, scroll to zoom."></canvas>
+<div class="gl-fallback" id="GLF"><h3>Static study — Court House (fictional)</h3>
+<svg viewBox="0 0 400 260" style="width:100%;background:#fff;border:1px solid #111110" role="img" aria-label="Isometric line drawing fallback of the pavilion"><g fill="none" stroke="#111110" stroke-width="2"><path d="M200 30 L330 100 L330 200 L200 250 L70 200 L70 100 Z"/><path d="M200 30 L200 90 M70 100 L200 150 L330 100 M200 150 L200 250"/></g><text x="200" y="245" text-anchor="middle" font-family="monospace" font-size="11">FIG.3D — COURT HOUSE, ISO (FALLBACK)</text></svg>
+<p style="font-size:14px">WebGL is unavailable here, so this static isometric stands in. Nothing is lost: every viewpoint, layer and material below is described in text.</p></div>
+<p class="cap" id="GL-cap">COURT HOUSE N°1 — procedural pavilion · drag to orbit · scroll to zoom · touch supported</p>
+<fieldset style="margin-top:12px"><legend>Viewpoints (keyboard accessible)</legend><div class="pills" id="GL-views" role="group" aria-label="Camera viewpoints"><button type="button" data-v="aerial" aria-pressed="true">Aerial</button><button type="button" data-v="street" aria-pressed="false">Street</button><button type="button" data-v="court" aria-pressed="false">Court</button><button type="button" data-v="roof" aria-pressed="false">Roof</button></div></fieldset>
+<fieldset style="margin-top:12px"><legend>Layers — <span id="GL-exv">0%</span></legend><input type="range" id="GL-ex" min="0" max="100" value="0" aria-label="Exploded separation amount" style="width:100%"></fieldset>
+<div class="fbtns"><button class="btn line" type="button" id="GL-reset">Reset model</button></div></div>
+<div><fieldset><legend>Materials (live switch)</legend><div class="pills acc" id="GL-mats" role="group" aria-label="Material palette"><button type="button" data-m="concrete" aria-pressed="true">Concrete</button><button type="button" data-m="timber" aria-pressed="false">Timber</button><button type="button" data-m="white" aria-pressed="false">White</button></div>
+<p class="cap" id="GL-matnote">Material study: concrete — illustrative appearance, not a product.</p></fieldset>
+<fieldset style="margin-top:12px"><legend>Sun — <span id="GL-sunv">20°</span></legend><input type="range" id="GL-sun" min="0" max="180" value="20" aria-label="Sun angle" style="width:100%"></fieldset>
+<fieldset style="margin-top:12px"><legend>Annotations</legend><div class="pills" id="GL-parts" role="group" aria-label="Building parts"><button type="button" data-p="plinth" data-d="the ground, thickened" aria-pressed="false">plinth</button><button type="button" data-p="barA" data-d="living bar, six meters" aria-pressed="false">barA</button><button type="button" data-p="barB" data-d="sleeping bar, stacked" aria-pressed="false">barB</button><button type="button" data-p="roof" data-d="one plane, deep eaves" aria-pressed="false">roof</button><button type="button" data-p="columns" data-d="six points, honest grid" aria-pressed="false">columns</button><button type="button" data-p="walls" data-d="court edges, garden side" aria-pressed="false">walls</button><button type="button" data-p="glazing" data-d="daylight, carefully" aria-pressed="false">glazing</button></div>
+<p class="cap" id="GL-partnote">ANNOTATION — pick a part.</p></fieldset></div></div>
+<p class="cap" style="margin-top:12px">Pipeline: procedural boxes → per-vertex normals → one Lambert-style program → orbit camera → uniforms for explode/material/sun. Reduced motion renders one static frame; no WebGL shows the isometric fallback. Workflow documented in the handoff record.</p></div></section><script src="/examples/architecture/assets/atrium.js"></script>
+<script>(function(){var M=null;
+function boot(){if(typeof AtriumGL==='undefined'){document.getElementById('GLF').style.display='block';document.getElementById('GLV').style.display='none';return null;}
+var m=new AtriumGL(document.getElementById('GLV'),{fallback:document.getElementById('GLF')});return m;}
+M=boot();window.__atrium=function(){return M;};
+if(!M||!M.ready){return;}
+function wire(id,fn){var el=document.getElementById(id);if(el)el.addEventListener('click',function(e){var b=e.target.closest('button');fn(b||el,e);});}
+wire('GL-views',function(b){if(!b.dataset.v)return;M.setView(b.dataset.v);
+document.querySelectorAll('#GL-views button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});});
+var ex=document.getElementById('GL-ex');if(ex)ex.addEventListener('input',function(e){M.setExplode(+e.target.value/100);document.getElementById('GL-exv').textContent=e.target.value+'%';});
+wire('GL-mats',function(b){if(!b.dataset.m)return;M.setPalette(b.dataset.m);
+document.querySelectorAll('#GL-mats button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});
+document.getElementById('GL-matnote').textContent='Material study: '+b.dataset.m+' — illustrative appearance, not a product.';});
+var sun=document.getElementById('GL-sun');if(sun)sun.addEventListener('input',function(e){M.setSun(+e.target.value);document.getElementById('GL-sunv').textContent=e.target.value+'°';});
+wire('GL-parts',function(b){if(!b||!b.dataset.p)return;M.highlight(b.dataset.p);
+document.getElementById('GL-partnote').textContent='ANNOTATION — '+b.dataset.p+': '+b.dataset.d;
+document.querySelectorAll('#GL-parts button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});});
+var rs=document.getElementById('GL-reset');if(rs)rs.onclick=function(){M.setView('aerial');M.setExplode(0);M.highlight('none');if(ex){ex.value=0;document.getElementById('GL-exv').textContent='0%';}};
+})();</script></main><footer class="site"><div class="wrap"><span>Maquette · fictional demonstration. All buildings, models, staff and projects are invented studies — never real commissions, clients or credentials.</span><nav aria-label="All pages"><a href="/examples/architecture/philosophy/">philosophy</a> <a href="/examples/architecture/practice/">practice</a> <a href="/examples/architecture/residential/">residential</a> <a href="/examples/architecture/commercial/">commercial</a> <a href="/examples/architecture/cultural/">cultural</a> <a href="/examples/architecture/interiors/">interiors</a> <a href="/examples/architecture/reuse/">reuse</a> <a href="/examples/architecture/urban/">urban</a> <a href="/examples/architecture/research/">research</a> <a href="/examples/architecture/archive/">archive</a> <a href="/examples/architecture/studies/">studies</a> <a href="/examples/architecture/models/">models</a> <a href="/examples/architecture/drawings/">drawings</a> <a href="/examples/architecture/materials/">materials</a> <a href="/examples/architecture/explorer/">explorer</a> <a href="/examples/architecture/daylight/">daylight</a> <a href="/examples/architecture/process/">process</a> <a href="/examples/architecture/feasibility/">feasibility</a> <a href="/examples/architecture/consultation/">consultation</a> <a href="/examples/architecture/scope/">scope</a> <a href="/examples/architecture/journal/">journal</a> <a href="/examples/architecture/studio/">studio</a> <a href="/examples/architecture/desk/">desk</a> <a href="/examples/architecture/calculator/">calculator</a> <a href="/examples/architecture/faq/">faq</a> <a href="/examples/architecture/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

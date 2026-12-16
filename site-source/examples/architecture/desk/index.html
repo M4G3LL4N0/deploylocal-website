@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="The business side: briefs move through ten stages with staff, milestones and honest empty states — all simulated.">
+<meta name="theme-color" content="#111110">
+<title>Practice management | Maquette — fictional architecture studio</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/architecture/desk/">
+<link rel="icon" href="/examples/architecture/favicon.svg">
+<link rel="stylesheet" href="/examples/architecture/assets/maquette.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Practice management — Maquette (fictional)">
+<meta property="og:description" content="The business side: briefs move through ten stages with staff, milestones and honest empty states — all simulated."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="rule-bar"><b>N°17 — fictional studio</b> · no real buildings, clients, licenses or commissions</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/architecture/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" fill="none" stroke="#111110" stroke-width="3"/><rect x="14" y="14" width="12" height="12" fill="#d94f1e"/></svg><span><span class="wm">ma<em>quette</em></span><small>architecture · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/architecture/models/">Models</a><a href="/examples/architecture/archive/">Archive</a><a href="/examples/architecture/studio/">Studio</a><a href="/examples/architecture/research/">Journal</a><a class="cta" href="/examples/architecture/consultation/">Consult</a></nav></div></header><main id="main"><section class="block"><div class="wrap"><p class="kick">Signature · the studio desk</p><h1>Every brief, <em>staged.</em></h1>
+<p class="lede">Consultation briefs land here. Advance or return one stage at a time — invalid jumps don't exist because the buttons don't offer them.</p>
+<div class="fbtns"><button class="btn" type="button" id="D-seed">Load example pipeline</button><button class="btn line" type="button" id="D-reset">Reset desk</button></div></div></section>
+<section class="block"><div class="wrap"><div class="board"><div><h2>Pipeline</h2><div id="D-board" style="display:grid;gap:10px"></div></div>
+<div><h2>Deliverables (example)</h2><div class="card acc-top"><h3>What each stage makes</h3><table class="spec"><tr><th>Stage</th><th>Example output</th></tr><tr><td>Concept</td><td>Massing model + parti</td></tr><tr><td>Development</td><td>Sections + palette</td></tr><tr><td>Documentation</td><td>Drawing set (fictional)</td></tr></table><p style="margin-top:10px;font-size:13px">Revisions tracked per review; documents checklisted, never binding here.</p></div></div></div></div></section>
+<script>(function(){
+var STAGES=['New inquiry','Reviewed','Discovery','Scope prep','Proposal','Concept','Development','Review','Documentation','Follow-up'];
+function briefs(){try{return JSON.parse(localStorage.getItem('mq-briefs')||'[]');}catch(e){return[];}}
+function saveB(t){try{localStorage.setItem('mq-briefs',JSON.stringify(t));}catch(e){}}
+function seed(){var b=briefs();if(b.length)return;
+b.push({ref:'MQ-2101',at:new Date().toDateString(),vision:'court dwelling / 200–800 m²',st:'Scope prep'});
+b.push({ref:'MQ-2102',at:new Date().toDateString(),vision:'',st:'New inquiry'});saveB(b);}
+function staffFor(ref){var s=0;for(var i=0;i<ref.length;i++)s+=ref.charCodeAt(i);return ['A. Partner (design)','J. Architect','T. Visualizer'][s%3];}
+function render(){var b=briefs();var box=document.getElementById('D-board');
+if(!b.length){box.innerHTML='<div class="card"><h3>Quiet studio</h3><p>File consultation briefs — they arrive here. Missing vision is flagged, never assumed.</p></div>';return;}
+box.innerHTML=b.map(function(r){var miss=!r.vision?'<br><b style="color:#a83608">Missing: vision detail</b>':'';
+return '<div class="card" data-ref="'+r.ref+'"><h3>'+r.ref+'</h3><p>'+(r.vision||'unspecified')+' · '+r.at+miss+'<br><span class="cap">Stage: '+r.st+' · '+staffFor(r.ref)+'</span></p>'
++'<label class="fl">Stage<select data-st>'+STAGES.map(function(s){return '<option'+(s===r.st?' selected':'')+'>'+s+'</option>';}).join('')+'</select></label>'
++'<div class="fbtns"><button class="btn line" type="button" data-back>Back</button><button class="btn line" type="button" data-next>Advance</button><button class="btn line" type="button" data-cancel>Cancel</button></div>'
++'<div class="cap">Milestones: brief → scope → proposal → concept → development → review → docs</div></div>';}).join('');
+box.querySelectorAll('.card').forEach(function(c){var ref=c.dataset.ref;
+function cur(){var f=briefs().filter(function(x){return x.ref===ref;})[0];return f?f.st:'New inquiry';}
+function save(st){var t=briefs();t.filter(function(x){return x.ref===ref;})[0].st=st;saveB(t);}
+c.querySelector('[data-st]').onchange=function(e){save(e.target.value);render();};
+c.querySelector('[data-next]').onclick=function(){var i=STAGES.indexOf(cur());if(i<STAGES.length-1){save(STAGES[i+1]);render();}};
+c.querySelector('[data-back]').onclick=function(){var i=STAGES.indexOf(cur());if(i>0){save(STAGES[i-1]);render();}};
+c.querySelector('[data-cancel]').onclick=function(){saveB(briefs().filter(function(x){return x.ref!==ref;}));render();};});}
+document.getElementById('D-seed').onclick=function(){seed();render();};
+document.getElementById('D-reset').onclick=function(){saveB([]);render();};
+render();window.__desk={render:render,briefs:briefs,seed:seed};})();
+</script></main><footer class="site"><div class="wrap"><span>Maquette · fictional demonstration. All buildings, models, staff and projects are invented studies — never real commissions, clients or credentials.</span><nav aria-label="All pages"><a href="/examples/architecture/philosophy/">philosophy</a> <a href="/examples/architecture/practice/">practice</a> <a href="/examples/architecture/residential/">residential</a> <a href="/examples/architecture/commercial/">commercial</a> <a href="/examples/architecture/cultural/">cultural</a> <a href="/examples/architecture/interiors/">interiors</a> <a href="/examples/architecture/reuse/">reuse</a> <a href="/examples/architecture/urban/">urban</a> <a href="/examples/architecture/research/">research</a> <a href="/examples/architecture/archive/">archive</a> <a href="/examples/architecture/studies/">studies</a> <a href="/examples/architecture/models/">models</a> <a href="/examples/architecture/drawings/">drawings</a> <a href="/examples/architecture/materials/">materials</a> <a href="/examples/architecture/explorer/">explorer</a> <a href="/examples/architecture/daylight/">daylight</a> <a href="/examples/architecture/process/">process</a> <a href="/examples/architecture/feasibility/">feasibility</a> <a href="/examples/architecture/consultation/">consultation</a> <a href="/examples/architecture/scope/">scope</a> <a href="/examples/architecture/journal/">journal</a> <a href="/examples/architecture/studio/">studio</a> <a href="/examples/architecture/desk/">desk</a> <a href="/examples/architecture/calculator/">calculator</a> <a href="/examples/architecture/faq/">faq</a> <a href="/examples/architecture/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

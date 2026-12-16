@@ -1,0 +1,140 @@
+{
+  "checkedAt": "2026-12-16T05:57:12.897Z",
+  "passed": 17,
+  "total": 19,
+  "results": [
+    {
+      "name": "gl-ready",
+      "route": "/examples/architecture/models/",
+      "pass": true,
+      "detail": "WebGL ready: 7 parts, 4 views, 3 palettes",
+      "jsErrors": []
+    },
+    {
+      "name": "gl-views",
+      "route": "/examples/architecture/models/",
+      "pass": true,
+      "detail": "court viewpoint engaged",
+      "jsErrors": []
+    },
+    {
+      "name": "gl-layers",
+      "route": "/examples/architecture/models/",
+      "pass": true,
+      "detail": "explode + reset OK",
+      "jsErrors": []
+    },
+    {
+      "name": "gl-mats",
+      "route": "/examples/architecture/models/",
+      "pass": true,
+      "detail": "material + annotation OK",
+      "jsErrors": []
+    },
+    {
+      "name": "gl-orbit",
+      "route": "/examples/architecture/models/",
+      "pass": false,
+      "detail": "Error: orbit dead",
+      "jsErrors": []
+    },
+    {
+      "name": "daylight",
+      "route": "/examples/architecture/daylight/",
+      "pass": true,
+      "detail": "sun presets + shadow math OK",
+      "jsErrors": []
+    },
+    {
+      "name": "mats",
+      "route": "/examples/architecture/materials/",
+      "pass": true,
+      "detail": "materials OK",
+      "jsErrors": []
+    },
+    {
+      "name": "archive",
+      "route": "/examples/architecture/archive/",
+      "pass": true,
+      "detail": "archive filter OK",
+      "jsErrors": []
+    },
+    {
+      "name": "spatial",
+      "route": "/examples/architecture/explorer/",
+      "pass": true,
+      "detail": "spatial preset/overlap/summary/reset OK",
+      "jsErrors": []
+    },
+    {
+      "name": "consult",
+      "route": "/examples/architecture/consultation/",
+      "pass": true,
+      "detail": "consultation brief + withdraw OK",
+      "jsErrors": []
+    },
+    {
+      "name": "desk",
+      "route": "/examples/architecture/desk/",
+      "pass": true,
+      "detail": "desk OK",
+      "jsErrors": []
+    },
+    {
+      "name": "flow",
+      "route": "/examples/architecture/desk/",
+      "pass": true,
+      "detail": "brief->desk shared state OK",
+      "jsErrors": []
+    },
+    {
+      "name": "calc",
+      "route": "/examples/architecture/calculator/",
+      "pass": true,
+      "detail": "calc base/zero/cap/negative OK",
+      "jsErrors": []
+    },
+    {
+      "name": "w320",
+      "route": "/examples/architecture/models/",
+      "pass": true,
+      "detail": "no overflow 320",
+      "jsErrors": []
+    },
+    {
+      "name": "w1920",
+      "route": "/examples/architecture/consultation/",
+      "pass": true,
+      "detail": "no overflow 1920",
+      "jsErrors": []
+    },
+    {
+      "name": "nav-mobile",
+      "route": "/examples/architecture/residential/",
+      "pass": true,
+      "detail": "mobile nav OK",
+      "jsErrors": []
+    },
+    {
+      "name": "links",
+      "route": "/examples/architecture/",
+      "pass": false,
+      "detail": "Error: dead: /examples/architecture/studies/",
+      "jsErrors": []
+    },
+    {
+      "name": "gl-orbit",
+      "route": "/examples/architecture/models/",
+      "pass": true,
+      "detail": "drag orbit live",
+      "jsErrors": []
+    },
+    {
+      "name": "links",
+      "route": "/examples/architecture/",
+      "pass": true,
+      "detail": "40 links resolve",
+      "jsErrors": []
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "viewport": "mobile",
+  "capturedAt": "2026-12-16T05:56:53.413Z",
+  "total": 33,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/architecture/philosophy/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-philosophy.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/practice/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-practice.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/residential/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-residential.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/commercial/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-commercial.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/cultural/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-cultural.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/interiors/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-interiors.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/reuse/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-reuse.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/urban/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-urban.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/research/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-research.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/feasibility/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-feasibility.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/scope/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-scope.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/journal/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-journal.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/studio/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-studio.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/faq/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-faq.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/contact/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-contact.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/archive/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-archive.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/studies/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-studies.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/studies/concrete-house/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-studies-concrete-house.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/studies/pavilion/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-studies-pavilion.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/studies/timber-works/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-studies-timber-works.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/studies/adaptive/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-studies-adaptive.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/models/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-models.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/drawings/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-drawings.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/materials/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-materials.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/explorer/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-explorer.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/daylight/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-daylight.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/process/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-process.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/consultation/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-consultation.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/desk/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-desk.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/calculator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-calculator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/concepts/spatial-manifesto.html",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-concepts-spatial-manifesto-html.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/architecture/concepts/drawing-room.html",
+      "status": 200,
+      "screenshot": "screenshots/omega-x17/mobile/examples-architecture-concepts-drawing-room-html.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}
