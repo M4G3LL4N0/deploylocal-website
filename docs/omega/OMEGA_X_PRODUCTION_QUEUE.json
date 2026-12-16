@@ -101,8 +101,10 @@
   {
    "n": 13,
    "slug": "hair-salons",
-   "brand": "Serein Hair Studio",
-   "status": "queued"
+   "brand": "Strandline Hair Atelier",
+   "status": "built-pending-acceptance",
+   "branch": "omega-x-13-hair-atelier",
+   "concept": "A-the-editorial-provisional"
   },
   {
    "n": 14,

@@ -1,0 +1,142 @@
+{
+  "checkedAt": "2026-12-16T00:43:23.323Z",
+  "routes": 27,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/hair-salons/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/hair-salons/services/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/hair-salons/cuts/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/hair-salons/color/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/hair-salons/balayage/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/hair-salons/texture/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/hair-salons/treatments/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/hair-salons/creative/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/hair-salons/occasion/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/hair-salons/experience/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/hair-salons/about/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/hair-salons/journal/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/hair-salons/faq/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/hair-salons/contact/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/hair-salons/lookbook/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/hair-salons/lookbook/collections/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/hair-salons/discover/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/hair-salons/stylists/",
+      "violations": [],
+      "links": 40
+    },
+    {
+      "route": "/examples/hair-salons/stylists/work/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/hair-salons/studio/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/hair-salons/pricing/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/hair-salons/booking/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/hair-salons/desk/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/hair-salons/membership/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/hair-salons/calculator/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/hair-salons/concepts/the-editorial.html",
+      "violations": [],
+      "links": 0
+    },
+    {
+      "route": "/examples/hair-salons/concepts/future-form.html",
+      "violations": [],
+      "links": 0
+    }
+  ]
+}

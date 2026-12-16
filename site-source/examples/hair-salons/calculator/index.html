@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="Capacity-capped, attendance-honest salon economics with rebooking and product math shown openly.">
+<meta name="theme-color" content="#16130e">
+<title>Salon business-value calculator | Strandline Hair Atelier — fictional hair atelier</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/hair-salons/calculator/">
+<link rel="icon" href="/examples/hair-salons/favicon.svg">
+<link rel="stylesheet" href="/examples/hair-salons/assets/strandline.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Salon business-value calculator — Strandline Hair Atelier (fictional)">
+<meta property="og:description" content="Capacity-capped, attendance-honest salon economics with rebooking and product math shown openly."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="folio"><b>N°13 — fictional atelier</b> · no real salon, stylists, bookings or results</div>
+<header class="mast"><div class="mast-in">
+<a class="wordmark" href="/examples/hair-salons/"><span class="s">STRAND<em>LINE</em></span><small>hair atelier · fictional</small></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/hair-salons/lookbook/">Lookbook</a><a href="/examples/hair-salons/discover/">Discover</a><a href="/examples/hair-salons/stylists/">Stylists</a><a href="/examples/hair-salons/pricing/">Pricing</a><a href="/examples/hair-salons/journal/">Journal</a><a class="cta" href="/examples/hair-salons/booking/">Book a chair</a></nav></div></header><main id="main"><section class="spread"><div class="wrap"><p class="kick">Signature · honest economics</p><h1>Count chairs, <em>not clicks.</em></h1>
+<p class="lede">Extra demand means nothing without hours to seat it. This model caps completions by stylist capacity, counts only attended visits as revenue and keeps repeat visits from doubling the base.</p></div></section>
+<section class="spread"><div class="wrap"><div class="ed2">
+<form class="sim" id="calcForm" onsubmit="return false"><fieldset><legend>Demand</legend>
+<label class="fl">Additional qualified inquiries / month<input type="number" id="C-inq" value="80" min="0"></label>
+<label class="fl">Inquiry → booking %<input type="number" id="C-c1" value="40" min="0" max="100"></label>
+<label class="fl">Appointment attendance %<input type="number" id="C-att" value="88" min="0" max="100"></label>
+<label class="fl">Average completed visit $<input type="number" id="C-val" value="110" min="0"></label>
+<label class="fl">Service contribution margin %<input type="number" id="C-mar" value="55" min="0" max="100"></label></fieldset>
+<fieldset><legend>Capacity</legend>
+<label class="fl">Available stylist hours / month<input type="number" id="C-ah" value="120" min="0"></label>
+<label class="fl">Already occupied hours / month<input type="number" id="C-oh" value="70" min="0"></label>
+<label class="fl">Average service duration (min)<input type="number" id="C-dur" value="60" min="1"></label></fieldset>
+<fieldset><legend>Repeat & product</legend>
+<label class="fl">Rebooking opportunities % of completed<input type="number" id="C-re" value="30" min="0" max="100"></label>
+<label class="fl">Return rate %<input type="number" id="C-rr" value="60" min="0" max="100"></label>
+<label class="fl">Average return visit $<input type="number" id="C-rv" value="95" min="0"></label>
+<label class="fl">Product attach %<input type="number" id="C-pa" value="20" min="0" max="100"></label>
+<label class="fl">Product contribution $ per attach<input type="number" id="C-pc" value="12" min="0"></label></fieldset>
+<fieldset><legend>Costs</legend>
+<label class="fl">Admin hours recovered / month<input type="number" id="C-adm" value="12" min="0"></label>
+<label class="fl">Actual avoidable expenses $/mo<input type="number" id="C-av" value="150" min="0"></label>
+<label class="fl">Setup investment $<input type="number" id="C-setup" value="3000" min="0"></label>
+<label class="fl">Monthly service cost $<input type="number" id="C-mo" value="280" min="0"></label></fieldset></form>
+<div><div class="data" id="C-out" aria-live="polite" style="min-height:340px"></div>
+<p class="cap">Booked ≠ collected: attendance separates them. Recovered admin hours are hours, not cash. Illustrative — never a guarantee.</p></div></div></div></section>
+<script>(function(){function n(id){return parseFloat(document.getElementById(id).value)||0;}
+function money(x){return (x<0?'−':'')+'$'+Math.round(Math.abs(x)).toLocaleString('en-US');}
+function calc(){var booked=n('C-inq')*n('C-c1')/100,att=booked*n('C-att')/100;
+var freeHrs=Math.max(0,n('C-ah')-n('C-oh')),capSlots=n('C-dur')>0?freeHrs*60/n('C-dur'):0;
+var done=Math.min(att,capSlots);
+var rev=done*n('C-val'),contrib=rev*n('C-mar')/100;
+var rebook=done*n('C-re')/100*n('C-rr')/100,revR=rebook*n('C-rv'),contribR=revR*n('C-mar')/100;
+var prod=done*n('C-pa')/100*n('C-pc');
+var benefit=contrib+contribR+prod+n('C-av')-n('C-mo');
+var pay=benefit>0?n('C-setup')/benefit:Infinity;
+var o='BOOKED  '+booked.toFixed(1)+' / mo  → ATTENDED '+att.toFixed(1)+' (no-shows excluded)'
++'\nCAPACITY  '+freeHrs+' free hrs → '+capSlots.toFixed(1)+' sittings → COMPLETED '+done.toFixed(1)+' / mo'
++'\nSERVICE REVENUE  '+money(rev)+' · CONTRIBUTION '+money(contrib)
++'\nREPEAT (subset, not double-counted)  '+rebook.toFixed(1)+' returns → '+money(revR)+' → '+money(contribR)
++'\nPRODUCT  '+money(prod)+' / mo\nMONTHLY BENEFIT  '+money(benefit)+' / mo  (after '+money(n('C-mo'))+' service)'
++'\nDAILY  '+money(benefit/30)+' · ANNUAL  conservative '+money(benefit*12*.8)+' · base '+money(benefit*12)+' · optimistic '+money(benefit*12*1.2)
++'\nBREAK-EVEN  '+(benefit>0?money(n('C-mo'))+' covered + setup in '+pay.toFixed(1)+' mo':'— no positive benefit')+'\nPAYBACK  '+(isFinite(pay)?pay.toFixed(1)+' months':'—')+'\nADMIN TIME  '+n('C-adm')+' h/mo recovered (hours, not cash)';
+document.getElementById('C-out').textContent=o;return{booked:booked,done:done,benefit:benefit,pay:pay};}
+['C-inq','C-c1','C-att','C-val','C-mar','C-ah','C-oh','C-dur','C-re','C-rr','C-rv','C-pa','C-pc','C-adm','C-av','C-setup','C-mo'].forEach(function(id){document.getElementById(id).addEventListener('input',calc);});
+calc();window.__busCalc=calc;})();</script></main><footer class="site"><div class="wrap"><span>Strandline Hair Atelier · fictional demonstration. All models, stylists and looks are invented editorial studies — never real staff, clients or guaranteed results.</span><nav aria-label="All Strandline pages"><a href="/examples/hair-salons/services/">services</a> <a href="/examples/hair-salons/cuts/">cuts</a> <a href="/examples/hair-salons/color/">color</a> <a href="/examples/hair-salons/balayage/">balayage</a> <a href="/examples/hair-salons/texture/">texture</a> <a href="/examples/hair-salons/treatments/">treatments</a> <a href="/examples/hair-salons/creative/">creative</a> <a href="/examples/hair-salons/occasion/">occasion</a> <a href="/examples/hair-salons/stylists/">stylists</a> <a href="/examples/hair-salons/lookbook/">lookbook</a> <a href="/examples/hair-salons/discover/">discover</a> <a href="/examples/hair-salons/studio/">studio</a> <a href="/examples/hair-salons/experience/">experience</a> <a href="/examples/hair-salons/pricing/">pricing</a> <a href="/examples/hair-salons/booking/">booking</a> <a href="/examples/hair-salons/desk/">desk</a> <a href="/examples/hair-salons/membership/">membership</a> <a href="/examples/hair-salons/calculator/">calculator</a> <a href="/examples/hair-salons/about/">about</a> <a href="/examples/hair-salons/journal/">journal</a> <a href="/examples/hair-salons/faq/">faq</a> <a href="/examples/hair-salons/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

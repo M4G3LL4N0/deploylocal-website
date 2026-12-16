@@ -54,3 +54,6 @@ Concepts + captures, full site, automation + calculator, rebuilt showcase, manif
 - Contact sheets: `screenshots/contact-sheets/q1-desktop-homepages.html`, `q1-mobile-homepages.html`, `q1-showcases.html` (24+24+24 frames, all present).
 - Repetition assessment: `artifacts/omega-x12-repetition-assessment.md` — anti-template PASS, no redesign warranted, independent approval PENDING.
 - Asset-rights: no new UNKNOWN assets in 012 (all original SVG/CSS/canvas). Remediation queue unchanged: Restaurants, Remodeling, Auto Detailing, Med Spas.
+
+## 13 Hair Salons (Strandline Hair Atelier; renamed from provisional VÉRA Hair Atelier after conflict review — an unrelated VERA Hair Atelier operates in Dorado, PR)
+- Branch `omega-x-13-hair-atelier` — Concept A (The Editorial) provisional flagship, 25 pages + 2 concepts, 12-frame original campaign, lookbook + lightbox, discovery, stylist directory + portfolio walls, color studio, duration-aware booking engine with conflict prevention, two-sided desk, membership planner, capacity-honest calculator, rebuilt showcase. Zero recovered UNKNOWN assets used. Founder retains concept choice. Acceptance PENDING.
