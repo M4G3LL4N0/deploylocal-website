@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="Configure ceremony, reception, season, palette, florals, tables and light — the moodboard updates visibly. Save, compare and reset locally.">
+<meta name="theme-color" content="#2a2620">
+<title>Wedding design studio | Damask Estate — fictional wedding estate</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/wedding-venues/studio/">
+<link rel="icon" href="/examples/wedding-venues/favicon.svg">
+<link rel="stylesheet" href="/examples/wedding-venues/assets/damask.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Wedding design studio — Damask Estate (fictional)">
+<meta property="og:description" content="Configure ceremony, reception, season, palette, florals, tables and light — the moodboard updates visibly. Save, compare and reset locally."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="chapter-bar"><b>Chapter N°15 — fictional estate</b> · no real weddings, bookings, holds or contracts</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/wedding-venues/"><span class="wm"><b>D</b>amask</span><small>wedding estate · fictional</small></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/wedding-venues/estate/">Estate</a><a href="/examples/wedding-venues/gallery/">Gallery</a><a href="/examples/wedding-venues/packages/">Packages</a><a href="/examples/wedding-venues/faq/">Journal</a><a class="cta" href="/examples/wedding-venues/availability/">Check availability</a></nav></div></header><main id="main"><section class="block"><div class="wrap"><p class="kick">Signature · the studio</p><h1>Decorate <em>before it exists.</em></h1>
+<p class="lede">Every choice changes the board: photographs, palette, summary. Nothing here is guaranteed available — weather, growers and vendors decide reality.</p></div></section>
+<section class="block"><div class="wrap"><div class="grid2"><form class="sim" id="stuForm" onsubmit="return false">
+<label class="fl">Ceremony<select id="S-cer"><option value="garden">Ceremony garden</option><option value="hall">Reception hall (in the round)</option><option value="conservatory">Conservatory</option><option value="courtyard">Courtyard</option></select></label>
+<label class="fl">Reception<select id="S-rec"><option value="hall">Reception hall</option><option value="garden">Garden marquee (concept)</option><option value="conservatory">Conservatory dinner</option><option value="courtyard">Courtyard long tables</option></select></label>
+<label class="fl">Season<select id="S-sea"><option>Spring</option><option>Summer</option><option>Autumn</option><option>Winter</option></select></label>
+<label class="fl">Palette<select id="S-pal"><option value="meadow">Meadow</option><option value="blush">Blush</option><option value="candle">Candlelight</option></select></label>
+<label class="fl">Florals<select id="S-flo"><option>Garden-gathered</option><option>Sculptural modern</option><option>Candlelit classic</option></select></label>
+<label class="fl">Tables<select id="S-tab"><option>Long banquets</option><option>Round tables</option><option>Mixed</option></select></label>
+<label class="fl">Lighting<select id="S-lig"><option>Daylight</option><option>Golden hour</option><option>String lights</option><option>Candlelight</option></select></label>
+<div class="fbtns"><button class="btn green" type="button" id="S-saveA">Save as A</button><button class="btn" type="button" id="S-saveB">Save as B</button><button class="btn line" type="button" id="S-reset">Reset</button><button class="btn line" type="button" id="S-keep">Keep for planner</button></div>
+<div class="data" id="S-slots" aria-live="polite">Slots empty.</div></form>
+<div><div class="grid2"><figure style="margin:0"><img class="frame" id="S-im1" src="/assets/omega/damask/garden.jpg" alt="Ceremony choice — fictional study"><p class="cap">Ceremony</p></figure>
+<figure style="margin:0"><img class="frame" id="S-im2" src="/assets/omega/damask/hall.jpg" alt="Reception choice — fictional study"><p class="cap">Reception</p></figure></div>
+<div id="S-sw" style="display:flex;gap:8px;margin:12px 0"></div>
+<div class="data" id="S-sum" aria-live="polite"></div>
+<div class="data" id="S-cmp" aria-live="polite" style="margin-top:12px"></div></div></div></div></section>
+<script>(function(){
+var PALETTES={meadow:{n:'Meadow',c:['#7a8b6f','#e8ddc0','#c98a7d']},blush:{n:'Blush',c:['#c98a7d','#f3e2c8','#8a5a4e']},candle:{n:'Candlelight',c:['#b98a3c','#3a2f22','#e8ddc0']}};
+var IMG={garden:'garden.jpg',hall:'hall.jpg',conservatory:'conservatory.jpg',courtyard:'courtyard.jpg',suites:'suites.jpg',terrace:'exterior.jpg',arrival:'courtyard.jpg',indoor:'indoor.jpg'};
+function render(){var cer=document.getElementById('S-cer').value,rec=document.getElementById('S-rec').value,
+sea=document.getElementById('S-sea').value,pal=PALETTES[document.getElementById('S-pal').value],
+flo=document.getElementById('S-flo').value,tab=document.getElementById('S-tab').value,lig=document.getElementById('S-lig').value;
+document.getElementById('S-sw').innerHTML=pal.c.map(function(c){return '<span style="background:'+c+';width:52px;height:52px;display:inline-block;border:1px solid #2a2620" title="'+pal.n+'"></span>';}).join('');
+document.getElementById('S-im1').src='/assets/omega/damask/'+IMG[cer];
+document.getElementById('S-im2').src='/assets/omega/damask/'+IMG[rec];
+var s='CEREMONY  '+cer+' · RECEPTION  '+rec+'\nSEASON  '+sea+' · PALETTE  '+pal.n+'\nFLORALS  '+flo+' · TABLES  '+tab+' · LIGHT  '+lig+'\n\nIllustrative coordination — availability, weather and vendors decide reality.';
+document.getElementById('S-sum').textContent=s;return s;}
+['S-cer','S-rec','S-sea','S-pal','S-flo','S-tab','S-lig'].forEach(function(id){document.getElementById(id).addEventListener('change',render);});
+render();
+var slots={A:null,B:null};
+document.getElementById('S-saveA').onclick=function(){slots.A=render();document.getElementById('S-slots').textContent='Slot A saved. Configure B to compare.';renderCmp();};
+document.getElementById('S-saveB').onclick=function(){slots.B=render();document.getElementById('S-slots').textContent='Slot B saved. Compare below.';renderCmp();};
+document.getElementById('S-reset').onclick=function(){slots={A:null,B:null};document.getElementById('S-slots').textContent='Slots cleared.';document.getElementById('S-cmp').textContent='';};
+function renderCmp(){if(slots.A&&slots.B){document.getElementById('S-cmp').textContent='— A —\n'+slots.A+'\n\n— B —\n'+slots.B;}}
+try{var keep=JSON.parse(localStorage.getItem('dw-studio')||'null');}catch(e){var keep=null;}
+document.getElementById('S-keep').onclick=function(){try{localStorage.setItem('dw-studio',JSON.stringify({sum:render(),at:new Date().toDateString()}));}catch(e){}document.getElementById('S-slots').textContent='Design kept for the planner (this browser only).';};
+window.__studio={render:render,slots:function(){return slots;}};
+})();
+</script></main><footer class="site"><div class="wrap"><span>Damask Estate · fictional demonstration. All weddings, couples and celebrations are invented editorial studies — never real events, clients or guarantees.</span><nav aria-label="All pages"><a href="/examples/wedding-venues/estate/">estate</a> <a href="/examples/wedding-venues/garden/">garden</a> <a href="/examples/wedding-venues/indoor/">indoor</a> <a href="/examples/wedding-venues/hall/">hall</a> <a href="/examples/wedding-venues/conservatory/">conservatory</a> <a href="/examples/wedding-venues/suites/">suites</a> <a href="/examples/wedding-venues/experiences/">experiences</a> <a href="/examples/wedding-venues/intimate/">intimate</a> <a href="/examples/wedding-venues/celebration/">celebration</a> <a href="/examples/wedding-venues/destination/">destination</a> <a href="/examples/wedding-venues/rehearsal/">rehearsal</a> <a href="/examples/wedding-venues/studio/">studio</a> <a href="/examples/wedding-venues/explorer/">explorer</a> <a href="/examples/wedding-venues/floorplan/">floorplan</a> <a href="/examples/wedding-venues/seasons/">seasons</a> <a href="/examples/wedding-venues/floral/">floral</a> <a href="/examples/wedding-venues/catering/">catering</a> <a href="/examples/wedding-venues/gallery/">gallery</a> <a href="/examples/wedding-venues/collections/">collections</a> <a href="/examples/wedding-venues/packages/">packages</a> <a href="/examples/wedding-venues/availability/">availability</a> <a href="/examples/wedding-venues/estimator/">estimator</a> <a href="/examples/wedding-venues/planner/">planner</a> <a href="/examples/wedding-venues/management/">management</a> <a href="/examples/wedding-venues/calculator/">calculator</a> <a href="/examples/wedding-venues/guests/">guests</a> <a href="/examples/wedding-venues/access/">access</a> <a href="/examples/wedding-venues/about/">about</a> <a href="/examples/wedding-venues/faq/">faq</a> <a href="/examples/wedding-venues/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

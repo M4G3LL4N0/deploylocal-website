@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="Date-capped, cancellation-honest venue economics: tours, contracts, deposits versus collected cash, seasonal limits.">
+<meta name="theme-color" content="#2a2620">
+<title>Venue business-value calculator | Damask Estate — fictional wedding estate</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/wedding-venues/calculator/">
+<link rel="icon" href="/examples/wedding-venues/favicon.svg">
+<link rel="stylesheet" href="/examples/wedding-venues/assets/damask.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Venue business-value calculator — Damask Estate (fictional)">
+<meta property="og:description" content="Date-capped, cancellation-honest venue economics: tours, contracts, deposits versus collected cash, seasonal limits."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="chapter-bar"><b>Chapter N°15 — fictional estate</b> · no real weddings, bookings, holds or contracts</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/wedding-venues/"><span class="wm"><b>D</b>amask</span><small>wedding estate · fictional</small></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/wedding-venues/estate/">Estate</a><a href="/examples/wedding-venues/gallery/">Gallery</a><a href="/examples/wedding-venues/packages/">Packages</a><a href="/examples/wedding-venues/faq/">Journal</a><a class="cta" href="/examples/wedding-venues/availability/">Check availability</a></nav></div></header><main id="main"><section class="block"><div class="wrap"><p class="kick">Signature · honest economics</p><h1>Count dates, <em>not dreams.</em></h1>
+<p class="lede">Inquiries mean nothing without open dates. This model caps contracts by available event days, applies cancellations and timing, and keeps deposits separate from collected revenue.</p></div></section>
+<section class="block"><div class="wrap"><div class="grid2">
+<form class="sim" id="calcForm" onsubmit="return false"><fieldset><legend>Demand</legend>
+<label class="fl">Additional qualified inquiries / month<input type="number" id="C-inq" value="25" min="0"></label>
+<label class="fl">Inquiry → tour %<input type="number" id="C-c1" value="45" min="0" max="100"></label>
+<label class="fl">Tour attendance %<input type="number" id="C-att" value="85" min="0" max="100"></label>
+<label class="fl">Tour → contract %<input type="number" id="C-au" value="35" min="0" max="100"></label></fieldset>
+<fieldset><legend>Dates & mix</legend>
+<label class="fl">Available event dates / month<input type="number" id="C-ad" value="8" min="0"></label>
+<label class="fl">Already booked dates / month<input type="number" id="C-oh" value="4" min="0"></label>
+<label class="fl">Weekend share of contracts %<input type="number" id="C-we" value="70" min="0" max="100"></label>
+<label class="fl">Avg venue rental $<input type="number" id="C-val" value="9500" min="0"></label>
+<label class="fl">Avg ancillary value $<input type="number" id="C-an" value="2200" min="0"></label>
+<label class="fl">Contribution margin %<input type="number" id="C-mar" value="48" min="0" max="100"></label></fieldset>
+<fieldset><legend>Realization</legend>
+<label class="fl">Cancellation %<input type="number" id="C-cx" value="8" min="0" max="100"></label>
+<label class="fl">Months to event (timing)<input type="number" id="C-mo2" value="9" min="1"></label>
+<label class="fl">Seasonal demand factor %<input type="number" id="C-se" value="90" min="0" max="200"></label></fieldset>
+<fieldset><legend>Costs</legend>
+<label class="fl">Admin hours recovered / month<input type="number" id="C-adm" value="10" min="0"></label>
+<label class="fl">Avoidable expenses $/mo<input type="number" id="C-av" value="250" min="0"></label>
+<label class="fl">Setup investment $<input type="number" id="C-setup" value="6000" min="0"></label>
+<label class="fl">Monthly service cost $<input type="number" id="C-mo" value="350" min="0"></label></fieldset></form>
+<div><div class="data" id="C-out" aria-live="polite" style="min-height:340px"></div>
+<p class="cap">Signed ≠ deposited ≠ collected. Recovered admin hours are hours, not cash. Illustrative — never a guarantee.</p></div></div></div></section>
+<script>(function(){function n(id){return parseFloat(document.getElementById(id).value)||0;}
+function money(x){return (x<0?'−':'')+'$'+Math.round(Math.abs(x)).toLocaleString('en-US');}
+function calc(){var tours=n('C-inq')*n('C-c1')/100*n('C-att')/100,con=tours*n('C-au')/100;
+var freeD=Math.max(0,n('C-ad')-n('C-oh')),cap=con,seas=con*n('C-se')/100;
+var capped=Math.min(seas,freeD),kept=capped*(1-n('C-cx')/100);
+var rev=kept*(n('C-val')+n('C-an')),contrib=rev*n('C-mar')/100;
+var benefit=contrib+n('C-av')-n('C-mo');
+var pay=benefit>0?n('C-setup')/benefit:Infinity;
+var monthly=benefit/Math.max(1,n('C-mo2'));
+var o='TOURS ATTENDED  '+tours.toFixed(1)+' / mo → CONTRACTS SIGNED '+con.toFixed(1)
++'\nDATE CAP  '+freeD+' free dates · seasonal demand '+seas.toFixed(1)+' → CAPPED '+capped.toFixed(1)+' · KEPT (after '+n('C-cx')+'% cancel) '+kept.toFixed(2)
++'\nSIGNED VALUE  '+money(rev)+' (rental + ancillary, packages unduplicated)'
++'\nCONTRIBUTION  '+money(contrib)+' @ '+n('C-mar')+'%'
++'\nMONTHLY BENEFIT  '+money(monthly)+' / mo  (contribution amortized over '+n('C-mo2')+'-mo timing + '+money(n('C-av'))+' avoided − '+money(n('C-mo'))+' service)'
++'\nANNUAL  conservative '+money(monthly*12*.8)+' · base '+money(monthly*12)+' · optimistic '+money(monthly*12*1.2)
++'\nBREAK-EVEN  '+(benefit>0?money(n('C-mo'))+' covered + setup in '+pay.toFixed(1)+' benefit-months':'— no positive benefit')+'\nPAYBACK  '+(isFinite(pay)?pay.toFixed(1)+' benefit-months':'—')+'\nADMIN TIME  '+n('C-adm')+' h/mo recovered (hours, not cash)';
+document.getElementById('C-out').textContent=o;return{tours:tours,con:con,kept:kept,benefit:benefit,pay:pay,monthly:monthly};}
+['C-inq','C-c1','C-att','C-au','C-ad','C-oh','C-we','C-val','C-an','C-mar','C-cx','C-mo2','C-se','C-adm','C-av','C-setup','C-mo'].forEach(function(id){document.getElementById(id).addEventListener('input',calc);});
+calc();window.__busCalc=calc;})();</script></main><footer class="site"><div class="wrap"><span>Damask Estate · fictional demonstration. All weddings, couples and celebrations are invented editorial studies — never real events, clients or guarantees.</span><nav aria-label="All pages"><a href="/examples/wedding-venues/estate/">estate</a> <a href="/examples/wedding-venues/garden/">garden</a> <a href="/examples/wedding-venues/indoor/">indoor</a> <a href="/examples/wedding-venues/hall/">hall</a> <a href="/examples/wedding-venues/conservatory/">conservatory</a> <a href="/examples/wedding-venues/suites/">suites</a> <a href="/examples/wedding-venues/experiences/">experiences</a> <a href="/examples/wedding-venues/intimate/">intimate</a> <a href="/examples/wedding-venues/celebration/">celebration</a> <a href="/examples/wedding-venues/destination/">destination</a> <a href="/examples/wedding-venues/rehearsal/">rehearsal</a> <a href="/examples/wedding-venues/studio/">studio</a> <a href="/examples/wedding-venues/explorer/">explorer</a> <a href="/examples/wedding-venues/floorplan/">floorplan</a> <a href="/examples/wedding-venues/seasons/">seasons</a> <a href="/examples/wedding-venues/floral/">floral</a> <a href="/examples/wedding-venues/catering/">catering</a> <a href="/examples/wedding-venues/gallery/">gallery</a> <a href="/examples/wedding-venues/collections/">collections</a> <a href="/examples/wedding-venues/packages/">packages</a> <a href="/examples/wedding-venues/availability/">availability</a> <a href="/examples/wedding-venues/estimator/">estimator</a> <a href="/examples/wedding-venues/planner/">planner</a> <a href="/examples/wedding-venues/management/">management</a> <a href="/examples/wedding-venues/calculator/">calculator</a> <a href="/examples/wedding-venues/guests/">guests</a> <a href="/examples/wedding-venues/access/">access</a> <a href="/examples/wedding-venues/about/">about</a> <a href="/examples/wedding-venues/faq/">faq</a> <a href="/examples/wedding-venues/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

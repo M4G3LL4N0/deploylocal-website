@@ -1,0 +1,172 @@
+{
+  "checkedAt": "2026-12-16T02:26:39.990Z",
+  "routes": 33,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/wedding-venues/estate/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/wedding-venues/garden/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/wedding-venues/indoor/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/wedding-venues/hall/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/wedding-venues/conservatory/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/wedding-venues/suites/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/wedding-venues/experiences/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/wedding-venues/intimate/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/wedding-venues/celebration/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/wedding-venues/destination/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/wedding-venues/rehearsal/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/wedding-venues/floral/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/wedding-venues/catering/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/wedding-venues/packages/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/wedding-venues/guests/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/wedding-venues/access/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/wedding-venues/gallery/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/wedding-venues/about/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/wedding-venues/faq/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/wedding-venues/contact/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/wedding-venues/",
+      "violations": [],
+      "links": 42
+    },
+    {
+      "route": "/examples/wedding-venues/explorer/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/wedding-venues/studio/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/wedding-venues/floorplan/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/wedding-venues/seasons/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/wedding-venues/availability/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/wedding-venues/estimator/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/wedding-venues/planner/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/wedding-venues/management/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/wedding-venues/calculator/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/wedding-venues/collections/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/wedding-venues/concepts/eternal-garden.html",
+      "violations": [],
+      "links": 0
+    },
+    {
+      "route": "/examples/wedding-venues/concepts/grand-affair.html",
+      "violations": [],
+      "links": 0
+    }
+  ]
+}

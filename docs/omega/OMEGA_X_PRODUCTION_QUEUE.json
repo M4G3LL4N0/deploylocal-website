@@ -117,8 +117,10 @@
   {
    "n": 15,
    "slug": "wedding-venues",
-   "brand": "Evermore House",
-   "status": "queued"
+   "brand": "Damask Estate",
+   "status": "built-pending-acceptance",
+   "branch": "omega-x-15-solenne-wedding-venues",
+   "concept": "A-eternal-garden-provisional"
   },
   {
    "n": 16,
