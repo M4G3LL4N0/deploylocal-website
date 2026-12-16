@@ -1,0 +1,115 @@
+{
+  "when": "2026-12-16T20:53:00.902Z",
+  "results": [
+    {
+      "name": "3D studio initializes",
+      "pass": true,
+      "detail": "{\"w\":764,\"h\":520}"
+    },
+    {
+      "name": "3D studio controls respond",
+      "pass": true,
+      "detail": "gloss/olive/detail applied"
+    },
+    {
+      "name": "shop category filter",
+      "pass": true,
+      "detail": "cards=2"
+    },
+    {
+      "name": "shop no-result state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "variant selection updates price",
+      "pass": true,
+      "detail": "$51.00"
+    },
+    {
+      "name": "cart totals compute",
+      "pass": true,
+      "detail": "Subtotal$84.00Illustrative discount$0.00Estimated total$84.00Example pricing only. Discount is illustrative; delivery fee shown at checkout."
+    },
+    {
+      "name": "cart quantity updates",
+      "pass": true,
+      "detail": "Subtotal$132.00Illustrative discount (10% over $100)−$13.20Estimated total$118.80Example pricing only. Discount is illustrative; delivery fe"
+    },
+    {
+      "name": "checkout creates synthetic order",
+      "pass": true,
+      "detail": "Order OF-2071 created (synthetic demo). Status: New. Pickup reservation requested — store "
+    },
+    {
+      "name": "order reserves stock",
+      "pass": true,
+      "detail": "rvter store=4"
+    },
+    {
+      "name": "cart cleared after checkout",
+      "pass": true,
+      "detail": "cart=0"
+    },
+    {
+      "name": "repeated confirm blocked (empty cart/disabled)",
+      "pass": true,
+      "detail": "disabled=true"
+    },
+    {
+      "name": "pickup page shows order",
+      "pass": true,
+      "detail": "OF-2071 NewPickup code: PU-655 · Fictional store: Object & Field — 14 Alder Lane"
+    },
+    {
+      "name": "ops dashboard loads",
+      "pass": true,
+      "detail": "1Orders (demo)$0.00Completed order revenue (demo)233Availabl"
+    },
+    {
+      "name": "fulfillment transitions prepare→ready",
+      "pass": true,
+      "detail": "Ready for pickup"
+    },
+    {
+      "name": "fulfillment complete + loyalty earn",
+      "pass": true,
+      "detail": "status=Completed"
+    },
+    {
+      "name": "invalid transition guard (no buttons after completed)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "inventory table renders",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "inventory adjustment + ledger",
+      "pass": true,
+      "detail": "store=6"
+    },
+    {
+      "name": "calculator default output",
+      "pass": true,
+      "detail": "\n        Additional completed orders (capacity-con"
+    },
+    {
+      "name": "calculator zero demand: zero revenue and no payback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator zero capacity caps orders",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no runtime console/page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

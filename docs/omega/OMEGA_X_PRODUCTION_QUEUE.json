@@ -186,8 +186,15 @@
     {
       "n": 23,
       "slug": "retail",
-      "brand": "Good Company Supply",
-      "status": "queued"
+      "brand": "Object & Field",
+      "status": "built-pending-acceptance",
+      "nameConflictReview": "Provisional name Object & Field retained; web search returned only generic object/field mapping pages, no obvious existing retail store collision. Not a trademark clearance.",
+      "branch": "omega-x-23-object-field-retail",
+      "conceptA": "Collected Living (provisional flagship)",
+      "conceptB": "Everyday Objects (preserved)",
+      "exampleRoute": "/examples/retail/",
+      "showcaseRoute": "/industries/retail/",
+      "verification": "47 example routes + 1 showcase = 48 canonical routes. Full-route axe 0. Desktop/mobile captures all 48 routes. Interactions 22/22 + 10/10 (desktop/mobile). Cumulative 46-route regression 0. Imagery: 2 generated photos, visual QA pending; rest procedural SVG studies. Creative assets incomplete."
     },
     {
       "n": 24,

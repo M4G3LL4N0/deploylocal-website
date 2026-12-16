@@ -1,0 +1,55 @@
+{
+  "when": "2026-12-16T20:54:41.176Z",
+  "results": [
+    {
+      "name": "account return request created",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "return accept+restock increases depot & closes",
+      "pass": true,
+      "detail": "Closed (restocked) depot=9"
+    },
+    {
+      "name": "return accept no-restock leaves stock unchanged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "loyalty redemption applied once & points deducted",
+      "pass": true,
+      "detail": "total=3100 pts=20"
+    },
+    {
+      "name": "cancel releases reserved stock",
+      "pass": true,
+      "detail": "depot=12"
+    },
+    {
+      "name": "mobile nav opens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile 3D studio loads",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile shop sort works",
+      "pass": true,
+      "detail": "first=Card Library"
+    },
+    {
+      "name": "mobile cart line renders",
+      "pass": true,
+      "detail": "lines=1"
+    },
+    {
+      "name": "mobile no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

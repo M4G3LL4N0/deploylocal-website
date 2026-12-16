@@ -1,0 +1,44 @@
+# OMEGA X — Consolidated Outstanding-Quality Record
+
+_Updated for Project 023 (pre-024 halfway review). Implementation progress is not publication readiness._
+
+## 1. Asset campaigns
+- **021 Crown & Coal (barbershops):** IMPLEMENTED — CREATIVE ASSETS INCOMPLETE. Only 1 generated photograph (`tools-flatlay.jpg`) + 4 original SVGs; original photography-led campaign not fulfilled. One generation failed (credits/in-flight).
+- **022 Formline (garage doors):** IMPLEMENTED — CREATIVE ASSETS INCOMPLETE. No photographic campaign generated; original WebGL/configurator/JS/CSS only.
+- **023 Object & Field (retail):** Partial imagery: 2 sequential generated photos (`ceramic-vase.jpg`, `store-interior.jpg`) after concurrency-limit failures earlier; remaining product visuals are clearly stylized original procedural SVG studies (not photographs). Campaign target 12–18 not met. Status: IMPLEMENTED — CREATIVE ASSETS INCOMPLETE.
+- **Image-generation bottleneck:** `generate_image` (openrouter/google/gemini-nano-banana-3) works sequentially; parallel/in-flight requests hit "would exceed available credits given in-flight requests." No paid credits or limit circumvention used. Generation is background-async.
+
+## 2. Pending visual inspection (active model cannot view images)
+- 020 Lockmere photos (5) — VISUAL QA PENDING.
+- 021 `tools-flatlay.jpg` — VISUAL QA PENDING.
+- 023 `ceramic-vase.jpg`, `store-interior.jpg` — VISUAL QA PENDING.
+- PIL readability / file existence / screenshot existence ≠ visual inspection. No visual quality approval claimed.
+
+## 3. Screenshot coverage
+- 020: full 37/37 desktop+mobile (complete).
+- 021: key 19 routes desktop+mobile (not full 35).
+- 022: key 15 routes desktop+mobile (not full 26).
+- 023: full 48/48 desktop+mobile (47 example + showcase).
+- Contact sheets: 23/23/46 rebuilt (0 missing) at Project 023.
+
+## 4. Functional / verification gaps
+- 020 interactions 14/14 desktop smoke + 10/10 mobile smoke.
+- 021 corrected 13/13 desktop interactions; full-route axe 35/0; mobile partial.
+- 022 interaction smoke 5/6 originally — reported failing calc-zero assertion was over-broad; logic verified correct in code/UI, but test harness not re-run/corrected in this pass. Full 26-route axe/captures and mobile suite not done.
+- 023 interactions 22/22 desktop + 10/10 desktop/mobile second suite; full 48-route axe 0; full captures 48/48; cumulative 46-route regression 0.
+- 021/022 bounded repair items listed in Project 023 brief were not fully completed before starting 023 (turn/time budget): no additional 021 full-route captures, no 022 full-route audit or dedicated mobile suite.
+
+## 5. Hardware GPU verification
+- All 3D checks (AtriumGL, pool-gl.js, door3d.js, form3d.js) were run in headless Chromium, not verified on physical GPU hardware. Formline/Object & Field WebGL checked under SwiftShader; no hardware frame-rate measurements recorded.
+
+## 6. Earlier UNKNOWN asset-rights remediation
+- Remediation queue status unchanged: Restaurants, Remodeling, Auto Detailing, Med Spas remain REMEDIATE. No previously-UNKNOWN assets approved. New work uses only original code/SVG and tool-generated images.
+
+## 7. Independent creative acceptance
+- PENDING for all projects 001–023. Founder retains final concept choice for 020/021/022/023 (provisional flagships: Lockmere Concept B, Crown & Coal Cut Culture, Formline Architectural Integration, Object & Field Collected Living).
+
+## 8. Halfway-review snapshot (23 sites)
+- **Implemented websites:** 23 examples + 23 showcases.
+- **Fully verified (full-route axe + full-route captures + interactions):** 020, 023. (Others have key-route verification; 001–019 verified per earlier records at their time.)
+- **Complete original visual campaigns:** none newly certified for 021–023; 020 has generated photos with visual QA pending.
+- **Pending founder acceptance:** all.
