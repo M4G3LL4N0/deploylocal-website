@@ -1,0 +1,40 @@
+{
+  "project": "Lockmere Counsel (OMEGA X 20)",
+  "slug": "law-firms",
+  "brand": "Lockmere Counsel",
+  "created": "2026-12-16",
+  "nameConflictReview": {
+    "provisionalName": "Meridian Law / Meridian Legal",
+    "finding": "Rejected. 'Meridian Law/Legal' is a widely used name across jurisdictions (examples found in web review include Meridian Law Chambers, Meridian Law Group, Meridian Law Limited, and multiple other firms/practices using Meridian + Law/Legal naming). The name is not distinctive enough for a fictional demonstration brand and risks collision with real firms.",
+    "selectedName": "Lockmere Counsel",
+    "rationale": "Distinctive fictional compound (Lockmere + Counsel) with no obvious existing law-firm website match found in web review. Not a claim of global trademark clearance; name is fictional for demonstration use only.",
+    "reviewDate": "2026-12-16"
+  },
+  "flagship": "Concept B - The Modern Counsel (deep ink, warm architectural white, controlled vermilion) at /examples/law-firms/",
+  "alternative": "Concept A - Institutional Authority (deep evergreen, antique parchment, graphite, restrained brass) preserved at /examples/law-firms/concepts/institutional-authority.html (index route). Founder retains final concept selection.",
+  "assets": [
+    {"file": "assets/omega/lockmere/meeting-room.jpg", "type": "generated-photo", "depicts": "Contemporary meeting room with warm white walls, dark shelving, oak table, soft daylight (no people, no logos, no readable text)"},
+    {"file": "assets/omega/lockmere/still-life.jpg", "type": "generated-photo", "depicts": "Desk still life with blank paper, capped fountain pen, linen folder, stone paperweight (no readable text)"},
+    {"file": "assets/omega/lockmere/office.jpg", "type": "generated-photo", "depicts": "Contemporary professional office interior, warm white walls, dark blue accent, shelving, clean desk (no people, no readable text)"},
+    {"file": "assets/omega/lockmere/stone.jpg", "type": "generated-photo", "depicts": "Pale stone architectural detail with sharp shadow line, minimal editorial composition"},
+    {"file": "assets/omega/lockmere/notebook.jpg", "type": "generated-photo", "depicts": "Open blank notebook with ribbon marker on oak desk, soft side light (no readable text)"},
+    {"file": "assets/omega/lockmere/mark-geometry.svg", "type": "original-svg-graphic", "depicts": "Abstract geometric structure/identity study in ink and vermilion"},
+    {"file": "assets/omega/lockmere/stationery.svg", "type": "original-svg-graphic", "depicts": "Original stationery concept (letterhead and business card layout, fictional details)"},
+    {"file": "assets/omega/lockmere/process-diagram.svg", "type": "original-svg-graphic", "depicts": "Matter lifecycle process diagram (illustrative, educational)"},
+    {"file": "assets/omega/lockmere/doc-grid.svg", "type": "original-svg-graphic", "depicts": "Document annotation grid graphic study"},
+    {"file": "assets/omega/lockmere/relationship-poster.svg", "type": "original-svg-graphic", "depicts": "Relationship map poster showing matter/people/documents/timeline/outcomes"},
+    {"file": "assets/omega/lockmere/timeline-graphic.svg", "type": "original-svg-graphic", "depicts": "Procedural timeline graphic with human-review gate annotation"},
+    {"file": "assets/omega/lockmere/abstract-paper.svg", "type": "original-svg-graphic", "depicts": "Abstract paper and typography study"}
+  ],
+  "generated": {
+    "tool": "execute tool -> tools.generate_image (openrouter/google/gemini-nano-banana-3)",
+    "rights": "Original commissioned/generated assets for this fictional demonstration. No third-party logos, no real people, no real client documents, no readable confidential text intended.",
+    "notes": "5 generated photographic studies + 7 original SVG graphic studies = 12 assets. All original for this project."
+  },
+  "inspection": {
+    "visualInspection": "UNVERIFIED",
+    "reason": "Active model does not support image input; visual artifact review could not be performed by this agent. Basic file checks performed (dimensions/sizes confirmed; files openable by PIL). Human/vision-capable review recommended before external use.",
+    "fileChecks": "All 5 JPGs openable, 1248x832/1344x756/1152x864/864x1152, ~593-620KB. SVGs are original code-authored graphics."
+  },
+  "recovered": {"note": "No recovered assets used. Zero UNKNOWN-licence assets carried forward.", "used": []}
+}

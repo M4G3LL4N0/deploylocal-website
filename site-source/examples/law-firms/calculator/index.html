@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Business-Value Calculator — Lockmere Counsel | DeployLocal</title>
+<meta name="description" content="An honest, editable law-practice value model. Separates billed/earned/collected revenue, caps by capacity, shows negative outcomes.">
+<meta name="theme-color" content="#13263f">
+<link rel="canonical" href="https://www.deploylocal.app/examples/law-firms/calculator/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%2313263f' width='32' height='32' rx='6'/%3E%3Ctext x='16' y='21' font-size='16' font-family='Georgia,serif' fill='%23f7f4ef' text-anchor='middle'%3EL%3C/text%3E%3Crect x='9' y='23' width='14' height='1.5' fill='%23c45d48'/%3E%3C/svg%3E">
+<meta property="og:title" content="Business-Value Calculator — Lockmere Counsel">
+<meta property="og:description" content="An honest, editable law-practice value model. Separates billed/earned/collected revenue, caps by capacity, shows negative outcomes.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.deploylocal.app/examples/law-firms/calculator/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/examples/law-firms/assets/lockmere.css">
+
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="disclosure" role="region" aria-label="Demonstration notice">Fictional demonstration by DeployLocal. Not a real law firm. No legal advice, no attorney-client relationship, no confidential communication, no representation.</div>
+<header class="site-header">
+  <a class="wordmark" href="/examples/law-firms/" aria-label="Lockmere Counsel home">
+    <span class="wm-mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 6h2.4v17.2H22V26H7V6Z" fill="currentColor"/><path d="M13 6h12v2.2h-9.6v6.2H24v2.2h-8.6V26H13V6Z" fill="currentColor" opacity=".55"/><path d="M6 27.5h20" stroke="#c45d48" stroke-width="1.5"/></svg></span>
+    <span class="wm-name">Lockmere <span class="wm-light">Counsel</span></span>
+  </a>
+  <button class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+  <nav id="site-nav" class="site-nav" aria-label="Primary">
+    <a href="/examples/law-firms/practice/">Practice</a><a href="/examples/law-firms/explorer/">Explorer</a><a href="/examples/law-firms/library/">Library</a><a href="/examples/law-firms/professionals/">Professionals</a><a href="/examples/law-firms/consultation/">Consultation</a><a href="/examples/law-firms/portal/">Portal</a>
+    <a class="nav-cta" href="/examples/law-firms/consultation/">Plan a consultation</a>
+  </nav>
+</header><main id="main"><div class="detail-hero"><div class="detail-hero-inner">
+      <div class="breadcrumb"><a href="/examples/law-firms/">Home</a> / <span>Business-Value Calculator</span></div>
+      <div class="eyebrow">Business-value calculator</div>
+      <h1>Model the economics. Honestly.</h1>
+      <p class="lead">An editable planning model for a law practice considering better intake and operations. It separates billed, earned, and collected revenue, caps by capacity, and shows negative outcomes. Not a forecast or guarantee.</p>
+    </div></div><section class="section section-white"><div class="section-inner"><div id="calc-app" class="calc-grid">
+      <div class="calc-panel">
+        <h3>Inputs</h3>
+        <div class="field-row">
+          <div class="field"><label for="c-inquiries">Additional qualified inquiries / month</label><input id="c-inquiries" type="number" min="0" value="8"></div>
+          <div class="field"><label for="c-conv-consult">Inquiry → consultation (%)</label><input id="c-conv-consult" type="number" min="0" max="100" value="60"></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="c-attend">Consultation attendance (%)</label><input id="c-attend" type="number" min="0" max="100" value="80"></div>
+          <div class="field"><label for="c-conv-eng">Consultation → engagement (%)</label><input id="c-conv-eng" type="number" min="0" max="100" value="45"></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="c-fixed-fee">Avg illustrative fixed-fee engagement (USD)</label><input id="c-fixed-fee" type="number" min="0" value="3500"></div>
+          <div class="field"><label for="c-hourly-mix">Hourly engagement mix (%)</label><input id="c-hourly-mix" type="number" min="0" max="100" value="40"><p class="help">Fixed-fee mix is the remainder.</p></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="c-billed-hours">Avg billed hours (hourly matters)</label><input id="c-billed-hours" type="number" min="0" value="12"></div>
+          <div class="field"><label for="c-hourly-rate">Illustrative hourly rate (USD)</label><input id="c-hourly-rate" type="number" min="0" value="350"></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="c-collect">Expected collection rate (%)</label><input id="c-collect" type="number" min="0" max="100" value="92"></div>
+          <div class="field"><label for="c-margin">Contribution margin (%)</label><input id="c-margin" type="number" min="0" max="100" value="55"></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="c-avail-hours">Available professional hours / month</label><input id="c-avail-hours" type="number" min="0" value="120"></div>
+          <div class="field"><label for="c-committed">Existing committed hours / month</label><input id="c-committed" type="number" min="0" value="72"></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="c-matter-hours">Avg matter workload (hours total)</label><input id="c-matter-hours" type="number" min="0" value="18"></div>
+          <div class="field"><label for="c-duration">Avg matter duration (months)</label><input id="c-duration" type="number" min="1" value="3"></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="c-admin-hours">Admin hours recovered / month (not cash)</label><input id="c-admin-hours" type="number" min="0" value="6"></div>
+          <div class="field"><label for="c-avoidable">Actual avoidable admin expenses / month (USD)</label><input id="c-avoidable" type="number" min="0" value="0"></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="c-setup">Setup investment (USD)</label><input id="c-setup" type="number" min="0" value="4500"></div>
+          <div class="field"><label for="c-monthly">Monthly service costs (USD)</label><input id="c-monthly" type="number" min="0" value="900"></div>
+        </div>
+        <div class="form-actions"><button type="button" class="btn" id="c-reset">Reset to defaults</button></div>
+        <p class="small" style="margin-top:14px">All values are hypothetical. Adjust to model your own scenario. No data leaves your browser.</p>
+      </div>
+      <div class="calc-panel">
+        <h3>Results (illustrative)</h3>
+        <div id="calc-out"></div>
+      </div>
+    </div>
+    <div class="note" style="margin-top:24px"><strong>Limitations:</strong> This is a planning model, not a forecast or guarantee. It does not count settlements/damages as firm revenue, does not treat trust funds as revenue, and does not assume signed engagements are immediately earned. Fixed and hourly work are modeled separately. Capacity caps matter starts. Recovered admin hours are not cash savings unless you enter actual avoidable expenses.</div></div></section><section class="section section-ink">
+  <div class="section-inner" style="display:flex;justify-content:space-between;gap:28px;align-items:end;flex-wrap:wrap">
+    <div style="max-width:680px">
+      <div class="eyebrow">A considered first conversation</div>
+      <h2>Clarity begins with the right questions.</h2>
+      <p class="lead">Use the consultation planner to organize a general inquiry, or explore the practice map to find the right starting point. Every step is a demonstration — no real advice, no relationship formed.</p>
+    </div>
+    <div class="btn-row" style="margin-top:0">
+      <a class="btn btn-light" href="/examples/law-firms/consultation/">Plan a consultation <span class="arrow" aria-hidden="true"></span></a>
+      <a class="btn" style="border-color:#aeb8c4;color:#dbe1e8" href="/examples/law-firms/contact/">Contact</a>
+    </div>
+  </div>
+</section></main><footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand">Lockmere Counsel</div>
+      <p class="footer-tag">Clear counsel. Careful work.</p>
+      <p class="footer-small">A fictional professional-services demonstration created by DeployLocal. No real firm, no legal advice, no attorney-client relationship.</p>
+    </div>
+    <div>
+      <div class="footer-head">Practice</div>
+      <ul class="footer-links">
+        <li><a href="/examples/law-firms/practice/">All practice areas</a></li>
+        <li><a href="/examples/law-firms/explorer/">Practice explorer</a></li>
+        <li><a href="/examples/law-firms/process/">Process explorer</a></li>
+        <li><a href="/examples/law-firms/library/">Knowledge library</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-head">Firm</div>
+      <ul class="footer-links">
+        <li><a href="/examples/law-firms/firm/">Philosophy</a></li>
+        <li><a href="/examples/law-firms/professionals/">Professionals</a></li>
+        <li><a href="/examples/law-firms/about/">Firm information</a></li>
+        <li><a href="/examples/law-firms/faq/">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-head">Demonstration</div>
+      <ul class="footer-links">
+        <li><a href="/examples/law-firms/consultation/">Consultation planner</a></li>
+        <li><a href="/examples/law-firms/conflict-review/">Conflict review</a></li>
+        <li><a href="/examples/law-firms/portal/">Client portal</a></li>
+        <li><a href="/examples/law-firms/calculator/">Value calculator</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Lockmere Counsel · Fictional concept by <a href="https://www.deploylocal.app/">DeployLocal</a></span>
+    <span class="footer-bottom-links"><a href="/industries/law-firms/">Showcase</a> <a href="/examples/law-firms/contact/">Contact</a></span>
+  </div>
+</footer>
+<script src="/examples/law-firms/assets/lockmere.js" defer></script>
+</body></html>

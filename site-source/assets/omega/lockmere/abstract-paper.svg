@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Abstract paper and typography study">
+<rect width="1200" height="800" fill="#efeae2"/>
+<rect x="220" y="100" width="360" height="500" fill="#f7f4ef" stroke="#d8d2c8" transform="rotate(-3 400 350)"/>
+<rect x="520" y="140" width="360" height="500" fill="#fcfaf7" stroke="#d8d2c8" transform="rotate(2 700 390)"/>
+<text x="300" y="280" font-family="Georgia,serif" font-size="96" fill="#13263f" opacity=".08">§</text>
+<text x="620" y="340" font-family="Georgia,serif" font-size="72" fill="#13263f" opacity=".12">¶</text>
+<line x1="280" y1="520" x2="520" y2="520" stroke="#c45d48" stroke-width="2"/>
+<text x="600" y="740" text-anchor="middle" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#6a7178" letter-spacing="6">GRAPHIC STUDY / PAPER &amp; TYPE</text>
+</svg>

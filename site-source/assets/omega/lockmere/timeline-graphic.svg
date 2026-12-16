@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 600" role="img" aria-label="Timeline graphic">
+<rect width="1400" height="600" fill="#f7f4ef"/>
+<line x1="120" y1="320" x2="1280" y2="320" stroke="#13263f" stroke-width="1.5"/>
+<g fill="#13263f">
+  <circle cx="200" cy="320" r="7"/><circle cx="420" cy="320" r="7"/><circle cx="640" cy="320" r="7"/><circle cx="860" cy="320" r="7"/><circle cx="1080" cy="320" r="7"/>
+</g>
+<g font-family="Georgia,serif" font-size="22" fill="#13263f" text-anchor="middle">
+  <text x="200" y="260">Inquiry</text><text x="420" y="260">Review</text><text x="640" y="260">Engage</text><text x="860" y="260">Work</text><text x="1080" y="260">Resolve</text>
+</g>
+<g font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#6a7178" text-anchor="middle">
+  <text x="200" y="380">Initial conversation</text><text x="420" y="380">Conflict check</text><text x="640" y="380">Scope agreed</text><text x="860" y="380">Analysis &amp; action</text><text x="1080" y="380">Outcome &amp; closure</text>
+</g>
+<path d="M420 300 L420 200 L700 200" fill="none" stroke="#c45d48" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="710" y="196" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#c45d48">human review gate</text>
+<text x="700" y="540" text-anchor="middle" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#6a7178" letter-spacing="6">GRAPHIC STUDY / PROCEDURAL TIMELINE</text>
+</svg>

@@ -1,0 +1,104 @@
+{
+  "viewport": "mobile",
+  "capturedAt": "2026-12-16T18:32:19.417Z",
+  "total": 12,
+  "failed": 1,
+  "routes": [
+    {
+      "route": "/examples/law-firms/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/mobile/mobile/examples-law-firms.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/explorer/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/mobile/mobile/examples-law-firms-explorer.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/process/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/mobile/mobile/examples-law-firms-process.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/library/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/mobile/mobile/examples-law-firms-library.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/consultation/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/mobile/mobile/examples-law-firms-consultation.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/conflict-review/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/mobile/mobile/examples-law-firms-conflict-review.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/fees/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/mobile/mobile/examples-law-firms-fees.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/portal/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/mobile/mobile/examples-law-firms-portal.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/matters/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/mobile/mobile/examples-law-firms-matters.png",
+      "horizontalOverflow": 337,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/calculator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/mobile/mobile/examples-law-firms-calculator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/law-firms/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/mobile/mobile/industries-law-firms.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/concepts/institutional-authority/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/mobile/mobile/examples-law-firms-concepts-institutional-authority.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}
