@@ -1,0 +1,76 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="A conceptual event-layout editor: add, drag, nudge by keyboard, count seats, detect overlaps — with honest limits stated throughout.">
+<meta name="theme-color" content="#2a2620">
+<title>Seating & floor-plan designer | Damask Estate — fictional wedding estate</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/wedding-venues/floorplan/">
+<link rel="icon" href="/examples/wedding-venues/favicon.svg">
+<link rel="stylesheet" href="/examples/wedding-venues/assets/damask.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Seating & floor-plan designer — Damask Estate (fictional)">
+<meta property="og:description" content="A conceptual event-layout editor: add, drag, nudge by keyboard, count seats, detect overlaps — with honest limits stated throughout."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="chapter-bar"><b>Chapter N°15 — fictional estate</b> · no real weddings, bookings, holds or contracts</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/wedding-venues/"><span class="wm"><b>D</b>amask</span><small>wedding estate · fictional</small></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/wedding-venues/estate/">Estate</a><a href="/examples/wedding-venues/gallery/">Gallery</a><a href="/examples/wedding-venues/packages/">Packages</a><a href="/examples/wedding-venues/faq/">Journal</a><a class="cta" href="/examples/wedding-venues/availability/">Check availability</a></nav></div></header><main id="main"><section class="block"><div class="wrap"><p class="kick">Signature · the plan</p><h1>Furnish the <em>fiction.</em></h1>
+<p class="lede">A 30 × 20 m fictional room. Add elements, drag them or nudge with arrow keys, watch seats and overlaps update. Conceptual only — real layouts need professional review for codes, access and egress.</p></div></section>
+<section class="block"><div class="wrap"><div class="grid2"><div>
+<div class="pills" id="FP-add" role="group" aria-label="Add elements"><button type="button" data-t="round">+ Round (8)</button><button type="button" data-t="long">+ Long (10)</button><button type="button" data-t="head">+ Head (6)</button><button type="button" data-t="dance">+ Dance floor</button><button type="button" data-t="lounge">+ Lounge (6)</button><button type="button" data-t="ceremony">+ Ceremony 20</button></div>
+<div class="pills" id="FP-preset" role="group" aria-label="Presets" style="margin-top:8px"><button type="button" data-p="ceremony">Preset: ceremony</button><button type="button" data-p="dinner">Preset: dinner</button><button type="button" data-p="party">Preset: party</button></div>
+<div class="floorplan" id="FP-room" role="group" aria-label="Floor plan canvas. Tab to an element, arrows move it, Delete removes it." style="margin-top:12px"></div>
+<p class="cap">Drag with pointer or Tab + arrows + Delete. Overlaps flagged, never auto-fixed.</p></div>
+<div><form class="sim" onsubmit="return false"><label class="fl">Guest count<input type="number" id="FP-g" value="80" min="0"></label>
+<div class="data" id="FP-out" aria-live="polite"></div>
+<div class="fbtns"><button class="btn green" type="button" id="FP-sum">Summarize plan</button><button class="btn line" type="button" id="FP-reset">Reset</button></div>
+<div class="data" id="FP-plan" aria-live="polite" style="margin-top:12px"></div></form></div></div></div></section>
+<script>(function(){
+var ROOM={w:30,h:20};
+var items=[],seq=1,sel=null;
+var TYPES={round:{n:'Round table',seats:8,w:3.2,h:3.2},long:{n:'Long table',seats:10,w:4.6,h:1.6},head:{n:'Head table',seats:6,w:4,h:1.4},dance:{n:'Dance floor',seats:0,w:6,h:6},lounge:{n:'Lounge pod',seats:6,w:3.6,h:3.6},ceremony:{n:'Ceremony block (20)',seats:20,w:8,h:3}};
+function mx(){return document.getElementById('FP-room').clientWidth/ROOM.w;}
+function render(){var box=document.getElementById('FP-room');box.innerHTML='';
+items.forEach(function(it){var s=mx();var d=document.createElement('div');
+d.className='fp-item'+(sel===it.id?' sel':'')+((it.clash)?' clash':'');
+d.style.left=(it.x*s)+'px';d.style.top=(it.y*s)+'px';d.style.width=(it.w*s)+'px';d.style.height=(it.h*s)+'px';
+d.textContent=TYPES[it.t].n+' · '+it.id;d.tabIndex=0;d.dataset.id=it.id;
+d.setAttribute('role','button');d.setAttribute('aria-label',TYPES[it.t].n+' '+it.id+'. Arrow keys move, Delete removes.');
+box.appendChild(d);});
+check();}
+function rect(it){return{x:it.x,y:it.y,w:it.w,h:it.h};}
+function overlap(a,b){return a.x<b.x+b.w&&b.x<a.x+a.w&&a.y<b.y+b.h&&b.y<a.y+a.h;}
+function check(){var i,j;for(i=0;i<items.length;i++){items[i].clash=false;}
+for(i=0;i<items.length;i++){for(j=0;j<items.length;j++){if(i!==j&&overlap(rect(items[i]),rect(items[j]))){items[i].clash=true;}}}
+var seats=items.reduce(function(a,it){return a+TYPES[it.t].seats;},0);
+var g=+document.getElementById('FP-g').value||0;
+var n=items.filter(function(it){return it.clash;}).length;
+var msg='SEATS PLANNED  '+seats+'\nGUESTS  '+g+'\nUNALLOCATED  '+Math.max(0,g-seats)+'\nOVERLAPS  '+n;
+msg+=(n?' — resolve clashes; real layouts need professional review':' — none detected (conceptual check only)');
+msg+='\n\nConceptual only — not a fire-code, accessibility or egress review.';
+document.getElementById('FP-out').textContent=msg;}
+document.getElementById('FP-add').addEventListener('click',function(e){var b=e.target.closest('button');if(!b||!b.dataset.t)return;
+var t=TYPES[b.dataset.t];items.push({id:'E'+(seq++),t:b.dataset.t,x:2+Math.random()*4,y:2+Math.random()*4,w:t.w,h:t.h});render();});
+var room=document.getElementById('FP-room'),drag=null;
+room.addEventListener('pointerdown',function(e){var d=e.target.closest('.fp-item');if(!d)return;sel=d.dataset.id;drag={id:sel,dx:e.offsetX,dy:e.offsetY};render();var el=room.querySelector('[data-id="'+sel+'"]');if(el)el.focus();});
+room.addEventListener('pointermove',function(e){if(!drag)return;var s=mx();var r=room.getBoundingClientRect();var it=items.filter(function(x){return x.id===drag.id;})[0];
+it.x=Math.min(Math.max(0,(e.clientX-r.left-drag.dx)/s),ROOM.w-it.w);it.y=Math.min(Math.max(0,(e.clientY-r.top-drag.dy)/s),ROOM.h-it.h);render();var el=room.querySelector('[data-id="'+sel+'"]');if(el)el.focus({preventScroll:true});});
+addEventListener('pointerup',function(){drag=null;});
+room.addEventListener('keydown',function(e){var d=e.target.closest('.fp-item');if(!d)return;var it=items.filter(function(x){return x.id===d.dataset.id;})[0];sel=it.id;
+var st=0.5;if(e.key==='ArrowLeft')it.x=Math.max(0,it.x-st);else if(e.key==='ArrowRight')it.x=Math.min(ROOM.w-it.w,it.x+st);
+else if(e.key==='ArrowUp')it.y=Math.max(0,it.y-st);else if(e.key==='ArrowDown')it.y=Math.min(ROOM.h-it.h,it.y+st);
+else if(e.key==='Delete'||e.key==='Backspace'){items=items.filter(function(x){return x.id!==it.id;});sel=null;}
+else return;e.preventDefault();render();var el=room.querySelector('[data-id="'+sel+'"]');if(el)el.focus();});
+document.getElementById('FP-g').addEventListener('input',check);
+document.getElementById('FP-preset').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;items=[];seq=1;
+if(b.dataset.p==='ceremony'){for(var i=0;i<5;i++)items.push({id:'E'+(seq++),t:'ceremony',x:4+i*4.6,y:4,w:4,h:3});}
+if(b.dataset.p==='dinner'){for(var j=0;j<6;j++)items.push({id:'E'+(seq++),t:'long',x:3+(j%3)*9,y:4+Math.floor(j/3)*5,w:4.6,h:1.6});items.push({id:'E'+(seq++),t:'dance',x:20,y:12,w:6,h:6});}
+if(b.dataset.p==='party'){items.push({id:'E'+(seq++),t:'dance',x:12,y:7,w:6,h:6});items.push({id:'E'+(seq++),t:'lounge',x:4,y:4,w:3.6,h:3.6});}
+render();});
+document.getElementById('FP-sum').onclick=function(){var g=+document.getElementById('FP-g').value||0;
+var s='PLAN SUMMARY (conceptual)\nROOM  30 × 20 m (fictional)\nELEMENTS  '+items.map(function(it){return TYPES[it.t].n+' '+it.id+' @('+it.x.toFixed(1)+','+it.y.toFixed(1)+')';}).join(', ')+'\n'+document.getElementById('FP-out').textContent;
+document.getElementById('FP-plan').textContent=s;};
+document.getElementById('FP-reset').onclick=function(){items=[];seq=1;sel=null;render();document.getElementById('FP-plan').textContent='';};
+check();window.__fp={items:function(){return items;},add:function(t){items.push({id:'E'+(seq++),t:t,x:2,y:2,w:TYPES[t].w,h:TYPES[t].h});render();},check:check};})();
+</script></main><footer class="site"><div class="wrap"><span>Damask Estate · fictional demonstration. All weddings, couples and celebrations are invented editorial studies — never real events, clients or guarantees.</span><nav aria-label="All pages"><a href="/examples/wedding-venues/estate/">estate</a> <a href="/examples/wedding-venues/garden/">garden</a> <a href="/examples/wedding-venues/indoor/">indoor</a> <a href="/examples/wedding-venues/hall/">hall</a> <a href="/examples/wedding-venues/conservatory/">conservatory</a> <a href="/examples/wedding-venues/suites/">suites</a> <a href="/examples/wedding-venues/experiences/">experiences</a> <a href="/examples/wedding-venues/intimate/">intimate</a> <a href="/examples/wedding-venues/celebration/">celebration</a> <a href="/examples/wedding-venues/destination/">destination</a> <a href="/examples/wedding-venues/rehearsal/">rehearsal</a> <a href="/examples/wedding-venues/studio/">studio</a> <a href="/examples/wedding-venues/explorer/">explorer</a> <a href="/examples/wedding-venues/floorplan/">floorplan</a> <a href="/examples/wedding-venues/seasons/">seasons</a> <a href="/examples/wedding-venues/floral/">floral</a> <a href="/examples/wedding-venues/catering/">catering</a> <a href="/examples/wedding-venues/gallery/">gallery</a> <a href="/examples/wedding-venues/collections/">collections</a> <a href="/examples/wedding-venues/packages/">packages</a> <a href="/examples/wedding-venues/availability/">availability</a> <a href="/examples/wedding-venues/estimator/">estimator</a> <a href="/examples/wedding-venues/planner/">planner</a> <a href="/examples/wedding-venues/management/">management</a> <a href="/examples/wedding-venues/calculator/">calculator</a> <a href="/examples/wedding-venues/guests/">guests</a> <a href="/examples/wedding-venues/access/">access</a> <a href="/examples/wedding-venues/about/">about</a> <a href="/examples/wedding-venues/faq/">faq</a> <a href="/examples/wedding-venues/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

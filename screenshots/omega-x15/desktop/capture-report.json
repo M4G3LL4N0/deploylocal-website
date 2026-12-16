@@ -1,0 +1,272 @@
+{
+  "viewport": "desktop",
+  "capturedAt": "2026-12-16T02:20:14.130Z",
+  "total": 33,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/wedding-venues/estate/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-estate.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/garden/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-garden.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/indoor/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-indoor.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/hall/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-hall.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/conservatory/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-conservatory.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/suites/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-suites.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/experiences/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-experiences.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/intimate/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-intimate.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/celebration/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-celebration.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/destination/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-destination.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/rehearsal/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-rehearsal.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/floral/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-floral.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/catering/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-catering.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/packages/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-packages.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/guests/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-guests.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/access/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-access.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/gallery/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-gallery.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/about/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-about.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/faq/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-faq.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/contact/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-contact.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/explorer/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-explorer.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/studio/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-studio.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/floorplan/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-floorplan.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/seasons/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-seasons.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/availability/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-availability.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/estimator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-estimator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/planner/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-planner.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/management/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-management.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/calculator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-calculator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/collections/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-collections.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/concepts/eternal-garden.html",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-concepts-eternal-garden-html.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/wedding-venues/concepts/grand-affair.html",
+      "status": 200,
+      "screenshot": "screenshots/omega-x15/desktop/examples-wedding-venues-concepts-grand-affair-html.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

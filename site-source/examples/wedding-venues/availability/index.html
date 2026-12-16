@@ -1,0 +1,73 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="A deterministic 120-day fictional calendar with held days, guest validation, tour times and synthetic holds — exclusive use, no urgency tricks.">
+<meta name="theme-color" content="#2a2620">
+<title>Availability & tours | Damask Estate — fictional wedding estate</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/wedding-venues/availability/">
+<link rel="icon" href="/examples/wedding-venues/favicon.svg">
+<link rel="stylesheet" href="/examples/wedding-venues/assets/damask.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Availability & tours — Damask Estate (fictional)">
+<meta property="og:description" content="A deterministic 120-day fictional calendar with held days, guest validation, tour times and synthetic holds — exclusive use, no urgency tricks."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="chapter-bar"><b>Chapter N°15 — fictional estate</b> · no real weddings, bookings, holds or contracts</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/wedding-venues/"><span class="wm"><b>D</b>amask</span><small>wedding estate · fictional</small></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/wedding-venues/estate/">Estate</a><a href="/examples/wedding-venues/gallery/">Gallery</a><a href="/examples/wedding-venues/packages/">Packages</a><a href="/examples/wedding-venues/faq/">Journal</a><a class="cta" href="/examples/wedding-venues/availability/">Check availability</a></nav></div></header><main id="main"><section class="block"><div class="wrap"><p class="kick">Signature · dates</p><h1>One day, <em>one wedding.</em></h1>
+<p class="lede">Held days are held — exclusive use is enforced even in simulation. Pick a free day, configure the event, request a tour time. All fictional, all reversible.</p></div></section>
+<section class="block"><div class="wrap"><div class="grid2"><div>
+<div class="fbtns"><button class="btn line" type="button" id="AV-prev">← Prev</button><b id="AV-title" style="font-family:var(--serif);font-size:22px"></b><button class="btn line" type="button" id="AV-next">Next →</button></div>
+<div id="AV-cal" style="margin-top:12px"></div><p class="cap">Deterministic fictional inventory · held days shaded</p></div>
+<div><form class="sim" id="avForm" onsubmit="return false">
+<label class="fl">Guests (illustrative max 150)<input type="number" id="AV-g" value="80" min="0"></label>
+<label class="fl">Event category<select id="AV-cat"><option>Ceremony + reception</option><option>Intimate gathering</option><option>Rehearsal dinner</option><option>Weekend celebration</option></select></label>
+<label class="fl">Space<select id="AV-space"><option>Garden + hall</option><option>Conservatory</option><option>Courtyard + hall</option><option>Full estate</option></select></label>
+<label class="fl">Tour preference<select id="AV-tour"><option>Weekday morning (example)</option><option>Weekday afternoon (example)</option><option>Saturday (example)</option></select></label>
+<div class="ticket" id="AV-sum" aria-live="polite"></div>
+<div class="fbtns"><button class="btn green" type="button" id="AV-confirm">Request synthetic hold</button><button class="btn line" type="button" id="AV-reset">Reset</button></div>
+<div id="AV-done" aria-live="polite"></div></form></div></div></div></section>
+<script>(function(){
+function seed(s){var h=0;for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))>>>0;return function(){h=(h*1103515245+12345)>>>0;return h/4294967296;};}
+var booked={};var rnd=seed('damask');var d0=new Date();
+for(var i=0;i<120;i++){var d=new Date(d0.getTime()+i*864e5);if(rnd()<0.22)booked[d.toDateString()]='held (example)';}
+function holds(){try{return JSON.parse(localStorage.getItem('dw-holds')||'[]');}catch(e){return[];}}
+function saveH(t){try{localStorage.setItem('dw-holds',JSON.stringify(t));}catch(e){}}
+var cur=new Date(d0.getFullYear(),d0.getMonth(),1),selDay=null;
+function renderCal(){var y=cur.getFullYear(),m=cur.getMonth();
+document.getElementById('AV-title').textContent=cur.toLocaleString('en',{month:'long',year:'numeric'});
+var first=new Date(y,m,1).getDay(),days=new Date(y,m+1,0).getDate();var html='<table class="spec" aria-label="Availability calendar"><tr><th>S</th><th>M</th><th>T</th><th>W</th><th>T</th><th>F</th><th>S</th></tr><tr>';
+var cell=0;for(var i=0;i<first;i++){html+='<td></td>';cell++;}
+for(var dd=1;dd<=days;dd++){var dt=new Date(y,m,dd),past=dt<new Date(d0.toDateString());
+var held=booked[dt.toDateString()]||holds().some(function(h){return h.day===dt.toDateString();});
+var cls=held?'held':(past?'past':'');var dis=(held||past)?'disabled':'';
+html+='<td><button type="button" data-d="'+dt.toDateString()+'" '+dis+' aria-pressed="false" style="width:100%;padding:8px;background:'+(held?'#e8d5c8':(selDay===dt.toDateString()?'#2f4a38':'#fff'))+';color:'+(held?'#8a7c64':(selDay===dt.toDateString()?'#fff':'#2a2620'))+';border:1px solid #2a2620;cursor:'+((held||past)?'not-allowed':'pointer')+'">'+dd+(held?'<br><small>held</small>':'')+'</button></td>';
+cell++;if(cell%7===0)html+='</tr><tr>';}
+html+='</tr></table>';document.getElementById('AV-cal').innerHTML=html;
+document.querySelectorAll('#AV-cal button:not([disabled])').forEach(function(b){b.onclick=function(){selDay=b.dataset.d;
+document.querySelectorAll('#AV-cal button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});review();};});}
+document.getElementById('AV-prev').onclick=function(){cur=new Date(cur.getFullYear(),cur.getMonth()-1,1);renderCal();};
+document.getElementById('AV-next').onclick=function(){cur=new Date(cur.getFullYear(),cur.getMonth()+1,1);renderCal();};
+function toursFor(day){var r=seed(day);var out=['10:00','14:00','16:00'].filter(function(){return r()>0.4;});return out;}
+function review(){var g=+document.getElementById('AV-g').value||0;
+var s='DAY  '+(selDay||'— pick a free day —')+'\nGUESTS  '+g+' (illustrative capacity 150)\nEVENT  '+document.getElementById('AV-cat').value+' · '+document.getElementById('AV-space').value+'\nTOUR  '+document.getElementById('AV-tour').value;
+if(g>150)s+='\nNOTE: over the illustrative 150-guest capacity — a planner conversation is needed.';
+if(selDay)s+='\nTOUR TIMES (fictional)  '+toursFor(selDay).join(', ');
+s+='\n\nOne event per day (exclusive use) — held days never offer. Synthetic only.';
+document.getElementById('AV-sum').textContent=s;}
+['AV-g','AV-cat','AV-space','AV-tour'].forEach(function(id){document.getElementById(id).addEventListener('change',review);document.getElementById(id).addEventListener('input',review);});
+document.getElementById('AV-confirm').onclick=function(){
+if(!selDay){document.getElementById('AV-done').innerHTML='<div class="alert-note">Pick a free day first.</div>';return;}
+var g=+document.getElementById('AV-g').value||0;if(g<2){document.getElementById('AV-done').innerHTML='<div class="alert-note">Add a guest count (2+).</div>';return;}
+var h=holds();if(h.some(function(x){return x.day===selDay;})){document.getElementById('AV-done').innerHTML='<div class="alert-note">That day just filled (simulation) — pick another.</div>';renderCal();return;}
+var ref='TW-'+(1000+Math.floor(Math.random()*9000));
+h.push({day:selDay,ref:ref,guests:g,cat:document.getElementById('AV-cat').value,space:document.getElementById('AV-space').value,st:'Tour requested'});saveH(h);
+document.getElementById('AV-done').innerHTML='<div class="alert-ok">Synthetic hold <b>'+ref+'</b> for '+selDay+' filed locally. A real estate confirms by phone (example). Nothing held anywhere real. <button class="btn line" type="button" id="AV-cancel">Release hold</button></div>';
+document.getElementById('AV-cancel').onclick=function(){saveH(holds().filter(function(x){return x.ref!==ref;}));document.getElementById('AV-done').innerHTML='<div class="alert-note">Hold '+ref+' released (simulation).</div>';selDay=null;renderCal();review();};
+renderCal();review();};
+document.getElementById('AV-reset').onclick=function(){selDay=null;renderCal();review();document.getElementById('AV-done').innerHTML='';};
+renderCal();review();
+window.__avail={holds:holds,booked:function(){return booked;},select:function(d){selDay=d;review();}};
+})();
+</script></main><footer class="site"><div class="wrap"><span>Damask Estate · fictional demonstration. All weddings, couples and celebrations are invented editorial studies — never real events, clients or guarantees.</span><nav aria-label="All pages"><a href="/examples/wedding-venues/estate/">estate</a> <a href="/examples/wedding-venues/garden/">garden</a> <a href="/examples/wedding-venues/indoor/">indoor</a> <a href="/examples/wedding-venues/hall/">hall</a> <a href="/examples/wedding-venues/conservatory/">conservatory</a> <a href="/examples/wedding-venues/suites/">suites</a> <a href="/examples/wedding-venues/experiences/">experiences</a> <a href="/examples/wedding-venues/intimate/">intimate</a> <a href="/examples/wedding-venues/celebration/">celebration</a> <a href="/examples/wedding-venues/destination/">destination</a> <a href="/examples/wedding-venues/rehearsal/">rehearsal</a> <a href="/examples/wedding-venues/studio/">studio</a> <a href="/examples/wedding-venues/explorer/">explorer</a> <a href="/examples/wedding-venues/floorplan/">floorplan</a> <a href="/examples/wedding-venues/seasons/">seasons</a> <a href="/examples/wedding-venues/floral/">floral</a> <a href="/examples/wedding-venues/catering/">catering</a> <a href="/examples/wedding-venues/gallery/">gallery</a> <a href="/examples/wedding-venues/collections/">collections</a> <a href="/examples/wedding-venues/packages/">packages</a> <a href="/examples/wedding-venues/availability/">availability</a> <a href="/examples/wedding-venues/estimator/">estimator</a> <a href="/examples/wedding-venues/planner/">planner</a> <a href="/examples/wedding-venues/management/">management</a> <a href="/examples/wedding-venues/calculator/">calculator</a> <a href="/examples/wedding-venues/guests/">guests</a> <a href="/examples/wedding-venues/access/">access</a> <a href="/examples/wedding-venues/about/">about</a> <a href="/examples/wedding-venues/faq/">faq</a> <a href="/examples/wedding-venues/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

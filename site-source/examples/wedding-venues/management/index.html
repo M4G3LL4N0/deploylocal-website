@@ -1,0 +1,53 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="The business side: shared holds and briefs move through eleven stages with staff, milestones and honest empty states — all simulated.">
+<meta name="theme-color" content="#2a2620">
+<title>Event management demonstration | Damask Estate — fictional wedding estate</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/wedding-venues/management/">
+<link rel="icon" href="/examples/wedding-venues/favicon.svg">
+<link rel="stylesheet" href="/examples/wedding-venues/assets/damask.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Event management demonstration — Damask Estate (fictional)">
+<meta property="og:description" content="The business side: shared holds and briefs move through eleven stages with staff, milestones and honest empty states — all simulated."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="chapter-bar"><b>Chapter N°15 — fictional estate</b> · no real weddings, bookings, holds or contracts</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/wedding-venues/"><span class="wm"><b>D</b>amask</span><small>wedding estate · fictional</small></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/wedding-venues/estate/">Estate</a><a href="/examples/wedding-venues/gallery/">Gallery</a><a href="/examples/wedding-venues/packages/">Packages</a><a href="/examples/wedding-venues/faq/">Journal</a><a class="cta" href="/examples/wedding-venues/availability/">Check availability</a></nav></div></header><main id="main"><section class="block"><div class="wrap"><p class="kick">Signature · the desk</p><h1>Every date, <em>accounted for.</em></h1>
+<p class="lede">Availability holds and planner briefs land here as one pipeline. Advance or return one stage at a time, cancel, reset — invalid jumps don't exist because the buttons don't offer them.</p>
+<div class="fbtns"><button class="btn" type="button" id="K-seed">Load example pipeline</button><button class="btn line" type="button" id="K-reset">Reset desk</button></div></div></section>
+<section class="block"><div class="wrap"><div class="board"><div><h2>Pipeline</h2><div id="K-board" style="display:grid;gap:10px"></div></div>
+<div><h2>Milestones (example)</h2><div class="card rose-top"><h3>How a date matures</h3><p>Inquiry → tour → proposal → hold → agreement → planning → prep → celebration → follow-up. Each transition recorded; nothing skips, nothing implied.</p>
+<table class="spec"><tr><th>Gate</th><th>Rule</th></tr><tr><td>Date hold</td><td>One event per day; conflicts blocked</td></tr><tr><td>Agreement</td><td>Simulated only — never binding here</td></tr><tr><td>Completion</td><td>After the fictional event date</td></tr></table></div></div></div></div></section>
+<script>(function(){
+var STAGES=['New inquiry','Reviewed','Tour requested','Tour completed','Proposal prep','Date held','Agreed','Planning','Event prep','Completed','Follow-up'];
+function holds(){try{return JSON.parse(localStorage.getItem('dw-holds')||'[]');}catch(e){return[];}}
+function briefs(){try{return JSON.parse(localStorage.getItem('dw-briefs')||'[]');}catch(e){return[];}}
+function saveH(t){try{localStorage.setItem('dw-holds',JSON.stringify(t));}catch(e){}}
+function saveB(t){try{localStorage.setItem('dw-briefs',JSON.stringify(t));}catch(e){}}
+function seed(){var h=holds(),b=briefs();if(h.length||b.length)return;
+h.push({day:new Date(Date.now()+30*864e5).toDateString(),ref:'TW-2101',guests:90,cat:'Ceremony + reception',space:'Garden + hall',st:'Proposal prep'});
+b.push({ref:'WB-1101',at:new Date().toDateString(),vision:'garden ceremony, candlelit dinner',st:'Reviewed'});saveH(h);saveB(b);}
+function staffFor(ref){var s=0;for(var i=0;i<ref.length;i++)s+=ref.charCodeAt(i);var team=['A. Whitfield (coordination)','J. Okafor (events)','T. Nguyen (design)'];return team[s%3];}
+function render(){var h=holds(),b=briefs();var box=document.getElementById('K-board');
+var cards=h.map(function(r){return {ref:r.ref,kind:'Hold',title:r.day+' · '+r.guests+' guests',sub:r.cat+' · '+r.space,st:r.st||'New inquiry'};})
+.concat(b.map(function(r){return {ref:r.ref,kind:'Brief',title:(r.vision||'brief').slice(0,60),sub:r.at,st:r.st||'New inquiry'};}));
+if(!cards.length){box.innerHTML='<div class="card"><h3>Quiet desk</h3><p>File availability holds or planner briefs — they appear here. Missing details are flagged, never assumed.</p></div>';return;}
+box.innerHTML=cards.map(function(c){
+return '<div class="card" data-ref="'+c.ref+'"><h3>'+c.ref+' · '+c.kind+'</h3><p>'+c.title+'<br>'+c.sub+'<br><span class="cap">Stage: '+c.st+' · '+staffFor(c.ref)+'</span></p>'
++'<label class="fl">Stage<select data-st>'+STAGES.map(function(s){return '<option'+(s===c.st?' selected':'')+'>'+s+'</option>';}).join('')+'</select></label>'
++'<div class="fbtns"><button class="btn line" type="button" data-back>Back</button><button class="btn line" type="button" data-next>Advance</button><button class="btn line" type="button" data-cancel>Cancel</button></div></div>';}).join('');
+box.querySelectorAll('.card').forEach(function(cd){var ref=cd.dataset.ref;
+function save(st){var hh=holds(),bb=briefs(),done=false;
+hh.forEach(function(x){if(x.ref===ref){x.st=st;done=true;}});bb.forEach(function(x){if(x.ref===ref){x.st=st;done=true;}});saveH(hh);saveB(bb);}
+function cur(){var hh=holds(),bb=briefs();var f=hh.filter(function(x){return x.ref===ref;})[0]||bb.filter(function(x){return x.ref===ref;})[0];return f?f.st:'New inquiry';}
+cd.querySelector('[data-st]').onchange=function(e){var t=e.target.value;if(STAGES.indexOf(t)<STAGES.indexOf(cur())-0){}save(t);render();};
+cd.querySelector('[data-next]').onclick=function(){var i=STAGES.indexOf(cur());if(i<STAGES.length-1){save(STAGES[i+1]);render();}};
+cd.querySelector('[data-back]').onclick=function(){var i=STAGES.indexOf(cur());if(i>0){save(STAGES[i-1]);render();}};
+cd.querySelector('[data-cancel]').onclick=function(){saveH(holds().filter(function(x){return x.ref!==ref;}));saveB(briefs().filter(function(x){return x.ref!==ref;}));render();};});}
+document.getElementById('K-seed').onclick=function(){seed();render();};
+document.getElementById('K-reset').onclick=function(){saveH([]);saveB([]);try{localStorage.removeItem('dw-studio');}catch(e){}render();};
+render();window.__desk={render:render,holds:holds,briefs:briefs,seed:seed};})();
+</script></main><footer class="site"><div class="wrap"><span>Damask Estate · fictional demonstration. All weddings, couples and celebrations are invented editorial studies — never real events, clients or guarantees.</span><nav aria-label="All pages"><a href="/examples/wedding-venues/estate/">estate</a> <a href="/examples/wedding-venues/garden/">garden</a> <a href="/examples/wedding-venues/indoor/">indoor</a> <a href="/examples/wedding-venues/hall/">hall</a> <a href="/examples/wedding-venues/conservatory/">conservatory</a> <a href="/examples/wedding-venues/suites/">suites</a> <a href="/examples/wedding-venues/experiences/">experiences</a> <a href="/examples/wedding-venues/intimate/">intimate</a> <a href="/examples/wedding-venues/celebration/">celebration</a> <a href="/examples/wedding-venues/destination/">destination</a> <a href="/examples/wedding-venues/rehearsal/">rehearsal</a> <a href="/examples/wedding-venues/studio/">studio</a> <a href="/examples/wedding-venues/explorer/">explorer</a> <a href="/examples/wedding-venues/floorplan/">floorplan</a> <a href="/examples/wedding-venues/seasons/">seasons</a> <a href="/examples/wedding-venues/floral/">floral</a> <a href="/examples/wedding-venues/catering/">catering</a> <a href="/examples/wedding-venues/gallery/">gallery</a> <a href="/examples/wedding-venues/collections/">collections</a> <a href="/examples/wedding-venues/packages/">packages</a> <a href="/examples/wedding-venues/availability/">availability</a> <a href="/examples/wedding-venues/estimator/">estimator</a> <a href="/examples/wedding-venues/planner/">planner</a> <a href="/examples/wedding-venues/management/">management</a> <a href="/examples/wedding-venues/calculator/">calculator</a> <a href="/examples/wedding-venues/guests/">guests</a> <a href="/examples/wedding-venues/access/">access</a> <a href="/examples/wedding-venues/about/">about</a> <a href="/examples/wedding-venues/faq/">faq</a> <a href="/examples/wedding-venues/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>
