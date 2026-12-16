@@ -174,8 +174,14 @@
     {
       "n": 22,
       "slug": "garage-doors",
-      "brand": "Liftline Garage Doors",
-      "status": "queued"
+      "brand": "Formline Garage Systems",
+      "status": "built-pending-acceptance",
+      "nameConflictReview": "Web search for \"Formline Garage Systems/Doors\" found no obvious existing garage-door business match; provisional fictional name retained. Not a trademark clearance.",
+      "branch": "omega-x-22-formline-garage-doors",
+      "conceptA": "Architectural Integration (provisional flagship)",
+      "conceptB": "Precision in Motion (preserved)",
+      "exampleRoute": "/examples/garage-doors/",
+      "showcaseRoute": "/industries/garage-doors/"
     },
     {
       "n": 23,

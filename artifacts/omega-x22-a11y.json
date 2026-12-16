@@ -1,0 +1,92 @@
+{
+  "checkedAt": "2026-12-16T20:15:28.657Z",
+  "routes": 17,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/garage-doors/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/garage-doors/collections/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/garage-doors/configurator/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/garage-doors/materials/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/garage-doors/comparison/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/garage-doors/gallery/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/garage-doors/estimator/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/garage-doors/consultation/",
+      "violations": [],
+      "links": 26
+    },
+    {
+      "route": "/examples/garage-doors/booking/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/garage-doors/portal/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/garage-doors/desk/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/garage-doors/calculator/",
+      "violations": [],
+      "links": 25
+    },
+    {
+      "route": "/examples/garage-doors/faq/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/garage-doors/contact/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/garage-doors/concepts/architectural-integration/",
+      "violations": [],
+      "links": 25
+    },
+    {
+      "route": "/examples/garage-doors/concepts/precision-motion/",
+      "violations": [],
+      "links": 25
+    },
+    {
+      "route": "/industries/garage-doors/",
+      "violations": [],
+      "links": 3
+    }
+  ]
+}

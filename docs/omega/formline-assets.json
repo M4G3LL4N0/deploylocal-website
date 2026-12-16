@@ -1,0 +1,16 @@
+{
+  "project": "OMEGA X Project 022 — Formline Garage Systems (garage-doors)",
+  "brand": "Formline Garage Systems",
+  "nameConflictReview": {
+    "provisional": "Formline Garage Systems",
+    "evidence": "Web search for 'Formline Garage Systems/Doors' returned no obvious existing garage-door business match; generic garage-door results only.",
+    "selected": "Formline Garage Systems",
+    "result": "No obvious existing match found in web search; not a trademark clearance. Fictional demonstration only."
+  },
+  "assets": [
+    {"file":"site-source/examples/garage-doors/assets/door3d.js","type":"original-webgl-module","source":"created by agent in this session","rights":"original","inspection":"code-reviewed; runtime smoke in headless Chromium (SwiftShader) passed"},
+    {"file":"site-source/examples/garage-doors/assets/garagedoor.css","type":"original-css","source":"created by agent","rights":"original","inspection":"reviewed"},
+    {"file":"site-source/examples/garage-doors/assets/garagedoor.js","type":"original-js","source":"created by agent","rights":"original","inspection":"reviewed"}
+  ],
+  "notes": "No photographic imagery campaign generated this pass (time/budget/turn limit). No recovered UNKNOWN assets used. No manufacturer logos/trademarks. Visual imagery: CREATIVE ASSETS INCOMPLETE (functional 3D/configurator implemented)."
+}
