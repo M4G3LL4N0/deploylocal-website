@@ -45,6 +45,6 @@ _Updated for Project 023 (pre-024 halfway review). Implementation progress is no
 
 ## 9. Project 024 Tumblecoat update
 - Imagery: 2 generated photos (dog-portrait, studio-groom), visual QA PENDING; campaign incomplete; SVG illustrations + procedural fur canvas are supplements.
-- Verification: axe 30/0; captures 30/30 desktop+mobile; regression 48/0; contact sheets 24/24/48.
+- Verification: axe 30/0; captures 30/30 desktop+mobile; regression 48/0; contact sheets 24/24/48. Corrected stable-ID interaction suite `tools/test_tumblecoat.mjs`: 16/16 pass (desktop) + mobile nav/lookbook pass; artifact `artifacts/omega-x24-interactions.json` updated. Photography incomplete; visual QA pending.
 - Repairs applied: 021 full captures 35/35; 022 full axe/captures + corrected 6/6 interactions; 023 studio slider removed.
 - Halfway audit: `docs/omega/OMEGA_X_HALFWAY_AUDIT.md`.

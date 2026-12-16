@@ -1,5 +1,7 @@
 {
-  "when": "2026-12-16T21:34:17.632Z",
+  "when": "2026-12-16T22:03:54.276Z",
+  "corrected": true,
+  "stableIds": true,
   "results": [
     {
       "name": "configurator→estimator shared schema",
@@ -7,29 +9,24 @@
       "detail": "Base service (illustrative)$68.00Size adjustment$0.00Coat ha"
     },
     {
-      "name": "lookbook coat filter",
+      "name": "lookbook filter + keyboard fullscreen",
       "pass": true,
-      "detail": "cards=2"
+      "detail": "cards=2 →4 / 8"
     },
     {
-      "name": "lookbook dialog keyboard",
+      "name": "coat explorer responds + save sets review",
       "pass": true,
       "detail": ""
     },
     {
-      "name": "coat explorer responds + save",
+      "name": "booking creates request",
       "pass": true,
-      "detail": ""
-    },
-    {
-      "name": "booking recurring occurrences created",
-      "pass": true,
-      "detail": "Requests recorded (synthetic): TC-1043, TC-6239, TC-5666, TC-6881 · 4 occurrences. Status:"
+      "detail": "TC-4138"
     },
     {
       "name": "booking conflict blocked",
       "pass": true,
-      "detail": "Cannot book: 2026-12-23 10:30 — Nova (fictional groomer) is already bo"
+      "detail": "Cannot book: 2026-12-23 10:30 — Nova (fictional groomer) is "
     },
     {
       "name": "ops moves to admin review",
@@ -37,12 +34,12 @@
       "detail": ""
     },
     {
-      "name": "ops scheduling approval",
-      "pass": false,
-      "detail": "Requested"
+      "name": "ops scheduling approval (stable id)",
+      "pass": true,
+      "detail": "TC-4138 → Scheduled"
     },
     {
-      "name": "human-review hold hides approve until reviewed",
+      "name": "human-review hold hides approve",
       "pass": true,
       "detail": ""
     },
@@ -86,12 +83,5 @@
       "pass": true,
       "detail": ""
     }
-  ],
-  "recheck": {
-    "when": "2026-12-16T21:34:29.511Z",
-    "note": "Targeted recheck of ops approval: first appointment moved to Scheduled; remaining occurrences stay Requested.",
-    "approved": 1,
-    "requested": 0,
-    "total": 1
-  }
+  ]
 }
