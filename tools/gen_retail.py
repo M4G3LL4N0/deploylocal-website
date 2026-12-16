@@ -624,7 +624,6 @@ def studio_page():
         <div class="field"><label for="o-material">Glaze / material</label><select id="o-material"><option value="matte">Matte stoneware</option><option value="satin">Satin glaze</option><option value="gloss">Gloss glaze</option></select></div>
         <div class="field"><label for="o-color">Colour</label><select id="o-color"><option value="terracotta">Terracotta</option><option value="chalk">Chalk</option><option value="olive">Olive</option></select></div>
         <div class="field-row"><div class="field"><label for="o-light">Lighting</label><select id="o-light"><option value="day">Daylight</option><option value="evening">Evening</option><option value="studio">Studio</option></select></div><div class="field"><label for="o-view">View</label><select id="o-view"><option value="threeq">Three-quarter</option><option value="front">Front</option><option value="detail">Detail</option><option value="top">Top</option></select></div></div>
-        <div class="field"><label for="o-open">Assembly / opening study (illustrative)</label><input id="o-open" type="range" min="0" max="100" value="0"></div>
         <div class="btn-row"><button class="btn" id="o-reset" type="button">Reset view</button><a class="btn btn-fill" href="/examples/retail/products/ridge-vase/">View product</a></div>
         <p class="note">Original conceptual geometry. Not manufactured, not to scale, not installation or safety guidance. Geometry is illustrative only.</p>
       </div>

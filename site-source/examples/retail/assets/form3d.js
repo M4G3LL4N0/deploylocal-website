@@ -8,7 +8,7 @@
   const gl = canvas.getContext('webgl', {antialias:true, alpha:false}) || canvas.getContext('experimental-webgl');
   if (!gl) { if(status) status.textContent='WebGL unavailable — showing static fallback.'; canvas.style.display='none'; const fb=document.getElementById('object3d-fallback'); if(fb) fb.style.display='block'; return; }
 
-  const state = { mat:'matte', color:'#b9623d', light:'day', view:'threeq', open:0,
+  const state = { mat:'matte', color:'#b9623d', light:'day', view:'threeq',
     yaw:-0.55, pitch:0.18, dist:4.6, drag:false, lx:0, ly:0, spin:0 };
 
   const VS = `attribute vec3 aPos; attribute vec3 aNorm;
@@ -110,8 +110,7 @@
   bind('o-color','change',e=>{ state.color=e.target.value; draw(); });
   bind('o-light','change',e=>{ state.light=e.target.value; draw(); });
   bind('o-view','change',e=>{ state.view=e.target.value; view(state.view); draw(); });
-  bind('o-open','input',e=>{ state.open=Number(e.target.value)/100; draw(); });
-  bind('o-reset','click',()=>{ state.mat='matte'; state.color='terracotta'; state.light='day'; state.view='threeq'; state.open=0; ['o-material','o-color','o-light'].forEach(id=>{const el=document.getElementById(id); if(el) el.value={ 'o-material':'matte','o-color':'terracotta','o-light':'day'}[id];}); const op=document.getElementById('o-open'); if(op) op.value=0; const ov=document.getElementById('o-view'); if(ov) ov.value='threeq'; view('threeq'); upload(); draw(); });
+  bind('o-reset','click',()=>{ state.mat='matte'; state.color='terracotta'; state.light='day'; state.view='threeq'; ['o-material','o-color','o-light'].forEach(id=>{const el=document.getElementById(id); if(el) el.value={ 'o-material':'matte','o-color':'terracotta','o-light':'day'}[id];}); const ov=document.getElementById('o-view'); if(ov) ov.value='threeq'; view('threeq'); upload(); draw(); });
 
   canvas.tabIndex=0;
   canvas.addEventListener('pointerdown',e=>{ state.drag=true; state.lx=e.clientX; state.ly=e.clientY; canvas.setPointerCapture(e.pointerId); });
