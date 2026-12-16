@@ -44,3 +44,6 @@ Concepts + captures, full site, automation + calculator, rebuilt showcase, manif
 
 ## 11 Coffee Shops (Common Grounds Coffee)
 - Branch `omega-x-11-coffee-shops` — Concept A (Warm Daylight) provisional flagship, 19 pages, full menu, searchable bean library, Dial-a-Cup brew lab, The Counter Ticket order builder, nine-stamp loyalty simulation, filterable events, catering + wholesale forms, roastery, owner order rail, capacity-honest café calculator, resources. Zero recovered UNKNOWN assets used. Founder retains concept choice (Concept B Night Shift preserved). Acceptance PENDING.
+
+## 12 Electrical (Arcford Electric; renamed from provisional Voltworks Electrical after conflict review — an unrelated VoltWorks Electric operates in Perkasie, PA)
+- Branch `omega-x-12-voltworks-electrical` — Concept A (Current Intelligence) provisional flagship, 27 pages + 2 concepts, Living Energy Network, lighting studio, EV educator, safety-first planner, dispatch simulation, capacity-honest calculator, rebuilt showcase. Zero recovered UNKNOWN assets used. Founder retains concept choice. Acceptance PENDING.

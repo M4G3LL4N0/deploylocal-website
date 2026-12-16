@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="Charging categories, home vs commercial considerations, and an editable energy-time-cost estimator with explicit assumptions.">
+<meta name="theme-color" content="#0d1117">
+<title>EV charging explorer | Arcford Electric — fictional electrical concept</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/electrical/ev/">
+<link rel="icon" href="/examples/electrical/favicon.svg">
+<link rel="stylesheet" href="/examples/electrical/assets/arcford.css">
+<meta property="og:type" content="website"><meta property="og:title" content="EV charging explorer — Arcford Electric (fictional concept)">
+<meta property="og:description" content="Charging categories, home vs commercial considerations, and an editable energy-time-cost estimator with explicit assumptions."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="disclosure"><b>Fictional concept</b> · Fictional concept — no real business, licences, bookings or advice.</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/electrical/"><svg class="bolt" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="8" fill="#2f7bff"/><path d="M22 6 11 22h7l-2 12 12-16h-7l4-12z" fill="#c8f04a"/></svg><span><b>Arcford</b><small>electric · est. 2016 (fictional)</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/electrical/#services">Services</a><a href="/examples/electrical/lighting/">Lighting</a><a href="/examples/electrical/ev/">EV charging</a><a href="/examples/electrical/projects/">Projects</a><a href="/examples/electrical/planner/">Planner</a><a class="cta" href="/examples/electrical/contact/">Plan a visit</a></nav></div></header><main id="main"><div class="hero-dark"><div class="wrap"><div style="padding:56px 0 48px;max-width:900px">
+<p class="kicker">Signature · EV educator</p><h1>Charge at home. <span class="thin">Bill with eyes open.</span></h1><p class="lede">Level 1 trickle, Level 2 daily driver, DC fast for road trips — plus a transparent estimator. Enter your driving, your rate and your charger; the math shows every step. Never a circuit size or breaker answer: that needs a licensed assessment.</p>
+<div class="actions"><a class="btn" href="#estimator">Estimate my charging</a><a class="btn ghost" href="/examples/electrical/panels/">Panel & capacity</a></div></div></div></div>
+<section class="block"><div class="wrap"><p class="eyebrow">Categories</p><h2>Three speeds, three jobs.</h2>
+<div class="grid3">
+<div class="card"><h3>Level 1 · 120V</h3><p>An ordinary outlet pace: a few miles of range per hour. Fine for short commutes and plug-in hybrids; no new circuit concept here.</p></div>
+<div class="card"><h3>Level 2 · 240V</h3><p>The home and workplace standard: a full overnight refill for most drivers. Requires a dedicated circuit planned by a professional.</p></div>
+<div class="card"><h3>DC fast</h3><p>Road-trip infrastructure, not a home project. Commercial sites plan these with utility coordination.</p></div></div>
+<table class="spec" style="margin-top:18px" aria-label="Residential versus commercial considerations"><tr><th>Consideration</th><th>Home</th><th>Commercial / fleet</th></tr>
+<tr><td>Load planning</td><td>Panel capacity vs overnight window</td><td>Multiple ports, load management, demand charges</td></tr>
+<tr><td>Access</td><td>Garage or driveway, cable reach</td><td>Striping, ADA routes, lighting, networking</td></tr>
+<tr><td>Billing</td><td>Household rate, time-of-use options</td><td>Cost recovery, driver billing, maintenance</td></tr></table></div></section>
+<section class="block" id="estimator"><div class="wrap"><p class="eyebrow">Editable estimator</p><h2>Your miles, your rate, your charger.</h2>
+<div class="grid2"><form class="sim" id="evForm" onsubmit="return false">
+<label class="fl">Miles driven per day<input type="number" id="E-miles" value="40" min="0" max="500"></label>
+<label class="fl">Vehicle efficiency (miles per kWh)<input type="number" id="E-eff" value="3.4" min="0.5" max="8" step="0.1"></label>
+<label class="fl">Charger power (kW)<input type="number" id="E-kw" value="7.7" min="0.5" max="350" step="0.1"></label>
+<label class="fl">Electricity rate ($/kWh)<input type="number" id="E-rate" value="0.16" min="0" max="2" step="0.01"></label>
+<label class="fl">Charging losses (%)<input type="number" id="E-loss" value="10" min="0" max="50"></label>
+<label class="fl">Gasoline comparison: car (mpg, 0 to skip)<input type="number" id="E-mpg" value="28" min="0" max="200"></label>
+<label class="fl">Gasoline price ($/gal)<input type="number" id="E-gas" value="3.40" min="0" max="15" step="0.01"></label>
+<div class="data" id="E-out" aria-live="polite"></div>
+<p style="font-size:12px;color:var(--mut)">Accounts for charging losses; zero and empty inputs are treated as 0 and shown honestly. Educational illustration — not an installation specification.</p></form>
+<div><h3>How the math works</h3><p style="color:var(--mut);font-size:14.5px">Energy at the wheels = miles ÷ efficiency. Energy from the wall adds losses: ÷ (1 − loss). Time = wall energy ÷ charger power. Cost = wall energy × rate. Monthly figures assume 30.4 days. Gasoline comparison divides the same miles by mpg.</p>
+<div class="card"><h3>Installation still needs a human</h3><p>Circuit size, breaker, wire, permits and eligibility are determined on site by a licensed electrician — never by this estimator.</p><a class="more" href="/examples/electrical/planner/">Check EV readiness in the planner →</a></div></div></div></div></section>
+<script>(function(){function n(id){return parseFloat(document.getElementById(id).value)||0;}
+function calc(){var mi=n('E-miles'),ef=n('E-eff')||0,kw=n('E-kw')||0,rate=n('E-rate'),loss=n('E-loss')/100,mpg=n('E-mpg'),gas=n('E-gas');
+var out=document.getElementById('E-out');if(mi<=0||ef<=0){out.textContent='Enter miles and a positive efficiency to estimate.';return;}
+var wheel=mi/ef,wall=wheel/((1-loss)||1),time=kw>0?wall/kw:Infinity,cost=wall*rate,month=cost*30.4;
+var s='WALL ENERGY  '+wall.toFixed(2)+' kWh/day  (wheels '+wheel.toFixed(2)+' + '+n('E-loss').toFixed(0)+'% loss)\nCHARGE TIME  '+(isFinite(time)?time.toFixed(1)+' h':'— (charger power 0)')+'  @ '+kw+' kW\nCOST  $'+cost.toFixed(2)+'/day  ·  ≈ $'+month.toFixed(0)+'/mo  @ $'+rate.toFixed(2)+'/kWh';
+if(mpg>0&&gas>0){var gc=(mi/mpg)*gas;s+='\nGASOLINE SAME MILES  $'+gc.toFixed(2)+'/day  ·  fuel saving ≈ $'+Math.max(0,gc-cost).toFixed(2)+'/day (illustrative)';} 
+out.textContent=s;}['E-miles','E-eff','E-kw','E-rate','E-loss','E-mpg','E-gas'].forEach(function(id){document.getElementById(id).addEventListener('input',calc);});calc();window.__evCalc=calc;})();</script></main><footer class="site"><div class="wrap"><span>Arcford Electric · fictional demonstration. Educational only — not an electrician, not advice. Never touch energized equipment; in danger call 911.</span><nav aria-label="All Arcford pages"><a href="/examples/electrical/residential/">residential</a> <a href="/examples/electrical/commercial/">commercial</a> <a href="/examples/electrical/panels/">panels</a> <a href="/examples/electrical/inspections/">inspections</a> <a href="/examples/electrical/repairs/">repairs</a> <a href="/examples/electrical/lighting/">lighting</a> <a href="/examples/electrical/outdoor/">outdoor</a> <a href="/examples/electrical/ev/">ev</a> <a href="/examples/electrical/smart-home/">smart-home</a> <a href="/examples/electrical/backup/">backup</a> <a href="/examples/electrical/storage/">storage</a> <a href="/examples/electrical/efficiency/">efficiency</a> <a href="/examples/electrical/renovation/">renovation</a> <a href="/examples/electrical/maintenance/">maintenance</a> <a href="/examples/electrical/explorer/">explorer</a> <a href="/examples/electrical/projects/">projects</a> <a href="/examples/electrical/process/">process</a> <a href="/examples/electrical/resources/">resources</a> <a href="/examples/electrical/areas/">areas</a> <a href="/examples/electrical/about/">about</a> <a href="/examples/electrical/faq/">faq</a> <a href="/examples/electrical/planner/">planner</a> <a href="/examples/electrical/dispatch/">dispatch</a> <a href="/examples/electrical/calculator/">calculator</a> <a href="/examples/electrical/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

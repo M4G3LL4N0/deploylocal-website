@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="An editable, capacity-constrained financial model: revenue, contribution, EV subset math, payback — no guaranteed outcomes.">
+<meta name="theme-color" content="#0d1117">
+<title>Business-value calculator | Arcford Electric — fictional electrical concept</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/electrical/calculator/">
+<link rel="icon" href="/examples/electrical/favicon.svg">
+<link rel="stylesheet" href="/examples/electrical/assets/arcford.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Business-value calculator — Arcford Electric (fictional concept)">
+<meta property="og:description" content="An editable, capacity-constrained financial model: revenue, contribution, EV subset math, payback — no guaranteed outcomes."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="disclosure"><b>Fictional concept</b> · Fictional concept — no real business, licences, bookings or advice.</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/electrical/"><svg class="bolt" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="8" fill="#2f7bff"/><path d="M22 6 11 22h7l-2 12 12-16h-7l4-12z" fill="#c8f04a"/></svg><span><b>Arcford</b><small>electric · est. 2016 (fictional)</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/electrical/#services">Services</a><a href="/examples/electrical/lighting/">Lighting</a><a href="/examples/electrical/ev/">EV charging</a><a href="/examples/electrical/projects/">Projects</a><a href="/examples/electrical/planner/">Planner</a><a class="cta" href="/examples/electrical/contact/">Plan a visit</a></nav></div></header><main id="main"><div class="hero-dark"><div class="wrap"><div style="padding:56px 0 48px;max-width:900px">
+<p class="kicker">Signature · honest economics</p><h1>Count the jobs <span class="thin">you can staff.</span></h1><p class="lede">Extra inquiries in, capacity-capped completed jobs out. EV charging is a subset of the mix — never double-counted. Recovered admin time is shown as hours, not phantom cash.</p>
+<div class="actions"><a class="btn" href="/examples/electrical/process/">How we work</a><a class="btn ghost" href="/examples/electrical/dispatch/">Dispatch simulation</a></div></div></div></div>
+<section class="block"><div class="wrap"><div class="grid2">
+<form class="sim" id="calcForm" onsubmit="return false"><fieldset><legend>Demand</legend>
+<label class="fl">Additional qualified inquiries / month<input type="number" id="C-inq" value="60" min="0"></label>
+<label class="fl">Inquiry → consultation %<input type="number" id="C-c1" value="45" min="0" max="100"></label>
+<label class="fl">Consultation → job %<input type="number" id="C-c2" value="55" min="0" max="100"></label>
+<label class="fl">Job completion %<input type="number" id="C-c3" value="92" min="0" max="100"></label>
+<label class="fl">Technician capacity (jobs / month)<input type="number" id="C-cap" value="18" min="0"></label></fieldset>
+<fieldset><legend>Mix & value (EV is a subset)</legend>
+<label class="fl">Residential share of non-EV jobs %<input type="number" id="C-res" value="70" min="0" max="100"></label>
+<label class="fl">Average residential job $<input type="number" id="C-rv" value="1450" min="0"></label>
+<label class="fl">Average commercial project $<input type="number" id="C-cv" value="6800" min="0"></label>
+<label class="fl">Residential contribution margin %<input type="number" id="C-rm" value="42" min="0" max="100"></label>
+<label class="fl">Commercial contribution margin %<input type="number" id="C-cm" value="36" min="0" max="100"></label>
+<label class="fl">EV share of completed jobs %<input type="number" id="C-ev" value="25" min="0" max="100"></label>
+<label class="fl">Average EV job $<input type="number" id="C-evv" value="1950" min="0"></label></fieldset>
+<fieldset><legend>Costs & extras</legend>
+<label class="fl">Recurring maintenance attach %<input type="number" id="C-mnt" value="15" min="0" max="100"></label>
+<label class="fl">Maintenance value $/yr per attached job<input type="number" id="C-mntv" value="240" min="0"></label>
+<label class="fl">Admin hours recovered / month<input type="number" id="C-adm" value="10" min="0"></label>
+<label class="fl">Setup cost (one-time $)<input type="number" id="C-setup" value="4000" min="0"></label>
+<label class="fl">Monthly service cost $<input type="number" id="C-mo" value="350" min="0"></label></fieldset></form>
+<div><div class="data" id="C-out" aria-live="polite" style="min-height:300px"></div>
+<p style="font-size:12px;color:var(--mut)">Signed project value vs collected cash: completion % separates the two. Recovered admin hours are reported as hours only. Illustrative — no outcome is guaranteed.</p></div></div></div></section>
+<script>(function(){function n(id){return parseFloat(document.getElementById(id).value)||0;}
+function money(x){return (x<0?'−':'')+'$'+Math.round(Math.abs(x)).toLocaleString('en-US');}
+function calc(){var j=n('C-inq')*n('C-c1')/100*n('C-c2')/100,comp=j*n('C-c3')/100,done=Math.min(comp,n('C-cap'));
+var ev=done*n('C-ev')/100,rest=done-ev,res=rest*n('C-res')/100,com=rest-res;
+var rev=ev*n('C-evv')+res*n('C-rv')+com*n('C-cv');
+var contrib=ev*n('C-evv')*.4+res*n('C-rv')*n('C-rm')/100+com*n('C-cv')*n('C-cm')/100;
+var mntOpp=done*n('C-mnt')/100*n('C-mntv')/12,benefit=contrib-n('C-mo');
+var pay=benefit>0?n('C-setup')/benefit:Infinity;
+var o='COMPLETED (capacity-capped)  '+done.toFixed(1)+' / mo  (pipeline '+comp.toFixed(1)+', cap '+n('C-cap')+')'
++'\nEV SUBSET  '+ev.toFixed(1)+' jobs @ '+money(n('C-evv'))+'  ·  res '+res.toFixed(1)+' · com '+com.toFixed(1)
++'\nINCREMENTAL REVENUE  '+money(rev)+' / mo\nCONTRIBUTION  '+money(contrib)+' / mo  (blended EV margin 40% illustrative)'
++'\nRECURRING OPPORTUNITY  '+money(mntOpp)+' / mo equivalent\nMONTHLY BENEFIT  '+money(benefit)+' / mo  (after '+money(n('C-mo'))+' service)'
++'\nANNUAL SCENARIOS  conservative '+money(benefit*12*.8)+' · base '+money(benefit*12)+' · optimistic '+money(benefit*12*1.2)
++'\nPAYBACK  '+(isFinite(pay)?pay.toFixed(1)+' months':'— (no positive benefit)')+'\nADMIN TIME RECOVERED  '+n('C-adm')+' h/mo (hours, not cash)';
+document.getElementById('C-out').textContent=o;return{done:done,rev:rev,benefit:benefit,pay:pay};}
+['C-inq','C-c1','C-c2','C-c3','C-cap','C-res','C-rv','C-cv','C-rm','C-cm','C-ev','C-evv','C-mnt','C-mntv','C-adm','C-setup','C-mo'].forEach(function(id){document.getElementById(id).addEventListener('input',calc);});
+calc();window.__busCalc=calc;})();</script></main><footer class="site"><div class="wrap"><span>Arcford Electric · fictional demonstration. Educational only — not an electrician, not advice. Never touch energized equipment; in danger call 911.</span><nav aria-label="All Arcford pages"><a href="/examples/electrical/residential/">residential</a> <a href="/examples/electrical/commercial/">commercial</a> <a href="/examples/electrical/panels/">panels</a> <a href="/examples/electrical/inspections/">inspections</a> <a href="/examples/electrical/repairs/">repairs</a> <a href="/examples/electrical/lighting/">lighting</a> <a href="/examples/electrical/outdoor/">outdoor</a> <a href="/examples/electrical/ev/">ev</a> <a href="/examples/electrical/smart-home/">smart-home</a> <a href="/examples/electrical/backup/">backup</a> <a href="/examples/electrical/storage/">storage</a> <a href="/examples/electrical/efficiency/">efficiency</a> <a href="/examples/electrical/renovation/">renovation</a> <a href="/examples/electrical/maintenance/">maintenance</a> <a href="/examples/electrical/explorer/">explorer</a> <a href="/examples/electrical/projects/">projects</a> <a href="/examples/electrical/process/">process</a> <a href="/examples/electrical/resources/">resources</a> <a href="/examples/electrical/areas/">areas</a> <a href="/examples/electrical/about/">about</a> <a href="/examples/electrical/faq/">faq</a> <a href="/examples/electrical/planner/">planner</a> <a href="/examples/electrical/dispatch/">dispatch</a> <a href="/examples/electrical/calculator/">calculator</a> <a href="/examples/electrical/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

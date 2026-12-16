@@ -1,0 +1,152 @@
+{
+  "checkedAt": "2026-12-16T00:17:14.742Z",
+  "routes": 29,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/electrical/",
+      "violations": [],
+      "links": 51
+    },
+    {
+      "route": "/examples/electrical/residential/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/electrical/commercial/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/electrical/panels/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/electrical/inspections/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/electrical/repairs/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/electrical/outdoor/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/electrical/smart-home/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/electrical/backup/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/electrical/storage/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/electrical/efficiency/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/electrical/renovation/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/electrical/maintenance/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/electrical/projects/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/electrical/process/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/electrical/resources/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/electrical/areas/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/electrical/about/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/electrical/faq/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/electrical/contact/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/electrical/lighting/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/electrical/ev/",
+      "violations": [],
+      "links": 36
+    },
+    {
+      "route": "/examples/electrical/explorer/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/electrical/planner/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/electrical/dispatch/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/electrical/calculator/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/electrical/projects/study/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/electrical/concepts/current-intelligence.html",
+      "violations": [],
+      "links": 0
+    },
+    {
+      "route": "/examples/electrical/concepts/power-by-design.html",
+      "violations": [],
+      "links": 0
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow"><title>Concept A — Current Intelligence | Arcford Electric</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#0b0e13;color:#e9f1fc;font-family:system-ui,sans-serif}
+.dis{background:#000;color:#c8f04a;text-align:center;font-size:11px;letter-spacing:.2em;padding:8px}header{padding:20px 5%;display:flex;justify-content:space-between;border-bottom:1px solid #263244}
+.hero{padding:70px 5%;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;background:radial-gradient(800px 400px at 80% 0%,#1d3a6e,transparent)}
+h1{font-size:clamp(44px,7vw,96px);line-height:.95;text-transform:uppercase;letter-spacing:-.01em}h1 span{color:#c8f04a}
+canvas{width:100%;height:300px;background:#080b10;border:1px solid #263244;border-radius:8px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:40px 5%}article{background:#131a24;border-top:3px solid #2f7bff;padding:22px}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}}</style></head><body>
+<div class="dis">CONCEPT A — CURRENT INTELLIGENCE · PROVISIONAL FLAGSHIP · FICTIONAL</div>
+<header><b>ARCFORD ⌁ CONCEPT A</b><span>Graphite · volt blue · lime signal</span></header>
+<section class="hero"><div><p style="font-family:monospace;letter-spacing:.3em;color:#7dd3fc">CONCEPT A / CURRENT INTELLIGENCE</p>
+<h1>Power,<br>made <span>legible.</span></h1><p style="color:#9fb2cc">Asymmetric technical storytelling: ink surfaces, electric pathways, spec-sheet honesty. Preserved choice — founder decides.</p></div>
+<canvas id="c" aria-label="Animated energy pathways concept"></canvas></section>
+<section class="grid"><article><h3>Network hero</h3><p>Animated conceptual pathways, selectable nodes.</p></article><article><h3>Spec sheets</h3><p>Tables and readouts in monospace.</p></article><article><h3>Lime signal</h3><p>One loud accent, used sparingly.</p></article></section>
+<script>(function(){var c=document.getElementById('c'),x=c.getContext('2d');c.width=600;c.height=300;var t=0;
+function d(){t+=.02;x.clearRect(0,0,600,300);for(var i=0;i<4;i++){x.strokeStyle='#22334d';x.lineWidth=2;x.beginPath();x.moveTo(20,60+i*60);x.lineTo(580,60+i*60);x.stroke();
+var p=(t+i*.25)%1;x.fillStyle='#c8f04a';x.beginPath();x.arc(20+p*560,60+i*60,5,0,7);x.fill();}requestAnimationFrame(d);}d();})();</script></body></html>

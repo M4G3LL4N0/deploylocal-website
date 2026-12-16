@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="Both sides of the counter: a customer concierge that builds synthetic requests and a business desk that reviews, assigns and advances them.">
+<meta name="theme-color" content="#0d1117">
+<title>Dispatch workspace simulation | Arcford Electric — fictional electrical concept</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/electrical/dispatch/">
+<link rel="icon" href="/examples/electrical/favicon.svg">
+<link rel="stylesheet" href="/examples/electrical/assets/arcford.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Dispatch workspace simulation — Arcford Electric (fictional concept)">
+<meta property="og:description" content="Both sides of the counter: a customer concierge that builds synthetic requests and a business desk that reviews, assigns and advances them."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="disclosure"><b>Fictional concept</b> · Fictional concept — no real business, licences, bookings or advice.</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/electrical/"><svg class="bolt" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="8" fill="#2f7bff"/><path d="M22 6 11 22h7l-2 12 12-16h-7l4-12z" fill="#c8f04a"/></svg><span><b>Arcford</b><small>electric · est. 2016 (fictional)</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/electrical/#services">Services</a><a href="/examples/electrical/lighting/">Lighting</a><a href="/examples/electrical/ev/">EV charging</a><a href="/examples/electrical/projects/">Projects</a><a href="/examples/electrical/planner/">Planner</a><a class="cta" href="/examples/electrical/contact/">Plan a visit</a></nav></div></header><main id="main"><div class="hero-dark"><div class="wrap"><div style="padding:56px 0 48px;max-width:900px">
+<p class="kicker">Signature · automation</p><h1>One request, <span class="thin">both sides.</span></h1><p class="lede">Left: the customer concierge. Right: the business desk with review, assignment and seven status transitions. Deterministic fictional data; reset any time.</p>
+<div class="actions"><a class="btn" href="/examples/electrical/calculator/">Open the calculator</a><a class="btn ghost" href="/examples/electrical/process/">Service process</a></div></div></div></div>
+<section class="block"><div class="wrap"><div class="board">
+<form class="sim" id="cxForm" onsubmit="return false"><fieldset><legend>Customer concierge (simulation)</legend>
+<label class="fl">Property<select id="D-prop"><option value="">Choose…</option><option>Single-family home</option><option>Apartment / condo</option><option>Small business</option><option>Office / facility</option></select></label>
+<label class="fl">Category<select id="D-cat"><option value="">Choose…</option><option>Panel / capacity</option><option>Lighting</option><option>EV charging</option><option>Backup / storage</option><option>Repair — not urgent</option><option>Renovation</option><option>Maintenance visit</option></select></label>
+<label class="fl">Example timing<select id="D-when"><option>Flexible</option><option>Within two weeks</option><option>As soon as possible</option></select></label>
+<label class="fl">Note (optional, fictional)<input type="text" id="D-note" maxlength="120" placeholder="e.g. kitchen dimmer buzzes"></label>
+<div class="fbtns"><button class="btn dark" type="button" id="D-send">Submit synthetic request</button></div>
+<div id="D-err" aria-live="polite" style="font-size:13px;color:#7a1d1d"></div></fieldset></form>
+<div><fieldset style="background:#fff"><legend>Business desk (simulation)</legend>
+<div class="fbtns"><button class="btn line" type="button" id="D-seed">Load 3 example requests</button><button class="btn line" type="button" id="D-reset">Reset board</button></div>
+<div id="D-board" style="display:grid;gap:10px;margin-top:12px" aria-live="polite"><p style="color:var(--mut);font-size:14px">Board is empty — submit a request or load examples.</p></div></fieldset></div></div></div></section>
+<script>(function(){var reqs=[],seq=1040;var staff=['R. Alvarez (residential lead)','J. Okafor (commercial lead)','T. Nguyen (lighting)','Unassigned'];
+var stages=['new','reviewed','consultation requested','assigned','assessment','estimate','follow-up','closed'];
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+function render(){var b=document.getElementById('D-board');if(!reqs.length){b.innerHTML='<p style="color:var(--mut);font-size:14px">Board is empty — submit a request or load examples.</p>';return;}
+b.innerHTML=reqs.map(function(r){var missing=[];if(!r.prop)missing.push('property');if(!r.cat)missing.push('category');
+var urgent=(r.when==='As soon as possible')?' <b style="color:#d64545">[ADMIN: soon — human triage]</b>':'';
+return '<div class="card" data-id="'+r.id+'"><h3>'+r.id+' · '+esc(r.cat||'unspecified')+'</h3><p>'+esc(r.prop||'—')+' · '+esc(r.when)+' · '+(r.note?esc(r.note):'no note')+urgent+(missing.length?'<br><b style="color:#b26a00">Missing: '+missing.join(', ')+'</b>':'')+'</p>'
++'<label class="fl">Status<select data-st>'+stages.map(function(s){return '<option'+(s===r.st?' selected':'')+'>'+s+'</option>';}).join('')+'</select></label>'
++'<label class="fl">Assignee<select data-as>'+staff.map(function(s){return '<option'+(s===r.as?' selected':'')+'>'+s+'</option>';}).join('')+'</select></label></div>';}).join('');
+b.querySelectorAll('.card').forEach(function(c){var id=c.dataset.id;var r=reqs.filter(function(x){return x.id===id;})[0];
+c.querySelector('[data-st]').addEventListener('change',function(e){r.st=e.target.value;});
+c.querySelector('[data-as]').addEventListener('change',function(e){r.as=e.target.value;});});}
+document.getElementById('D-send').addEventListener('click',function(){var p=document.getElementById('D-prop').value,c=document.getElementById('D-cat').value;
+if(!p||!c){document.getElementById('D-err').textContent='Choose a property and a category — the desk flags anything missing.';}
+else{document.getElementById('D-err').textContent='';}
+reqs.unshift({id:'AF-'+(seq++),prop:p,cat:c,when:document.getElementById('D-when').value,note:document.getElementById('D-note').value,st:'new',as:'Unassigned'});render();});
+document.getElementById('D-seed').addEventListener('click',function(){reqs=[{id:'AF-'+(seq++),prop:'Single-family home',cat:'EV charging',when:'Flexible',note:'garage, 40 mi/day',st:'reviewed',as:staff[0]},{id:'AF-'+(seq++),prop:'',cat:'Lighting',when:'Within two weeks',note:'',st:'new',as:'Unassigned'},{id:'AF-'+(seq++),prop:'Small business',cat:'Backup / storage',when:'As soon as possible',note:'server closet rides through?',st:'new',as:'Unassigned'}].concat(reqs);render();});
+document.getElementById('D-reset').addEventListener('click',function(){reqs=[];render();});
+window.__dispatch={render:render,get:function(){return reqs;},seed:function(){document.getElementById('D-seed').click();}};})();</script></main><footer class="site"><div class="wrap"><span>Arcford Electric · fictional demonstration. Educational only — not an electrician, not advice. Never touch energized equipment; in danger call 911.</span><nav aria-label="All Arcford pages"><a href="/examples/electrical/residential/">residential</a> <a href="/examples/electrical/commercial/">commercial</a> <a href="/examples/electrical/panels/">panels</a> <a href="/examples/electrical/inspections/">inspections</a> <a href="/examples/electrical/repairs/">repairs</a> <a href="/examples/electrical/lighting/">lighting</a> <a href="/examples/electrical/outdoor/">outdoor</a> <a href="/examples/electrical/ev/">ev</a> <a href="/examples/electrical/smart-home/">smart-home</a> <a href="/examples/electrical/backup/">backup</a> <a href="/examples/electrical/storage/">storage</a> <a href="/examples/electrical/efficiency/">efficiency</a> <a href="/examples/electrical/renovation/">renovation</a> <a href="/examples/electrical/maintenance/">maintenance</a> <a href="/examples/electrical/explorer/">explorer</a> <a href="/examples/electrical/projects/">projects</a> <a href="/examples/electrical/process/">process</a> <a href="/examples/electrical/resources/">resources</a> <a href="/examples/electrical/areas/">areas</a> <a href="/examples/electrical/about/">about</a> <a href="/examples/electrical/faq/">faq</a> <a href="/examples/electrical/planner/">planner</a> <a href="/examples/electrical/dispatch/">dispatch</a> <a href="/examples/electrical/calculator/">calculator</a> <a href="/examples/electrical/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>
