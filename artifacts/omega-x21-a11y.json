@@ -1,0 +1,109 @@
+{
+  "checkedAt": "2026-12-16T19:01:53.550Z",
+  "routes": 19,
+  "totalViolations": 1,
+  "results": [
+    {
+      "route": "/examples/barbershops/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/barbershops/services/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/barbershops/lookbook/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/barbershops/explorer/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/barbershops/beard-studio/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/barbershops/barbers/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/barbershops/menu/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/barbershops/booking/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/barbershops/queue/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/barbershops/membership/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/barbershops/dashboard/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/barbershops/desk/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/barbershops/calculator/",
+      "violations": [],
+      "links": 25
+    },
+    {
+      "route": "/examples/barbershops/products/",
+      "violations": [],
+      "links": 25
+    },
+    {
+      "route": "/examples/barbershops/faq/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/barbershops/contact/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/barbershops/concepts/modern-heritage/",
+      "violations": [],
+      "links": 25
+    },
+    {
+      "route": "/examples/barbershops/concepts/cut-culture/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "nodes": 1
+        }
+      ],
+      "links": 25
+    },
+    {
+      "route": "/industries/barbershops/",
+      "violations": [],
+      "links": 3
+    }
+  ]
+}

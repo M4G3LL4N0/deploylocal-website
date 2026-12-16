@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <circle cx="150" cy="150" r="130" fill="none" stroke="#d63c2f" stroke-width="8"/>
+  <circle cx="150" cy="150" r="112" fill="none" stroke="#d63c2f" stroke-width="2"/>
+  <text x="150" y="118" font-family="Arial Black,Impact,sans-serif" font-size="42" fill="#111" text-anchor="middle">CROWN</text>
+  <text x="150" y="162" font-family="Arial Black,Impact,sans-serif" font-size="42" fill="#111" text-anchor="middle">&amp; COAL</text>
+  <text x="150" y="198" font-family="Arial,sans-serif" font-size="16" fill="#d63c2f" text-anchor="middle" letter-spacing="8">BARBER CO</text>
+  <path d="M110 228 L130 206 L150 220 L170 206 L190 228" fill="none" stroke="#111" stroke-width="4"/>
+</svg>

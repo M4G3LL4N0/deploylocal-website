@@ -1,0 +1,65 @@
+{
+  "when": "2026-12-16T19:03:00.049Z",
+  "results": [
+    {
+      "name": "booking shows slots",
+      "pass": true,
+      "detail": "slots=10"
+    },
+    {
+      "name": "booking confirms",
+      "pass": true,
+      "detail": "Appointment booked (demo): A-9897 · 2026-12-18 09:00 · Marlowe · Chair 1. No rea"
+    },
+    {
+      "name": "booking blocks double-book",
+      "pass": false,
+      "detail": "Appointment booked (demo): A-7339 · 2026-12-18 09:45 · Marlowe · Chair 1. No rea"
+    },
+    {
+      "name": "queue join",
+      "pass": true,
+      "detail": "Added to queue (demo): Q-360. Estimated wait is illustrative"
+    },
+    {
+      "name": "queue count updates",
+      "pass": true,
+      "detail": "ahead=2"
+    },
+    {
+      "name": "membership enroll",
+      "pass": true,
+      "detail": "PlanMonthly (2 cuts)Credits remaining4Credits used (demo)0St"
+    },
+    {
+      "name": "membership uses credit",
+      "pass": true,
+      "detail": "PlanMonthly (2 cuts)Credits remaining3Credits used (demo)1St"
+    },
+    {
+      "name": "calculator zero demand",
+      "pass": true,
+      "detail": "changed"
+    },
+    {
+      "name": "calculator negative case",
+      "pass": true,
+      "detail": "negative"
+    },
+    {
+      "name": "lookbook filter",
+      "pass": true,
+      "detail": "visible=4"
+    },
+    {
+      "name": "style explorer updates",
+      "pass": true,
+      "detail": "Suggested studyCurly TaperNatural curl on top with a tapered"
+    },
+    {
+      "name": "beard studio compares",
+      "pass": true,
+      "detail": "Full beardLonger volume with maintained edges. Fictional sty"
+    }
+  ]
+}

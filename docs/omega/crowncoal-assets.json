@@ -1,0 +1,48 @@
+{
+  "project": "OMEGA X Project 021 — Crown & Coal Barber Co. (barbershops)",
+  "brand": "Crown & Coal Barber Co.",
+  "nameConflictReview": {
+    "provisional": "Foundry Barber Co.",
+    "evidence": "Web search found Facebook storefront video evidence for an existing 'FOUNDRY BARBER CO.' business (82 Spencer Road, BT47 area). Treated as a real-world name conflict / collision risk.",
+    "selected": "Crown & Coal Barber Co.",
+    "result": "No obvious existing barbershop website match found in web search; not a trademark clearance. Fictional demonstration only."
+  },
+  "assets": [
+    {
+      "file": "site-source/assets/omega/crowncoal/wordmark.svg",
+      "type": "original-svg",
+      "source": "created by agent in this session",
+      "rights": "original",
+      "inspection": "text/vector reviewed in source"
+    },
+    {
+      "file": "site-source/assets/omega/crowncoal/poster-texture.svg",
+      "type": "original-svg",
+      "source": "created by agent",
+      "rights": "original",
+      "inspection": "reviewed in source"
+    },
+    {
+      "file": "site-source/assets/omega/crowncoal/stamp.svg",
+      "type": "original-svg",
+      "source": "created by agent",
+      "rights": "original",
+      "inspection": "reviewed in source"
+    },
+    {
+      "file": "site-source/assets/omega/crowncoal/halftone.svg",
+      "type": "original-svg",
+      "source": "created by agent",
+      "rights": "original",
+      "inspection": "reviewed in source"
+    },
+    {
+      "file": "site-source/assets/omega/crowncoal/tools-flatlay.jpg",
+      "type": "ai-generated-photo",
+      "source": "generate_image tool (openrouter/google/gemini-nano-banana-3), background job image_280395444001ozRbG4tw0WWJE5",
+      "rights": "tool-generated; commercial-use terms not independently verified in this session",
+      "inspection": "VISUAL QA PENDING (model cannot inspect images); file existence/size should be verified"
+    }
+  ],
+  "notes": "Second image generation (shop-interior) failed due to credits/in-flight limit. No recovered UNKNOWN assets used. No third-party logos/trademarks used."
+}
