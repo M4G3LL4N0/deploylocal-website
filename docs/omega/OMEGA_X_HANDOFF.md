@@ -77,3 +77,6 @@ Concepts + captures, full site, automation + calculator, rebuilt showcase, manif
 - Contact sheets rebuilt for 15 sites (0 missing frames).
 - Defects found and fixed in verification: bundle economics incoherence, studio compare gap, availability RNG call, floor-plan check() rewrite, estate-wide CSS paren + grid blowouts, evening continuity regen.
 - Asset-rights: 14 original estate frames, all inspected; remediation queue unchanged (Restaurants, Remodeling, Auto Detailing, Med Spas).
+
+## 16 Cleaning (Sudsworth Cleaning Co.; renamed from provisional Brightform Cleaning after conflict review — Brightform agency/template/font/software collide; Glean, Reset, Spritz, Snug and others also taken)
+- Branch `omega-x-16-brightform-cleaning` — Concept A (The Good Clean) provisional flagship, 27 pages + 2 concepts, 11-frame palette-matched campaign, configurator, Clean Sweep, checklist, estimator, honest plans (52/26/13), crew-checked booking, synced portal, crew board with turnover + proposals, cohort calculator, rebuilt showcase. Zero recovered UNKNOWN assets used. Founder retains concept choice. Acceptance PENDING.

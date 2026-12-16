@@ -1,0 +1,119 @@
+{
+  "checkedAt": "2026-12-16T05:36:01.714Z",
+  "passed": 16,
+  "total": 16,
+  "results": [
+    {
+      "name": "config",
+      "route": "/examples/cleaning/configurator/",
+      "pass": true,
+      "detail": "configurator OK",
+      "jsErrors": []
+    },
+    {
+      "name": "checklist",
+      "route": "/examples/cleaning/checklist/",
+      "pass": true,
+      "detail": "checklist OK",
+      "jsErrors": []
+    },
+    {
+      "name": "sweep",
+      "route": "/examples/cleaning/sweep/",
+      "pass": true,
+      "detail": "sweep OK",
+      "jsErrors": []
+    },
+    {
+      "name": "estimator",
+      "route": "/examples/cleaning/estimator/",
+      "pass": true,
+      "detail": "estimator OK",
+      "jsErrors": []
+    },
+    {
+      "name": "plans",
+      "route": "/examples/cleaning/plans/",
+      "pass": true,
+      "detail": "plans 13/yr OK",
+      "jsErrors": []
+    },
+    {
+      "name": "booking",
+      "route": "/examples/cleaning/booking/",
+      "pass": true,
+      "detail": "booking OK",
+      "jsErrors": []
+    },
+    {
+      "name": "booking-conflict",
+      "route": "/examples/cleaning/booking/",
+      "pass": true,
+      "detail": "conflict OK",
+      "jsErrors": []
+    },
+    {
+      "name": "portal",
+      "route": "/examples/cleaning/portal/",
+      "pass": true,
+      "detail": "portal OK",
+      "jsErrors": []
+    },
+    {
+      "name": "crew",
+      "route": "/examples/cleaning/crew/",
+      "pass": true,
+      "detail": "crew OK",
+      "jsErrors": []
+    },
+    {
+      "name": "turnover",
+      "route": "/examples/cleaning/crew/",
+      "pass": true,
+      "detail": "turnover OK",
+      "jsErrors": []
+    },
+    {
+      "name": "proposal",
+      "route": "/examples/cleaning/crew/",
+      "pass": true,
+      "detail": "proposal OK",
+      "jsErrors": []
+    },
+    {
+      "name": "calc",
+      "route": "/examples/cleaning/calculator/",
+      "pass": true,
+      "detail": "calc OK",
+      "jsErrors": []
+    },
+    {
+      "name": "w320",
+      "route": "/examples/cleaning/configurator/",
+      "pass": true,
+      "detail": "w320 OK",
+      "jsErrors": []
+    },
+    {
+      "name": "w1920",
+      "route": "/examples/cleaning/booking/",
+      "pass": true,
+      "detail": "w1920 OK",
+      "jsErrors": []
+    },
+    {
+      "name": "nav-mobile",
+      "route": "/examples/cleaning/standard/",
+      "pass": true,
+      "detail": "nav OK",
+      "jsErrors": []
+    },
+    {
+      "name": "links",
+      "route": "/examples/cleaning/",
+      "pass": true,
+      "detail": "38 links OK",
+      "jsErrors": []
+    }
+  ]
+}

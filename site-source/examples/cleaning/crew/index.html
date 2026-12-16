@@ -1,0 +1,78 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="The business side: staged jobs, crew assignment with conflict prevention, turnover sprints, commercial proposals — all simulated.">
+<meta name="theme-color" content="#ffd23f">
+<title>Crew management | Sudsworth Cleaning Co. — fictional cleaning co.</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/cleaning/crew/">
+<link rel="icon" href="/examples/cleaning/favicon.svg">
+<link rel="stylesheet" href="/examples/cleaning/assets/suds.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Crew management — Sudsworth Cleaning Co. (fictional)">
+<meta property="og:description" content="The business side: staged jobs, crew assignment with conflict prevention, turnover sprints, commercial proposals — all simulated."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="sticker-bar"><b>the good clean</b> · fictional cleaning co. · no real bookings, crews, subscriptions or visits</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/cleaning/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="22" r="13" fill="#2b3fe0"/><circle cx="15" cy="18" r="4" fill="#fff"/><circle cx="26" cy="15" r="2.5" fill="#ffd23f"/><circle cx="29" cy="24" r="1.8" fill="#ff6b57"/></svg><span><span class="wm">sud<em>sworth</em></span><small>cleaning co. · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/cleaning/configurator/">Configure</a><a href="/examples/cleaning/plans/">Plans</a><a href="/examples/cleaning/estimator/">Estimate</a><a href="/examples/cleaning/crew/">Crew</a><a class="cta" href="/examples/cleaning/booking/">Book a clean</a></nav></div></header><main id="main"><section class="block"><div class="wrap"><p class="kick">Signature · the board</p><h1>Three squads, <em>one board.</em></h1>
+<p class="lede">Bookings land here as staged jobs. Assign crews without double-booking them, run turnover windows, draft commercial briefs. Deterministic fiction throughout.</p>
+<div class="fbtns"><button class="btn" type="button" id="W-seed">Seed example day</button><button class="btn line" type="button" id="W-reset">Reset board</button></div></div></section>
+<section class="block"><div class="wrap"><div class="board"><div><h2>Jobs</h2><div id="W-board" style="display:grid;gap:10px"></div></div>
+<div><h2>Turnover sprint</h2><form class="sim" onsubmit="return false"><fieldset><legend>Same-day window</legend>
+<label class="fl">Checkout<input type="text" id="T-out" value="11:00"></label>
+<label class="fl">Next check-in<input type="text" id="T-in" value="15:00"></label>
+<div class="data" id="T-sum" aria-live="polite"></div>
+<div class="fbtns"><button class="btn coral" type="button" id="T-run">Run turnover plan</button></div>
+<div id="T-list" style="display:grid;gap:8px;margin-top:10px"></div></fieldset>
+<fieldset style="margin-top:12px"><legend>Commercial proposal (synthetic)</legend>
+<label class="fl">Category<select id="P-cat"><option>Office</option><option>Retail</option><option>Clinic waiting (non-clinical areas only)</option></select></label>
+<label class="fl">Floor area (sq ft)<input type="number" id="P-area" value="3000" min="0"></label>
+<label class="fl">Visits / week<input type="number" id="P-vis" value="3" min="0"></label>
+<label class="fl">Scope<select id="P-scope"><option>Common areas + restrooms</option><option>Full floors</option><option>Trash + floors only</option></select></label>
+<label class="fl">Window<select id="P-win"><option>Evenings</option><option>Early mornings</option><option>Weekends</option></select></label>
+<div class="data" id="P-out" aria-live="polite"></div></fieldset></form></div></div></div></section>
+<script>(function(){
+var STAGES=['New','Reviewed','Scheduled','Crew assigned','En route','In progress','Quality review','Completed','Follow-up'];
+var CREWS=['Squad Sun','Squad Pop','Squad Fizz'];
+function books(){try{return JSON.parse(localStorage.getItem('sw-bookings')||'[]');}catch(e){return[];}}
+function saveB(t){try{localStorage.setItem('sw-bookings',JSON.stringify(t));}catch(e){}}
+function seed(){var b=books();if(b.length)return;
+b.push({ref:'SW-3101',level:'Deep',day:new Date(Date.now()+864e5).toDateString(),win:'08:00–12:00',crew:'Squad Sun',freq:'One-time',zone:'Zone 1',st:'Reviewed'});
+b.push({ref:'SW-3102',level:'',day:'',win:'',crew:'',freq:'One-time',zone:'',st:'New'});
+b.push({ref:'SW-3103',level:'Standard',day:new Date(Date.now()+2*864e5).toDateString(),win:'13:00–15:00',crew:'Squad Pop',freq:'Every 2 weeks',zone:'Zone 2',st:'Scheduled'});saveB(b);}
+function render(){var b=books();var box=document.getElementById('W-board');
+if(!b.length){box.innerHTML='<div class="card"><h3>Quiet board</h3><p>Book a clean or seed the example day. Missing level, day or crew is flagged, never assumed.</p></div>';return;}
+box.innerHTML=b.map(function(r){var miss=[];if(!r.level)miss.push('level');if(!r.day)miss.push('day');if(!r.crew)miss.push('crew');
+return '<div class="card" data-ref="'+r.ref+'"><h3>'+r.ref+' · '+(r.level||'unspecified')+'</h3><p>'+(r.day||'day missing')+' '+(r.win||'')+'<br>'+(r.crew||'<b style="color:#c2432f">crew missing</b>')+' · '+(r.freq||'One-time')+(miss.length?'<br><b style="color:#c2432f">Missing: '+miss.join(', ')+'</b>':'')+'<br><span class="cap">Stage: '+r.st+'</span></p>'
++'<label class="fl">Crew<select data-cr>'+CREWS.map(function(c){return '<option'+(c===(r.crew||'').split(' ')[0]+' '+(r.crew||'').split(' ')[1]||c===r.crew?'':'')+'>'+c+'</option>';}).join('')+'</select></label>'
++'<label class="fl">Stage<select data-st>'+STAGES.map(function(s){return '<option'+(s===r.st?' selected':'')+'>'+s+'</option>';}).join('')+'</select></label>'
++'<div class="fbtns"><button class="btn line" type="button" data-cancel>Cancel</button></div></div>';}).join('');
+box.querySelectorAll('.card').forEach(function(c){var ref=c.dataset.ref;
+function get(){return books().filter(function(x){return x.ref===ref;})[0];}
+c.querySelector('[data-st]').onchange=function(e){var bs=books();get2(bs,ref).st=e.target.value;saveB(bs);render();};
+function get2(t,rf){return t.filter(function(x){return x.ref===rf;})[0];}
+c.querySelector('[data-cr]').onchange=function(e){var bks=books();var r=bks.filter(function(x){return x.ref===ref;})[0];
+var conflict=bks.some(function(x){return x.ref!==ref&&x.crew===e.target.value&&x.day===r.day&&x.win===r.win;});
+if(conflict){e.target.value=r.crew||'';alert('Crew conflict prevented (simulation): that crew is booked in this window.');return;}
+r.crew=e.target.value;saveB(bks);render();};
+c.querySelector('[data-cancel]').onclick=function(){saveB(books().filter(function(x){return x.ref!==ref;}));render();};});}
+document.getElementById('W-seed').onclick=function(){seed();render();};
+document.getElementById('W-reset').onclick=function(){saveB([]);render();renderTurn();};
+function turnover(){var co=document.getElementById('T-out').value||'11:00',ci=document.getElementById('T-in').value||'15:00';
+function mins(s){var p=s.split(':');return(+p[0])*60+(+p[1]);}
+var gap=mins(ci)-mins(co);var need=180;
+var s='CHECKOUT  '+co+' · CHECK-IN  '+ci+'\nWINDOW  '+gap+' min · NEEDED ~'+need+' min (clean + linen + restock + inspect)'
++'\nSTATUS  '+(gap>=need?'workable — assign a crew':'TOO TIGHT — escalate: decline, split crew (fiction), or move check-in')+'\n\nTurnover checklist: rooms → linen → restock → observations → sign-off (simulated below).';
+document.getElementById('T-sum').textContent=s;return{gap:gap,ok:gap>=need};}
+['T-out','T-in'].forEach(function(id){document.getElementById(id).addEventListener('change',turnover);});
+turnover();
+document.getElementById('T-run').onclick=function(){var t=turnover();
+var items=['Rooms per checklist','Linen replaced (fiction)','Restock complete','Observations noted','Sign-off recorded'];
+document.getElementById('T-list').innerHTML=items.map(function(x){return '<div class="card"><h3>'+x+'</h3><p>'+(t.ok?'Ready to tick on arrival.':'Blocked until the window is resolved.')+'</p></div>';}).join('');};
+function renderTurn(){document.getElementById('T-list').innerHTML='<p class="cap">Run the window check first.</p>';}
+function proposal(){var s='PROPOSAL BRIEF (synthetic)\nCATEGORY  '+document.getElementById('P-cat').value+'\nAREA  '+document.getElementById('P-area').value+' sq ft\nVISITS/WK  '+document.getElementById('P-vis').value+'\nSCOPE  '+document.getElementById('P-scope').value+'\nWINDOW  '+document.getElementById('P-win').value+'\n\nRecurring agreement, priced per visit; binding quotes happen in person, in writing.';
+document.getElementById('P-out').textContent=s;}
+['P-cat','P-area','P-vis','P-scope','P-win'].forEach(function(id){document.getElementById(id).addEventListener('change',proposal);document.getElementById(id).addEventListener('input',proposal);});
+proposal();render();renderTurn();window.__crew={render:render,books:books,turnover:turnover};})();
+</script></main><footer class="site"><div class="wrap"><span>Sudsworth Cleaning Co. · fictional demonstration. Educational only — no real homes, crews, bookings or outcomes.</span><nav aria-label="All pages"><a href="/examples/cleaning/residential/">residential</a> <a href="/examples/cleaning/standard/">standard</a> <a href="/examples/cleaning/deep/">deep</a> <a href="/examples/cleaning/movein/">movein</a> <a href="/examples/cleaning/moveout/">moveout</a> <a href="/examples/cleaning/apartment/">apartment</a> <a href="/examples/cleaning/commercial/">commercial</a> <a href="/examples/cleaning/office/">office</a> <a href="/examples/cleaning/recurring/">recurring</a> <a href="/examples/cleaning/rental/">rental</a> <a href="/examples/cleaning/additions/">additions</a> <a href="/examples/cleaning/checklist/">checklist</a> <a href="/examples/cleaning/configurator/">configurator</a> <a href="/examples/cleaning/plans/">plans</a> <a href="/examples/cleaning/estimator/">estimator</a> <a href="/examples/cleaning/booking/">booking</a> <a href="/examples/cleaning/portal/">portal</a> <a href="/examples/cleaning/crew/">crew</a> <a href="/examples/cleaning/calculator/">calculator</a> <a href="/examples/cleaning/process/">process</a> <a href="/examples/cleaning/resources/">resources</a> <a href="/examples/cleaning/areas/">areas</a> <a href="/examples/cleaning/about/">about</a> <a href="/examples/cleaning/faq/">faq</a> <a href="/examples/cleaning/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>
