@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="A capped weekly route with waitlists, stated honestly.">
+<meta name="theme-color" content="#122b30">
+<title>Schedule | Wrenbury Pool Co. — fictional pool studio</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/pool-services/schedule/">
+<link rel="icon" href="/examples/pool-services/favicon.svg">
+<link rel="stylesheet" href="/examples/pool-services/assets/wrenbury.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Schedule — Wrenbury Pool Co. (fictional)">
+<meta property="og:description" content="A capped weekly route with waitlists, stated honestly."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="tick"><b>N°19 — fictional studio</b> · no real visits, bookings, chemistry diagnoses or construction</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/pool-services/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="4" width="32" height="32" fill="none" stroke="#122b30" stroke-width="2"/><path d="M8 24 q4 -4 8 0 t8 0 t8 0" fill="none" stroke="#0a5c5b" stroke-width="2"/><path d="M8 29 q4 -4 8 0 t8 0 t8 0" fill="none" stroke="#a8823f" stroke-width="2"/></svg><span><span class="wm">Wrenbury <em>Pool Co.</em></span><small>pool studio · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/pool-services/services/">Services</a><a href="/examples/pool-services/plans/">Care plans</a><a href="/examples/pool-services/schedule/">Schedule</a><a href="/examples/pool-services/studio/">Studio</a><a class="cta" href="/examples/pool-services/booking/">Book a visit</a></nav></div></header><main id="main">
+<section class="block"><div class="wrap"><p class="kick">schedule · fictional studio</p>
+<h1 style="font-size:clamp(40px,6vw,84px)">One route, <em>24 pools.</em></h1>
+<p class="lede">A deterministic fictional week: two technicians, six visit windows, four pools per window. Full windows take waitlists; nobody is double-booked.</p></div></section>
+<section class="block"><div class="wrap"><div class="sched" id="SCH" aria-live="polite"></div>
+<p class="cap">Deterministic demo data · reseeds identically every load · waitlists promote in order</p></div></section>
+<script>(function(){var TECHS=['R. Ellery (TECH-01)','J. Okafor (TECH-02)'];var WINS=['Mon AM','Mon PM','Tue AM','Tue PM','Wed AM','Wed PM','Thu AM','Thu PM','Fri AM','Fri PM'];
+var CAP=4;var K='wren-wait-v1';
+function seed(s){var x=s;return function(){x=(x*1103515245+12345)%2147483648;return x/2147483648;};}
+var rnd=seed(19019);var rows=[];
+WINS.forEach(function(w,wi){var n=2+Math.floor(rnd()*3);if(n>CAP)n=CAP;var t=TECHS[wi%2];
+var pools=[];for(var i=0;i<n;i++)pools.push('Pool '+String(wi*CAP+i+1).padStart(2,'0'));
+var wl=[];try{wl=JSON.parse(localStorage.getItem(K+':'+w)||'[]');}catch(e){}
+rows.push({w:w,t:t,pools:pools,wl:wl});});
+var box=document.getElementById('SCH');box.innerHTML='';
+rows.forEach(function(r){var d=document.createElement('div');d.className='sclass'+(r.pools.length>=CAP?' full':'');
+var left=document.createElement('div');left.innerHTML='<b>'+r.w+' · '+r.t+'</b><small>'+r.pools.join(' · ')+'</small>';d.appendChild(left);
+var right=document.createElement('div');right.style.display='flex';right.style.gap='8px';right.style.alignItems='center';
+var sp=document.createElement('span');sp.className='spots'+(r.pools.length>=CAP-1?' low':'');sp.textContent=r.pools.length>=CAP?'FULL · waitlist '+r.wl.length:(CAP-r.pools.length)+' free';
+var join=document.createElement('button');join.className='btn ghost';join.style.padding='8px 12px';
+join.textContent=r.pools.length>=CAP?'Join waitlist':'Take last slot';
+join.onclick=function(){var name=prompt('Fictional name for the '+(r.pools.length>=CAP?'waitlist':'slot')+':','Fictional Guest')||'Fictional Guest';
+if(r.pools.length>=CAP){r.wl.push(name);}else{r.pools.push(name);}
+try{localStorage.setItem(K+':'+r.w,JSON.stringify(r.wl));}catch(e){}
+location.reload();};
+right.appendChild(sp);right.appendChild(join);d.appendChild(right);box.appendChild(d);});})();</script></main><footer class="site"><div class="wrap"><span>Wrenbury Pool Co. · fictional demonstration. Every pool, visit, reading and figure is invented — never real service, chemistry advice or construction.</span><nav aria-label="All pages"><a href="/examples/pool-services/philosophy/">philosophy</a> <a href="/examples/pool-services/services/">services</a> <a href="/examples/pool-services/maintenance/">maintenance</a> <a href="/examples/pool-services/repairs/">repairs</a> <a href="/examples/pool-services/renovation/">renovation</a> <a href="/examples/pool-services/construction/">construction</a> <a href="/examples/pool-services/equipment/">equipment</a> <a href="/examples/pool-services/water-care/">water-care</a> <a href="/examples/pool-services/safety/">safety</a> <a href="/examples/pool-services/commercial/">commercial</a> <a href="/examples/pool-services/gallery/">gallery</a> <a href="/examples/pool-services/process/">process</a> <a href="/examples/pool-services/studio/">studio</a> <a href="/examples/pool-services/lab/">lab</a> <a href="/examples/pool-services/discovery/">discovery</a> <a href="/examples/pool-services/estimator/">estimator</a> <a href="/examples/pool-services/booking/">booking</a> <a href="/examples/pool-services/schedule/">schedule</a> <a href="/examples/pool-services/plans/">plans</a> <a href="/examples/pool-services/portal/">portal</a> <a href="/examples/pool-services/desk/">desk</a> <a href="/examples/pool-services/calculator/">calculator</a> <a href="/examples/pool-services/configurator/">configurator</a> <a href="/examples/pool-services/checklist/">checklist</a> <a href="/examples/pool-services/sweep/">sweep</a> <a href="/examples/pool-services/about/">about</a> <a href="/examples/pool-services/faq/">faq</a> <a href="/examples/pool-services/contact/">contact</a> <a href="/examples/pool-services/resources/">resources</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

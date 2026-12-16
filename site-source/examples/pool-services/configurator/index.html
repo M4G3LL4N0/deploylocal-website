@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="Orbit a living pool study: shape, finish, coping, sun.">
+<meta name="theme-color" content="#122b30">
+<title>3D configurator | Wrenbury Pool Co. — fictional pool studio</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/pool-services/configurator/">
+<link rel="icon" href="/examples/pool-services/favicon.svg">
+<link rel="stylesheet" href="/examples/pool-services/assets/wrenbury.css">
+<meta property="og:type" content="website"><meta property="og:title" content="3D configurator — Wrenbury Pool Co. (fictional)">
+<meta property="og:description" content="Orbit a living pool study: shape, finish, coping, sun."><script src="/examples/pool-services/assets/pool-gl.js" defer></script></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="tick"><b>N°19 — fictional studio</b> · no real visits, bookings, chemistry diagnoses or construction</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/pool-services/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="4" width="32" height="32" fill="none" stroke="#122b30" stroke-width="2"/><path d="M8 24 q4 -4 8 0 t8 0 t8 0" fill="none" stroke="#0a5c5b" stroke-width="2"/><path d="M8 29 q4 -4 8 0 t8 0 t8 0" fill="none" stroke="#a8823f" stroke-width="2"/></svg><span><span class="wm">Wrenbury <em>Pool Co.</em></span><small>pool studio · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/pool-services/services/">Services</a><a href="/examples/pool-services/plans/">Care plans</a><a href="/examples/pool-services/schedule/">Schedule</a><a href="/examples/pool-services/studio/">Studio</a><a class="cta" href="/examples/pool-services/booking/">Book a visit</a></nav></div></header><main id="main">
+<section class="block"><div class="wrap"><p class="kick">configurator · fictional studio</p>
+<h1 style="font-size:clamp(40px,6vw,84px)">A pool you can <em>orbit.</em></h1>
+<p class="lede">Original raw-WebGL study — zero dependencies. Drag to orbit, scroll to zoom, arrow keys work, <kbd>0</kbd> resets. Reduced-motion users get a single still frame.</p></div></section>
+<section class="block"><div class="wrap"><div class="board">
+<div><canvas id="GL" style="width:100%;height:420px;display:block;background:#efe8d8;border:1px solid #d9cfb6" role="img" aria-label="Interactive 3D pool study. Drag to orbit; arrow keys rotate; zero resets."></canvas>
+<div id="GL-fallback" hidden><svg viewBox="0 0 400 260" role="img" aria-label="Static pool plan fallback" style="width:100%;background:#fffdf6;border:1px solid #d9cfb6"><rect x="60" y="30" width="280" height="170" fill="#e2efea" stroke="#122b30" stroke-width="2"/><text x="200" y="240" text-anchor="middle" font-family="monospace" font-size="11" fill="#5f6e6f">STATIC PLAN — WebGL unavailable</text></svg>
+<p class="cap">WebGL unavailable — static plan shown. Nothing is lost: the studio page holds the same choices.</p></div>
+<p class="cap">Procedural geometry · 3 palettes · sun control · annotations below · pauses offscreen</p></div>
+<form class="sim" id="gq" aria-label="Configurator controls">
+<fieldset><legend>Water finish</legend><div class="pills" id="G-fin" role="group" aria-label="Finish">
+<button type="button" data-v="plaster" aria-pressed="true">Plaster</button>
+<button type="button" data-v="pebble" aria-pressed="false">Pebble</button>
+<button type="button" data-v="quartz" aria-pressed="false">Quartz</button></div></fieldset>
+<fieldset><legend>Coping</legend><div class="pills" id="G-cop" role="group" aria-label="Coping">
+<button type="button" data-v="limestone" aria-pressed="true">Limestone</button>
+<button type="button" data-v="travertine" aria-pressed="false">Travertine</button>
+<button type="button" data-v="slate" aria-pressed="false">Slate</button></div></fieldset>
+<fieldset><legend>Spa + sun</legend>
+<div class="pills" id="G-spa" role="group" aria-label="Spa"><button type="button" data-v="on" aria-pressed="true">Spa on</button><button type="button" data-v="off" aria-pressed="false">Spa off</button></div>
+<label class="fl" style="margin-top:10px">Sun<input type="range" id="G-sun" min="60" max="120" value="100"></label></fieldset>
+<div class="fbtns"><button class="btn ghost" id="G-reset" type="button">Reset view</button></div></form></div>
+<div class="data" id="G-out" aria-live="polite" style="margin-top:14px">FIG. W-01 — STILL-WATER STUDY · orbit for structure, palettes for mood.</div>
+<h2 style="margin-top:44px">Annotations</h2>
+<div class="lanes"><div><p class="no">W-01</p><h3>Basin</h3><p>Sloped procedural floor — shallow shelf falling to the deep end. Depth is suggested, never surveyed.</p></div>
+<div><p class="no">W-02</p><h3>Water</h3><p>Animated sine field, three finish palettes. Motion pauses offscreen and respects reduced-motion.</p></div>
+<div><p class="no">W-03</p><h3>Deck + spa</h3><p>Coping palettes edge the deck; the raised spa toggles with its own water sheet.</p></div></div></div></section>
+<script>(function(){var api=null;function init(){try{return window.WrenPoolGL(document.getElementById('GL'),{});}catch(e){if(window.console)console.warn('pool-gl init:',String(e).slice(0,120));return null;}}
+api=init();
+if(!api){window.addEventListener('load',function(){if(api)return;api=init();window.__wrenGL=api||null;
+if(api){document.getElementById('GL').hidden=false;document.getElementById('GL-fallback').hidden=true;wire();note();}});}
+if(!api){document.getElementById('GL').hidden=true;document.getElementById('GL-fallback').hidden=false;}
+window.__wrenGL=api||null;
+function pick(id,fn){var el=document.getElementById(id);el.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;el.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');fn(b.getAttribute('data-v'));note();});}
+function v(id){return document.querySelector('#'+id+' button[aria-pressed="true"]').getAttribute('data-v');}
+function note(){document.getElementById('G-out').textContent='FIG. W-01 — '+v('G-fin').toUpperCase()+' water · '+v('G-cop').toUpperCase()+' coping · spa '+v('G-spa').toUpperCase()+' · sun '+document.getElementById('G-sun').value+'% (fictional study)';}
+function wire(){if(!api||wire.done)return;wire.done=true;
+pick('G-fin',function(x){api.set('finish',x);});pick('G-cop',function(x){api.set('coping',x);});
+pick('G-spa',function(x){api.set('spa',x==='on');});
+document.getElementById('G-sun').addEventListener('input',function(e){api.set('sun',e.target.value/100);note();});
+document.getElementById('G-reset').onclick=function(){api.reset();note();};}
+if(api){wire();}
+else{pick('G-fin',function(x){if(api)api.set('finish',x);});pick('G-cop',function(x){if(api)api.set('coping',x);});
+pick('G-spa',function(x){if(api)api.set('spa',x==='on');});
+document.getElementById('G-sun').addEventListener('input',function(){note();if(api)api.set('sun',document.getElementById('G-sun').value/100);});
+document.getElementById('G-reset').onclick=function(){if(api)api.reset();note();};}
+note();})();</script></main><footer class="site"><div class="wrap"><span>Wrenbury Pool Co. · fictional demonstration. Every pool, visit, reading and figure is invented — never real service, chemistry advice or construction.</span><nav aria-label="All pages"><a href="/examples/pool-services/philosophy/">philosophy</a> <a href="/examples/pool-services/services/">services</a> <a href="/examples/pool-services/maintenance/">maintenance</a> <a href="/examples/pool-services/repairs/">repairs</a> <a href="/examples/pool-services/renovation/">renovation</a> <a href="/examples/pool-services/construction/">construction</a> <a href="/examples/pool-services/equipment/">equipment</a> <a href="/examples/pool-services/water-care/">water-care</a> <a href="/examples/pool-services/safety/">safety</a> <a href="/examples/pool-services/commercial/">commercial</a> <a href="/examples/pool-services/gallery/">gallery</a> <a href="/examples/pool-services/process/">process</a> <a href="/examples/pool-services/studio/">studio</a> <a href="/examples/pool-services/lab/">lab</a> <a href="/examples/pool-services/discovery/">discovery</a> <a href="/examples/pool-services/estimator/">estimator</a> <a href="/examples/pool-services/booking/">booking</a> <a href="/examples/pool-services/schedule/">schedule</a> <a href="/examples/pool-services/plans/">plans</a> <a href="/examples/pool-services/portal/">portal</a> <a href="/examples/pool-services/desk/">desk</a> <a href="/examples/pool-services/calculator/">calculator</a> <a href="/examples/pool-services/configurator/">configurator</a> <a href="/examples/pool-services/checklist/">checklist</a> <a href="/examples/pool-services/sweep/">sweep</a> <a href="/examples/pool-services/about/">about</a> <a href="/examples/pool-services/faq/">faq</a> <a href="/examples/pool-services/contact/">contact</a> <a href="/examples/pool-services/resources/">resources</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

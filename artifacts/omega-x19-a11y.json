@@ -1,0 +1,167 @@
+{
+  "checkedAt": "2026-12-16T07:52:48.440Z",
+  "routes": 32,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/pool-services/philosophy/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/pool-services/services/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/pool-services/maintenance/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/pool-services/repairs/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/pool-services/renovation/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/pool-services/construction/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/pool-services/equipment/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/pool-services/water-care/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/pool-services/safety/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/pool-services/commercial/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/pool-services/gallery/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/pool-services/process/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/pool-services/about/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/pool-services/faq/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/pool-services/contact/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/pool-services/resources/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/pool-services/discovery/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/pool-services/estimator/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/pool-services/booking/",
+      "violations": [],
+      "links": 36
+    },
+    {
+      "route": "/examples/pool-services/schedule/",
+      "violations": [],
+      "links": 36
+    },
+    {
+      "route": "/examples/pool-services/plans/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/pool-services/portal/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/pool-services/lab/",
+      "violations": [],
+      "links": 36
+    },
+    {
+      "route": "/examples/pool-services/studio/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/pool-services/desk/",
+      "violations": [],
+      "links": 36
+    },
+    {
+      "route": "/examples/pool-services/calculator/",
+      "violations": [],
+      "links": 36
+    },
+    {
+      "route": "/examples/pool-services/configurator/",
+      "violations": [],
+      "links": 36
+    },
+    {
+      "route": "/examples/pool-services/checklist/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/pool-services/sweep/",
+      "violations": [],
+      "links": 36
+    },
+    {
+      "route": "/examples/pool-services/",
+      "violations": [],
+      "links": 50
+    },
+    {
+      "route": "/examples/pool-services/concepts/still-water.html",
+      "violations": [],
+      "links": 0
+    },
+    {
+      "route": "/examples/pool-services/concepts/night-swim.html",
+      "violations": [],
+      "links": 0
+    }
+  ]
+}

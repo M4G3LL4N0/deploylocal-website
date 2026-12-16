@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="The 24-point visit record, ticked in the open.">
+<meta name="theme-color" content="#122b30">
+<title>Inspection checklist | Wrenbury Pool Co. — fictional pool studio</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/pool-services/checklist/">
+<link rel="icon" href="/examples/pool-services/favicon.svg">
+<link rel="stylesheet" href="/examples/pool-services/assets/wrenbury.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Inspection checklist — Wrenbury Pool Co. (fictional)">
+<meta property="og:description" content="The 24-point visit record, ticked in the open."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="tick"><b>N°19 — fictional studio</b> · no real visits, bookings, chemistry diagnoses or construction</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/pool-services/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="4" width="32" height="32" fill="none" stroke="#122b30" stroke-width="2"/><path d="M8 24 q4 -4 8 0 t8 0 t8 0" fill="none" stroke="#0a5c5b" stroke-width="2"/><path d="M8 29 q4 -4 8 0 t8 0 t8 0" fill="none" stroke="#a8823f" stroke-width="2"/></svg><span><span class="wm">Wrenbury <em>Pool Co.</em></span><small>pool studio · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/pool-services/services/">Services</a><a href="/examples/pool-services/plans/">Care plans</a><a href="/examples/pool-services/schedule/">Schedule</a><a href="/examples/pool-services/studio/">Studio</a><a class="cta" href="/examples/pool-services/booking/">Book a visit</a></nav></div></header><main id="main">
+<section class="block"><div class="wrap"><p class="kick">checklist · fictional studio</p>
+<h1 style="font-size:clamp(40px,6vw,84px)">Twenty-four <em>checks.</em></h1>
+<p class="lede">What a fictional weekly visit records. Tick through — progress persists in this browser, and the summary reads like a filed visit.</p></div></section>
+<section class="block"><div class="wrap"><div class="board"><form class="sim" id="kq" aria-label="Inspection checklist">
+<fieldset><legend>Water (6)</legend><div id="K-water"></div></fieldset>
+<fieldset><legend>Equipment (6)</legend><div id="K-eq"></div></fieldset>
+<fieldset><legend>Structure (6)</legend><div id="K-st"></div></fieldset>
+<fieldset><legend>Safety (6)</legend><div id="K-sa"></div></fieldset></form>
+<div><div class="data" id="K-out" aria-live="polite" style="min-height:300px"></div>
+<div class="actions"><a class="btn ghost" href="/examples/pool-services/portal/">File to the portal (demo)</a></div></div></div></div></section>
+<script>(function(){var K='wren-check-v1';
+var G={water:['Skim surface','Brush walls','Test bands (education)','Log reading','Check clarity','Note odour'],
+eq:['Pump sound','Filter pressure','Heater glance','Chlorinator level','Timer setting','Valve positions'],
+st:['Waterline tile','Coping joints','Deck drains','Cover mechanism','Spa spillway','Steps + rails'],
+sa:['Gate latch','Alarm test (demo)','Depth markers','Rescue hook present','Light function','Chemical storage locked']};
+function load(){try{return JSON.parse(localStorage.getItem(K)||'{}');}catch(e){return{};}}
+function save(s){localStorage.setItem(K,JSON.stringify(s));}
+var st=load();var form=document.getElementById('kq');
+Object.keys(G).forEach(function(g){var box=document.getElementById('K-'+g);G[g].forEach(function(label,i){var id=g+'-'+i;
+var l=document.createElement('label');l.className='fl';l.style.textTransform='none';
+var c=document.createElement('input');c.type='checkbox';c.checked=!!st[id];
+c.onchange=function(){st[id]=c.checked;save(st);paint();};
+var s=document.createElement('span');s.textContent=label;l.appendChild(c);l.appendChild(s);box.appendChild(l);});});
+function paint(){var ids=[];Object.keys(G).forEach(function(g){G[g].forEach(function(_,i){ids.push(g+'-'+i);});});
+var done=ids.filter(function(id){return st[id];}).length;
+document.getElementById('K-out').textContent='VISIT RECORD (fictional)\nChecked '+done+' / 24 ('+Math.round(done/24*100)+'%)'+(done===24?'\nCOMPLETE — filed locally. The portal pretends to receive it.':'\n'+(24-done)+' remaining — nothing is filed until 24/24.');}
+paint();})();</script></main><footer class="site"><div class="wrap"><span>Wrenbury Pool Co. · fictional demonstration. Every pool, visit, reading and figure is invented — never real service, chemistry advice or construction.</span><nav aria-label="All pages"><a href="/examples/pool-services/philosophy/">philosophy</a> <a href="/examples/pool-services/services/">services</a> <a href="/examples/pool-services/maintenance/">maintenance</a> <a href="/examples/pool-services/repairs/">repairs</a> <a href="/examples/pool-services/renovation/">renovation</a> <a href="/examples/pool-services/construction/">construction</a> <a href="/examples/pool-services/equipment/">equipment</a> <a href="/examples/pool-services/water-care/">water-care</a> <a href="/examples/pool-services/safety/">safety</a> <a href="/examples/pool-services/commercial/">commercial</a> <a href="/examples/pool-services/gallery/">gallery</a> <a href="/examples/pool-services/process/">process</a> <a href="/examples/pool-services/studio/">studio</a> <a href="/examples/pool-services/lab/">lab</a> <a href="/examples/pool-services/discovery/">discovery</a> <a href="/examples/pool-services/estimator/">estimator</a> <a href="/examples/pool-services/booking/">booking</a> <a href="/examples/pool-services/schedule/">schedule</a> <a href="/examples/pool-services/plans/">plans</a> <a href="/examples/pool-services/portal/">portal</a> <a href="/examples/pool-services/desk/">desk</a> <a href="/examples/pool-services/calculator/">calculator</a> <a href="/examples/pool-services/configurator/">configurator</a> <a href="/examples/pool-services/checklist/">checklist</a> <a href="/examples/pool-services/sweep/">sweep</a> <a href="/examples/pool-services/about/">about</a> <a href="/examples/pool-services/faq/">faq</a> <a href="/examples/pool-services/contact/">contact</a> <a href="/examples/pool-services/resources/">resources</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

@@ -1,0 +1,53 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="The guarded operations view: routes, bookings, capacity, day-close.">
+<meta name="theme-color" content="#122b30">
+<title>Service desk | Wrenbury Pool Co. — fictional pool studio</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/pool-services/desk/">
+<link rel="icon" href="/examples/pool-services/favicon.svg">
+<link rel="stylesheet" href="/examples/pool-services/assets/wrenbury.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Service desk — Wrenbury Pool Co. (fictional)">
+<meta property="og:description" content="The guarded operations view: routes, bookings, capacity, day-close."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="tick"><b>N°19 — fictional studio</b> · no real visits, bookings, chemistry diagnoses or construction</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/pool-services/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="4" width="32" height="32" fill="none" stroke="#122b30" stroke-width="2"/><path d="M8 24 q4 -4 8 0 t8 0 t8 0" fill="none" stroke="#0a5c5b" stroke-width="2"/><path d="M8 29 q4 -4 8 0 t8 0 t8 0" fill="none" stroke="#a8823f" stroke-width="2"/></svg><span><span class="wm">Wrenbury <em>Pool Co.</em></span><small>pool studio · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/pool-services/services/">Services</a><a href="/examples/pool-services/plans/">Care plans</a><a href="/examples/pool-services/schedule/">Schedule</a><a href="/examples/pool-services/studio/">Studio</a><a class="cta" href="/examples/pool-services/booking/">Book a visit</a></nav></div></header><main id="main">
+<section class="block"><div class="wrap"><p class="kick">desk · fictional studio</p>
+<h1 style="font-size:clamp(40px,6vw,84px)">The service <em>desk.</em></h1>
+<p class="lede">Staff view, fictionally guarded. Routes, survey bookings, plan counts and a day-close log — one screen, local data only.</p></div></section>
+<section class="block" id="gate"><div class="wrap"><form class="sim" id="gatef" aria-label="Staff gate" style="max-width:520px">
+<p style="margin:0">Demonstration gate. The fictional staff code is <b>1901</b> — printed here because nothing here is real.</p>
+<label class="fl">Staff code<input type="text" id="gatecode" inputmode="numeric" autocomplete="off" placeholder="····"></label>
+<div class="fbtns"><button class="btn" type="submit">Unlock the desk</button></div></form></div></section>
+<section class="block" id="ops" hidden><div class="wrap">
+<h2>Today's route board</h2><div class="sched" id="D-route"></div>
+<h2 style="margin-top:44px">Survey queue (from booking)</h2><div class="sched" id="D-books"></div>
+<h2 style="margin-top:44px">Capacity</h2><div class="board">
+<div class="card teal-top"><h3>Route room</h3><div class="data" id="D-cap" aria-live="polite"></div></div>
+<div class="card teal-top"><h3>Day-close</h3><div class="fbtns"><button class="btn" id="D-close" type="button">Run day-close</button></div>
+<div class="data" id="D-log" aria-live="polite" style="margin-top:12px">Day-close not run yet.</div></div></div>
+<p class="cap" style="margin-top:16px">Guarded in fiction only — the gate demonstrates role separation, not security.</p></div></section>
+<script>(function(){document.getElementById('gatef').addEventListener('submit',function(e){e.preventDefault();
+var v=document.getElementById('gatecode').value.trim();
+if(v!=='1901'){document.getElementById('gatecode').setAttribute('aria-invalid','true');return;}
+document.getElementById('gate').hidden=true;document.getElementById('ops').hidden=false;paint();});
+function books(){try{return JSON.parse(localStorage.getItem('wren-bookings-v1')||'[]');}catch(e){return[];}}
+function paint(){var WINS=['Mon AM','Mon PM','Tue AM','Tue PM','Wed AM','Wed PM','Thu AM','Thu PM','Fri AM','Fri PM'];
+var seed=function(s){var x=s;return function(){x=(x*1103515245+12345)%2147483648;return x/2147483648;};};
+var rnd=seed(19019);var rb=document.getElementById('D-route');rb.innerHTML='';
+WINS.forEach(function(w){var n=2+Math.floor(rnd()*3);if(n>4)n=4;var d=document.createElement('div');d.className='sclass'+(n>=4?' full':'');
+d.innerHTML='<div><b>'+w+'</b><small>'+n+' / 4 pools promised</small></div><div><span class="spots'+(n>=3?' low':'')+'">'+(n>=4?'FULL':(4-n)+' free')+'</span></div>';rb.appendChild(d);});
+var bb=document.getElementById('D-books');bb.innerHTML='';var all=books();
+if(!all.length)bb.innerHTML='<p class="cap">No surveys booked — the queue is empty.</p>';
+all.forEach(function(b){var d=document.createElement('div');d.className='sclass'+(b.status!=='booked'?' full':'');
+d.innerHTML='<div><b>'+b.ref+' · '+b.svc+'</b><small>'+b.day+' · '+b.slot+' · '+b.name+' · '+b.status+'</small></div>';bb.appendChild(d);});
+var active=all.filter(function(b){return b.status==='booked';}).length;
+var plan='none';try{plan=localStorage.getItem('wren-plan-v1')||'none';}catch(e){}
+document.getElementById('D-cap').textContent='SURVEY QUEUE  '+active+' active\nCURRENT PLAN  '+plan+'\nROUTE SEATS  24 total · fictional load 19/24';
+document.getElementById('D-close').onclick=function(){var t=new Date().toISOString().slice(0,16).replace('T',' ');
+document.getElementById('D-log').textContent='DAY-CLOSE '+t+'\nSurveys active: '+active+'\nRoute load: 19/24 (fictional)\nLog lines filed locally. Nothing sent anywhere.';};}
+window.__wrenDesk=paint;})();</script></main><footer class="site"><div class="wrap"><span>Wrenbury Pool Co. · fictional demonstration. Every pool, visit, reading and figure is invented — never real service, chemistry advice or construction.</span><nav aria-label="All pages"><a href="/examples/pool-services/philosophy/">philosophy</a> <a href="/examples/pool-services/services/">services</a> <a href="/examples/pool-services/maintenance/">maintenance</a> <a href="/examples/pool-services/repairs/">repairs</a> <a href="/examples/pool-services/renovation/">renovation</a> <a href="/examples/pool-services/construction/">construction</a> <a href="/examples/pool-services/equipment/">equipment</a> <a href="/examples/pool-services/water-care/">water-care</a> <a href="/examples/pool-services/safety/">safety</a> <a href="/examples/pool-services/commercial/">commercial</a> <a href="/examples/pool-services/gallery/">gallery</a> <a href="/examples/pool-services/process/">process</a> <a href="/examples/pool-services/studio/">studio</a> <a href="/examples/pool-services/lab/">lab</a> <a href="/examples/pool-services/discovery/">discovery</a> <a href="/examples/pool-services/estimator/">estimator</a> <a href="/examples/pool-services/booking/">booking</a> <a href="/examples/pool-services/schedule/">schedule</a> <a href="/examples/pool-services/plans/">plans</a> <a href="/examples/pool-services/portal/">portal</a> <a href="/examples/pool-services/desk/">desk</a> <a href="/examples/pool-services/calculator/">calculator</a> <a href="/examples/pool-services/configurator/">configurator</a> <a href="/examples/pool-services/checklist/">checklist</a> <a href="/examples/pool-services/sweep/">sweep</a> <a href="/examples/pool-services/about/">about</a> <a href="/examples/pool-services/faq/">faq</a> <a href="/examples/pool-services/contact/">contact</a> <a href="/examples/pool-services/resources/">resources</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

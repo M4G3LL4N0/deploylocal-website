@@ -1,0 +1,264 @@
+{
+  "viewport": "mobile",
+  "capturedAt": "2026-12-16T07:52:37.200Z",
+  "total": 32,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/pool-services/philosophy/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-philosophy.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/services/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-services.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/maintenance/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-maintenance.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/repairs/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-repairs.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/renovation/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-renovation.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/construction/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-construction.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/equipment/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-equipment.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/water-care/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-water-care.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/safety/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-safety.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/commercial/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-commercial.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/gallery/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-gallery.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/process/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-process.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/about/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-about.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/faq/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-faq.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/contact/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-contact.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/resources/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-resources.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/discovery/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-discovery.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/estimator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-estimator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/booking/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-booking.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/schedule/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-schedule.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/plans/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-plans.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/portal/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-portal.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/lab/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-lab.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/studio/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-studio.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/desk/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-desk.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/calculator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-calculator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/configurator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-configurator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/checklist/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-checklist.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/sweep/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-sweep.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/concepts/still-water.html",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-concepts-still-water-html.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pool-services/concepts/night-swim.html",
+      "status": 200,
+      "screenshot": "screenshots/omega-x19/mobile/mobile/examples-pool-services-concepts-night-swim-html.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}
