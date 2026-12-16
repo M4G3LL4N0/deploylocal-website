@@ -101,3 +101,11 @@ Concepts + captures, full site, automation + calculator, rebuilt showcase, manif
 
 ## 18 Fitness (OUTPUT Athletics; renamed from provisional Kinetic Athletics after conflict review — rugby org, gyms and training brands collide; Chalk, Second Wind, Dropset also taken)
 - Branch `omega-x-18-kinetic-fitness` — Concept A (Performance System) provisional flagship, 32 pages + 2 concepts, 12-frame athletic campaign, facility plan, movement lab, discovery, six-coach directory, capped schedule with waitlists, eligibility-checked booking with concrete-date rescheduling, membership designer, synced portal, guarded desk, churned-cohort calculator, rebuilt showcase. Zero recovered UNKNOWN assets used. Founder retains concept choice. Acceptance PENDING.
+
+## 18-site checkpoint (2026-12-16)
+- 017 resolution recorded in cd9c968 (orbit: harness defect; studies-index: genuine defect repaired in 1db2fb8; both re-verified 19/19).
+- 018 integrated; portfolio head pending push below.
+- 483 sitemap URLs. 36-route homepage/showcase regression: axe 0.
+- Contact sheets rebuilt for 18 sites (0 missing frames).
+- Genuine defect found and fixed in 018 verification: reschedule crashed on weekday-only dates (concrete next-weekday dates now stored; +7d verified Dec 21 -> Dec 28).
+- Asset-rights: 12 original athletic frames, all inspected; remediation queue unchanged (Restaurants, Remodeling, Auto Detailing, Med Spas).
