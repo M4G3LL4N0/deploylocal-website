@@ -1,0 +1,172 @@
+{
+  "checkedAt": "2026-12-16T05:55:16.491Z",
+  "routes": 33,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/architecture/philosophy/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/architecture/practice/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/architecture/residential/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/architecture/commercial/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/architecture/cultural/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/architecture/interiors/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/architecture/reuse/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/architecture/urban/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/architecture/research/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/architecture/feasibility/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/architecture/scope/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/architecture/journal/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/architecture/studio/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/architecture/faq/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/architecture/contact/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/architecture/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/examples/architecture/archive/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/architecture/studies/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/architecture/studies/concrete-house/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/architecture/studies/pavilion/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/architecture/studies/timber-works/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/architecture/studies/adaptive/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/architecture/models/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/architecture/drawings/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/architecture/materials/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/architecture/explorer/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/architecture/daylight/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/architecture/process/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/architecture/consultation/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/architecture/desk/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/architecture/calculator/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/architecture/concepts/spatial-manifesto.html",
+      "violations": [],
+      "links": 0
+    },
+    {
+      "route": "/examples/architecture/concepts/drawing-room.html",
+      "violations": [],
+      "links": 0
+    }
+  ]
+}

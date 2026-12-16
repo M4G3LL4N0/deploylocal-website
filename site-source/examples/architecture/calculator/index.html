@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="Fee-based, duration-aware practice economics: engagements, earned fees, capacity and payback — stated plainly.">
+<meta name="theme-color" content="#111110">
+<title>Practice-value calculator | Maquette — fictional architecture studio</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/architecture/calculator/">
+<link rel="icon" href="/examples/architecture/favicon.svg">
+<link rel="stylesheet" href="/examples/architecture/assets/maquette.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Practice-value calculator — Maquette (fictional)">
+<meta property="og:description" content="Fee-based, duration-aware practice economics: engagements, earned fees, capacity and payback — stated plainly."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="rule-bar"><b>N°17 — fictional studio</b> · no real buildings, clients, licenses or commissions</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/architecture/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" fill="none" stroke="#111110" stroke-width="3"/><rect x="14" y="14" width="12" height="12" fill="#d94f1e"/></svg><span><span class="wm">ma<em>quette</em></span><small>architecture · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/architecture/models/">Models</a><a href="/examples/architecture/archive/">Archive</a><a href="/examples/architecture/studio/">Studio</a><a href="/examples/architecture/research/">Journal</a><a class="cta" href="/examples/architecture/consultation/">Consult</a></nav></div></header><main id="main"><section class="block"><div class="wrap"><p class="kick">Signature · honest economics</p><h1>Count fees, <em>not floor area.</em></h1>
+<p class="lede">Architecture earns fees, not construction value. This model caps starts by team hours, spreads fees across durations and keeps deposits separate from cash.</p></div></section>
+<section class="block"><div class="wrap"><div class="grid2">
+<form class="sim" id="calcForm" onsubmit="return false"><fieldset><legend>Demand</legend>
+<label class="fl">Additional qualified inquiries / month<input type="number" id="C-inq" value="12" min="0"></label>
+<label class="fl">Inquiry → consultation %<input type="number" id="C-c1" value="50" min="0" max="100"></label>
+<label class="fl">Attendance %<input type="number" id="C-att" value="90" min="0" max="100"></label>
+<label class="fl">Consultation → engagement %<input type="number" id="C-au" value="40" min="0" max="100"></label></fieldset>
+<fieldset><legend>Fees & mix</legend>
+<label class="fl">Residential share %<input type="number" id="C-res" value="60" min="0" max="100"></label>
+<label class="fl">Avg residential fee $<input type="number" id="C-rf" value="45000" min="0"></label>
+<label class="fl">Avg commercial fee $<input type="number" id="C-cf" value="120000" min="0"></label>
+<label class="fl">Avg project duration (mo)<input type="number" id="C-dur" value="9" min="1"></label>
+<label class="fl">Contribution margin %<input type="number" id="C-mar" value="45" min="0" max="100"></label></fieldset>
+<fieldset><legend>Capacity</legend>
+<label class="fl">Available team hours / month<input type="number" id="C-ah" value="480" min="0"></label>
+<label class="fl">Committed team hours<input type="number" id="C-oh" value="300" min="0"></label>
+<label class="fl">Avg hours per project<input type="number" id="C-hp" value="120" min="0"></label>
+<label class="fl">Project starts / month cap<input type="number" id="C-cap" value="3" min="0"></label></fieldset>
+<fieldset><legend>Costs</legend>
+<label class="fl">Admin hours recovered / month<input type="number" id="C-adm" value="10" min="0"></label>
+<label class="fl">Avoidable expenses $/mo<input type="number" id="C-av" value="400" min="0"></label>
+<label class="fl">Setup investment $<input type="number" id="C-setup" value="8000" min="0"></label>
+<label class="fl">Monthly service cost $<input type="number" id="C-mo" value="450" min="0"></label></fieldset></form>
+<div><div class="data" id="C-out" aria-live="polite" style="min-height:340px"></div>
+<p class="cap">Signed ≠ earned ≠ billed ≠ collected. Recovered admin hours are hours, not cash. Illustrative — never a guarantee.</p></div></div></div></section>
+<script>(function(){function n(id){return parseFloat(document.getElementById(id).value)||0;}
+function money(x){return (x<0?'−':'')+'$'+Math.round(Math.abs(x)).toLocaleString('en-US');}
+function calc(){var cons=n('C-inq')*n('C-c1')/100*n('C-att')/100,eng=cons*n('C-au')/100;
+var fee=n('C-res')/100*n('C-rf')+(1-n('C-res')/100)*n('C-cf');
+var freeH=Math.max(0,n('C-ah')-n('C-oh')),byH=n('C-hp')>0?freeH/n('C-hp'):0;
+var starts=Math.min(eng,byH,n('C-cap'));
+var signed=starts*fee,earned=starts*fee/Math.max(1,n('C-dur')),contrib=earned*n('C-mar')/100;
+var firstYr=0;for(var mch=1;mch<=12;mch++){firstYr+=starts*fee/Math.max(1,n('C-dur'))*n('C-mar')/100;}
+var benefit=contrib+n('C-av')-n('C-mo');
+var pay=benefit>0?n('C-setup')/benefit:Infinity;
+var o='ATTENDED  '+cons.toFixed(1)+' / mo → ENGAGEMENTS '+eng.toFixed(2)
++'\nCAPACITY  '+freeH+' free hrs / '+n('C-hp')+'h = '+byH.toFixed(1)+' · cap '+n('C-cap')+' → STARTS '+starts.toFixed(2)+' / mo'
++'\nSIGNED FEES  '+money(signed)+' (blended fee '+money(fee)+', NOT construction value)'
++'\nEARNED/MO  '+money(earned)+' (spread over '+n('C-dur')+' mo durations, overlapping)'
++'\nCONTRIBUTION  '+money(contrib)+' @ '+n('C-mar')+'%'
++'\nMONTHLY BENEFIT  '+money(benefit)+' / mo  (after '+money(n('C-mo'))+' service)'
++'\nFIRST-YEAR SCENARIO  '+money(firstYr)
++'\nPAYBACK  '+(isFinite(pay)?pay.toFixed(1)+' months':'— no positive benefit')+'\nADMIN TIME  '+n('C-adm')+' h/mo recovered (hours, not cash)';
+document.getElementById('C-out').textContent=o;return{cons:cons,eng:eng,starts:starts,benefit:benefit,pay:pay,firstYr:firstYr};}
+['C-inq','C-c1','C-att','C-au','C-res','C-rf','C-cf','C-dur','C-mar','C-ah','C-oh','C-hp','C-cap','C-adm','C-av','C-setup','C-mo'].forEach(function(id){document.getElementById(id).addEventListener('input',calc);});
+calc();window.__busCalc=calc;})();</script></main><footer class="site"><div class="wrap"><span>Maquette · fictional demonstration. All buildings, models, staff and projects are invented studies — never real commissions, clients or credentials.</span><nav aria-label="All pages"><a href="/examples/architecture/philosophy/">philosophy</a> <a href="/examples/architecture/practice/">practice</a> <a href="/examples/architecture/residential/">residential</a> <a href="/examples/architecture/commercial/">commercial</a> <a href="/examples/architecture/cultural/">cultural</a> <a href="/examples/architecture/interiors/">interiors</a> <a href="/examples/architecture/reuse/">reuse</a> <a href="/examples/architecture/urban/">urban</a> <a href="/examples/architecture/research/">research</a> <a href="/examples/architecture/archive/">archive</a> <a href="/examples/architecture/studies/">studies</a> <a href="/examples/architecture/models/">models</a> <a href="/examples/architecture/drawings/">drawings</a> <a href="/examples/architecture/materials/">materials</a> <a href="/examples/architecture/explorer/">explorer</a> <a href="/examples/architecture/daylight/">daylight</a> <a href="/examples/architecture/process/">process</a> <a href="/examples/architecture/feasibility/">feasibility</a> <a href="/examples/architecture/consultation/">consultation</a> <a href="/examples/architecture/scope/">scope</a> <a href="/examples/architecture/journal/">journal</a> <a href="/examples/architecture/studio/">studio</a> <a href="/examples/architecture/desk/">desk</a> <a href="/examples/architecture/calculator/">calculator</a> <a href="/examples/architecture/faq/">faq</a> <a href="/examples/architecture/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

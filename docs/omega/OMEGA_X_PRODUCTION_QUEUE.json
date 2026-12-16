@@ -133,8 +133,10 @@
   {
    "n": 17,
    "slug": "architecture",
-   "brand": "Northline Architecture",
-   "status": "queued"
+   "brand": "Maquette",
+   "status": "built-pending-acceptance",
+   "branch": "omega-x-17-datum-architecture",
+   "concept": "A-spatial-manifesto-provisional"
   },
   {
    "n": 18,

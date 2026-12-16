@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="A conceptual zone editor on a 40 × 25 m grid: add, move, area-math, overlap flags — keyboard accessible, code-free claims.">
+<meta name="theme-color" content="#111110">
+<title>Spatial design explorer | Maquette — fictional architecture studio</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/architecture/explorer/">
+<link rel="icon" href="/examples/architecture/favicon.svg">
+<link rel="stylesheet" href="/examples/architecture/assets/maquette.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Spatial design explorer — Maquette (fictional)">
+<meta property="og:description" content="A conceptual zone editor on a 40 × 25 m grid: add, move, area-math, overlap flags — keyboard accessible, code-free claims."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="rule-bar"><b>N°17 — fictional studio</b> · no real buildings, clients, licenses or commissions</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/architecture/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" fill="none" stroke="#111110" stroke-width="3"/><rect x="14" y="14" width="12" height="12" fill="#d94f1e"/></svg><span><span class="wm">ma<em>quette</em></span><small>architecture · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/architecture/models/">Models</a><a href="/examples/architecture/archive/">Archive</a><a href="/examples/architecture/studio/">Studio</a><a href="/examples/architecture/research/">Journal</a><a class="cta" href="/examples/architecture/consultation/">Consult</a></nav></div></header><main id="main"><section class="block"><div class="wrap"><p class="kick">Signature · the plan</p><h1>Zone it <em>loosely.</em></h1>
+<p class="lede">Living, work, court, circulation, public, private — massing ideas at diagram scale. Areas computed, overlaps flagged, nothing construction-ready.</p></div></section>
+<section class="block"><div class="wrap"><div class="grid2"><div>
+<div class="pills" id="SP-add" role="group" aria-label="Add zones"><button type="button" data-z="living">+ Living</button><button type="button" data-z="work">+ Work</button><button type="button" data-z="court">+ Court</button><button type="button" data-z="circ">+ Circulation</button><button type="button" data-z="public">+ Public</button><button type="button" data-z="private">+ Private</button></div>
+<div class="fbtns"><button class="btn line" type="button" id="SP-preset">Preset: court house</button></div>
+<div id="SP-room" role="group" aria-label="Spatial grid. Tab to a zone, arrows move it, Delete removes it." style="position:relative;border:3px solid var(--ink);background:#fff;height:340px;overflow:hidden;margin-top:12px"></div>
+<p class="cap">Drag, arrows, Delete. Overlaps flagged, never auto-fixed.</p></div>
+<div><form class="sim" onsubmit="return false"><label class="fl">Site (m², fictional)<input type="number" id="SP-site" value="800" min="0"></label>
+<div class="data" id="SP-out" aria-live="polite"></div>
+<div class="fbtns"><button class="btn acc" type="button" id="SP-sum">Summarize</button><button class="btn line" type="button" id="SP-reset">Reset</button></div>
+<div class="data" id="SP-plan" aria-live="polite" style="margin-top:12px"></div></form></div></div></div></section>
+<script>(function(){
+var ZONES={living:{n:'Living',a:24,c:'#d94f1e'},work:{n:'Work',a:18,c:'#1e3fae'},court:{n:'Court',a:30,c:'#2f7a3c'},circ:{n:'Circulation',a:12,c:'#8b8b86'},public:{n:'Public',a:20,c:'#b98a3c'},private:{n:'Private',a:14,c:'#6b4a8a'}};
+var items=[],seq=1,sel=null;
+function render(){var box=document.getElementById('SP-room');box.innerHTML='';
+items.forEach(function(it){var s=box.clientWidth/40;var d=document.createElement('div');
+d.className='fpz';d.style.cssText='position:absolute;left:'+(it.x*s)+'px;top:'+(it.y*s)+'px;width:'+(it.w*s)+'px;height:'+(it.h*s)+'px;border:2px solid #111110;background:'+ZONES[it.z].c+'33;'+(sel===it.id?';box-shadow:0 0 0 3px #d94f1e':'')+(it.clash?';outline:3px solid #b3261e':'');
+d.textContent=ZONES[it.z].n+' '+it.id;d.tabIndex=0;d.dataset.id=it.id;
+d.setAttribute('role','button');d.setAttribute('aria-label',ZONES[it.z].n+' zone '+it.id+'. Arrows move, Delete removes.');
+box.appendChild(d);});check();}
+function ov(a,b){return a.x<b.x+b.w&&b.x<a.x+a.w&&a.y<b.y+b.h&&b.y<a.y+a.h;}
+function check(){for(var i=0;i<items.length;i++){items[i].clash=false;for(var j=0;j<items.length;j++)if(i!==j&&ov(items[i],items[j]))items[i].clash=true;}
+var area=items.reduce(function(s,it){return s+it.w*it.h;},0);
+var g=+document.getElementById('SP-site').value||0;
+var n=items.filter(function(it){return it.clash;}).length;
+document.getElementById('SP-out').textContent='ZONES  '+items.length+'\nAREA PLANNED  '+Math.round(area)+' m² of '+g+' m² site\nOVERLAPS  '+n+(n?' — resolve; real plans need professional review':' — none (conceptual)')+'\n\nConceptual only — no zoning, code or compliance claims.';}
+document.getElementById('SP-add').addEventListener('click',function(e){var b=e.target.closest('button');if(!b||!b.dataset.z)return;
+items.push({id:'Z'+(seq++),z:b.dataset.z,x:2+Math.random()*3,y:2+Math.random()*3,w:6,h:5});render();});
+var room=document.getElementById('SP-room'),drag=null;
+room.addEventListener('pointerdown',function(e){var d=e.target.closest('.fpz');if(!d)return;sel=d.dataset.id;drag={id:sel,dx:e.offsetX,dy:e.offsetY};render();var el=room.querySelector('[data-id="'+sel+'"]');if(el)el.focus();});
+room.addEventListener('pointermove',function(e){if(!drag)return;var s=room.clientWidth/40;var r=room.getBoundingClientRect();var it=items.filter(function(x){return x.id===drag.id;})[0];
+it.x=Math.min(Math.max(0,(e.clientX-r.left-drag.dx)/s),40-it.w);it.y=Math.min(Math.max(0,(e.clientY-r.top-drag.dy)/s),25-it.h);render();var el=room.querySelector('[data-id="'+sel+'"]');if(el)el.focus({preventScroll:true});});
+addEventListener('pointerup',function(){drag=null;});
+room.addEventListener('keydown',function(e){var d=e.target.closest('.fpz');if(!d)return;var it=items.filter(function(x){return x.id===d.dataset.id;})[0];sel=it.id;
+if(e.key==='ArrowLeft')it.x=Math.max(0,it.x-1);else if(e.key==='ArrowRight')it.x=Math.min(40-it.w,it.x+1);
+else if(e.key==='ArrowUp')it.y=Math.max(0,it.y-1);else if(e.key==='ArrowDown')it.y=Math.min(25-it.h,it.y+1);
+else if(e.key==='Delete'||e.key==='Backspace'){items=items.filter(function(x){return x.id!==it.id;});sel=null;}
+else return;e.preventDefault();render();var el=room.querySelector('[data-id="'+sel+'"]');if(el)el.focus();});
+document.getElementById('SP-site').addEventListener('input',check);
+document.getElementById('SP-preset').onclick=function(){items=[{id:'Z'+(seq++),z:'living',x:2,y:2,w:10,h:8},{id:'Z'+(seq++),z:'court',x:14,y:2,w:10,h:8},{id:'Z'+(seq++),z:'work',x:2,y:12,w:8,h:6}];render();};
+document.getElementById('SP-sum').onclick=function(){document.getElementById('SP-plan').textContent='PLAN (conceptual)\n'+items.map(function(it){return ZONES[it.z].n+' '+it.id+' @('+it.x.toFixed(0)+','+it.y.toFixed(0)+') '+it.w+'×'+it.h+'m';}).join('\n')+'\n'+document.getElementById('SP-out').textContent;};
+document.getElementById('SP-reset').onclick=function(){items=[];sel=null;render();document.getElementById('SP-plan').textContent='';};
+check();window.__spat={items:function(){return items;},check:check};})();
+</script></main><footer class="site"><div class="wrap"><span>Maquette · fictional demonstration. All buildings, models, staff and projects are invented studies — never real commissions, clients or credentials.</span><nav aria-label="All pages"><a href="/examples/architecture/philosophy/">philosophy</a> <a href="/examples/architecture/practice/">practice</a> <a href="/examples/architecture/residential/">residential</a> <a href="/examples/architecture/commercial/">commercial</a> <a href="/examples/architecture/cultural/">cultural</a> <a href="/examples/architecture/interiors/">interiors</a> <a href="/examples/architecture/reuse/">reuse</a> <a href="/examples/architecture/urban/">urban</a> <a href="/examples/architecture/research/">research</a> <a href="/examples/architecture/archive/">archive</a> <a href="/examples/architecture/studies/">studies</a> <a href="/examples/architecture/models/">models</a> <a href="/examples/architecture/drawings/">drawings</a> <a href="/examples/architecture/materials/">materials</a> <a href="/examples/architecture/explorer/">explorer</a> <a href="/examples/architecture/daylight/">daylight</a> <a href="/examples/architecture/process/">process</a> <a href="/examples/architecture/feasibility/">feasibility</a> <a href="/examples/architecture/consultation/">consultation</a> <a href="/examples/architecture/scope/">scope</a> <a href="/examples/architecture/journal/">journal</a> <a href="/examples/architecture/studio/">studio</a> <a href="/examples/architecture/desk/">desk</a> <a href="/examples/architecture/calculator/">calculator</a> <a href="/examples/architecture/faq/">faq</a> <a href="/examples/architecture/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

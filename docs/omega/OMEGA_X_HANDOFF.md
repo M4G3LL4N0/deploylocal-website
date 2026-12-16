@@ -87,3 +87,6 @@ Concepts + captures, full site, automation + calculator, rebuilt showcase, manif
 - Contact sheets rebuilt for 16 sites (0 missing frames).
 - Defects fixed in verification: CTA/marquee/badge/card-link contrast, checklist+plans literal-newline JS, booking RNG call, showcase eyebrow scoping.
 - Asset-rights: 11 original lifestyle frames, all inspected; remediation queue unchanged (Restaurants, Remodeling, Auto Detailing, Med Spas).
+
+## 17 Architecture (Maquette; renamed from provisional Datum Architecture after conflict review — practices of that name in Ireland, New York, Wisconsin and beyond; Parti, Poché, Figure Ground, Vellum also collide)
+- Branch `omega-x-17-datum-architecture` — Concept A (Spatial Manifesto) provisional flagship, 31 pages + 2 concepts, 14-frame museum-grade campaign, LIVE raw-WebGL pavilion (orbit, 4 viewpoints, explode, 3 palettes, sun, annotations; zero dependencies), four-study archive, materials + daylight labs, zone editor, consultation with spatial imports, ten-stage desk, fee-honest calculator, rebuilt showcase, reusable atrium.js module. Zero recovered UNKNOWN assets used. Founder retains concept choice. Acceptance PENDING.
