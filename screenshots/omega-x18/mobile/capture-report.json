@@ -1,0 +1,280 @@
+{
+  "viewport": "mobile",
+  "capturedAt": "2026-12-16T06:53:07.205Z",
+  "total": 34,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/fitness/philosophy/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-philosophy.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/programs/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-programs.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/strength/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-strength.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/functional/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-functional.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/group/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-group.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/conditioning/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-conditioning.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/cycling/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-cycling.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/mobility/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-mobility.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/beginners/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-beginners.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/coaching/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-coaching.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/smallgroup/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-smallgroup.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/facility/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-facility.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/equipment/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-equipment.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/trainers/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-trainers.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/resources/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-resources.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/about/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-about.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/faq/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-faq.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/contact/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-contact.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/lab/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-lab.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/discovery/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-discovery.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/configurator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-configurator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/checklist/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-checklist.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/sweep/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-sweep.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/estimator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-estimator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/plans/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-plans.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/schedule/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-schedule.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/booking/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-booking.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/membership/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-membership.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/portal/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-portal.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/desk/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-desk.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/calculator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-calculator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/concepts/performance-system.html",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-concepts-performance-system-html.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/fitness/concepts/human-potential.html",
+      "status": 200,
+      "screenshot": "screenshots/omega-x18/mobile/examples-fitness-concepts-human-potential-html.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

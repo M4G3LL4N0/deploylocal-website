@@ -98,3 +98,6 @@ Concepts + captures, full site, automation + calculator, rebuilt showcase, manif
 - 3D MILESTONE ACHIEVED (bounded): AtriumGL raw-WebGL pavilion — procedural geometry, orbit/zoom/touch, 4 viewpoints, explode, 3 palettes, sun, annotations, reset, keyboard controls, SVG fallback, reduced-motion single frame, offscreen pause, zero dependencies. Reusable module: site-source/examples/architecture/assets/atrium.js.
 - Defects fixed in verification: wordmark contrast, daylight newline, orbit test coordinates, missing studies index, SVG a11y demotion.
 - Asset-rights: 14 original architectural frames, all inspected; remediation queue unchanged (Restaurants, Remodeling, Auto Detailing, Med Spas).
+
+## 18 Fitness (OUTPUT Athletics; renamed from provisional Kinetic Athletics after conflict review — rugby org, gyms and training brands collide; Chalk, Second Wind, Dropset also taken)
+- Branch `omega-x-18-kinetic-fitness` — Concept A (Performance System) provisional flagship, 32 pages + 2 concepts, 12-frame athletic campaign, facility plan, movement lab, discovery, six-coach directory, capped schedule with waitlists, eligibility-checked booking with concrete-date rescheduling, membership designer, synced portal, guarded desk, churned-cohort calculator, rebuilt showcase. Zero recovered UNKNOWN assets used. Founder retains concept choice. Acceptance PENDING.

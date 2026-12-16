@@ -1,0 +1,62 @@
+{
+  "passed": 8,
+  "total": 8,
+  "results": [
+    {
+      "name": "config",
+      "route": "/examples/fitness/configurator/",
+      "pass": true,
+      "detail": "config OK",
+      "jsErrors": []
+    },
+    {
+      "name": "checklist",
+      "route": "/examples/fitness/checklist/",
+      "pass": true,
+      "detail": "checklist OK",
+      "jsErrors": []
+    },
+    {
+      "name": "sweep",
+      "route": "/examples/fitness/sweep/",
+      "pass": true,
+      "detail": "sweep OK",
+      "jsErrors": []
+    },
+    {
+      "name": "estimator",
+      "route": "/examples/fitness/estimator/",
+      "pass": true,
+      "detail": "estimator OK",
+      "jsErrors": []
+    },
+    {
+      "name": "plans",
+      "route": "/examples/fitness/plans/",
+      "pass": true,
+      "detail": "plans OK",
+      "jsErrors": []
+    },
+    {
+      "name": "facility",
+      "route": "/examples/fitness/facility/",
+      "pass": true,
+      "detail": "facility OK",
+      "jsErrors": []
+    },
+    {
+      "name": "lab",
+      "route": "/examples/fitness/lab/",
+      "pass": true,
+      "detail": "lab OK",
+      "jsErrors": []
+    },
+    {
+      "name": "discovery",
+      "route": "/examples/fitness/discovery/",
+      "pass": true,
+      "detail": "discovery OK",
+      "jsErrors": []
+    }
+  ]
+}

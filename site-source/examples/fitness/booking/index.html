@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="Capacity-checked booking with eligibility, overlap prevention, waitlists, cancellation with promotion — synthetic throughout.">
+<meta name="theme-color" content="#101114">
+<title>Class booking | OUTPUT Athletics — fictional athletics club</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/fitness/booking/">
+<link rel="icon" href="/examples/fitness/favicon.svg">
+<link rel="stylesheet" href="/examples/fitness/assets/output.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Class booking — OUTPUT Athletics (fictional)">
+<meta property="og:description" content="Capacity-checked booking with eligibility, overlap prevention, waitlists, cancellation with promotion — synthetic throughout."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="tick"><b>rep N°18 — fictional club</b> · no real classes, coaches, bookings or memberships</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/fitness/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 30 L20 6 L26 6 L12 30 Z" fill="#c6f02e"/><path d="M16 30 L30 6 L34 6 L20 30 Z" fill="#f4f3ec"/></svg><span><span class="wm">out<em>put</em></span><small>athletics · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/fitness/programs/">Train</a><a href="/examples/fitness/schedule/">Schedule</a><a href="/examples/fitness/trainers/">Coaches</a><a href="/examples/fitness/resources/">Fuel</a><a class="cta" href="/examples/fitness/booking/">Book a class</a></nav></div></header><main id="main"><section class="block"><div class="wrap"><p class="kick">Signature · booking</p><h1>Claim a <em>bike.</em></h1>
+<p class="lede">Deterministic fictional inventory. Full classes waitlist, overlaps block, cancellations release and promote — all visible.</p></div></section>
+<section class="block"><div class="wrap"><div class="grid2"><form class="sim" id="bookForm" onsubmit="return false">
+<label class="fl">Example membership tier<select id="B-tier"><option>Open</option><option>Group</option><option selected>All-access</option><option>Squad</option></select></label>
+<div class="ticket" id="B-sum" aria-live="polite"></div>
+<div class="fbtns"><button class="btn line" type="button" id="B-reset">Reset demo</button></div>
+<div id="B-done" aria-live="polite" style="margin-top:10px"></div></form>
+<div><h2>Bookable week</h2><div class="sched" id="B-list"></div>
+<p class="cap">Taken spaces never oversell. Re-verified at confirm.</p></div></div></div></section>
+<script>(function(){
+var CL=[{id:'STR-07:00',day:'Mon',t:420,dur:60,cat:'strength',tr:'TRN-01',zone:'Strength Bay',cap:16,tier:0},{id:'MET-06:30',day:'Mon',t:390,dur:45,cat:'conditioning',tr:'TRN-02',zone:'Engine Room',cap:20,tier:0},{id:'PWR-18:00',day:'Mon',t:1080,dur:60,cat:'group',tr:'TRN-03',zone:'Class Arena',cap:14,tier:1},{id:'FLOW-12:15',day:'Mon',t:735,dur:30,cat:'mobility',tr:'TRN-04',zone:'Mobility Loft',cap:18,tier:0},{id:'STR-07:00',day:'Wed',t:420,dur:60,cat:'strength',tr:'TRN-01',zone:'Strength Bay',cap:16,tier:0},{id:'PWR-18:00',day:'Wed',t:1080,dur:60,cat:'group',tr:'TRN-03',zone:'Class Arena',cap:14,tier:1},{id:'RIDE-17:30',day:'Wed',t:1050,dur:45,cat:'cycling',tr:'TRN-05',zone:'Engine Room',cap:24,tier:1},{id:'MET-06:30',day:'Fri',t:390,dur:45,cat:'conditioning',tr:'TRN-02',zone:'Engine Room',cap:20,tier:0},{id:'PWR-09:00',day:'Sat',t:540,dur:60,cat:'group',tr:'TRN-03',zone:'Class Arena',cap:14,tier:1},{id:'RIDE-10:00',day:'Sun',t:600,dur:45,cat:'cycling',tr:'TRN-05',zone:'Engine Room',cap:24,tier:1}];
+var TIERS={Open:0,Group:1,'All-access':2,Squad:2};
+var state={cls:null,tier:'All-access'};
+function books(){try{return JSON.parse(localStorage.getItem('of-bookings')||'[]');}catch(e){return[];}}
+function saveB(t){try{localStorage.setItem('of-bookings',JSON.stringify(t));}catch(e){}}
+function waits(){try{return JSON.parse(localStorage.getItem('of-waits')||'[]');}catch(e){return[];}}
+function saveW(t){try{localStorage.setItem('of-waits',JSON.stringify(t));}catch(e){}}
+function fmt(t){return String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0');}
+function nextDate(wd){var names=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];var d=new Date();var diff=(names.indexOf(wd)-d.getDay()+7)%7;return new Date(d.getTime()+diff*864e5).toDateString();}
+function left(c){return c.cap-books().filter(function(b){return b.classId===c.id&&b.st!=='Cancelled';}).length;}
+function over(a,b){return a.t<b.t+b.dur&&b.t<a.t+a.dur;}
+function render(){var box=document.getElementById('B-list');box.innerHTML='';
+CL.forEach(function(c){var l=left(c),mine=books().some(function(b){return b.classId===c.id&&b.st!=='Cancelled';});
+var elig=TIERS[state.tier]>=c.tier;
+box.innerHTML+='<div class="sclass'+(l<=0?' full':'')+'"><div><b>'+c.id+' · '+c.cat+'</b><small>'+c.day+' '+fmt(c.t)+' · '+c.dur+' min · '+c.tr+' · '+c.zone+' · needs '+(c.tier?'Group+':'Open+')+'</small></div><div style="display:flex;gap:8px;align-items:center"><span class="spots'+(l<=3&&l>0?' low':'')+'">'+(l>0?l+' left':'FULL')+'</span><button class="btn" style="padding:10px 14px" type="button" data-id="'+c.id+'"'+((l<=0||mine||!elig)?' disabled':'')+'>'+(mine?'In':'Book')+'</button></div></div>';});
+box.querySelectorAll('button:not([disabled])').forEach(function(btn){btn.onclick=function(){book(btn.dataset.id);};});}
+function book(id){var c=CL.filter(function(x){return x.id===id;})[0];
+if(TIERS[state.tier]<c.tier){say('Membership tier too low for this class (simulation).');return;}
+if(left(c)<=0){var w=waits();w.push({classId:id,at:Date.now()});saveW(w);say('Class full — waitlisted (#'+w.length+' for '+id+'). Cancellations promote fairly.');render();return;}
+var mine=books().filter(function(b){return b.st!=='Cancelled';});
+for(var i=0;i<mine.length;i++){var o=CL.filter(function(x){return x.id===mine[i].classId;})[0];if(o&&o.day===c.day&&over(o,c)){say('Overlap prevented: '+mine[i].classId+' shares '+c.day+' with '+id+'.');return;}}
+var ref='BK-'+(1000+Math.floor(Math.random()*9000));var b=books();
+b.push({ref:ref,classId:id,day:c.day,date:nextDate(c.day),t:c.t,dur:c.dur,tr:c.tr,zone:c.zone,tier:state.tier,st:'Booked'});saveB(b);
+say('Synthetic booking '+ref+' — '+id+' ('+c.day+' '+fmt(c.t)+'). Nothing charged or sent.');render();}
+function say(m){document.getElementById('B-done').innerHTML='<div class="alert-ok">'+m+' <button class="btn line" type="button" id="B-mine">My bookings</button></div>';
+document.getElementById('B-mine').onclick=list;}
+function list(){var b=books().filter(function(x){return x.st!=='Cancelled';});
+document.getElementById('B-done').innerHTML=b.length?b.map(function(x){return '<div class="card" data-ref="'+x.ref+'"><h3>'+x.ref+' · '+x.classId+'</h3><p>'+x.day+(x.date?' ('+x.date+')':'')+' · '+x.tr+' · '+x.st+'</p><div class="fbtns"><button class="btn line" type="button" data-cx>Cancel</button><button class="btn line" type="button" data-rs>Reschedule +7d</button></div></div>';}).join(''):'<div class="alert-note">No active bookings.</div>';
+document.querySelectorAll('#B-done [data-cx]').forEach(function(x){x.onclick=function(){var ref=x.closest('.card').dataset.ref;cancel(ref);};});document.querySelectorAll('#B-done [data-rs]').forEach(function(x){x.onclick=function(){var ref=x.closest('.card').dataset.ref;resched(ref);};});}
+function cancel(ref){var b=books();var r=b.filter(function(x){return x.ref===ref;})[0];r.st='Cancelled';saveB(b);
+var w=waits();var cls=r.classId;var ix=-1;for(var i=0;i<w.length;i++)if(w[i].classId===cls){ix=i;break;}
+var note='Booking '+ref+' cancelled — capacity released.';
+if(ix>=0){w.splice(ix,1);saveW(w);note+=' Waitlist promoted automatically (simulation).';}
+document.getElementById('B-done').innerHTML='<div class="alert-note">'+note+'</div>';render();}
+document.getElementById('B-tier').onchange=function(e){state.tier=e.target.value;render();review2();};
+function resched(ref){var b=books();var r=b.filter(function(x){return x.ref===ref;})[0];var base=r.date||new Date().toDateString();var nd=new Date(new Date(base).getTime()+7*864e5).toDateString();r.date=nd;r.st='Rescheduled';saveB(b);document.getElementById('B-done').innerHTML='<div class="alert-ok">Moved to '+nd+' (simulation).</div>';render();}
+function review2(){document.getElementById('B-sum').textContent='TIER  '+state.tier+' (example)\nEligible: '+(state.tier==='Open'?'open classes':state.tier==='Group'?'open + group classes':'everything incl. coaching perks')+'\nPick a class on the right — conflicts, capacity and eligibility enforced.';}
+document.getElementById('B-reset').onclick=function(){saveB([]);saveW([]);render();review2();document.getElementById('B-done').innerHTML='';};
+render();review2();window.__book={state:function(){return state;},books:books,left:left,book:book,cancel:cancel,classes:function(){return CL;}};}
+)();</script></main><footer class="site"><div class="wrap"><span>OUTPUT Athletics · fictional demonstration. All athletes, coaches, classes and numbers are invented — never real people, bookings or outcomes.</span><nav aria-label="All pages"><a href="/examples/fitness/philosophy/">philosophy</a> <a href="/examples/fitness/programs/">programs</a> <a href="/examples/fitness/strength/">strength</a> <a href="/examples/fitness/functional/">functional</a> <a href="/examples/fitness/group/">group</a> <a href="/examples/fitness/conditioning/">conditioning</a> <a href="/examples/fitness/cycling/">cycling</a> <a href="/examples/fitness/mobility/">mobility</a> <a href="/examples/fitness/beginners/">beginners</a> <a href="/examples/fitness/coaching/">coaching</a> <a href="/examples/fitness/smallgroup/">smallgroup</a> <a href="/examples/fitness/facility/">facility</a> <a href="/examples/fitness/equipment/">equipment</a> <a href="/examples/fitness/trainers/">trainers</a> <a href="/examples/fitness/lab/">lab</a> <a href="/examples/fitness/discovery/">discovery</a> <a href="/examples/fitness/schedule/">schedule</a> <a href="/examples/fitness/booking/">booking</a> <a href="/examples/fitness/membership/">membership</a> <a href="/examples/fitness/portal/">portal</a> <a href="/examples/fitness/resources/">resources</a> <a href="/examples/fitness/desk/">desk</a> <a href="/examples/fitness/calculator/">calculator</a> <a href="/examples/fitness/about/">about</a> <a href="/examples/fitness/faq/">faq</a> <a href="/examples/fitness/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

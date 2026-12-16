@@ -141,8 +141,10 @@
   {
    "n": 18,
    "slug": "fitness",
-   "brand": "Form Athletics",
-   "status": "queued"
+   "brand": "OUTPUT Athletics",
+   "status": "built-pending-acceptance",
+   "branch": "omega-x-18-kinetic-fitness",
+   "concept": "A-performance-system-provisional"
   },
   {
    "n": 19,

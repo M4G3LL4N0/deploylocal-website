@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="One documented pricing model: base, rooms, additions, frequency — bedrooms never double-counted, fees labeled.">
+<meta name="theme-color" content="#101114">
+<title>Service price estimator | OUTPUT Athletics — fictional athletics club</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/fitness/estimator/">
+<link rel="icon" href="/examples/fitness/favicon.svg">
+<link rel="stylesheet" href="/examples/fitness/assets/output.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Service price estimator — OUTPUT Athletics (fictional)">
+<meta property="og:description" content="One documented pricing model: base, rooms, additions, frequency — bedrooms never double-counted, fees labeled."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="tick"><b>rep N°18 — fictional club</b> · no real classes, coaches, bookings or memberships</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/fitness/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 30 L20 6 L26 6 L12 30 Z" fill="#c6f02e"/><path d="M16 30 L30 6 L34 6 L20 30 Z" fill="#f4f3ec"/></svg><span><span class="wm">out<em>put</em></span><small>athletics · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/fitness/programs/">Train</a><a href="/examples/fitness/schedule/">Schedule</a><a href="/examples/fitness/trainers/">Coaches</a><a href="/examples/fitness/resources/">Fuel</a><a class="cta" href="/examples/fitness/booking/">Book a class</a></nav></div></header><main id="main"><section class="block"><div class="wrap"><p class="kick">Signature · honest numbers</p><h1>Price the <em>visit.</em></h1>
+<p class="lede">Every line visible, every assumption stated. Estimates — never quotes, never promises.</p></div></section>
+<section class="block"><div class="wrap"><div class="grid2">
+<form class="sim" id="estForm" onsubmit="return false"><fieldset><legend>Home</legend>
+<label class="fl">Property<select id="E-type"><option>Apartment</option><option>House</option><option>Townhome</option><option>Studio</option></select></label>
+<label class="fl">Bedrooms (in base)<input type="number" id="E-beds" value="2" min="0" max="8"></label>
+<label class="fl">Bathrooms (in base)<input type="number" id="E-baths" value="2" min="0" max="8"></label>
+<label class="fl">Extra rooms beyond base<input type="number" id="E-extra" value="0" min="0" max="8"></label></fieldset>
+<fieldset><legend>Service</legend>
+<label class="fl">Level<select id="E-level"><option value="1">Standard</option><option value="1.5">Deep (×1.5)</option><option value="1.8">Move-in/out (×1.8)</option></select></label>
+<label class="fl">Frequency<select id="E-freq"><option value="1">One-time</option><option value="0.85">Weekly (−15%)</option><option value="0.9">Every 2 weeks (−10%)</option><option value="0.95">Every 4 weeks (−5%)</option></select></label></fieldset>
+<fieldset><legend>Additions (each)</legend><label style="font-size:13px"><input type="checkbox" value="35"> Inside oven +$35</label><label style="font-size:13px"><input type="checkbox" value="30"> Inside fridge +$30</label><label style="font-size:13px"><input type="checkbox" value="25"> Laundry +$25</label><label style="font-size:13px"><input type="checkbox" value="40"> Interior windows +$40</label>
+<label class="fl">Example fees %<input type="number" id="E-fee" value="0" min="0" max="30"></label></fieldset></form>
+<div><div class="data" id="E-out" aria-live="polite" style="min-height:280px"></div>
+<p class="cap">Base covers 2 bed + 2 bath; extra rooms itemized. Model: base $109 by property, $18/room, level multiplier, frequency factor.</p></div></div></div></section>
+<script>(function(){var BASEP={Studio:89,Apartment:109,House:149,Townhome:139};
+function n(id){return parseFloat(document.getElementById(id).value)||0;}
+function calc(){var base=BASEP[document.getElementById('E-type').value]||109;
+var rooms=Math.max(0,(n('E-beds')-2))+Math.max(0,(n('E-baths')-2))+n('E-extra');
+var roomCharge=rooms*18,lvl=parseFloat(document.getElementById('E-level').value)||1,fq=parseFloat(document.getElementById('E-freq').value)||1;
+var adds=0;document.querySelectorAll('#estForm input[type=checkbox]:checked').forEach(function(c){adds+=+c.value;});
+var sub=(base+roomCharge)*lvl+adds,dur=Math.round(90+rooms*20+(lvl-1)*60+adds*0.5);
+var fee=sub*n('E-fee')/100,tot=sub+fee;
+var freq=document.getElementById('E-freq').selectedOptions[0].text;
+var o='BASE  $'+base+' ('+document.getElementById('E-type').value+', incl. 2 bed + 2 bath)'
++'\nEXTRA ROOMS  '+rooms+' × $18 = $'+roomCharge+' (only beyond base — never double-counted)'
++'\nLEVEL ×'+lvl+' · FREQUENCY '+freq
++'\nADDITIONS  $'+adds+'\nFEES (example)  $'+Math.round(fee)
++'\nVISIT TOTAL  $'+Math.round(tot)+' · ~'+dur+' min (illustrative)'
++'\nMONTHLY ('+freq+')  $'+Math.round(tot*(fq<1?(fq===0.85?4.33:fq===0.9?2.17:1.08):1));
+document.getElementById('E-out').textContent=o;return{tot:tot,dur:dur};}
+['E-type','E-beds','E-baths','E-extra','E-level','E-freq','E-fee'].forEach(function(id){document.getElementById(id).addEventListener('change',calc);document.getElementById(id).addEventListener('input',calc);});
+document.querySelectorAll('#estForm input[type=checkbox]').forEach(function(c){c.addEventListener('change',calc);});
+calc();window.__est=calc;})();</script></main><footer class="site"><div class="wrap"><span>OUTPUT Athletics · fictional demonstration. All athletes, coaches, classes and numbers are invented — never real people, bookings or outcomes.</span><nav aria-label="All pages"><a href="/examples/fitness/philosophy/">philosophy</a> <a href="/examples/fitness/programs/">programs</a> <a href="/examples/fitness/strength/">strength</a> <a href="/examples/fitness/functional/">functional</a> <a href="/examples/fitness/group/">group</a> <a href="/examples/fitness/conditioning/">conditioning</a> <a href="/examples/fitness/cycling/">cycling</a> <a href="/examples/fitness/mobility/">mobility</a> <a href="/examples/fitness/beginners/">beginners</a> <a href="/examples/fitness/coaching/">coaching</a> <a href="/examples/fitness/smallgroup/">smallgroup</a> <a href="/examples/fitness/facility/">facility</a> <a href="/examples/fitness/equipment/">equipment</a> <a href="/examples/fitness/trainers/">trainers</a> <a href="/examples/fitness/lab/">lab</a> <a href="/examples/fitness/discovery/">discovery</a> <a href="/examples/fitness/schedule/">schedule</a> <a href="/examples/fitness/booking/">booking</a> <a href="/examples/fitness/membership/">membership</a> <a href="/examples/fitness/portal/">portal</a> <a href="/examples/fitness/resources/">resources</a> <a href="/examples/fitness/desk/">desk</a> <a href="/examples/fitness/calculator/">calculator</a> <a href="/examples/fitness/about/">about</a> <a href="/examples/fitness/faq/">faq</a> <a href="/examples/fitness/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

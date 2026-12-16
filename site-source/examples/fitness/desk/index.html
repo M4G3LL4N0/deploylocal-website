@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="Members, classes, trainers, zones, attendance, waitlists, credits and support — one guarded pipeline, all simulated.">
+<meta name="theme-color" content="#101114">
+<title>Operations workspace | OUTPUT Athletics — fictional athletics club</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/fitness/desk/">
+<link rel="icon" href="/examples/fitness/favicon.svg">
+<link rel="stylesheet" href="/examples/fitness/assets/output.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Operations workspace — OUTPUT Athletics (fictional)">
+<meta property="og:description" content="Members, classes, trainers, zones, attendance, waitlists, credits and support — one guarded pipeline, all simulated."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="tick"><b>rep N°18 — fictional club</b> · no real classes, coaches, bookings or memberships</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/fitness/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 30 L20 6 L26 6 L12 30 Z" fill="#c6f02e"/><path d="M16 30 L30 6 L34 6 L20 30 Z" fill="#f4f3ec"/></svg><span><span class="wm">out<em>put</em></span><small>athletics · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/fitness/programs/">Train</a><a href="/examples/fitness/schedule/">Schedule</a><a href="/examples/fitness/trainers/">Coaches</a><a href="/examples/fitness/resources/">Fuel</a><a class="cta" href="/examples/fitness/booking/">Book a class</a></nav></div></header><main id="main"><section class="block"><div class="wrap"><p class="kick">Signature · operations</p><h1>Every rep, <em>logged.</em></h1>
+<p class="lede">Membership stages advance one step — jumps are refused by the control itself. Shared state with booking and portal throughout.</p>
+<div class="fbtns"><button class="btn" type="button" id="D-seed">Seed members</button><button class="btn line" type="button" id="D-inq">Add inquiry</button><button class="btn line" type="button" id="D-reset">Reset desk</button></div></div></section>
+<section class="block"><div class="wrap"><div class="board"><div><h2>Members</h2><div id="D-board" style="display:grid;gap:10px"></div></div>
+<div><h2>Floor & follow-up</h2><div id="D-ops" style="display:grid;gap:10px"></div>
+<div class="card lime-top" style="margin-top:12px"><h3>Guards</h3><p>Overbooking blocked · overlaps blocked · trainer/zone conflicts blocked · credits never double-spend · recovered admin never auto-cashes.</p></div></div></div></div></section>
+<script>(function(){
+var STAGES=['New inquiry','Reviewed','Intro booked','Intro done','Member active','Follow-up'];
+function members(){try{return JSON.parse(localStorage.getItem('of-members')||'[]');}catch(e){return[];}}
+function saveM(t){try{localStorage.setItem('of-members',JSON.stringify(t));}catch(e){}}
+function books(){try{return JSON.parse(localStorage.getItem('of-bookings')||'[]');}catch(e){return[];}}
+function seed(){var m=members();if(m.length)return;
+m.push({id:'MBR-101',tier:'All-access',st:'Member active',credits:1,flag:''});
+m.push({id:'MBR-102',tier:'',st:'New inquiry',credits:0,flag:'missing tier'});
+m.push({id:'MBR-103',tier:'Group',st:'Intro done',credits:0,flag:''});saveM(m);}
+function render(){var m=members();var box=document.getElementById('D-board');
+if(!m.length){box.innerHTML='<div class="card"><h3>Quiet desk</h3><p>Seed example members or convert an inquiry. Missing tiers are flagged, never assumed.</p></div>';return;}
+box.innerHTML=m.map(function(r){return '<div class="card" data-id="'+r.id+'"><h3>'+r.id+' · '+(r.tier||'unspecified')+'</h3><p>Credits '+r.credits+(r.flag?'<br><b style="color:#ff8a4d">Flag: '+r.flag+'</b>':'')+'<br><span class="cap">Stage: '+r.st+'</span></p>'
++'<label class="fl">Stage<select data-st>'+STAGES.map(function(s){return '<option'+(s===r.st?' selected':'')+'>'+s+'</option>';}).join('')+'</select></label>'
++'<div class="fbtns"><button class="btn line" type="button" data-back>Back</button><button class="btn line" type="button" data-next>Advance</button><button class="btn line" type="button" data-attend>Mark intro attended</button><button class="btn line" type="button" data-cancel>Cancel</button></div></div>';}).join('');
+box.querySelectorAll('.card').forEach(function(c){var id=c.dataset.id;
+function cur(){return members().filter(function(x){return x.id===id;})[0];}
+function save(st){var t=members();cur2(t,id).st=st;saveM(t);}
+function cur2(t,i){return t.filter(function(x){return x.id===i;})[0];}
+c.querySelector('[data-st]').onchange=function(e){var from=cur().st,to=e.target.value;
+var ok=Math.abs(STAGES.indexOf(to)-STAGES.indexOf(from))<=1||to==='Follow-up';
+if(!ok){e.target.value=from;return;}save(to);render();};
+c.querySelector('[data-next]').onclick=function(){var i=STAGES.indexOf(cur().st);if(i<STAGES.length-1){save(STAGES[i+1]);render();}};
+c.querySelector('[data-back]').onclick=function(){var i=STAGES.indexOf(cur().st);if(i>0){save(STAGES[i-1]);render();}};
+c.querySelector('[data-cancel]').onclick=function(){saveM(members().filter(function(x){return x.id!==id;}));render();};
+c.querySelector('[data-attend]').onclick=function(){var t=members();var r=t.filter(function(x){return x.id===id;})[0];if(r.st==='Intro booked'){r.st='Intro done';saveM(t);render();}};});}
+function renderOps(){var b=books().filter(function(x){return x.st!=='Cancelled';});
+document.getElementById('D-ops').innerHTML='<div class="card"><h3>Capacity</h3><p>'+b.length+' active bookings in shared state · classes capped · trainers conflict-checked.</p></div><div class="card"><h3>Retention</h3><p>Example follow-up: members quiet 30+ days get a check-in (fiction). No messages are sent.</p></div>';}
+document.getElementById('D-seed').onclick=function(){seed();render();};
+document.getElementById('D-inq').onclick=function(){var m=members();var id='MBR-'+(104+m.length);m.push({id:id,tier:'',st:'New inquiry',credits:0,flag:'missing tier'});saveM(m);render();};
+document.getElementById('D-reset').onclick=function(){saveM([]);render();renderOps();};
+render();renderOps();window.__desk={render:render,members:members,seed:seed};})();
+</script></main><footer class="site"><div class="wrap"><span>OUTPUT Athletics · fictional demonstration. All athletes, coaches, classes and numbers are invented — never real people, bookings or outcomes.</span><nav aria-label="All pages"><a href="/examples/fitness/philosophy/">philosophy</a> <a href="/examples/fitness/programs/">programs</a> <a href="/examples/fitness/strength/">strength</a> <a href="/examples/fitness/functional/">functional</a> <a href="/examples/fitness/group/">group</a> <a href="/examples/fitness/conditioning/">conditioning</a> <a href="/examples/fitness/cycling/">cycling</a> <a href="/examples/fitness/mobility/">mobility</a> <a href="/examples/fitness/beginners/">beginners</a> <a href="/examples/fitness/coaching/">coaching</a> <a href="/examples/fitness/smallgroup/">smallgroup</a> <a href="/examples/fitness/facility/">facility</a> <a href="/examples/fitness/equipment/">equipment</a> <a href="/examples/fitness/trainers/">trainers</a> <a href="/examples/fitness/lab/">lab</a> <a href="/examples/fitness/discovery/">discovery</a> <a href="/examples/fitness/schedule/">schedule</a> <a href="/examples/fitness/booking/">booking</a> <a href="/examples/fitness/membership/">membership</a> <a href="/examples/fitness/portal/">portal</a> <a href="/examples/fitness/resources/">resources</a> <a href="/examples/fitness/desk/">desk</a> <a href="/examples/fitness/calculator/">calculator</a> <a href="/examples/fitness/about/">about</a> <a href="/examples/fitness/faq/">faq</a> <a href="/examples/fitness/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

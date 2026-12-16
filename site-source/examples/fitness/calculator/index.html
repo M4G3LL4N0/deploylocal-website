@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="Inquiries to retained members to collected cash — with class caps, trainer hours, churn and honest margins.">
+<meta name="theme-color" content="#101114">
+<title>Business-value calculator | OUTPUT Athletics — fictional athletics club</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/fitness/calculator/">
+<link rel="icon" href="/examples/fitness/favicon.svg">
+<link rel="stylesheet" href="/examples/fitness/assets/output.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Business-value calculator — OUTPUT Athletics (fictional)">
+<meta property="og:description" content="Inquiries to retained members to collected cash — with class caps, trainer hours, churn and honest margins."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="tick"><b>rep N°18 — fictional club</b> · no real classes, coaches, bookings or memberships</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/fitness/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 30 L20 6 L26 6 L12 30 Z" fill="#c6f02e"/><path d="M16 30 L30 6 L34 6 L20 30 Z" fill="#f4f3ec"/></svg><span><span class="wm">out<em>put</em></span><small>athletics · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/fitness/programs/">Train</a><a href="/examples/fitness/schedule/">Schedule</a><a href="/examples/fitness/trainers/">Coaches</a><a href="/examples/fitness/resources/">Fuel</a><a class="cta" href="/examples/fitness/booking/">Book a class</a></nav></div></header><main id="main"><section class="block"><div class="wrap"><p class="kick">Signature · honest economics</p><h1>Count members, <em>not clicks.</em></h1>
+<p class="lede">Attended intros become members; members churn; classes cap; trainers run out of hours. Every step stated, every step tested.</p></div></section>
+<section class="block"><div class="wrap"><div class="grid2">
+<form class="sim" id="calcForm" onsubmit="return false"><fieldset><legend>Demand</legend>
+<label class="fl">Additional qualified inquiries / month<input type="number" id="C-inq" value="60" min="0"></label>
+<label class="fl">Inquiry → intro %<input type="number" id="C-c1" value="40" min="0" max="100"></label>
+<label class="fl">Intro attendance %<input type="number" id="C-att" value="85" min="0" max="100"></label>
+<label class="fl">Attendance → membership %<input type="number" id="C-au" value="45" min="0" max="100"></label></fieldset>
+<fieldset><legend>Membership</legend>
+<label class="fl">Avg monthly fee $<input type="number" id="C-fee" value="149" min="0"></label>
+<label class="fl">Contribution margin %<input type="number" id="C-mar" value="60" min="0" max="100"></label>
+<label class="fl">Monthly retention %<input type="number" id="C-ret" value="93" min="0" max="100"></label>
+<label class="fl">Current members<input type="number" id="C-cur" value="220" min="0"></label>
+<label class="fl">Max members (capacity)<input type="number" id="C-max" value="400" min="0"></label></fieldset>
+<fieldset><legend>Classes & coaching</legend>
+<label class="fl">Extra class demand / month<input type="number" id="C-cd" value="120" min="0"></label>
+<label class="fl">Class capacity / month<input type="number" id="C-cc" value="200" min="0"></label>
+<label class="fl">Available PT hours / month<input type="number" id="C-ph" value="60" min="0"></label>
+<label class="fl">PT session price $<input type="number" id="C-pp" value="90" min="0"></label>
+<label class="fl">PT margin %<input type="number" id="C-pm" value="65" min="0" max="100"></label></fieldset>
+<fieldset><legend>Costs</legend>
+<label class="fl">Admin hours recovered / month<input type="number" id="C-adm" value="14" min="0"></label>
+<label class="fl">Avoidable expenses $/mo<input type="number" id="C-av" value="220" min="0"></label>
+<label class="fl">Setup investment $<input type="number" id="C-setup" value="5000" min="0"></label>
+<label class="fl">Monthly service cost $<input type="number" id="C-mo" value="380" min="0"></label></fieldset></form>
+<div><div class="data" id="C-out" aria-live="polite" style="min-height:360px"></div>
+<p class="cap">Booked ≠ invoiced ≠ collected. Class visits inside memberships earn no extra revenue. Coaching capped by trainer hours. Illustrative — never a guarantee.</p></div></div></div></section>
+<script>(function(){function n(id){return parseFloat(document.getElementById(id).value)||0;}
+function money(x){return (x<0?'−':'')+'$'+Math.round(Math.abs(x)).toLocaleString('en-US');}
+function calc(){var intro=n('C-inq')*n('C-c1')/100*n('C-att')/100,newM=intro*n('C-au')/100;
+var room=Math.max(0,n('C-max')-n('C-cur')),addM=Math.min(newM,room);
+var churn=n('C-ret')/100,steady=addM/(Math.max(0.001,1-churn));
+var mrr=steady*n('C-fee'),runRate=mrr*12;
+var firstYr=0;for(var mch=1;mch<=12;mch++){firstYr+=addM*Math.pow(churn,mch-1)*n('C-fee');}
+var classUse=Math.min(n('C-cd'),n('C-cc'));
+var ptH=Math.min(n('C-ph'),addM*2),ptRev=ptH*n('C-pp'),ptC=ptRev*n('C-pm')/100;
+var contrib=mrr*n('C-mar')/100+ptC;
+var benefit=contrib+n('C-av')-n('C-mo');
+var pay=benefit>0?n('C-setup')/benefit:Infinity;
+var o='ATTENDED INTROS  '+intro.toFixed(1)+' / mo → NEW MEMBERS '+newM.toFixed(1)+' → ADDED (capped) '+addM.toFixed(1)
++'\nSTEADY COHORT  '+steady.toFixed(1)+' (retention '+n('C-ret')+'% applied monthly)'
++'\nMRR  '+money(mrr)+' · RUN RATE  '+money(runRate)+' / yr'
++'\nFIRST-YEAR COHORT  '+money(firstYr)+' (churned month by month)'
++'\nCLASSES  demand '+n('C-cd')+' vs cap '+n('C-cc')+' → served '+classUse+' (included in fees — no extra revenue)'
++'\nCOACHING  '+ptH.toFixed(1)+' hrs × $'+n('C-pp')+' → '+money(ptRev)+' → '+money(ptC)+' (trainer-hour capped)'
++'\nMONTHLY BENEFIT  '+money(benefit)+' / mo  (after '+money(n('C-mo'))+' service)'
++'\nPAYBACK  '+(isFinite(pay)?pay.toFixed(1)+' months':'— no positive benefit')+'\nADMIN TIME  '+n('C-adm')+' h/mo recovered (hours, not cash)';
+document.getElementById('C-out').textContent=o;return{intro:intro,newM:newM,addM:addM,steady:steady,benefit:benefit,pay:pay,firstYr:firstYr};}
+['C-inq','C-c1','C-att','C-au','C-fee','C-mar','C-ret','C-cur','C-max','C-cd','C-cc','C-ph','C-pp','C-pm','C-adm','C-av','C-setup','C-mo'].forEach(function(id){document.getElementById(id).addEventListener('input',calc);});
+calc();window.__busCalc=calc;})();</script></main><footer class="site"><div class="wrap"><span>OUTPUT Athletics · fictional demonstration. All athletes, coaches, classes and numbers are invented — never real people, bookings or outcomes.</span><nav aria-label="All pages"><a href="/examples/fitness/philosophy/">philosophy</a> <a href="/examples/fitness/programs/">programs</a> <a href="/examples/fitness/strength/">strength</a> <a href="/examples/fitness/functional/">functional</a> <a href="/examples/fitness/group/">group</a> <a href="/examples/fitness/conditioning/">conditioning</a> <a href="/examples/fitness/cycling/">cycling</a> <a href="/examples/fitness/mobility/">mobility</a> <a href="/examples/fitness/beginners/">beginners</a> <a href="/examples/fitness/coaching/">coaching</a> <a href="/examples/fitness/smallgroup/">smallgroup</a> <a href="/examples/fitness/facility/">facility</a> <a href="/examples/fitness/equipment/">equipment</a> <a href="/examples/fitness/trainers/">trainers</a> <a href="/examples/fitness/lab/">lab</a> <a href="/examples/fitness/discovery/">discovery</a> <a href="/examples/fitness/schedule/">schedule</a> <a href="/examples/fitness/booking/">booking</a> <a href="/examples/fitness/membership/">membership</a> <a href="/examples/fitness/portal/">portal</a> <a href="/examples/fitness/resources/">resources</a> <a href="/examples/fitness/desk/">desk</a> <a href="/examples/fitness/calculator/">calculator</a> <a href="/examples/fitness/about/">about</a> <a href="/examples/fitness/faq/">faq</a> <a href="/examples/fitness/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

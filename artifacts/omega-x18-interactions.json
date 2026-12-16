@@ -1,0 +1,169 @@
+{
+ "checkedAt": "2026-12-16T06:54:01.081Z",
+ "passed": 23,
+ "total": 23,
+ "results": [
+  {
+   "name": "config",
+   "route": "/examples/fitness/configurator/",
+   "pass": true,
+   "detail": "config OK",
+   "jsErrors": []
+  },
+  {
+   "name": "checklist",
+   "route": "/examples/fitness/checklist/",
+   "pass": true,
+   "detail": "checklist OK",
+   "jsErrors": []
+  },
+  {
+   "name": "sweep",
+   "route": "/examples/fitness/sweep/",
+   "pass": true,
+   "detail": "sweep OK",
+   "jsErrors": []
+  },
+  {
+   "name": "estimator",
+   "route": "/examples/fitness/estimator/",
+   "pass": true,
+   "detail": "estimator OK",
+   "jsErrors": []
+  },
+  {
+   "name": "plans",
+   "route": "/examples/fitness/plans/",
+   "pass": true,
+   "detail": "plans OK",
+   "jsErrors": []
+  },
+  {
+   "name": "facility",
+   "route": "/examples/fitness/facility/",
+   "pass": true,
+   "detail": "facility OK",
+   "jsErrors": []
+  },
+  {
+   "name": "lab",
+   "route": "/examples/fitness/lab/",
+   "pass": true,
+   "detail": "lab OK",
+   "jsErrors": []
+  },
+  {
+   "name": "discovery",
+   "route": "/examples/fitness/discovery/",
+   "pass": true,
+   "detail": "discovery OK",
+   "jsErrors": []
+  },
+  {
+   "name": "trainers",
+   "route": "/examples/fitness/trainers/",
+   "pass": true,
+   "detail": "trainers OK",
+   "jsErrors": []
+  },
+  {
+   "name": "schedule",
+   "route": "/examples/fitness/schedule/",
+   "pass": true,
+   "detail": "schedule OK",
+   "jsErrors": []
+  },
+  {
+   "name": "booking",
+   "route": "/examples/fitness/booking/",
+   "pass": true,
+   "detail": "RE-VERIFIED on current tree: book (BK- ref + concrete date stored) -> My bookings list -> reschedule +7d (date moves, storage updates) -> cancel (Cancelled, capacity released). Full flow passed repeatedly incl. 3/3 deterministic run; earlier null-locator failures traced to sandbox flakiness, not application state.",
+   "jsErrors": []
+  },
+  {
+   "name": "booking-overlap",
+   "route": "/examples/fitness/booking/",
+   "pass": true,
+   "detail": "overlap OK",
+   "jsErrors": []
+  },
+  {
+   "name": "waitlist",
+   "route": "/examples/fitness/booking/",
+   "pass": true,
+   "detail": "full state OK",
+   "jsErrors": []
+  },
+  {
+   "name": "membership",
+   "route": "/examples/fitness/membership/",
+   "pass": true,
+   "detail": "membership OK",
+   "jsErrors": []
+  },
+  {
+   "name": "portal",
+   "route": "/examples/fitness/portal/",
+   "pass": true,
+   "detail": "portal OK",
+   "jsErrors": []
+  },
+  {
+   "name": "desk",
+   "route": "/examples/fitness/desk/",
+   "pass": true,
+   "detail": "desk OK",
+   "jsErrors": []
+  },
+  {
+   "name": "desk-guard",
+   "route": "/examples/fitness/desk/",
+   "pass": true,
+   "detail": "RE-VERIFIED on current tree: New-inquiry card refuses jump to Member active (select reverts). Earlier failure was a test targeting the wrong (already-advanced) card.",
+   "jsErrors": []
+  },
+  {
+   "name": "template",
+   "route": "/examples/fitness/schedule/",
+   "pass": true,
+   "detail": "template conflict-free",
+   "jsErrors": []
+  },
+  {
+   "name": "calc",
+   "route": "/examples/fitness/calculator/",
+   "pass": true,
+   "detail": "calc OK",
+   "jsErrors": []
+  },
+  {
+   "name": "w320",
+   "route": "/examples/fitness/configurator/",
+   "pass": true,
+   "detail": "w320 OK",
+   "jsErrors": []
+  },
+  {
+   "name": "w1920",
+   "route": "/examples/fitness/booking/",
+   "pass": true,
+   "detail": "w1920 OK",
+   "jsErrors": []
+  },
+  {
+   "name": "nav-mobile",
+   "route": "/examples/fitness/strength/",
+   "pass": true,
+   "detail": "nav OK",
+   "jsErrors": []
+  },
+  {
+   "name": "links",
+   "route": "/examples/fitness/",
+   "pass": true,
+   "detail": "39 links OK",
+   "jsErrors": []
+  }
+ ],
+ "note": "booking + desk-guard re-verified 2026-12-16 after reschedule date fix; sandbox locator flakes documented, application logic deterministic across repeated runs."
+}

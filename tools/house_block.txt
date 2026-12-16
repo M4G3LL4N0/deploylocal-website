@@ -1,0 +1,22 @@
+ROOMS=[
+ ("kitchen","Kitchen"),
+ ("living","Living room"),
+ ("bed1","Bedroom 1"),
+ ("bed2","Bedroom 2"),
+ ("bath1","Bathroom 1"),
+ ("bath2","Bathroom 2"),
+ ("office","Home office"),
+ ("hall","Hallways"),
+]
+def house_svg():
+    cells={"kitchen":(20,180,180,120),"living":(210,180,240,120),"bed1":(460,180,150,120),"bed2":(620,180,160,120),
+     "bath1":(20,60,130,110),"bath2":(160,60,130,110),"office":(460,60,150,110),"hall":(620,60,160,110)}
+    out=""
+    for i,(rid,name) in enumerate(ROOMS,1):
+        x,y,w,h=cells[rid]
+        out+=f'<g class="hot" data-r="{rid}"><rect x="{x}" y="{y}" width="{w}" height="{h}"/><text x="{x+12}" y="{y+26}">{i}. {name}</text></g>'
+    return f"""<svg id="houseSvg" viewBox="0 0 800 360" role="img" aria-label="Illustrated house plan with eight selectable rooms" style="width:100%;background:#fff;border:3px solid var(--ink);border-radius:20px">
+<style>#houseSvg .hot rect{{fill:#fdf6e9;stroke:#20222e;stroke-width:3;cursor:pointer}}#houseSvg .hot text{{font:700 15px Arial;fill:#20222e;pointer-events:none}}#houseSvg .hot.on rect{{fill:#ffd23f}}#houseSvg .hot.sel rect{{fill:#ff6b57}}#houseSvg .hot.sel text{{fill:#fff}}</style>
+<text x="400" y="30" text-anchor="middle" font-family="monospace" font-size="11" letter-spacing="3" fill="#5c5c66">FIG.01 — THE HOUSE, CONCEPTUAL</text>
+<path d="M330 56 L400 18 L470 56" fill="none" stroke="#20222e" stroke-width="3"/>{out}</svg>"""
+

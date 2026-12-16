@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="Tasks per room, two service levels, optional additions, progress states and a summary that imports into booking.">
+<meta name="theme-color" content="#101114">
+<title>Room-by-room checklist | OUTPUT Athletics — fictional athletics club</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/fitness/checklist/">
+<link rel="icon" href="/examples/fitness/favicon.svg">
+<link rel="stylesheet" href="/examples/fitness/assets/output.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Room-by-room checklist — OUTPUT Athletics (fictional)">
+<meta property="og:description" content="Tasks per room, two service levels, optional additions, progress states and a summary that imports into booking."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="tick"><b>rep N°18 — fictional club</b> · no real classes, coaches, bookings or memberships</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/fitness/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 30 L20 6 L26 6 L12 30 Z" fill="#c6f02e"/><path d="M16 30 L30 6 L34 6 L20 30 Z" fill="#f4f3ec"/></svg><span><span class="wm">out<em>put</em></span><small>athletics · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/fitness/programs/">Train</a><a href="/examples/fitness/schedule/">Schedule</a><a href="/examples/fitness/trainers/">Coaches</a><a href="/examples/fitness/resources/">Fuel</a><a class="cta" href="/examples/fitness/booking/">Book a class</a></nav></div></header><main id="main"><section class="block"><div class="wrap"><p class="kick">Signature · the checklist</p><h1>Every room, <em>itemized.</em></h1>
+<p class="lede">Standard versus deep, task by task. Check things off, watch progress, import the result into booking. Illustrative scopes — no disinfection promises, no chemical guidance.</p>
+<div class="pills" id="L-level" role="group" aria-label="Service level"><button data-l="std" aria-pressed="true">Standard</button><button data-l="deep" aria-pressed="false">Deep</button></div></div></section>
+<section class="block"><div class="wrap"><div class="grid2"><div id="L-rooms" style="display:grid;gap:10px"></div>
+<div><form class="sim" onsubmit="return false"><fieldset><legend>Progress</legend>
+<div class="data" id="L-out" aria-live="polite">Nothing checked yet.</div>
+<div class="fbtns"><button class="btn coral" type="button" id="L-keep">Import into booking</button><button class="btn line" type="button" id="L-reset">Reset</button></div>
+<div id="L-kept" aria-live="polite" style="font-size:13px"></div></fieldset></form></div></div></div></section>
+<script>(function(){
+var TASKS={kitchen:['Surfaces + backsplash','Sink + faucet','Appliance exteriors','Floors','Trash'],living:['Dust all surfaces','Vacuum + mop','Glass + mirrors','Tidy + cushions'],bed1:['Dust','Vacuum','Linens changed','Surfaces'],bath1:['Scrub tub/shower','Toilet + fixtures','Mirrors','Floors + trash'],office:['Dust desk zone','Vacuum','Trash + bins']};
+var DEEP={kitchen:['Cabinet fronts','Grout lines'],living:['Baseboards','Blinds'],bed1:['Under-bed zone','Vents'],bath1:['Grout detail','Fan cover'],office:['Shelves detail','Light switches']};
+var level='std',checked={};
+function render(){var box=document.getElementById('L-rooms');box.innerHTML='';
+Object.keys(TASKS).forEach(function(r){var list=TASKS[r].concat(level==='deep'?(DEEP[r]||[]):[]);
+var fs='<fieldset><legend>'+r+'</legend>'+list.map(function(t){var k=r+':'+t;var on=!!checked[k];
+return '<label style="display:block;font-size:13.5px;font-weight:400;text-transform:none"><input type="checkbox" data-k="'+k+'"'+(on?' checked':'')+'> '+t+'</label>';}).join('')+'</fieldset>';box.innerHTML+=fs;});
+box.querySelectorAll('input').forEach(function(c){c.onchange=function(){checked[c.dataset.k]=c.checked;progress();};});progress();}
+function progress(){var total=document.querySelectorAll('#L-rooms input').length;
+var done=Object.keys(checked).filter(function(k){return checked[k];}).length;
+document.getElementById('L-out').textContent='CHECKED  '+done+' / '+total+'\nLEVEL  '+level+'\n'+(done===total&&total?'Every (illustrative) box ticked. The crew still checks on arrival — in fiction.':'Scope notes travel with the booking when imported.');}
+document.getElementById('L-level').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;level=b.dataset.l;
+document.querySelectorAll('#L-level button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});render();});
+document.getElementById('L-keep').onclick=function(){try{localStorage.setItem('sw-checklist',JSON.stringify({level:level,done:Object.keys(checked).filter(function(k){return checked[k];})}));}catch(e){}document.getElementById('L-kept').textContent='Checklist imported for booking (this browser only).';};
+document.getElementById('L-reset').onclick=function(){checked={};render();document.getElementById('L-kept').textContent='';};
+render();window.__check={progress:progress,counts:function(){return{total:document.querySelectorAll('#L-rooms input').length,done:Object.keys(checked).filter(function(k){return checked[k];}).length};}};})();</script></main><footer class="site"><div class="wrap"><span>OUTPUT Athletics · fictional demonstration. All athletes, coaches, classes and numbers are invented — never real people, bookings or outcomes.</span><nav aria-label="All pages"><a href="/examples/fitness/philosophy/">philosophy</a> <a href="/examples/fitness/programs/">programs</a> <a href="/examples/fitness/strength/">strength</a> <a href="/examples/fitness/functional/">functional</a> <a href="/examples/fitness/group/">group</a> <a href="/examples/fitness/conditioning/">conditioning</a> <a href="/examples/fitness/cycling/">cycling</a> <a href="/examples/fitness/mobility/">mobility</a> <a href="/examples/fitness/beginners/">beginners</a> <a href="/examples/fitness/coaching/">coaching</a> <a href="/examples/fitness/smallgroup/">smallgroup</a> <a href="/examples/fitness/facility/">facility</a> <a href="/examples/fitness/equipment/">equipment</a> <a href="/examples/fitness/trainers/">trainers</a> <a href="/examples/fitness/lab/">lab</a> <a href="/examples/fitness/discovery/">discovery</a> <a href="/examples/fitness/schedule/">schedule</a> <a href="/examples/fitness/booking/">booking</a> <a href="/examples/fitness/membership/">membership</a> <a href="/examples/fitness/portal/">portal</a> <a href="/examples/fitness/resources/">resources</a> <a href="/examples/fitness/desk/">desk</a> <a href="/examples/fitness/calculator/">calculator</a> <a href="/examples/fitness/about/">about</a> <a href="/examples/fitness/faq/">faq</a> <a href="/examples/fitness/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>
