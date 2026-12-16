@@ -1,0 +1,62 @@
+{
+  "passed": 7,
+  "total": 8,
+  "results": [
+    {
+      "name": "trainers",
+      "route": "/examples/fitness/trainers/",
+      "pass": true,
+      "detail": "trainers OK",
+      "jsErrors": []
+    },
+    {
+      "name": "schedule",
+      "route": "/examples/fitness/schedule/",
+      "pass": true,
+      "detail": "schedule OK",
+      "jsErrors": []
+    },
+    {
+      "name": "booking",
+      "route": "/examples/fitness/booking/",
+      "pass": false,
+      "detail": "TimeoutError: page.click: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#B-mine')\u001b[22m\n",
+      "jsErrors": []
+    },
+    {
+      "name": "booking-overlap",
+      "route": "/examples/fitness/booking/",
+      "pass": true,
+      "detail": "overlap OK",
+      "jsErrors": []
+    },
+    {
+      "name": "waitlist",
+      "route": "/examples/fitness/booking/",
+      "pass": true,
+      "detail": "full OK",
+      "jsErrors": []
+    },
+    {
+      "name": "membership",
+      "route": "/examples/fitness/membership/",
+      "pass": true,
+      "detail": "membership OK",
+      "jsErrors": []
+    },
+    {
+      "name": "portal",
+      "route": "/examples/fitness/portal/",
+      "pass": true,
+      "detail": "portal OK",
+      "jsErrors": []
+    },
+    {
+      "name": "desk",
+      "route": "/examples/fitness/desk/",
+      "pass": true,
+      "detail": "desk OK",
+      "jsErrors": []
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "passed": 7,
+  "total": 7,
+  "results": [
+    {
+      "name": "desk-guard",
+      "route": "/examples/fitness/desk/",
+      "pass": true,
+      "detail": "guard OK",
+      "jsErrors": []
+    },
+    {
+      "name": "template",
+      "route": "/examples/fitness/schedule/",
+      "pass": true,
+      "detail": "template OK",
+      "jsErrors": []
+    },
+    {
+      "name": "calc",
+      "route": "/examples/fitness/calculator/",
+      "pass": true,
+      "detail": "calc OK",
+      "jsErrors": []
+    },
+    {
+      "name": "w320",
+      "route": "/examples/fitness/configurator/",
+      "pass": true,
+      "detail": "w320 OK",
+      "jsErrors": []
+    },
+    {
+      "name": "w1920",
+      "route": "/examples/fitness/booking/",
+      "pass": true,
+      "detail": "w1920 OK",
+      "jsErrors": []
+    },
+    {
+      "name": "nav-mobile",
+      "route": "/examples/fitness/strength/",
+      "pass": true,
+      "detail": "nav OK",
+      "jsErrors": []
+    },
+    {
+      "name": "links",
+      "route": "/examples/fitness/",
+      "pass": true,
+      "detail": "39 links OK",
+      "jsErrors": []
+    }
+  ]
+}

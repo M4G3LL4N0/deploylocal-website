@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="A deterministic weekly template with capacities, waitlists and conflict prevention — fictional inventory, honest mechanics.">
+<meta name="theme-color" content="#101114">
+<title>Class schedule | OUTPUT Athletics — fictional athletics club</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/fitness/schedule/">
+<link rel="icon" href="/examples/fitness/favicon.svg">
+<link rel="stylesheet" href="/examples/fitness/assets/output.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Class schedule — OUTPUT Athletics (fictional)">
+<meta property="og:description" content="A deterministic weekly template with capacities, waitlists and conflict prevention — fictional inventory, honest mechanics."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="tick"><b>rep N°18 — fictional club</b> · no real classes, coaches, bookings or memberships</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/fitness/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 30 L20 6 L26 6 L12 30 Z" fill="#c6f02e"/><path d="M16 30 L30 6 L34 6 L20 30 Z" fill="#f4f3ec"/></svg><span><span class="wm">out<em>put</em></span><small>athletics · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/fitness/programs/">Train</a><a href="/examples/fitness/schedule/">Schedule</a><a href="/examples/fitness/trainers/">Coaches</a><a href="/examples/fitness/resources/">Fuel</a><a class="cta" href="/examples/fitness/booking/">Book a class</a></nav></div></header><main id="main"><section class="block"><div class="wrap"><p class="kick">Signature · the week</p><h1>Capped, <em>always.</em></h1>
+<p class="lede">Every class states trainer, zone, duration, capacity and remaining spaces. Overlaps blocked, waitlists promoted, cancellations released.</p>
+<div class="pills" id="schDay" role="group" aria-label="Day filter"><button data-d="all" aria-pressed="true">All week</button><button data-d="Mon" aria-pressed="false">Mon</button><button data-d="Wed" aria-pressed="false">Wed</button><button data-d="Fri" aria-pressed="false">Fri</button><button data-d="Sat" aria-pressed="false">Sat</button><button data-d="Sun" aria-pressed="false">Sun</button></div></div></section>
+<section class="block"><div class="wrap"><div class="sched" id="schList"></div>
+<p class="cap">Deterministic fictional inventory · remaining spaces computed from local bookings</p>
+<div class="actions"><a class="btn" href="/examples/fitness/booking/">Book from this schedule</a></div></div></section>
+<script>(function(){
+var CL=[{id:"STR-07:00",day:"Mon",t:420,dur:60,cat:"strength",tr:"TRN-01",zone:"Strength Bay",cap:16},{id:"MET-06:30",day:"Mon",t:390,dur:45,cat:"conditioning",tr:"TRN-02",zone:"Engine Room",cap:20},{id:"PWR-18:00",day:"Mon",t:1080,dur:60,cat:"group",tr:"TRN-03",zone:"Class Arena",cap:14},{id:"FLOW-12:15",day:"Mon",t:735,dur:30,cat:"mobility",tr:"TRN-04",zone:"Mobility Loft",cap:18},{id:"RIDE-17:30",day:"Mon",t:1050,dur:45,cat:"cycling",tr:"TRN-05",zone:"Engine Room",cap:24},{id:"STR-07:00",day:"Wed",t:420,dur:60,cat:"strength",tr:"TRN-01",zone:"Strength Bay",cap:16},{id:"PWR-18:00",day:"Wed",t:1080,dur:60,cat:"group",tr:"TRN-03",zone:"Class Arena",cap:14},{id:"RIDE-17:30",day:"Wed",t:1050,dur:45,cat:"cycling",tr:"TRN-05",zone:"Engine Room",cap:24},{id:"MET-06:30",day:"Fri",t:390,dur:45,cat:"conditioning",tr:"TRN-02",zone:"Engine Room",cap:20},{id:"FLOW-12:15",day:"Fri",t:735,dur:30,cat:"mobility",tr:"TRN-04",zone:"Mobility Loft",cap:18},{id:"PWR-09:00",day:"Sat",t:540,dur:60,cat:"group",tr:"TRN-03",zone:"Class Arena",cap:14},{id:"RIDE-10:00",day:"Sun",t:600,dur:45,cat:"cycling",tr:"TRN-05",zone:"Engine Room",cap:24}];;
+function fmt(t){return String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0');}
+function books(){try{return JSON.parse(localStorage.getItem('of-bookings')||'[]');}catch(e){return[];}}
+function render(day){var box=document.getElementById('schList');box.innerHTML='';
+CL.filter(function(c){return day==='all'||c.day===day;}).forEach(function(c){
+var n=books().filter(function(b){return b.classId===c.id&&b.st!=='Cancelled';}).length;
+var left=c.cap-n,full=left<=0;
+var w=books().filter(function(b){return (b.wait||[]).indexOf(c.id)>=0;}).length;
+box.innerHTML+='<div class="sclass'+(full?' full':'')+'"><div><b>'+c.id+' · '+c.cat+'</b><small>'+c.day+' '+fmt(c.t)+' · '+c.dur+' min · '+c.tr+' · '+c.zone+' · eligibility: open+</small></div><div class="spots'+(left<=3&&!full?' low':'')+'">'+(full?'FULL':' '+left+' left')+(w?' · waitlist '+w:'')+'</div></div>';});}
+document.getElementById('schDay').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+document.querySelectorAll('#schDay button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});render(b.dataset.d);});
+render('all');window.__sched={classes:function(){return CL;},books:books,render:render};})();</script></main><footer class="site"><div class="wrap"><span>OUTPUT Athletics · fictional demonstration. All athletes, coaches, classes and numbers are invented — never real people, bookings or outcomes.</span><nav aria-label="All pages"><a href="/examples/fitness/philosophy/">philosophy</a> <a href="/examples/fitness/programs/">programs</a> <a href="/examples/fitness/strength/">strength</a> <a href="/examples/fitness/functional/">functional</a> <a href="/examples/fitness/group/">group</a> <a href="/examples/fitness/conditioning/">conditioning</a> <a href="/examples/fitness/cycling/">cycling</a> <a href="/examples/fitness/mobility/">mobility</a> <a href="/examples/fitness/beginners/">beginners</a> <a href="/examples/fitness/coaching/">coaching</a> <a href="/examples/fitness/smallgroup/">smallgroup</a> <a href="/examples/fitness/facility/">facility</a> <a href="/examples/fitness/equipment/">equipment</a> <a href="/examples/fitness/trainers/">trainers</a> <a href="/examples/fitness/lab/">lab</a> <a href="/examples/fitness/discovery/">discovery</a> <a href="/examples/fitness/schedule/">schedule</a> <a href="/examples/fitness/booking/">booking</a> <a href="/examples/fitness/membership/">membership</a> <a href="/examples/fitness/portal/">portal</a> <a href="/examples/fitness/resources/">resources</a> <a href="/examples/fitness/desk/">desk</a> <a href="/examples/fitness/calculator/">calculator</a> <a href="/examples/fitness/about/">about</a> <a href="/examples/fitness/faq/">faq</a> <a href="/examples/fitness/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

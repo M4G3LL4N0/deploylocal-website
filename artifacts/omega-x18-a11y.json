@@ -1,0 +1,177 @@
+{
+  "checkedAt": "2026-12-16T07:14:44.093Z",
+  "routes": 34,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/fitness/philosophy/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/fitness/programs/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/fitness/strength/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/fitness/functional/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/fitness/group/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/fitness/conditioning/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/fitness/cycling/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/fitness/mobility/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/fitness/beginners/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/fitness/coaching/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/fitness/smallgroup/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/fitness/facility/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/fitness/equipment/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/fitness/trainers/",
+      "violations": [],
+      "links": 45
+    },
+    {
+      "route": "/examples/fitness/resources/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/fitness/about/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/fitness/faq/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/fitness/contact/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/fitness/",
+      "violations": [],
+      "links": 40
+    },
+    {
+      "route": "/examples/fitness/lab/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/fitness/discovery/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/fitness/configurator/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/fitness/checklist/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/fitness/sweep/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/fitness/estimator/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/fitness/plans/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/fitness/schedule/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/fitness/booking/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/fitness/membership/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/fitness/portal/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/fitness/desk/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/fitness/calculator/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/fitness/concepts/performance-system.html",
+      "violations": [],
+      "links": 0
+    },
+    {
+      "route": "/examples/fitness/concepts/human-potential.html",
+      "violations": [],
+      "links": 0
+    }
+  ]
+}

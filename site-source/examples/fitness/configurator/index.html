@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="An illustrated eight-room house that responds to your picks — scopes, summary and keep-for-booking included.">
+<meta name="theme-color" content="#101114">
+<title>Home configurator | OUTPUT Athletics — fictional athletics club</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/fitness/configurator/">
+<link rel="icon" href="/examples/fitness/favicon.svg">
+<link rel="stylesheet" href="/examples/fitness/assets/output.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Home configurator — OUTPUT Athletics (fictional)">
+<meta property="og:description" content="An illustrated eight-room house that responds to your picks — scopes, summary and keep-for-booking included."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="tick"><b>rep N°18 — fictional club</b> · no real classes, coaches, bookings or memberships</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/fitness/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 30 L20 6 L26 6 L12 30 Z" fill="#c6f02e"/><path d="M16 30 L30 6 L34 6 L20 30 Z" fill="#f4f3ec"/></svg><span><span class="wm">out<em>put</em></span><small>athletics · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/fitness/programs/">Train</a><a href="/examples/fitness/schedule/">Schedule</a><a href="/examples/fitness/trainers/">Coaches</a><a href="/examples/fitness/resources/">Fuel</a><a class="cta" href="/examples/fitness/booking/">Book a class</a></nav></div></header><main id="main"><section class="block"><div class="wrap"><p class="kick">Signature · the house</p><h1>Point at <em>rooms.</em></h1>
+<p class="lede">Toggle rooms on the plan or in the list — the summary updates live. Scopes are illustrative; durations are examples, never promises.</p></div></section>
+<section class="block"><div class="wrap"><div class="grid2"><div><svg id="houseSvg" viewBox="0 0 800 360" role="img" aria-label="Illustrated house plan with eight selectable rooms" style="width:100%;background:#fff;border:3px solid var(--ink);border-radius:20px">
+<style>#houseSvg .hot rect{fill:#fdf6e9;stroke:#20222e;stroke-width:3;cursor:pointer}#houseSvg .hot text{font:700 15px Arial;fill:#20222e;pointer-events:none}#houseSvg .hot.on rect{fill:#ffd23f}#houseSvg .hot.sel rect{fill:#ff6b57}#houseSvg .hot.sel text{fill:#fff}</style>
+<text x="400" y="30" text-anchor="middle" font-family="monospace" font-size="11" letter-spacing="3" fill="#5c5c66">FIG.01 — THE HOUSE, CONCEPTUAL</text>
+<path d="M330 56 L400 18 L470 56" fill="none" stroke="#20222e" stroke-width="3"/><g class="hot" data-r="kitchen"><rect x="20" y="180" width="180" height="120"/><text x="32" y="206">1. Kitchen</text></g><g class="hot" data-r="living"><rect x="210" y="180" width="240" height="120"/><text x="222" y="206">2. Living room</text></g><g class="hot" data-r="bed1"><rect x="460" y="180" width="150" height="120"/><text x="472" y="206">3. Bedroom 1</text></g><g class="hot" data-r="bed2"><rect x="620" y="180" width="160" height="120"/><text x="632" y="206">4. Bedroom 2</text></g><g class="hot" data-r="bath1"><rect x="20" y="60" width="130" height="110"/><text x="32" y="86">5. Bathroom 1</text></g><g class="hot" data-r="bath2"><rect x="160" y="60" width="130" height="110"/><text x="172" y="86">6. Bathroom 2</text></g><g class="hot" data-r="office"><rect x="460" y="60" width="150" height="110"/><text x="472" y="86">7. Home office</text></g><g class="hot" data-r="hall"><rect x="620" y="60" width="160" height="110"/><text x="632" y="86">8. Hallways</text></g></svg>
+<p class="cap">FIG.01 · fictional study · keyboard parity in the room list</p>
+<div class="pills" id="C-scope" role="group" aria-label="Room scopes"><button type="button" data-r="kitchen" aria-pressed="false">Kitchen</button><button type="button" data-r="living" aria-pressed="false">Living room</button><button type="button" data-r="bed1" aria-pressed="false">Bedroom 1</button><button type="button" data-r="bed2" aria-pressed="false">Bedroom 2</button><button type="button" data-r="bath1" aria-pressed="false">Bathroom 1</button><button type="button" data-r="bath2" aria-pressed="false">Bathroom 2</button><button type="button" data-r="office" aria-pressed="false">Home office</button><button type="button" data-r="hall" aria-pressed="false">Hallways</button></div>
+<div class="card pop" style="margin-top:12px"><h3 id="C-roomname">Pick a room</h3><p id="C-roomdesc">Scopes describe example task families — never chemical instructions.</p></div></div>
+<div><form class="sim" id="cfgForm" onsubmit="return false">
+<label class="fl">Property<select id="C-type"><option>Apartment</option><option>House</option><option>Townhome</option><option>Studio</option></select></label>
+<label class="fl">Approx size (sq ft)<input type="number" id="C-size" value="1100" min="0"></label>
+<label class="fl">Bedrooms<input type="number" id="C-beds" value="2" min="0" max="8"></label>
+<label class="fl">Bathrooms<input type="number" id="C-baths" value="2" min="0" max="8"></label>
+<label class="fl">Service level<select id="C-level"><option>Standard</option><option>Deep</option><option>Move-in/out</option></select></label>
+<label class="fl">Frequency<select id="C-freq"><option>One-time</option><option>Weekly</option><option>Every 2 weeks</option><option>Every 4 weeks</option></select></label>
+<div class="ticket" id="C-sum" aria-live="polite"></div>
+<div class="fbtns"><button class="btn coral" type="button" id="C-keep">Keep for booking</button></div>
+<div id="C-kept" aria-live="polite" style="font-size:13px"></div></form></div></div></div></section>
+<script>(function(){
+var scope={kitchen:'Degrease, surfaces, appliances exterior, floors',living:'Dust, vacuum, glass, tidy, floors',bed1:'Bedroom scope: dust, vacuum, linens, surfaces',bed2:'Bedroom scope: dust, vacuum, surfaces, tidy',bath1:'Bathroom scope: scrub, fixtures, mirrors, floors',bath2:'Bathroom scope: scrub, fixtures, mirrors, floors',office:'Office scope: dust, vacuum, trash',hall:'Hall scope: dust, vacuum/mop, touch points'};
+var sel={kitchen:true,living:true,bed1:true,bath1:true,bed2:false,bath2:false,office:false,hall:true};
+function draw(){document.querySelectorAll('#houseSvg .hot').forEach(function(g){var on=!!sel[g.dataset.r];g.classList.toggle('sel',on);});}
+function summary(){var rooms=Object.keys(sel).filter(function(k){return sel[k];});
+var beds=+document.getElementById('C-beds').value||0,baths=+document.getElementById('C-baths').value||0;
+var s='PROPERTY  '+document.getElementById('C-type').value+' · '+document.getElementById('C-size').value+' sq ft'
++'\nROOMS IN SCOPE  '+rooms.length+' ('+rooms.join(', ')+')'
++'\nBEDS/BATHS  '+beds+' / '+baths
++'\nSERVICE  '+document.getElementById('C-level').value+' · '+document.getElementById('C-freq').value;
+document.getElementById('C-sum').textContent=s;return s;}
+document.querySelectorAll('#houseSvg .hot').forEach(function(g){g.addEventListener('click',function(){var r=g.dataset.r;sel[r]=!sel[r];draw();summary();});});
+['C-type','C-size','C-beds','C-baths','C-level','C-freq'].forEach(function(id){document.getElementById(id).addEventListener('change',summary);document.getElementById(id).addEventListener('input',summary);});
+document.getElementById('C-scope').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;pick(b.dataset.r);});
+function pick(r){document.getElementById('C-roomname').textContent=r.toUpperCase();document.getElementById('C-roomdesc').textContent=scope[r]||'';
+document.querySelectorAll('#C-scope button').forEach(function(x){x.setAttribute('aria-pressed',String(x.dataset.r===r));});
+sel[r]=true;draw();summary();}
+document.getElementById('C-keep').onclick=function(){try{localStorage.setItem('sw-config',JSON.stringify({sum:summary(),rooms:Object.keys(sel).filter(function(k){return sel[k];}),level:document.getElementById('C-level').value,freq:document.getElementById('C-freq').value}));}catch(e){}document.getElementById('C-kept').textContent='Configuration kept for booking (this browser only).';};
+draw();summary();window.__config={summary:summary,sel:function(){return sel;},pick:pick};})();
+</script></main><footer class="site"><div class="wrap"><span>OUTPUT Athletics · fictional demonstration. All athletes, coaches, classes and numbers are invented — never real people, bookings or outcomes.</span><nav aria-label="All pages"><a href="/examples/fitness/philosophy/">philosophy</a> <a href="/examples/fitness/programs/">programs</a> <a href="/examples/fitness/strength/">strength</a> <a href="/examples/fitness/functional/">functional</a> <a href="/examples/fitness/group/">group</a> <a href="/examples/fitness/conditioning/">conditioning</a> <a href="/examples/fitness/cycling/">cycling</a> <a href="/examples/fitness/mobility/">mobility</a> <a href="/examples/fitness/beginners/">beginners</a> <a href="/examples/fitness/coaching/">coaching</a> <a href="/examples/fitness/smallgroup/">smallgroup</a> <a href="/examples/fitness/facility/">facility</a> <a href="/examples/fitness/equipment/">equipment</a> <a href="/examples/fitness/trainers/">trainers</a> <a href="/examples/fitness/lab/">lab</a> <a href="/examples/fitness/discovery/">discovery</a> <a href="/examples/fitness/schedule/">schedule</a> <a href="/examples/fitness/booking/">booking</a> <a href="/examples/fitness/membership/">membership</a> <a href="/examples/fitness/portal/">portal</a> <a href="/examples/fitness/resources/">resources</a> <a href="/examples/fitness/desk/">desk</a> <a href="/examples/fitness/calculator/">calculator</a> <a href="/examples/fitness/about/">about</a> <a href="/examples/fitness/faq/">faq</a> <a href="/examples/fitness/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>
