@@ -1,0 +1,304 @@
+{
+  "viewport": "desktop",
+  "capturedAt": "2026-12-16T18:40:21.918Z",
+  "total": 37,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/law-firms/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/firm/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-firm.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/practice/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-practice.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/practice/business-corporate/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-practice-business-corporate.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/practice/commercial-contracts/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-practice-commercial-contracts.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/practice/civil-litigation/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-practice-civil-litigation.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/practice/employment/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-practice-employment.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/practice/real-estate/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-practice-real-estate.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/practice/estate-planning/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-practice-estate-planning.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/practice/intellectual-property/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-practice-intellectual-property.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/practice/technology-business/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-practice-technology-business.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/practice/dispute-resolution/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-practice-dispute-resolution.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/industries/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-industries.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/small-business/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-small-business.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/individuals/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-individuals.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/professionals/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-professionals.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/professionals/profile-1/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-professionals-profile-1.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/professionals/profile-2/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-professionals-profile-2.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/professionals/profile-3/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-professionals-profile-3.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/explorer/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-explorer.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/process/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-process.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/library/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-library.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/library/reading-a-contract/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-library-reading-a-contract.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/library/business-structure-basics/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-library-business-structure-basics.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/library/dispute-options/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-library-dispute-options.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/consultation/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-consultation.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/conflict-review/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-conflict-review.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/fees/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-fees.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/portal/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-portal.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/matters/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-matters.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/calculator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-calculator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/about/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-about.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/faq/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-faq.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/contact/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-contact.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/concepts/institutional-authority/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-concepts-institutional-authority.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/law-firms/concepts/modern-counsel/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/examples-law-firms-concepts-modern-counsel.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/law-firms/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x20/desktop-full/desktop/industries-law-firms.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

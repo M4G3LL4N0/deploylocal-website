@@ -416,7 +416,7 @@
     function render(){
       const qel = work.querySelector('#w-queue');
       if(qel) qel.innerHTML = '<div class="table-wrap"><table><thead><tr><th>ID</th><th>Synthetic party</th><th>Area</th><th>Status</th><th>Conflict</th><th>Actions</th></tr></thead><tbody>'
-        + queue.map((q,i)=>'<tr><td>'+esc(q.id)+'</td><td>'+esc(q.name)+'</td><td>'+esc(q.area)+'</td><td><span class="pill '+(q.status.indexOf('Hold')>-1?'hold':q.status.indexOf('Open')>-1?'ok':'')+'">'+esc(q.status)+'</span></td><td>'+esc(q.conflict)+'</td><td style="white-space:nowrap"><button class="btn" data-run="'+i+'" style="padding:6px 8px;min-height:32px;font-size:11px;margin:2px">Run conflict check</button><button class="btn" data-open="'+i+'" style="padding:6px 8px;min-height:32px;font-size:11px;margin:2px">Open matter</button></td></tr>').join('')
+        + queue.map((q,i)=>'<tr><td>'+esc(q.id)+'</td><td>'+esc(q.name)+'</td><td>'+esc(q.area)+'</td><td><span class="pill '+(q.status.indexOf('Hold')>-1?'hold':q.status.indexOf('Open')>-1?'ok':'')+'">'+esc(q.status)+'</span></td><td>'+esc(q.conflict)+'</td><td style="white-space:normal"><button class="btn" data-run="'+i+'" style="padding:6px 8px;min-height:32px;font-size:11px;margin:2px">Run check</button><button class="btn" data-open="'+i+'" style="padding:6px 8px;min-height:32px;font-size:11px;margin:2px">Open</button></td></tr>').join('')
         + '</tbody></table></div>';
       qel && qel.querySelectorAll('[data-run]').forEach(b=>b.addEventListener('click',()=>{
         const i=Number(b.dataset.run); const it=queue[i];

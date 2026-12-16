@@ -1,0 +1,55 @@
+{
+  "when": "2026-12-16T18:44:39.462Z",
+  "results": [
+    {
+      "name": "mobile nav opens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile nav navigates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile explorer node",
+      "pass": true,
+      "detail": "Business disputes and civil claims"
+    },
+    {
+      "name": "mobile library search",
+      "pass": true,
+      "detail": "visible=1"
+    },
+    {
+      "name": "mobile consultation submit",
+      "pass": true,
+      "detail": "Demonstration request recorded locally.Reference: LMC-2026-3"
+    },
+    {
+      "name": "mobile conflict hold",
+      "pass": true,
+      "detail": "Potential conflict flag — human review required.Exact match: North Pie"
+    },
+    {
+      "name": "mobile fee explorer",
+      "pass": true,
+      "detail": "Professional fee (illustrative)$4,000Explicit optional costs"
+    },
+    {
+      "name": "mobile portal advance",
+      "pass": true,
+      "detail": "Active (demonstration)"
+    },
+    {
+      "name": "mobile matters sync",
+      "pass": true,
+      "detail": "MatterNorth Pier Trading Ltd — Vendor Agreement Review (synt"
+    },
+    {
+      "name": "mobile calculator zero",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

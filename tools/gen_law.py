@@ -232,7 +232,7 @@ h3{font-size:clamp(1.2rem,2.2vw,1.6rem)}
 '''
 CSS += r'''
 /* Cards / lists */
-.card{background:var(--white);border:1px solid var(--line);padding:28px}
+.card{background:var(--white);border:1px solid var(--line);padding:28px;min-width:0;max-width:100%}
 .card h3{margin-bottom:10px}
 .card p{color:var(--muted);font-size:15px;line-height:1.75;margin-bottom:0}
 .card-link{display:block;text-decoration:none;background:var(--white);border:1px solid var(--line);padding:28px;transition:border-color var(--t),transform var(--t)}
@@ -359,13 +359,13 @@ CSS += r'''
 .article-card p{font-size:14px;color:var(--muted);line-height:1.75;margin:0}
 .article-card .read{display:inline-flex;margin-top:16px;font-size:12px;font-weight:500;color:var(--ink);align-items:center;gap:8px}
 /* Portal / matters */
-.app-shell{display:grid;grid-template-columns:280px minmax(0,1fr);gap:0;border:1px solid var(--line);background:var(--white);min-height:640px}
+.app-shell{display:grid;grid-template-columns:280px minmax(0,1fr);gap:0;border:1px solid var(--line);background:var(--white);min-height:640px;max-width:100%}
 .app-side{background:#f3efe9;border-right:1px solid var(--line);padding:24px}
 .app-side h3{font-size:14px;font-family:var(--sans);font-weight:700;letter-spacing:0;margin-bottom:16px}
 .app-nav{list-style:none;padding:0;margin:0}
 .app-nav button,.app-nav a{display:block;width:100%;text-align:left;padding:12px 0;border:0;border-bottom:1px solid var(--line);background:transparent;font:14px var(--sans);color:var(--muted);cursor:pointer;text-decoration:none}
 .app-nav button:hover,.app-nav button.active{color:var(--ink);font-weight:500}
-.app-main{padding:28px}
+.app-main{padding:28px;min-width:0;overflow:hidden}
 .pane{display:none}.pane.active{display:block}
 .matter-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-start;margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid var(--line)}
 .pill{display:inline-block;font-size:10px;font-family:var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:7px 10px;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
@@ -374,7 +374,7 @@ CSS += r'''
 .pill.hold{background:#fbf1ef;border-color:#e3c4bc;color:#7a2e22}
 .kv{display:grid;grid-template-columns:180px 1fr;gap:10px 16px;font-size:14px}
 .kv dt{color:var(--muted)} .kv dd{margin:0;color:var(--graphite)}
-.table-wrap{overflow-x:auto}
+.table-wrap{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;width:100%}
 table{width:100%;border-collapse:collapse;font-size:14px}
 th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
 th{font-size:11px;font-family:var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500}
@@ -891,7 +891,7 @@ JS += r'''
     function render(){
       const qel = work.querySelector('#w-queue');
       if(qel) qel.innerHTML = '<div class="table-wrap"><table><thead><tr><th>ID</th><th>Synthetic party</th><th>Area</th><th>Status</th><th>Conflict</th><th>Actions</th></tr></thead><tbody>'
-        + queue.map((q,i)=>'<tr><td>'+esc(q.id)+'</td><td>'+esc(q.name)+'</td><td>'+esc(q.area)+'</td><td><span class="pill '+(q.status.indexOf('Hold')>-1?'hold':q.status.indexOf('Open')>-1?'ok':'')+'">'+esc(q.status)+'</span></td><td>'+esc(q.conflict)+'</td><td style="white-space:nowrap"><button class="btn" data-run="'+i+'" style="padding:6px 8px;min-height:32px;font-size:11px;margin:2px">Run conflict check</button><button class="btn" data-open="'+i+'" style="padding:6px 8px;min-height:32px;font-size:11px;margin:2px">Open matter</button></td></tr>').join('')
+        + queue.map((q,i)=>'<tr><td>'+esc(q.id)+'</td><td>'+esc(q.name)+'</td><td>'+esc(q.area)+'</td><td><span class="pill '+(q.status.indexOf('Hold')>-1?'hold':q.status.indexOf('Open')>-1?'ok':'')+'">'+esc(q.status)+'</span></td><td>'+esc(q.conflict)+'</td><td style="white-space:normal"><button class="btn" data-run="'+i+'" style="padding:6px 8px;min-height:32px;font-size:11px;margin:2px">Run check</button><button class="btn" data-open="'+i+'" style="padding:6px 8px;min-height:32px;font-size:11px;margin:2px">Open</button></td></tr>').join('')
         + '</tbody></table></div>';
       qel && qel.querySelectorAll('[data-run]').forEach(b=>b.addEventListener('click',()=>{
         const i=Number(b.dataset.run); const it=queue[i];
