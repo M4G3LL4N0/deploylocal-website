@@ -48,3 +48,9 @@ _Updated for Project 023 (pre-024 halfway review). Implementation progress is no
 - Verification: axe 30/0; captures 30/30 desktop+mobile; regression 48/0; contact sheets 24/24/48. Corrected stable-ID interaction suite `tools/test_tumblecoat.mjs`: 16/16 pass (desktop) + mobile nav/lookbook pass; artifact `artifacts/omega-x24-interactions.json` updated. Photography incomplete; visual QA pending.
 - Repairs applied: 021 full captures 35/35; 022 full axe/captures + corrected 6/6 interactions; 023 studio slider removed.
 - Halfway audit: `docs/omega/OMEGA_X_HALFWAY_AUDIT.md`.
+
+## 10. Project 025 Stratum update
+- Imagery: 1 generated photo (`construction-site.jpg`), VISUAL QA PENDING; campaign incomplete (SVG/WebGL/CSS are original supplements). No BIM/IFC.
+- Verification: axe 38/0; captures 38/38 desktop+mobile; interactions 21/21; regression 50/0; contact sheets 25/25/50.
+- 024 repair: stable-ID interaction suite 16/16 pass, artifact updated.
+- Hardware GPU: SwiftShader only; geometry conceptual.

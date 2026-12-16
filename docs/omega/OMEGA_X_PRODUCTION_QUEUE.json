@@ -212,8 +212,15 @@
     {
       "n": 25,
       "slug": "commercial-construction",
-      "brand": "Civic Form Build",
-      "status": "queued"
+      "brand": "Stratum Construction Group",
+      "status": "built-pending-acceptance",
+      "branch": "omega-x-25-stratum-commercial-construction",
+      "conceptA": "Industrial Monument (provisional flagship)",
+      "conceptB": "Engineered Future (preserved)",
+      "exampleRoute": "/examples/commercial-construction/",
+      "showcaseRoute": "/industries/commercial-construction/",
+      "nameConflictReview": "Provisional Stratum Construction Group retained; web search returned no results/no obvious collision. Not trademark clearance.",
+      "verification": "37 example routes + 1 showcase = 38 canonical. Axe 38/38 = 0. Captures desktop+mobile 38/38 clean. Interactions 21/21 desktop + mobile nav/3D pass. Regression 50/50 = 0. Contact sheets 25/25/50, 0 missing. Imagery: 1 generated photo (sequential), visual QA pending; campaign incomplete."
     },
     {
       "n": 26,

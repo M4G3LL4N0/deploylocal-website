@@ -1,0 +1,12 @@
+{
+  "project": "OMEGA X Project 025 — Stratum Construction Group (commercial-construction)",
+  "brand": "Stratum Construction Group",
+  "nameConflictReview": {"provisional":"Stratum Construction Group","evidence":"Web search for exact name returned no results/no obvious collision.","result":"Retained as fictional provisional; not trademark clearance."},
+  "assets": [
+    {"file":"site-source/assets/omega/stratum/construction-site.jpg","type":"ai-generated-photo","source":"sequential tools.generate_image (openrouter/google/gemini-nano-banana-3), job image_280ea0bbc003ygq6ARQwbLqauR","rights":"tool-generated; provider terms not independently verified","inspection":"VISUAL QA PENDING — model cannot view images"},
+    {"file":"site-source/examples/commercial-construction/assets/structure3d.js","type":"original-webgl-module","source":"created by agent this session — conceptual box geometry + progression phases","rights":"original","inspection":"runtime smoke passed headless Chromium SwiftShader; geometry counts verified by phase"},
+    {"file":"site-source/examples/commercial-construction/assets/stratum.js","type":"original-js","source":"created by agent this session — CPM, logistics, portal/ops state, calculator","rights":"original","inspection":"21/21 interaction checks passed"},
+    {"file":"site-source/examples/commercial-construction/assets/stratum.css","type":"original-css","source":"created by agent","rights":"original","inspection":"reviewed"}
+  ],
+  "notes": "1 sequential photo generated; target 12-16 not met. No BIM/IFC files or parser used; geometry is conceptual only. No recovered UNKNOWN assets; no third-party logos. Visual QA pending."
+}
