@@ -1,0 +1,79 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="A guided intake with conservative safety escalation for smoke, fire, brake failure or steering loss — synthetic from end to end.">
+<meta name="theme-color" content="#23211c">
+<title>Service appointment planner | Bore & Stroke Automotive — fictional auto repair</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/auto-repair/appointment/">
+<link rel="icon" href="/examples/auto-repair/favicon.svg">
+<link rel="stylesheet" href="/examples/auto-repair/assets/bore.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Service appointment planner — Bore & Stroke Automotive (fictional)">
+<meta property="og:description" content="A guided intake with conservative safety escalation for smoke, fire, brake failure or steering loss — synthetic from end to end."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="specbar"><b>N°14 — fictional garage</b> · no real repairs, diagnoses, bookings or invoices</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/auto-repair/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="#23211c" stroke-width="3"/><circle cx="20" cy="20" r="5" fill="#d9531a"/><path d="M20 4v8M20 28v8M4 20h8M28 20h8" stroke="#23211c" stroke-width="3"/></svg><span><span class="wm">Bore <em>&</em> Stroke</span><small>automotive · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/auto-repair/explorer/">Explorer</a><a href="/examples/auto-repair/repair/">Services</a><a href="/examples/auto-repair/inspection/">Inspect</a><a href="/examples/auto-repair/management/">Garage</a><a href="/examples/auto-repair/resources/">Journal</a><a class="cta" href="/examples/auto-repair/appointment/">Book service</a></nav></div></header><main id="main"><section class="block"><div class="wrap"><p class="kick">Signature · intake</p><h1>Describe it <em>plainly.</em></h1>
+<p class="lede">Vehicle, service, concern, day, time, drop-off — then review and a synthetic request with cancellation. Danger signs escalate immediately; this page never diagnoses and never clears a vehicle as safe.</p></div></section>
+<section class="block"><div class="wrap"><form class="sim" id="apForm" onsubmit="return false">
+<fieldset><legend>Step 1 — Safety check</legend><div class="pills" id="A-safe" role="group" aria-label="Danger signs">
+<button type="button" data-k="smoke" aria-pressed="false">Smoke / fire / burning smell</button><button type="button" data-k="brake" aria-pressed="false">Brake failure signs</button><button type="button" data-k="steer" aria-pressed="false">Steering loss / looseness</button><button type="button" data-k="none" aria-pressed="true">None of these</button></div>
+<div id="A-alert" style="margin-top:12px"></div></fieldset>
+<fieldset><legend>Step 2 — Vehicle & service</legend>
+<label class="fl">Fictional vehicle<input type="text" id="A-veh" maxlength="60" placeholder="e.g. 2018 midsize sedan (fictional)"></label>
+<label class="fl">Service<select id="A-svc"></select></label>
+<label class="fl">Concern in plain words<input type="text" id="A-con" maxlength="140" placeholder="e.g. squeal when braking cold"></label>
+<label class="fl">Drop-off<select id="A-drop"><option>Drop off morning</option><option>Wait on site (example)</option><option>Afternoon drop</option></select></label>
+<label class="fl">Transport preference<select id="A-tran"><option>Ride / shuttle (example)</option><option>Loaner inquiry (example)</option><option>Arrange own transport</option></select></label></fieldset>
+<fieldset><legend>Step 3 — Day & time</legend><label class="fl">Day<select id="A-day"></select></label>
+<div id="A-slots" style="display:grid;gap:10px"></div></fieldset>
+<div class="ticket" id="A-sum" aria-live="polite"></div>
+<div class="fbtns"><button class="btn org" type="button" id="A-confirm">File synthetic request</button><button class="btn line" type="button" id="A-reset">Reset</button></div>
+<div id="A-done" aria-live="polite"></div></form></div></section>
+<script>(function(){
+var SVC=[{n:'Maintenance visit',m:60},{n:'Brake inspection',m:60},{n:'Diagnostic visit',m:90},{n:'Pre-purchase inspection',m:120},{n:'Repair (estimate first)',m:90},{n:'Tires / alignment',m:90},{n:'AC performance check',m:60}];
+var state={svc:0,date:'',slot:'',danger:false};
+function days(){var out=[],d=new Date();for(var i=1;i<=14;i++){out.push(new Date(d.getTime()+i*864e5));}return out;}
+function slots(ds,dur){var seed=0;for(var i=0;i<ds.length;i++)seed=(seed*31+ds.charCodeAt(i))>>>0;
+var out=[];for(var m=8*60;m+dur<=17*60;m+=30){seed=(seed*1103515245+12345)>>>0;if(seed%100<30)continue;
+out.push(String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0'));return out;}}
+function taken(){try{return JSON.parse(localStorage.getItem('bs-taken')||'[]');}catch(e){return[];}}
+function save(t){try{localStorage.setItem('bs-taken',JSON.stringify(t));}catch(e){}}
+function renderDays(){var sel=document.getElementById('A-day');sel.innerHTML=days().map(function(d){return '<option value="'+d.toDateString()+'">'+d.toDateString()+'</option>';}).join('');state.date=sel.value;}
+function renderSlots(){var box=document.getElementById('A-slots');var dur=SVC[state.svc].m;
+var tk=taken().filter(function(t){return t.d===state.date;}).map(function(t){return t.t;});
+var sl=slots(state.date,dur).filter(function(t){return tk.indexOf(t)<0;});
+box.innerHTML='<fieldset><legend>Open times · '+dur+' min</legend><div class="pills">'+(sl.length?sl.slice(0,12).map(function(t){return '<button type="button" data-t="'+t+'">'+t+'</button>';}).join(''):'<span class="cap">No open times — try another day.</span>')+'</div></fieldset>';
+box.querySelectorAll('button').forEach(function(b){b.onclick=function(){state.slot=b.dataset.t;
+box.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});review();};});
+if(state.slot){var k=box.querySelector('button[data-t="'+state.slot+'"]');if(k)k.setAttribute('aria-pressed','true');else state.slot='';}review();}
+function review(){var s='SERVICE  '+SVC[state.svc].n+'\nDAY  '+state.date+'\nTIME  '+(state.slot||'— pick a time —')+'\n';
+s+='VEHICLE  '+(document.getElementById('A-veh').value||'—')+'\nCONCERN  '+(document.getElementById('A-con').value||'—')+'\nDROP-OFF  '+document.getElementById('A-drop').value+' · TRANSPORT  '+document.getElementById('A-tran').value+'\n';
+if(state.danger)s+='SAFETY FLAG — see guidance above. No diagnosis is made here.\n';
+s+='\nSynthetic — nothing is booked, dispatched or sent.';
+document.getElementById('A-sum').textContent=s;}
+function init(){
+var svc=document.getElementById('A-svc');svc.innerHTML=SVC.map(function(s,i){return '<option value="'+i+'">'+s.n+' — '+s.m+' min</option>';}).join('');
+svc.onchange=function(){state.svc=+svc.value;state.slot='';renderSlots();};
+document.getElementById('A-day').onchange=function(e){state.date=e.target.value;state.slot='';renderSlots();};
+['A-veh','A-con','A-drop','A-tran'].forEach(function(id){document.getElementById(id).addEventListener('input',review);});
+document.getElementById('A-safe').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+if(b.dataset.k==='none'){state.danger=false;}else{state.danger=!state.danger;}
+document.querySelectorAll('#A-safe button').forEach(function(x){var on=x.dataset.k==='none'?!state.danger:x.dataset.k!=='none'&&state.danger;x.setAttribute('aria-pressed',String(on));});
+document.getElementById('A-alert').innerHTML=state.danger?'<div class="alert-danger" role="alert"><b>Do not keep driving a vehicle you suspect is unsafe.</b><br>· Smoke or fire: stop safely, shut down, call <b>911</b>.<br>· Brake failure, steering loss, major leak: stop safely and call for professional help / towing.<br>· This page never diagnoses faults and never clears a vehicle as safe to drive.</div>':'';
+review();});
+document.getElementById('A-confirm').onclick=function(){
+if(!state.slot){document.getElementById('A-done').innerHTML='<div class="alert-note">Pick a time first.</div>';return;}
+if(!document.getElementById('A-veh').value||!document.getElementById('A-con').value){document.getElementById('A-done').innerHTML='<div class="alert-note">Add the fictional vehicle and a short concern description — the desk flags anything missing.</div>';}
+var tk=taken();if(tk.some(function(t){return t.d===state.date&&t.t===state.slot;})){document.getElementById('A-done').innerHTML='<div class="alert-note">That time just filled (simulation) — pick another.</div>';renderSlots();return;}
+var ref='RO-'+(1000+Math.floor(Math.random()*9000));var dur=SVC[state.svc].m;
+tk.push({d:state.date,t:state.slot,ref:ref,svc:SVC[state.svc].n,veh:document.getElementById('A-veh').value||'unspecified',con:document.getElementById('A-con').value||'—',st:'New',danger:state.danger});save(tk);
+document.getElementById('A-done').innerHTML='<div class="alert-ok">Synthetic request <b>'+ref+'</b> filed locally. A real shop would confirm by phone (example). Nothing was sent. <button class="btn line" type="button" id="A-cancel">Cancel request</button></div>';
+document.getElementById('A-cancel').onclick=function(){save(taken().filter(function(t){return t.ref!==ref;}));document.getElementById('A-done').innerHTML='<div class="alert-note">Request '+ref+' cancelled (simulation).</div>';renderSlots();};review();};
+document.getElementById('A-reset').onclick=function(){state={svc:0,date:document.getElementById('A-day').value,slot:'',danger:false};svc.value='0';document.getElementById('A-veh').value='';document.getElementById('A-con').value='';document.getElementById('A-done').innerHTML='';document.getElementById('A-alert').innerHTML='';document.querySelectorAll('#A-safe button').forEach(function(x){x.setAttribute('aria-pressed',String(x.dataset.k==='none'));});renderSlots();};
+renderDays();renderSlots();
+window.__appt={state:function(){return state;},slots:slots,taken:taken};}
+init();})();
+</script></main><footer class="site"><div class="wrap"><span>Bore & Stroke Automotive · fictional demonstration. Educational only — not a repair manual, not a diagnosis, never drive a vehicle you suspect is unsafe.</span><nav aria-label="All pages"><a href="/examples/auto-repair/repair/">repair</a> <a href="/examples/auto-repair/maintenance/">maintenance</a> <a href="/examples/auto-repair/engine/">engine</a> <a href="/examples/auto-repair/brakes/">brakes</a> <a href="/examples/auto-repair/suspension/">suspension</a> <a href="/examples/auto-repair/transmission/">transmission</a> <a href="/examples/auto-repair/cooling/">cooling</a> <a href="/examples/auto-repair/electrical/">electrical</a> <a href="/examples/auto-repair/diagnostics/">diagnostics</a> <a href="/examples/auto-repair/fluids/">fluids</a> <a href="/examples/auto-repair/tires/">tires</a> <a href="/examples/auto-repair/climate/">climate</a> <a href="/examples/auto-repair/prepurchase/">prepurchase</a> <a href="/examples/auto-repair/fleet/">fleet</a> <a href="/examples/auto-repair/european/">european</a> <a href="/examples/auto-repair/explorer/">explorer</a> <a href="/examples/auto-repair/assembly/">assembly</a> <a href="/examples/auto-repair/motion/">motion</a> <a href="/examples/auto-repair/inspection/">inspection</a> <a href="/examples/auto-repair/planner/">planner</a> <a href="/examples/auto-repair/appointment/">appointment</a> <a href="/examples/auto-repair/estimate/">estimate</a> <a href="/examples/auto-repair/management/">management</a> <a href="/examples/auto-repair/process/">process</a> <a href="/examples/auto-repair/workshop/">workshop</a> <a href="/examples/auto-repair/studies/">studies</a> <a href="/examples/auto-repair/resources/">resources</a> <a href="/examples/auto-repair/about/">about</a> <a href="/examples/auto-repair/faq/">faq</a> <a href="/examples/auto-repair/calculator/">calculator</a> <a href="/examples/auto-repair/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

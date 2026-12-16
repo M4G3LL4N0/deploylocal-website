@@ -64,3 +64,6 @@ Concepts + captures, full site, automation + calculator, rebuilt showcase, manif
 - Contact sheets rebuilt for 13 sites (desktop + mobile homepages, both-viewport showcases; 0 missing frames).
 - Booking defect found and fixed during verification: addition toggle wiped the selected slot (slot-restore added, stale-slot clearing on service change retained).
 - Asset-rights: 12 original campaign frames, all inspected; remediation queue unchanged (Restaurants, Remodeling, Auto Detailing, Med Spas).
+
+## 14 Auto Repair (Bore & Stroke Automotive; renamed from provisional Motivehaus Automotive after conflict review — unrelated Motive Haus fitness studio, Torque Haus and Werkhaus auto shops, Datum Motorworks all collide)
+- Branch `omega-x-14-motivehaus-auto-repair` — Concept A (Mechanical Intelligence) provisional flagship, 32 pages + 2 concepts, 12-frame workshop collection, system explorer, exploded brake study, motion lab, inspection report, planner, safety-first intake, line-item estimate, ten-stage desk, capacity-honest calculator, rebuilt showcase. Zero recovered UNKNOWN assets used. Founder retains concept choice. Acceptance PENDING.

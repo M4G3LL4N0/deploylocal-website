@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="Capacity-capped, authorization-honest shop economics: estimates, authorized work, completed invoices and collected cash stay separate.">
+<meta name="theme-color" content="#23211c">
+<title>Shop business-value calculator | Bore & Stroke Automotive — fictional auto repair</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/auto-repair/calculator/">
+<link rel="icon" href="/examples/auto-repair/favicon.svg">
+<link rel="stylesheet" href="/examples/auto-repair/assets/bore.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Shop business-value calculator — Bore & Stroke Automotive (fictional)">
+<meta property="og:description" content="Capacity-capped, authorization-honest shop economics: estimates, authorized work, completed invoices and collected cash stay separate."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="specbar"><b>N°14 — fictional garage</b> · no real repairs, diagnoses, bookings or invoices</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/auto-repair/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="#23211c" stroke-width="3"/><circle cx="20" cy="20" r="5" fill="#d9531a"/><path d="M20 4v8M20 28v8M4 20h8M28 20h8" stroke="#23211c" stroke-width="3"/></svg><span><span class="wm">Bore <em>&</em> Stroke</span><small>automotive · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/auto-repair/explorer/">Explorer</a><a href="/examples/auto-repair/repair/">Services</a><a href="/examples/auto-repair/inspection/">Inspect</a><a href="/examples/auto-repair/management/">Garage</a><a href="/examples/auto-repair/resources/">Journal</a><a class="cta" href="/examples/auto-repair/appointment/">Book service</a></nav></div></header><main id="main"><section class="block"><div class="wrap"><p class="kick">Signature · honest economics</p><h1>Count bays, <em>not clicks.</em></h1>
+<p class="lede">Extra inquiries mean nothing without labor hours to seat them. This model caps completions by technician hours and bays, authorizes only a share of inspections, and keeps repeat visits inside capacity.</p></div></section>
+<section class="block"><div class="wrap"><div class="grid2">
+<form class="sim" id="calcForm" onsubmit="return false"><fieldset><legend>Demand</legend>
+<label class="fl">Additional qualified inquiries / month<input type="number" id="C-inq" value="70" min="0"></label>
+<label class="fl">Inquiry → appointment %<input type="number" id="C-c1" value="45" min="0" max="100"></label>
+<label class="fl">Attendance %<input type="number" id="C-att" value="90" min="0" max="100"></label>
+<label class="fl">Inspection → authorized %<input type="number" id="C-au" value="65" min="0" max="100"></label></fieldset>
+<fieldset><legend>Repair order mix</legend>
+<label class="fl">Average RO value $<input type="number" id="C-val" value="485" min="0"></label>
+<label class="fl">Parts share of RO %<input type="number" id="C-ps" value="45" min="0" max="100"></label>
+<label class="fl">Parts margin %<input type="number" id="C-pm" value="38" min="0" max="100"></label>
+<label class="fl">Labor margin %<input type="number" id="C-lm" value="62" min="0" max="100"></label>
+<label class="fl">Avg labor hours per RO<input type="number" id="C-lh" value="2.2" min="0" step="0.1"></label></fieldset>
+<fieldset><legend>Capacity</legend>
+<label class="fl">Available tech hours / month<input type="number" id="C-ah" value="320" min="0"></label>
+<label class="fl">Already occupied tech hours<input type="number" id="C-oh" value="200" min="0"></label>
+<label class="fl">Bay capacity (ROs / month)<input type="number" id="C-bay" value="60" min="0"></label></fieldset>
+<fieldset><legend>Repeat & costs</legend>
+<label class="fl">Repeat-service share of completed %<input type="number" id="C-re" value="25" min="0" max="100"></label>
+<label class="fl">Repeat RO value $<input type="number" id="C-rv" value="180" min="0"></label>
+<label class="fl">Admin hours recovered / month<input type="number" id="C-adm" value="14" min="0"></label>
+<label class="fl">Avoidable expenses $/mo<input type="number" id="C-av" value="200" min="0"></label>
+<label class="fl">Setup investment $<input type="number" id="C-setup" value="4500" min="0"></label>
+<label class="fl">Monthly service cost $<input type="number" id="C-mo" value="320" min="0"></label></fieldset></form>
+<div><div class="data" id="C-out" aria-live="polite" style="min-height:340px"></div>
+<p class="cap">Estimates ≠ authorized ≠ invoiced ≠ collected. Recovered admin hours are hours, not cash. Illustrative — never a guarantee.</p></div></div></div></section>
+<script>(function(){function n(id){return parseFloat(document.getElementById(id).value)||0;}
+function money(x){return (x<0?'−':'')+'$'+Math.round(Math.abs(x)).toLocaleString('en-US');}
+function calc(){var appt=n('C-inq')*n('C-c1')/100* n('C-att')/100,auth=appt*n('C-au')/100;
+var freeHrs=Math.max(0,n('C-ah')-n('C-oh')),byHrs=n('C-lh')>0?freeHrs/n('C-lh'):0;
+var done=Math.min(auth,byHrs,n('C-bay'));
+var rev=done*n('C-val'),parts=rev*n('C-ps')/100,labor=rev-parts;
+var contrib=parts*n('C-pm')/100+labor*n('C-lm')/100;
+var rep=Math.min(done*n('C-re')/100,Math.max(0,byHrs-done)),repRev=rep*n('C-rv'),repC=repRev*.5;
+var benefit=contrib+repC+n('C-av')-n('C-mo');
+var pay=benefit>0?n('C-setup')/benefit:Infinity;
+var o='ATTENDED  '+appt.toFixed(1)+' / mo → AUTHORIZED '+auth.toFixed(1)+' (declined work excluded)'
++'\nCAPACITY  '+freeHrs+' free hrs / '+n('C-lh')+'h per RO = '+byHrs.toFixed(1)+' · bays '+n('C-bay')+' → COMPLETED '+done.toFixed(1)+' / mo'
++'\nRO REVENUE  '+money(rev)+' (parts '+money(parts)+' + labor '+money(labor)+', counted once)'
++'\nCONTRIBUTION  '+money(contrib)+' (parts '+n('C-pm')+'% + labor '+n('C-lm')+'%)'
++'\nREPEAT (in-capacity subset)  '+rep.toFixed(1)+' → '+money(repRev)+' → '+money(repC)
++'\nMONTHLY BENEFIT  '+money(benefit)+' / mo  (after '+money(n('C-mo'))+' service)'
++'\nDAILY  '+money(benefit/30)+' · ANNUAL  conservative '+money(benefit*12*.8)+' · base '+money(benefit*12)+' · optimistic '+money(benefit*12*1.2)
++'\nBREAK-EVEN  '+(benefit>0?money(n('C-mo'))+' covered + setup in '+pay.toFixed(1)+' mo':'— no positive benefit')+'\nPAYBACK  '+(isFinite(pay)?pay.toFixed(1)+' months':'—')+'\nADMIN TIME  '+n('C-adm')+' h/mo recovered (hours, not cash)';
+document.getElementById('C-out').textContent=o;return{done:done,benefit:benefit,pay:pay,auth:auth};}
+['C-inq','C-c1','C-att','C-au','C-val','C-ps','C-pm','C-lm','C-lh','C-ah','C-oh','C-bay','C-re','C-rv','C-adm','C-av','C-setup','C-mo'].forEach(function(id){document.getElementById(id).addEventListener('input',calc);});
+calc();window.__busCalc=calc;})();</script></main><footer class="site"><div class="wrap"><span>Bore & Stroke Automotive · fictional demonstration. Educational only — not a repair manual, not a diagnosis, never drive a vehicle you suspect is unsafe.</span><nav aria-label="All pages"><a href="/examples/auto-repair/repair/">repair</a> <a href="/examples/auto-repair/maintenance/">maintenance</a> <a href="/examples/auto-repair/engine/">engine</a> <a href="/examples/auto-repair/brakes/">brakes</a> <a href="/examples/auto-repair/suspension/">suspension</a> <a href="/examples/auto-repair/transmission/">transmission</a> <a href="/examples/auto-repair/cooling/">cooling</a> <a href="/examples/auto-repair/electrical/">electrical</a> <a href="/examples/auto-repair/diagnostics/">diagnostics</a> <a href="/examples/auto-repair/fluids/">fluids</a> <a href="/examples/auto-repair/tires/">tires</a> <a href="/examples/auto-repair/climate/">climate</a> <a href="/examples/auto-repair/prepurchase/">prepurchase</a> <a href="/examples/auto-repair/fleet/">fleet</a> <a href="/examples/auto-repair/european/">european</a> <a href="/examples/auto-repair/explorer/">explorer</a> <a href="/examples/auto-repair/assembly/">assembly</a> <a href="/examples/auto-repair/motion/">motion</a> <a href="/examples/auto-repair/inspection/">inspection</a> <a href="/examples/auto-repair/planner/">planner</a> <a href="/examples/auto-repair/appointment/">appointment</a> <a href="/examples/auto-repair/estimate/">estimate</a> <a href="/examples/auto-repair/management/">management</a> <a href="/examples/auto-repair/process/">process</a> <a href="/examples/auto-repair/workshop/">workshop</a> <a href="/examples/auto-repair/studies/">studies</a> <a href="/examples/auto-repair/resources/">resources</a> <a href="/examples/auto-repair/about/">about</a> <a href="/examples/auto-repair/faq/">faq</a> <a href="/examples/auto-repair/calculator/">calculator</a> <a href="/examples/auto-repair/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>
