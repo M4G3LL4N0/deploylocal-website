@@ -1,0 +1,128 @@
+[
+ {
+  "name": "discovery",
+  "route": "/examples/pool-services/discovery/",
+  "pass": true,
+  "detail": "discovery OK",
+  "jsErrors": []
+ },
+ {
+  "name": "estimator",
+  "route": "/examples/pool-services/estimator/",
+  "pass": true,
+  "detail": "estimator OK",
+  "jsErrors": []
+ },
+ {
+  "name": "booking-flow",
+  "route": "/examples/pool-services/booking/",
+  "pass": true,
+  "detail": "booking OK WR-TJ9YO 2026-12-16->2026-12-17",
+  "jsErrors": []
+ },
+ {
+  "name": "booking-conflict",
+  "route": "/examples/pool-services/booking/",
+  "pass": true,
+  "detail": "conflict OK",
+  "jsErrors": []
+ },
+ {
+  "name": "portal-sync",
+  "route": "/examples/pool-services/portal/",
+  "pass": true,
+  "detail": "portal OK",
+  "jsErrors": []
+ },
+ {
+  "name": "schedule",
+  "route": "/examples/pool-services/schedule/",
+  "pass": true,
+  "detail": "schedule OK",
+  "jsErrors": []
+ },
+ {
+  "name": "plans",
+  "route": "/examples/pool-services/plans/",
+  "pass": true,
+  "detail": "plans OK",
+  "jsErrors": []
+ },
+ {
+  "name": "lab",
+  "route": "/examples/pool-services/lab/",
+  "pass": true,
+  "detail": "lab OK",
+  "jsErrors": []
+ },
+ {
+  "name": "studio",
+  "route": "/examples/pool-services/studio/",
+  "pass": true,
+  "detail": "studio OK",
+  "jsErrors": []
+ },
+ {
+  "name": "configurator",
+  "route": "/examples/pool-services/configurator/",
+  "pass": true,
+  "detail": "configurator OK",
+  "jsErrors": []
+ },
+ {
+  "name": "desk",
+  "route": "/examples/pool-services/desk/",
+  "pass": true,
+  "detail": "desk OK",
+  "jsErrors": []
+ },
+ {
+  "name": "calculator",
+  "route": "/examples/pool-services/calculator/",
+  "pass": true,
+  "detail": "calculator OK",
+  "jsErrors": []
+ },
+ {
+  "name": "checklist",
+  "route": "/examples/pool-services/checklist/",
+  "pass": true,
+  "detail": "checklist OK",
+  "jsErrors": []
+ },
+ {
+  "name": "sweep",
+  "route": "/examples/pool-services/sweep/",
+  "pass": true,
+  "detail": "sweep OK",
+  "jsErrors": []
+ },
+ {
+  "name": "concepts",
+  "route": "/examples/pool-services/concepts/still-water.html",
+  "pass": true,
+  "detail": "concepts OK",
+  "jsErrors": []
+ },
+ {
+  "name": "index-water",
+  "route": "/examples/pool-services/",
+  "pass": true,
+  "detail": "index OK",
+  "jsErrors": []
+ },
+ {
+  "name": "menu-mobile",
+  "route": "/examples/pool-services/",
+  "pass": true,
+  "detail": "menu OK",
+  "jsErrors": []
+ },
+ {
+  "name": "gallery",
+  "route": "/examples/pool-services/gallery/",
+  "pass": true,
+  "detail": "gallery OK",
+  "jsErrors": []
+ }
+]

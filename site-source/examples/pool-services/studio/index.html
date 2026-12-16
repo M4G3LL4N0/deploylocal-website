@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="Shells, shapes, finishes, coping — compared side by side.">
+<meta name="theme-color" content="#122b30">
+<title>Design studio | Wrenbury Pool Co. — fictional pool studio</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/pool-services/studio/">
+<link rel="icon" href="/examples/pool-services/favicon.svg">
+<link rel="stylesheet" href="/examples/pool-services/assets/wrenbury.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Design studio — Wrenbury Pool Co. (fictional)">
+<meta property="og:description" content="Shells, shapes, finishes, coping — compared side by side."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="tick"><b>N°19 — fictional studio</b> · no real visits, bookings, chemistry diagnoses or construction</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/pool-services/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="4" width="32" height="32" fill="none" stroke="#122b30" stroke-width="2"/><path d="M8 24 q4 -4 8 0 t8 0 t8 0" fill="none" stroke="#0a5c5b" stroke-width="2"/><path d="M8 29 q4 -4 8 0 t8 0 t8 0" fill="none" stroke="#a8823f" stroke-width="2"/></svg><span><span class="wm">Wrenbury <em>Pool Co.</em></span><small>pool studio · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/pool-services/services/">Services</a><a href="/examples/pool-services/plans/">Care plans</a><a href="/examples/pool-services/schedule/">Schedule</a><a href="/examples/pool-services/studio/">Studio</a><a class="cta" href="/examples/pool-services/booking/">Book a visit</a></nav></div></header><main id="main">
+<section class="block"><div class="wrap"><p class="kick">studio · fictional studio</p>
+<h1 style="font-size:clamp(40px,6vw,84px)">Draw the pool <em>before</em> digging.</h1>
+<p class="lede">Four choices, one plan view, honest ranges. The 3D configurator builds on this — the estimator prices it.</p>
+<figure style="margin:28px 0"><img class="frame" loading="lazy" src="/assets/omega/wrenbury/shelf.jpg" alt="Baja shelf study"><p class="cap">Study — shallow shelf, in-water loungers</p></figure></div></section>
+<section class="block"><div class="wrap"><div class="board"><form class="sim" id="sq" aria-label="Design studio">
+<fieldset><legend>Shell</legend><div class="pills" id="S-shell" role="group" aria-label="Shell">
+<button type="button" data-v="gunite" aria-pressed="true">Gunite · any shape</button>
+<button type="button" data-v="fibreglass" aria-pressed="false">Fibreglass · fast</button>
+<button type="button" data-v="vinyl" aria-pressed="false">Vinyl · budget</button></div></fieldset>
+<fieldset><legend>Shape</legend><div class="pills" id="S-shape" role="group" aria-label="Shape">
+<button type="button" data-v="rect" aria-pressed="true">Rectangular</button>
+<button type="button" data-v="free" aria-pressed="false">Freeform</button>
+<button type="button" data-v="plunge" aria-pressed="false">Plunge + spa</button></div></fieldset>
+<fieldset><legend>Interior</legend><div class="pills" id="S-fin" role="group" aria-label="Interior finish">
+<button type="button" data-v="plaster" aria-pressed="true">Plaster</button>
+<button type="button" data-v="pebble" aria-pressed="false">Pebble</button>
+<button type="button" data-v="quartz" aria-pressed="false">Quartz</button></div></fieldset>
+<fieldset><legend>Coping</legend><div class="pills" id="S-cop" role="group" aria-label="Coping">
+<button type="button" data-v="limestone" aria-pressed="true">Limestone</button>
+<button type="button" data-v="travertine" aria-pressed="false">Travertine</button>
+<button type="button" data-v="slate" aria-pressed="false">Slate</button></div></fieldset></form>
+<div><svg id="S-plan" viewBox="0 0 400 260" role="img" aria-label="Pool plan diagram" style="width:100%;background:#fffdf6;border:1px solid #d9cfb6"></svg>
+<div class="data" id="S-out" aria-live="polite" style="margin-top:12px;min-height:190px"></div>
+<div class="actions"><a class="btn" href="/examples/pool-services/configurator/">Open in 3D configurator</a></div></div></div></div></section>
+<script>(function(){var R={gunite:['Gunite shell','any shape, longest build, 45–60k illustrative'],fibreglass:['Fibreglass shell','factory shell, fastest set, 35–50k illustrative'],vinyl:['Vinyl shell','liner interior, budget entry, 28–42k illustrative']};
+var SH={rect:'Rectangular plan',free:'Freeform plan',plunge:'Plunge + attached spa'};
+var F={plaster:'Plaster · 7–10 yr refinishing horizon',pebble:'Pebble · textured, 12–18 yr horizon',quartz:'Quartz · smooth, 10–15 yr horizon'};
+var C={limestone:'Limestone coping',travertine:'Travertine coping',slate:'Slate coping'};
+function pick(id){var el=document.getElementById(id);el.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;el.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');draw();});}
+['S-shell','S-shape','S-fin','S-cop'].forEach(pick);
+function val(id){return document.querySelector('#'+id+' button[aria-pressed="true"]').getAttribute('data-v');}
+function draw(){var sh=val('S-shell'),sp=val('S-shape'),fi=val('S-fin'),co=val('S-cop');
+var svg=document.getElementById('S-plan');var inner='';
+inner+='<rect x="60" y="30" width="280" height="170" fill="#e2efea" stroke="#122b30" stroke-width="2"/>';
+if(sp==='free'){inner='<ellipse cx="200" cy="115" rx="140" ry="85" fill="#e2efea" stroke="#122b30" stroke-width="2"/>';}
+if(sp==='plunge'){inner+='<rect x="250" y="150" width="90" height="50" fill="#cfe4da" stroke="#a8823f" stroke-width="2"/>';}
+if(fi==='pebble'){for(var i=0;i<24;i++){inner+='<circle cx="'+(80+((i*47)%240))+'" cy="'+(50+((i*31)%130))+'" r="2.4" fill="#0a5c5b" opacity=".5"/>';}}
+inner+='<text x="200" y="220" text-anchor="middle" font-family="monospace" font-size="11" fill="#5f6e6f">'+SH[sp]+' · '+fi+' · '+co+'</text>';
+svg.innerHTML=inner;
+document.getElementById('S-out').textContent=R[sh][0].toUpperCase()+' — '+R[sh][1]+'\nSHAPE  '+SH[sp]+'\nFINISH  '+F[fi]+'\nCOPING  '+C[co]+'\n— illustrative ranges; soil, access and permits decide the real figure.';}
+draw();window.__wrenStudio=draw;})();</script></main><footer class="site"><div class="wrap"><span>Wrenbury Pool Co. · fictional demonstration. Every pool, visit, reading and figure is invented — never real service, chemistry advice or construction.</span><nav aria-label="All pages"><a href="/examples/pool-services/philosophy/">philosophy</a> <a href="/examples/pool-services/services/">services</a> <a href="/examples/pool-services/maintenance/">maintenance</a> <a href="/examples/pool-services/repairs/">repairs</a> <a href="/examples/pool-services/renovation/">renovation</a> <a href="/examples/pool-services/construction/">construction</a> <a href="/examples/pool-services/equipment/">equipment</a> <a href="/examples/pool-services/water-care/">water-care</a> <a href="/examples/pool-services/safety/">safety</a> <a href="/examples/pool-services/commercial/">commercial</a> <a href="/examples/pool-services/gallery/">gallery</a> <a href="/examples/pool-services/process/">process</a> <a href="/examples/pool-services/studio/">studio</a> <a href="/examples/pool-services/lab/">lab</a> <a href="/examples/pool-services/discovery/">discovery</a> <a href="/examples/pool-services/estimator/">estimator</a> <a href="/examples/pool-services/booking/">booking</a> <a href="/examples/pool-services/schedule/">schedule</a> <a href="/examples/pool-services/plans/">plans</a> <a href="/examples/pool-services/portal/">portal</a> <a href="/examples/pool-services/desk/">desk</a> <a href="/examples/pool-services/calculator/">calculator</a> <a href="/examples/pool-services/configurator/">configurator</a> <a href="/examples/pool-services/checklist/">checklist</a> <a href="/examples/pool-services/sweep/">sweep</a> <a href="/examples/pool-services/about/">about</a> <a href="/examples/pool-services/faq/">faq</a> <a href="/examples/pool-services/contact/">contact</a> <a href="/examples/pool-services/resources/">resources</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

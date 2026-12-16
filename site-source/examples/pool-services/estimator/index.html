@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="Line-item figures for repairs and renewals, built in the open.">
+<meta name="theme-color" content="#122b30">
+<title>Estimator | Wrenbury Pool Co. — fictional pool studio</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/pool-services/estimator/">
+<link rel="icon" href="/examples/pool-services/favicon.svg">
+<link rel="stylesheet" href="/examples/pool-services/assets/wrenbury.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Estimator — Wrenbury Pool Co. (fictional)">
+<meta property="og:description" content="Line-item figures for repairs and renewals, built in the open."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="tick"><b>N°19 — fictional studio</b> · no real visits, bookings, chemistry diagnoses or construction</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/pool-services/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="4" width="32" height="32" fill="none" stroke="#122b30" stroke-width="2"/><path d="M8 24 q4 -4 8 0 t8 0 t8 0" fill="none" stroke="#0a5c5b" stroke-width="2"/><path d="M8 29 q4 -4 8 0 t8 0 t8 0" fill="none" stroke="#a8823f" stroke-width="2"/></svg><span><span class="wm">Wrenbury <em>Pool Co.</em></span><small>pool studio · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/pool-services/services/">Services</a><a href="/examples/pool-services/plans/">Care plans</a><a href="/examples/pool-services/schedule/">Schedule</a><a href="/examples/pool-services/studio/">Studio</a><a class="cta" href="/examples/pool-services/booking/">Book a visit</a></nav></div></header><main id="main">
+<section class="block"><div class="wrap"><p class="kick">estimator · fictional studio</p>
+<h1 style="font-size:clamp(40px,6vw,84px)">Figures, <em>line by line.</em></h1>
+<p class="lede">Tick the work, set sizes, watch the figure assemble. Illustrative rates — the desk confirms capacity before any visit.</p></div></section>
+<section class="block"><div class="wrap"><div class="board"><form class="sim" id="eq" aria-label="Work estimator">
+<fieldset><legend>Line items (illustrative $)</legend>
+<label class="fl"><span><input type="checkbox" id="E-clean" checked> Recovery clean (green-to-clear labour)</span></label>
+<label class="fl"><span><input type="checkbox" id="E-pump"> Pump replacement (unit + fit)</span></label>
+<label class="fl"><span><input type="checkbox" id="E-filter"> Filter replacement (unit + fit)</span></label>
+<label class="fl"><span><input type="checkbox" id="E-tile"> Waterline re-tile (per linear ft × <input type="number" id="E-tileft" value="60" min="0" style="width:90px">)</span></label>
+<label class="fl"><span><input type="checkbox" id="E-plaster"> Interior resurface (per sq ft × <input type="number" id="E-plsf" value="400" min="0" style="width:90px">)</span></label>
+<label class="fl"><span><input type="checkbox" id="E-deck"> Deck reseal (per sq ft × <input type="number" id="E-dksf" value="300" min="0" style="width:90px">)</span></label></fieldset>
+<fieldset><legend>Route honesty</legend>
+<label class="fl">Crew visits available / week<input type="number" id="E-cap" value="24" min="1"></label>
+<label class="fl">Visits already promised<input type="number" id="E-used" value="19" min="0"></label></fieldset>
+</form><div><div class="data" id="E-out" aria-live="polite" style="min-height:340px"></div>
+<div class="actions"><a class="btn" href="/examples/pool-services/booking/">Book a survey visit</a><a class="btn ghost" href="/examples/pool-services/desk/">See the desk view</a></div></div></div></div></section>
+<script>(function(){var R={clean:280,pump:1450,filter:980,tile:46,plaster:9.5,deck:3.2};
+function n(id){return parseFloat(document.getElementById(id).value)||0;}
+function money(x){return '$'+Math.round(x).toLocaleString('en-US');}
+function calc(){var L=[];var t=0;
+if(document.getElementById('E-clean').checked){t+=R.clean;L.push('Recovery clean  '+money(R.clean));}
+if(document.getElementById('E-pump').checked){t+=R.pump;L.push('Pump replacement  '+money(R.pump));}
+if(document.getElementById('E-filter').checked){t+=R.filter;L.push('Filter replacement  '+money(R.filter));}
+if(document.getElementById('E-tile').checked){var v=n('E-tileft')*R.tile;t+=v;L.push('Re-tile '+n('E-tileft')+' ft  '+money(v));}
+if(document.getElementById('E-plaster').checked){var v2=n('E-plsf')*R.plaster;t+=v2;L.push('Resurface '+n('E-plsf')+' sqft  '+money(v2));}
+if(document.getElementById('E-deck').checked){var v3=n('E-dksf')*R.deck;t+=v3;L.push('Deck reseal '+n('E-dksf')+' sqft  '+money(v3));}
+var free=Math.max(0,n('E-cap')-n('E-used'));
+var o=L.length?L.join('\n'):'(no line items ticked)';o+='\n------------------\nFIGURE  '+money(t)+' (illustrative, parts + labour)';
+o+='\nROUTE ROOM  '+free+' visit-slot(s) free this week'+(free===0?' — WAITLIST ONLY':'');
+document.getElementById('E-out').textContent=o;}
+document.getElementById('eq').addEventListener('input',calc);calc();window.__wrenEst=calc;})();</script></main><footer class="site"><div class="wrap"><span>Wrenbury Pool Co. · fictional demonstration. Every pool, visit, reading and figure is invented — never real service, chemistry advice or construction.</span><nav aria-label="All pages"><a href="/examples/pool-services/philosophy/">philosophy</a> <a href="/examples/pool-services/services/">services</a> <a href="/examples/pool-services/maintenance/">maintenance</a> <a href="/examples/pool-services/repairs/">repairs</a> <a href="/examples/pool-services/renovation/">renovation</a> <a href="/examples/pool-services/construction/">construction</a> <a href="/examples/pool-services/equipment/">equipment</a> <a href="/examples/pool-services/water-care/">water-care</a> <a href="/examples/pool-services/safety/">safety</a> <a href="/examples/pool-services/commercial/">commercial</a> <a href="/examples/pool-services/gallery/">gallery</a> <a href="/examples/pool-services/process/">process</a> <a href="/examples/pool-services/studio/">studio</a> <a href="/examples/pool-services/lab/">lab</a> <a href="/examples/pool-services/discovery/">discovery</a> <a href="/examples/pool-services/estimator/">estimator</a> <a href="/examples/pool-services/booking/">booking</a> <a href="/examples/pool-services/schedule/">schedule</a> <a href="/examples/pool-services/plans/">plans</a> <a href="/examples/pool-services/portal/">portal</a> <a href="/examples/pool-services/desk/">desk</a> <a href="/examples/pool-services/calculator/">calculator</a> <a href="/examples/pool-services/configurator/">configurator</a> <a href="/examples/pool-services/checklist/">checklist</a> <a href="/examples/pool-services/sweep/">sweep</a> <a href="/examples/pool-services/about/">about</a> <a href="/examples/pool-services/faq/">faq</a> <a href="/examples/pool-services/contact/">contact</a> <a href="/examples/pool-services/resources/">resources</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

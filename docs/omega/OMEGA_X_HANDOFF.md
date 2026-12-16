@@ -109,3 +109,14 @@ Concepts + captures, full site, automation + calculator, rebuilt showcase, manif
 - Contact sheets rebuilt for 18 sites (0 missing frames).
 - Genuine defect found and fixed in 018 verification: reschedule crashed on weekday-only dates (concrete next-weekday dates now stored; +7d verified Dec 21 -> Dec 28).
 - Asset-rights: 12 original athletic frames, all inspected; remediation queue unchanged (Restaurants, Remodeling, Auto Detailing, Med Spas).
+
+## 19 Pool Services (Wrenbury Pool Co.; provisional Aqualume Pool Studio REJECTED after conflict review — Belgian spa/pergola company, Baracuda AquaLume product line, CA water-cooler firm, fountain manufacturer, aquarium supplier and Brazilian water park collide; Skimmer, Poolwright, Tideline, Harborline, Swimwright, Penrose/Holloway/Wexford/Hartwell and Watermere also taken)
+- Branch `omega-x-19-wrenbury-pool-services` — Concept A (Still Water) provisional flagship, 30 pages + 2 concepts, 12-frame still-water campaign, canvas water-caustics signature, raw-WebGL 3D configurator (original pool-gl.js; AtriumGL techniques studied at a distance, atrium.js untouched), design studio, water lab, discovery, capped schedule with waitlists, conflict-proof booking with concrete-date rescheduling, care plans, synced portal, guarded desk with day-close, 24-point checklist, seasonal sweep, capacity-honest calculator, rebuilt showcase. Zero recovered UNKNOWN assets used. Founder retains concept choice. Acceptance PENDING.
+
+## 19-site checkpoint (2026-12-16)
+- 019 built on isolated branch; integration pending below.
+- 514 sitemap URLs. 32 desktop + 32 mobile captures, 0 overflow/errors.
+- axe 0 across 32 routes after genuine contrast fix (`.sclass.full` opacity dimming → dashed-border cue, text at full contrast).
+- 18/18 interactions pass (incl. booking conflict prevention, portal reschedule/cancel, desk gate, configurator readout).
+- Genuine defects found and fixed in verification: double-rendered header (generator head/body overlap), missing /assets/omega/wrenbury/ in worktree (images generated to session dir, copied over), pool-gl.js NaN uniforms for flat-shader draws (t/wv defaulted), default orbit angle too oblique (tuned to aerial plan view yaw 0.8/pitch 0.95/dist 13).
+- Asset-rights: 12 original aquatic frames, all inspected; remediation queue unchanged (Restaurants, Remodeling, Auto Detailing, Med Spas).
