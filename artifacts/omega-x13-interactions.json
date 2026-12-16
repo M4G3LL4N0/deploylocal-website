@@ -1,0 +1,126 @@
+{
+  "checkedAt": "2026-12-16T00:44:26.917Z",
+  "passed": 17,
+  "total": 17,
+  "results": [
+    {
+      "name": "look-filter",
+      "route": "/examples/hair-salons/lookbook/",
+      "pass": true,
+      "detail": "Color narrows 9 -> 2",
+      "jsErrors": []
+    },
+    {
+      "name": "lightbox",
+      "route": "/examples/hair-salons/lookbook/",
+      "pass": true,
+      "detail": "open/arrow/esc OK",
+      "jsErrors": []
+    },
+    {
+      "name": "discover",
+      "route": "/examples/hair-salons/discover/",
+      "pass": true,
+      "detail": "discovery save/clear OK",
+      "jsErrors": []
+    },
+    {
+      "name": "stylists",
+      "route": "/examples/hair-salons/stylists/",
+      "pass": true,
+      "detail": "color -> 2 stylists",
+      "jsErrors": []
+    },
+    {
+      "name": "wall",
+      "route": "/examples/hair-salons/stylists/work/",
+      "pass": true,
+      "detail": "STY-03 wall OK",
+      "jsErrors": []
+    },
+    {
+      "name": "studio",
+      "route": "/examples/hair-salons/studio/",
+      "pass": true,
+      "detail": "family switch OK",
+      "jsErrors": []
+    },
+    {
+      "name": "booking",
+      "route": "/examples/hair-salons/booking/",
+      "pass": true,
+      "detail": "booked SL-9877, cancelled OK",
+      "jsErrors": []
+    },
+    {
+      "name": "doublebook",
+      "route": "/examples/hair-salons/booking/",
+      "pass": true,
+      "detail": "double-book prevented",
+      "jsErrors": []
+    },
+    {
+      "name": "desk",
+      "route": "/examples/hair-salons/desk/",
+      "pass": true,
+      "detail": "desk pipeline OK",
+      "jsErrors": []
+    },
+    {
+      "name": "flow",
+      "route": "/examples/hair-salons/desk/",
+      "pass": true,
+      "detail": "engine->desk shared state OK",
+      "jsErrors": []
+    },
+    {
+      "name": "calc",
+      "route": "/examples/hair-salons/calculator/",
+      "pass": true,
+      "detail": "calc base/zero/cap OK",
+      "jsErrors": []
+    },
+    {
+      "name": "calc-neg",
+      "route": "/examples/hair-salons/calculator/",
+      "pass": true,
+      "detail": "negative handled",
+      "jsErrors": []
+    },
+    {
+      "name": "member",
+      "route": "/examples/hair-salons/membership/",
+      "pass": true,
+      "detail": "membership planner OK",
+      "jsErrors": []
+    },
+    {
+      "name": "w320",
+      "route": "/examples/hair-salons/",
+      "pass": true,
+      "detail": "no overflow 320",
+      "jsErrors": []
+    },
+    {
+      "name": "w1920",
+      "route": "/examples/hair-salons/booking/",
+      "pass": true,
+      "detail": "no overflow 1920",
+      "jsErrors": []
+    },
+    {
+      "name": "nav-mobile",
+      "route": "/examples/hair-salons/cuts/",
+      "pass": true,
+      "detail": "mobile nav OK",
+      "jsErrors": []
+    },
+    {
+      "name": "links",
+      "route": "/examples/hair-salons/",
+      "pass": true,
+      "detail": "36 links resolve",
+      "jsErrors": []
+    }
+  ]
+}

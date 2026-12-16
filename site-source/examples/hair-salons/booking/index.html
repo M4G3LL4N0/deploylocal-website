@@ -1,0 +1,80 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="Service, stylist, day and duration-aware time selection with conflict prevention and synthetic confirmation.">
+<meta name="theme-color" content="#16130e">
+<title>Appointment engine | Strandline Hair Atelier — fictional hair atelier</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/hair-salons/booking/">
+<link rel="icon" href="/examples/hair-salons/favicon.svg">
+<link rel="stylesheet" href="/examples/hair-salons/assets/strandline.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Appointment engine — Strandline Hair Atelier (fictional)">
+<meta property="og:description" content="Service, stylist, day and duration-aware time selection with conflict prevention and synthetic confirmation."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="folio"><b>N°13 — fictional atelier</b> · no real salon, stylists, bookings or results</div>
+<header class="mast"><div class="mast-in">
+<a class="wordmark" href="/examples/hair-salons/"><span class="s">STRAND<em>LINE</em></span><small>hair atelier · fictional</small></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/hair-salons/lookbook/">Lookbook</a><a href="/examples/hair-salons/discover/">Discover</a><a href="/examples/hair-salons/stylists/">Stylists</a><a href="/examples/hair-salons/pricing/">Pricing</a><a href="/examples/hair-salons/journal/">Journal</a><a class="cta" href="/examples/hair-salons/booking/">Book a chair</a></nav></div></header><main id="main"><section class="spread"><div class="wrap"><p class="kick">Signature · the appointment engine</p><h1>Take a <em>chair.</em></h1>
+<p class="lede">Deterministic fictional availability for the next 14 days. Duration-aware slots, stylist days, conflict prevention, review and synthetic confirmation with cancellation. No payment, no data leaves the page.</p></div></section>
+<section class="spread"><div class="wrap"><div class="ed2"><form class="sim" id="bookForm" onsubmit="return false">
+<label class="fl">Service<select id="B-svc"></select></label>
+<label class="fl">Stylist<select id="B-sty"></select></label>
+<label class="fl">Day<select id="B-day"></select></label>
+<fieldset id="B-adds"><legend>Illustrative additions</legend><label style="font-size:13px"><input type="checkbox" value="0"> Finish style +$25 · 15 min</label><label style="font-size:13px"><input type="checkbox" value="1"> Treatment ritual +$60 · 40 min</label><label style="font-size:13px"><input type="checkbox" value="2"> Gloss refresh +$75 · 45 min</label></fieldset>
+<div class="ticket" id="B-sum" aria-live="polite"></div>
+<div class="fbtns"><button class="btn verm" type="button" id="B-confirm">Confirm synthetic booking</button><button class="btn line" type="button" id="B-reset">Reset</button></div>
+<div id="B-done" aria-live="polite"></div></form>
+<div><h2>Open slots</h2><div id="B-slots" style="display:grid;gap:12px"></div>
+<p class="cap">Taken times never render — double-booking is prevented, not warned about. Stylist days are fictional (e.g. STY-03 Tue–Fri).</p></div></div></div></section>
+<script>(function(){
+var SVC=[
+{n:'Signature cut',p:85,m:60,sty:['STY-01','STY-03','STY-04']},
+{n:'Restyle / transformation',p:120,m:90,sty:['STY-01','STY-02','STY-04']},
+{n:'Single-process color',p:140,m:120,sty:['STY-02','STY-05']},
+{n:'Balayage / lived-in blond',p:240,m:180,sty:['STY-02','STY-05']},
+{n:'Gloss / toner refresh',p:75,m:45,sty:['STY-02','STY-05','STY-04']},
+{n:'Texture / curl shaping',p:95,m:75,sty:['STY-03']},
+{n:'Treatment ritual',p:60,m:40,sty:['STY-01','STY-02','STY-03','STY-04','STY-05']},
+{n:'Occasion styling',p:110,m:60,sty:['STY-04','STY-01']},
+{n:'Fringe trim',p:15,m:15,sty:['STY-01','STY-05']}];
+var ADD=[{n:'Finish style',p:25,m:15},{n:'Treatment ritual',p:60,m:40},{n:'Gloss refresh',p:75,m:45}];
+var DAYS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+function seed(str){var h=0;for(var i=0;i<str.length;i++)h=(h*31+str.charCodeAt(i))>>>0;return function(){h=(h*1103515245+12345)>>>0;return h/4294967296;};}
+function dayList(){var out=[],d=new Date();for(var i=1;i<=14;i++){var t=new Date(d.getTime()+i*864e5);out.push(t);}return out;}
+function fmtD(d){return DAYS[d.getDay()]+' '+(d.getMonth()+1)+'/'+d.getDate();}
+function daysOK(sty,d){var map={'STY-01':[2,3,4,5,6],'STY-02':[3,4,5,6,0],'STY-03':[2,3,4,5],'STY-04':[4,5,6,0],'STY-05':[1,2,3,4,5]};return map[sty].includes(d.getDay());}
+function slots(dateStr,sty,dur){var rnd=seed(dateStr+sty);var out=[];for(var m=9*60;m+dur<=18*60;m+=15){if(rnd()<0.28)continue;var hh=String(Math.floor(m/60)),mm=String(m%60).padStart(2,'0');out.push(hh+':'+mm);}return out;}
+function taken(){try{return JSON.parse(localStorage.getItem('sl-taken')||'[]');}catch(e){return [];}}
+function saveTaken(t){try{localStorage.setItem('sl-taken',JSON.stringify(t));}catch(e){}}
+var state={svc:0,sty:'',date:'',slot:'',adds:[]};
+function renderSty(){var s=SVC[state.svc];var sel=document.getElementById('B-sty');sel.innerHTML='<option value="">No preference</option>'+s.sty.map(function(id){return '<option value="'+id+'">'+id+'</option>';}).join('');}
+function renderDays(){var ds=dayList();var sel=document.getElementById('B-day');sel.innerHTML=ds.map(function(d){return '<option value="'+d.toDateString()+'">'+fmtD(d)+'</option>';}).join('');state.date=sel.value;}
+function renderSlots(){var box=document.getElementById('B-slots');var dur=SVC[state.svc].m+state.adds.reduce(function(a,i){return a+ADD[i].m;},0);
+var stys=state.sty?[state.sty]:SVC[state.svc].sty;var html='';
+stys.forEach(function(st){if(!daysOK(st,new Date(state.date))){html+='<p class="cap">'+st+' — not in this (fictional) day</p>';return;}
+var tk=taken().filter(function(t){return t.d===state.date&&t.s===st;}).map(function(t){return t.t;});
+var sl=slots(state.date,st,dur).filter(function(t){return !tk.includes(t);});
+html+='<fieldset><legend>'+st+' · '+dur+' min</legend><div class="pills" data-st="'+st+'">'+(sl.length?sl.slice(0,16).map(function(t){return '<button type="button" data-t="'+t+'">'+t+'</button>';}).join(''):'<span class="cap">No open slots — try another day (illustrative scarcity is real here, not pressure).</span>')+'</div></fieldset>';});
+box.innerHTML=html;
+box.querySelectorAll('button').forEach(function(b){b.onclick=function(){state.slot=b.dataset.t;state.sty=b.closest('fieldset').querySelector('.pills').dataset.st;
+box.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});review();};});
+if(state.slot){var keep=box.querySelector('button[data-t="'+state.slot+'"]');if(keep){keep.setAttribute('aria-pressed','true');}else{state.slot='';}review();}}
+function totals(){var s=SVC[state.svc];var p=s.p,m=s.m;state.adds.forEach(function(i){p+=ADD[i].p;m+=ADD[i].m;});return{p:p,m:m};}
+function review(){var t=totals();document.getElementById('B-sum').textContent='SERVICE  '+SVC[state.svc].n+'\nSTYLIST  '+(state.sty||'first available (fictional)')+'\nDAY  '+state.date+'\nTIME  '+(state.slot||'— pick a slot above —')+'\nDURATION  '+t.m+' min · TOTAL  $'+t.p+' (illustrative)\n\nSynthetic — nothing is booked, charged or sent.';}
+function init(){var svc=document.getElementById('B-svc');svc.innerHTML=SVC.map(function(s,i){return '<option value="'+i+'">'+s.n+' — '+s.m+' min · $'+s.p+'</option>';}).join('');
+svc.onchange=function(){state.svc=+svc.value;state.slot='';renderSty();renderSlots();review();};
+document.getElementById('B-sty').onchange=function(e){state.sty=e.target.value;state.slot='';renderSlots();review();};
+document.getElementById('B-day').onchange=function(e){state.date=e.target.value;state.slot='';renderSlots();review();};
+document.querySelectorAll('#B-adds input').forEach(function(c){c.onchange=function(){state.adds=[...document.querySelectorAll('#B-adds input:checked')].map(function(x){return +x.value;});renderSlots();};});
+document.getElementById('B-confirm').onclick=function(){if(!state.slot){document.getElementById('B-done').innerHTML='<div class="alert-note">Pick a time slot first — the desk prevents double-booking, so taken times never appear.</div>';return;}
+var tk=taken();if(tk.some(function(t){return t.d===state.date&&t.s===state.sty&&t.t===state.slot;})){document.getElementById('B-done').innerHTML='<div class="alert-note">That slot just filled (simulated conflict) — pick another time.</div>';renderSlots();return;}
+var ref='SL-'+(1000+Math.floor(seed(state.date+state.slot+state.sty)()*9000));var t=totals();
+tk.push({d:state.date,s:state.sty||SVC[state.svc].sty[0],t:state.slot,ref:ref,svc:SVC[state.svc].n,p:t.p,m:t.m,st:'Requested'});saveTaken(tk);
+document.getElementById('B-done').innerHTML='<div class="alert-ok">Synthetic confirmation <b>'+ref+'</b> — '+SVC[state.svc].n+', '+state.date+' '+state.slot+' ('+(state.sty||'first available')+'), $'+t.p+'. Nothing was charged or sent. <button class="btn line" type="button" id="B-cancel">Cancel this booking</button></div>';
+document.getElementById('B-cancel').onclick=function(){saveTaken(taken().filter(function(t){return t.ref!==ref;}));document.getElementById('B-done').innerHTML='<div class="alert-note">Booking '+ref+' cancelled (simulation). The slot is open again.</div>';renderSlots();};review();};
+document.getElementById('B-reset').onclick=function(){state={svc:0,sty:'',date:document.getElementById('B-day').value,slot:'',adds:[]};document.querySelectorAll('#B-adds input').forEach(function(x){x.checked=false;});svc.value='0';renderSty();renderSlots();review();document.getElementById('B-done').innerHTML='';};
+var q=(location.search.match(/sty=(STY-\d\d)/)||[])[1];renderSty();renderDays();if(q){state.sty=q;document.getElementById('B-sty').value=q;}renderSlots();review();
+window.__book={state:function(){return state;},slots:slots,taken:taken,SVC:SVC};}
+init();})();
+</script></main><footer class="site"><div class="wrap"><span>Strandline Hair Atelier · fictional demonstration. All models, stylists and looks are invented editorial studies — never real staff, clients or guaranteed results.</span><nav aria-label="All Strandline pages"><a href="/examples/hair-salons/services/">services</a> <a href="/examples/hair-salons/cuts/">cuts</a> <a href="/examples/hair-salons/color/">color</a> <a href="/examples/hair-salons/balayage/">balayage</a> <a href="/examples/hair-salons/texture/">texture</a> <a href="/examples/hair-salons/treatments/">treatments</a> <a href="/examples/hair-salons/creative/">creative</a> <a href="/examples/hair-salons/occasion/">occasion</a> <a href="/examples/hair-salons/stylists/">stylists</a> <a href="/examples/hair-salons/lookbook/">lookbook</a> <a href="/examples/hair-salons/discover/">discover</a> <a href="/examples/hair-salons/studio/">studio</a> <a href="/examples/hair-salons/experience/">experience</a> <a href="/examples/hair-salons/pricing/">pricing</a> <a href="/examples/hair-salons/booking/">booking</a> <a href="/examples/hair-salons/desk/">desk</a> <a href="/examples/hair-salons/membership/">membership</a> <a href="/examples/hair-salons/calculator/">calculator</a> <a href="/examples/hair-salons/about/">about</a> <a href="/examples/hair-salons/journal/">journal</a> <a href="/examples/hair-salons/faq/">faq</a> <a href="/examples/hair-salons/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

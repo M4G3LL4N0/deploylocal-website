@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="The business side: day schedule, seven-stage pipeline, waitlist, cancellations, rebooking and reset — all simulated.">
+<meta name="theme-color" content="#16130e">
+<title>Salon operations desk | Strandline Hair Atelier — fictional hair atelier</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/hair-salons/desk/">
+<link rel="icon" href="/examples/hair-salons/favicon.svg">
+<link rel="stylesheet" href="/examples/hair-salons/assets/strandline.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Salon operations desk — Strandline Hair Atelier (fictional)">
+<meta property="og:description" content="The business side: day schedule, seven-stage pipeline, waitlist, cancellations, rebooking and reset — all simulated."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="folio"><b>N°13 — fictional atelier</b> · no real salon, stylists, bookings or results</div>
+<header class="mast"><div class="mast-in">
+<a class="wordmark" href="/examples/hair-salons/"><span class="s">STRAND<em>LINE</em></span><small>hair atelier · fictional</small></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/hair-salons/lookbook/">Lookbook</a><a href="/examples/hair-salons/discover/">Discover</a><a href="/examples/hair-salons/stylists/">Stylists</a><a href="/examples/hair-salons/pricing/">Pricing</a><a href="/examples/hair-salons/journal/">Journal</a><a class="cta" href="/examples/hair-salons/booking/">Book a chair</a></nav></div></header><main id="main"><section class="spread"><div class="wrap"><p class="kick">Signature · operations (simulation)</p><h1>One counter, <em>two sides.</em></h1>
+<p class="lede">Bookings confirmed in the engine appear here (same fictional system). Advance statuses, manage the waitlist, cancel and rebook — then reset the day.</p>
+<div class="fbtns"><button class="btn" id="K-seed">Load example day</button><button class="btn line" id="K-reset">Reset desk</button></div></div></section>
+<section class="spread"><div class="wrap"><div class="board"><div><h2>Today's book</h2><div id="K-board" style="display:grid;gap:10px"></div></div>
+<div><h2>Waitlist (fictional)</h2><form class="sim" id="K-wl" onsubmit="return false"><label class="fl">Name (fictional)<input type="text" id="K-wn" maxlength="40" placeholder="e.g. Alex Rivera"></label>
+<label class="fl">Preference<select id="K-wp"><option>Any chair, any time</option><option>STY-02 color</option><option>Saturday morning</option></select></label>
+<div class="fbtns"><button class="btn verm" type="button" id="K-wadd">Add to waitlist</button></div></form><div id="K-wlist" style="display:grid;gap:8px;margin-top:12px"></div></div></div></div></section>
+<script>(function(){var stages=['Requested','Reviewed','Confirmed simulation','Checked in simulation','In service simulation','Completed simulation','Follow-up'];
+function all(){var t=[];try{t=JSON.parse(localStorage.getItem('sl-taken')||'[]');}catch(e){}return t;}
+function save(t){try{localStorage.setItem('sl-taken',JSON.stringify(t));}catch(e){}}
+function seed(){var t=all();if(t.length)return;var ds=new Date(Date.now()+864e5).toDateString();
+t.push({d:ds,s:'STY-01',t:'09:00',ref:'SL-1101',svc:'Signature cut',p:85,m:60,st:'Confirmed simulation'});
+t.push({d:ds,s:'',t:'',ref:'SL-1102',svc:'Balayage / lived-in blond',p:240,m:180,st:'Requested'});
+t.push({d:ds,s:'STY-03',t:'13:00',ref:'SL-1103',svc:'Texture / curl shaping',p:95,m:75,st:'Reviewed'});save(t);}
+function render(){var t=all();var b=document.getElementById('K-board');
+if(!t.length){b.innerHTML='<div class="card"><h3>Empty book</h3><p>Confirm a booking in the engine or load the example day. Missing service, stylist or time is flagged, never assumed.</p></div>';return;}
+b.innerHTML=t.map(function(r){var miss=[];if(!r.svc)miss.push('service');if(!r.s)miss.push('stylist');if(!r.t)miss.push('time');
+return '<div class="card" data-ref="'+r.ref+'"><h3>'+r.ref+' · '+r.svc+'</h3><p>'+(r.s||'<b style="color:#9c260c">stylist missing</b>')+' · '+(r.d||'day missing')+' '+(r.t||'')+' · $'+r.p+' · '+r.m+' min'+(miss.length?'<br><b style="color:#9c260c">Missing: '+miss.join(', ')+'</b>':'')+'</p>'
++'<label class="fl">Status<select data-st>'+stages.map(function(s){return '<option'+(s===r.st?' selected':'')+'>'+s+'</option>';}).join('')+'</select></label>'
++'<div class="fbtns"><button class="btn line" type="button" data-cancel>Cancel</button><button class="btn line" type="button" data-rebook>Rebook prep</button></div></div>';}).join('');
+b.querySelectorAll('.card').forEach(function(c){var ref=c.dataset.ref;
+c.querySelector('[data-st]').onchange=function(e){var t=all();t.filter(function(x){return x.ref===ref;})[0].st=e.target.value;save(t);};
+c.querySelector('[data-cancel]').onclick=function(){save(all().filter(function(x){return x.ref!==ref;}));render();};
+c.querySelector('[data-rebook]').onclick=function(){var t=all();var r=t.filter(function(x){return x.ref===ref;})[0];r.st='Follow-up';save(t);render();};});}
+var wl=[];function renderWl(){var d=document.getElementById('K-wlist');d.innerHTML=wl.length?wl.map(function(w,i){return '<div class="card"><h3>'+w.n+'</h3><p>'+w.p+'</p><div class="fbtns"><button class="btn line" type="button" data-i="'+i+'">Seat (removes)</button></div></div>';}).join(''):'<p class="cap">Waitlist empty.</p>';
+d.querySelectorAll('button').forEach(function(b){b.onclick=function(){wl.splice(+b.dataset.i,1);renderWl();};});}
+document.getElementById('K-seed').onclick=function(){seed();render();};
+document.getElementById('K-reset').onclick=function(){save([]);wl=[];render();renderWl();};
+document.getElementById('K-wadd').onclick=function(){var n=document.getElementById('K-wn').value||'Unnamed guest (fictional)';wl.unshift({n:n,p:document.getElementById('K-wp').value});renderWl();};
+render();renderWl();window.__desk={render:render,all:all,seed:seed};})();</script></main><footer class="site"><div class="wrap"><span>Strandline Hair Atelier · fictional demonstration. All models, stylists and looks are invented editorial studies — never real staff, clients or guaranteed results.</span><nav aria-label="All Strandline pages"><a href="/examples/hair-salons/services/">services</a> <a href="/examples/hair-salons/cuts/">cuts</a> <a href="/examples/hair-salons/color/">color</a> <a href="/examples/hair-salons/balayage/">balayage</a> <a href="/examples/hair-salons/texture/">texture</a> <a href="/examples/hair-salons/treatments/">treatments</a> <a href="/examples/hair-salons/creative/">creative</a> <a href="/examples/hair-salons/occasion/">occasion</a> <a href="/examples/hair-salons/stylists/">stylists</a> <a href="/examples/hair-salons/lookbook/">lookbook</a> <a href="/examples/hair-salons/discover/">discover</a> <a href="/examples/hair-salons/studio/">studio</a> <a href="/examples/hair-salons/experience/">experience</a> <a href="/examples/hair-salons/pricing/">pricing</a> <a href="/examples/hair-salons/booking/">booking</a> <a href="/examples/hair-salons/desk/">desk</a> <a href="/examples/hair-salons/membership/">membership</a> <a href="/examples/hair-salons/calculator/">calculator</a> <a href="/examples/hair-salons/about/">about</a> <a href="/examples/hair-salons/journal/">journal</a> <a href="/examples/hair-salons/faq/">faq</a> <a href="/examples/hair-salons/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>
