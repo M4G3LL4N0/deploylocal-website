@@ -70,3 +70,10 @@ Concepts + captures, full site, automation + calculator, rebuilt showcase, manif
 
 ## 15 Wedding Venues (Damask Estate; renamed from provisional Solenne Estate after conflict review — Solenne Retreat venue, Solenne Events planners and related uses collide)
 - Branch `omega-x-15-solenne-wedding-venues` — Concept A (Eternal Garden) provisional flagship, 31 pages + 2 concepts, 14-frame single-estate campaign (1 continuity regen), cinematic chapters, site-plan explorer, design studio, keyboard-accessible floor-plan editor, seasons, exclusive-use availability, bundle-honest estimator, ten-stage planner, eleven-stage desk, date-capped calculator, rebuilt showcase. Zero recovered UNKNOWN assets used. Founder retains concept choice. Acceptance PENDING.
+
+## 15-site checkpoint (2026-12-16)
+- 015 integrated; portfolio head pending push below.
+- 402 sitemap URLs. 30-route homepage/showcase regression: axe 0.
+- Contact sheets rebuilt for 15 sites (0 missing frames).
+- Defects found and fixed in verification: bundle economics incoherence, studio compare gap, availability RNG call, floor-plan check() rewrite, estate-wide CSS paren + grid blowouts, evening continuity regen.
+- Asset-rights: 14 original estate frames, all inspected; remediation queue unchanged (Restaurants, Remodeling, Auto Detailing, Med Spas).
