@@ -1,0 +1,288 @@
+{
+  "viewport": "mobile",
+  "capturedAt": "2026-12-16T21:23:09.030Z",
+  "total": 35,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/barbershops/about/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-about.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/barbers/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-barbers.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/barbers/jett/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-barbers-jett.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/barbers/marlowe/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-barbers-marlowe.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/barbers/sage/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-barbers-sage.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/beard/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-beard.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/beard-studio/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-beard-studio.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/booking/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-booking.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/calculator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-calculator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/concepts/cut-culture/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-concepts-cut-culture.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/concepts/modern-heritage/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-concepts-modern-heritage.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/contact/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-contact.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/dashboard/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-dashboard.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/desk/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-desk.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/experience/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-experience.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/explorer/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-explorer.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/faq/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-faq.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/journal/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-journal.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/longer-styles/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-longer-styles.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/lookbook/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-lookbook.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/lookbook/short-crops/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-lookbook-short-crops.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/lookbook/texture/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-lookbook-texture.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/membership/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-membership.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/menu/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-menu.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/packages/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-packages.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/philosophy/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-philosophy.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/precision-cuts/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-precision-cuts.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/products/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-products.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/queue/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-queue.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/services/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-services.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/shave/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-shave.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/signature-cuts/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-signature-cuts.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/barbershops/texture-grooming/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/examples-barbershops-texture-grooming.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/barbershops/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x21/mobile-full/mobile/industries-barbershops.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}
