@@ -1,0 +1,128 @@
+{
+  "viewport": "desktop",
+  "capturedAt": "2026-12-16T20:15:59.688Z",
+  "total": 15,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/garage-doors/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/desktop/desktop/examples-garage-doors.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/collections/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/desktop/desktop/examples-garage-doors-collections.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/configurator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/desktop/desktop/examples-garage-doors-configurator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/materials/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/desktop/desktop/examples-garage-doors-materials.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/comparison/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/desktop/desktop/examples-garage-doors-comparison.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/estimator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/desktop/desktop/examples-garage-doors-estimator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/booking/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/desktop/desktop/examples-garage-doors-booking.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/portal/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/desktop/desktop/examples-garage-doors-portal.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/desk/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/desktop/desktop/examples-garage-doors-desk.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/calculator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/desktop/desktop/examples-garage-doors-calculator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/faq/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/desktop/desktop/examples-garage-doors-faq.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/contact/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/desktop/desktop/examples-garage-doors-contact.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/concepts/architectural-integration/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/desktop/desktop/examples-garage-doors-concepts-architectural-integration.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/concepts/precision-motion/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/desktop/desktop/examples-garage-doors-concepts-precision-motion.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/garage-doors/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/desktop/desktop/industries-garage-doors.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}
