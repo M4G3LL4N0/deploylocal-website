@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Practice-Area Explorer — Lockmere Counsel | DeployLocal</title>
+<meta name="description" content="Interactive educational map of legal practice areas and how they connect. Fictional demonstration by Lockmere Counsel.">
+<meta name="theme-color" content="#13263f">
+<link rel="canonical" href="https://www.deploylocal.app/examples/law-firms/explorer/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%2313263f' width='32' height='32' rx='6'/%3E%3Ctext x='16' y='21' font-size='16' font-family='Georgia,serif' fill='%23f7f4ef' text-anchor='middle'%3EL%3C/text%3E%3Crect x='9' y='23' width='14' height='1.5' fill='%23c45d48'/%3E%3C/svg%3E">
+<meta property="og:title" content="Practice-Area Explorer — Lockmere Counsel">
+<meta property="og:description" content="Interactive educational map of legal practice areas and how they connect. Fictional demonstration by Lockmere Counsel.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.deploylocal.app/examples/law-firms/explorer/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/examples/law-firms/assets/lockmere.css">
+
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="disclosure" role="region" aria-label="Demonstration notice">Fictional demonstration by DeployLocal. Not a real law firm. No legal advice, no attorney-client relationship, no confidential communication, no representation.</div>
+<header class="site-header">
+  <a class="wordmark" href="/examples/law-firms/" aria-label="Lockmere Counsel home">
+    <span class="wm-mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 6h2.4v17.2H22V26H7V6Z" fill="currentColor"/><path d="M13 6h12v2.2h-9.6v6.2H24v2.2h-8.6V26H13V6Z" fill="currentColor" opacity=".55"/><path d="M6 27.5h20" stroke="#c45d48" stroke-width="1.5"/></svg></span>
+    <span class="wm-name">Lockmere <span class="wm-light">Counsel</span></span>
+  </a>
+  <button class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+  <nav id="site-nav" class="site-nav" aria-label="Primary">
+    <a href="/examples/law-firms/practice/">Practice</a><a href="/examples/law-firms/explorer/" class="active">Explorer</a><a href="/examples/law-firms/library/">Library</a><a href="/examples/law-firms/professionals/">Professionals</a><a href="/examples/law-firms/consultation/">Consultation</a><a href="/examples/law-firms/portal/">Portal</a>
+    <a class="nav-cta" href="/examples/law-firms/consultation/">Plan a consultation</a>
+  </nav>
+</header><main id="main"><div class="detail-hero"><div class="detail-hero-inner">
+      <div class="breadcrumb"><a href="/examples/law-firms/">Home</a> / <span>Practice-Area Explorer</span></div>
+      <div class="eyebrow">Interactive practice map</div>
+      <h1>See how matters connect.</h1>
+      <p class="lead">Legal issues often overlap. Use this map to explore relationships between common practice areas, then follow links to plain-language resources. This is educational only - not legal advice and not a case assessment.</p>
+    </div></div><section class="section section-white"><div class="section-inner"><div id="practice-explorer">
+      <div class="filter-bar" aria-label="Filter topics">
+        <button class="filter-btn active" data-group="all">All topics</button>
+        <button class="filter-btn" data-group="business">Business</button>
+        <button class="filter-btn" data-group="people">Individuals &amp; work</button>
+        <button class="filter-btn" data-group="property">Property &amp; assets</button>
+        <button class="filter-btn" data-group="disputes">Disputes</button>
+      </div>
+      <div class="explorer-wrap">
+        <div class="map-panel">
+          <svg viewBox="0 0 760 520" role="group" aria-label="Interactive map of legal practice areas. Select a node to read details.">
+            <defs>
+              <style>
+                .nlabel{font:500 13px 'DM Sans',sans-serif; fill:#13263f; pointer-events:none}
+                .nsub{font:400 9px 'DM Sans',sans-serif; fill:#6a7178; pointer-events:none}
+                .linkline{stroke:#cfc7ba;stroke-width:1}
+              </style>
+            </defs>
+            <g class="linkline">
+              <line x1="380" y1="260" x2="170" y2="130"/><line x1="380" y1="260" x2="590" y2="130"/>
+              <line x1="380" y1="260" x2="150" y2="360"/><line x1="380" y1="260" x2="610" y2="360"/>
+              <line x1="380" y1="260" x2="380" y2="90"/><line x1="380" y1="260" x2="380" y2="430"/>
+              <line x1="170" y1="130" x2="380" y2="90"/><line x1="590" y1="130" x2="380" y2="90"/>
+              <line x1="170" y1="130" x2="150" y2="360"/><line x1="590" y1="130" x2="610" y2="360"/>
+              <line x1="150" y1="360" x2="380" y2="430"/><line x1="610" y1="360" x2="380" y2="430"/>
+              <line x1="590" y1="130" x2="610" y2="360"/>
+            </g>
+            <g class="map-node" data-key="business" data-group="business" tabindex="0" role="button" aria-pressed="false" aria-label="Business formation">
+              <circle cx="170" cy="130" r="52" fill="#f7f4ef" stroke="#13263f" stroke-width="1.2"/>
+              <text class="node-label nlabel" x="170" y="126" text-anchor="middle">Business</text>
+              <text class="node-sub nsub" x="170" y="142" text-anchor="middle">formation</text>
+            </g>
+            <g class="map-node" data-key="contracts" data-group="business" tabindex="0" role="button" aria-pressed="false" aria-label="Contracts agreements">
+              <circle cx="590" cy="130" r="52" fill="#f7f4ef" stroke="#13263f" stroke-width="1.2"/>
+              <text class="node-label nlabel" x="590" y="126" text-anchor="middle">Contracts</text>
+              <text class="node-sub nsub" x="590" y="142" text-anchor="middle">agreements</text>
+            </g>
+            <g class="map-node" data-key="employment" data-group="people" tabindex="0" role="button" aria-pressed="false" aria-label="Employment workplace">
+              <circle cx="380" cy="90" r="48" fill="#f7f4ef" stroke="#13263f" stroke-width="1.2"/>
+              <text class="node-label nlabel" x="380" y="86" text-anchor="middle">Employment</text>
+              <text class="node-sub nsub" x="380" y="102" text-anchor="middle">workplace</text>
+            </g>
+            <g class="map-node" data-key="property" data-group="property" tabindex="0" role="button" aria-pressed="false" aria-label="Property real estate">
+              <circle cx="150" cy="360" r="52" fill="#f7f4ef" stroke="#13263f" stroke-width="1.2"/>
+              <text class="node-label nlabel" x="150" y="356" text-anchor="middle">Property</text>
+              <text class="node-sub nsub" x="150" y="372" text-anchor="middle">real estate</text>
+            </g>
+            <g class="map-node" data-key="disputes" data-group="disputes" tabindex="0" role="button" aria-pressed="false" aria-label="Disputes resolution">
+              <circle cx="610" cy="360" r="52" fill="#f7f4ef" stroke="#13263f" stroke-width="1.2"/>
+              <text class="node-label nlabel" x="610" y="356" text-anchor="middle">Disputes</text>
+              <text class="node-sub nsub" x="610" y="372" text-anchor="middle">resolution</text>
+            </g>
+            <g class="map-node" data-key="estate" data-group="property" tabindex="0" role="button" aria-pressed="false" aria-label="Estate planning">
+              <circle cx="380" cy="430" r="48" fill="#f7f4ef" stroke="#13263f" stroke-width="1.2"/>
+              <text class="node-label nlabel" x="380" y="426" text-anchor="middle">Estate</text>
+              <text class="node-sub nsub" x="380" y="442" text-anchor="middle">planning</text>
+            </g>
+            <g class="map-node" data-key="ip" data-group="business" tabindex="0" role="button" aria-pressed="false" aria-label="IP &amp; Technology ownership">
+              <circle cx="380" cy="260" r="58" fill="#13263f" stroke="#13263f" stroke-width="1.2"/>
+              <text class="node-label nlabel" x="380" y="252" text-anchor="middle" style="fill:#f7f4ef">IP &amp;</text>
+              <text class="node-label nlabel" x="380" y="270" text-anchor="middle" style="fill:#f7f4ef">Technology</text>
+              <text class="node-sub nsub" x="380" y="286" text-anchor="middle" style="fill:#c8d2dc">ownership</text>
+            </g>
+            <circle cx="380" cy="260" r="74" fill="none" stroke="#c45d48" stroke-width="1" stroke-dasharray="5 4" opacity=".7"/>
+            <text x="380" y="500" text-anchor="middle" style="font:11px 'DM Sans',sans-serif;fill:#6a7178">Select a node to explore. This map is educational, not a legal assessment.</text>
+          </svg>
+        </div>
+        <div class="info-panel" aria-live="polite">
+          <span class="kicker" id="exp-kicker">Business &amp; Corporate</span>
+          <h2 id="exp-title" style="font-size:clamp(1.4rem,2.4vw,1.9rem);margin-bottom:12px">Business formation and structure</h2>
+          <p id="exp-body">Select a topic on the map.</p>
+          <h3 style="font-size:13px;font-family:'DM Sans',sans-serif;font-weight:700;margin:18px 0 8px;letter-spacing:0">Common considerations</h3>
+          <ul id="exp-list" style="color:var(--muted);font-size:14px;line-height:1.8;margin:0;padding-left:18px"></ul>
+          <div class="panel-links" id="exp-links"></div>
+        </div>
+      </div>
+    </div>
+    <div class="note" style="margin-top:24px"><strong>Educational only.</strong> This explorer provides general information to help you navigate topics. It does not determine legal claims, jurisdiction, applicable law, case merit, or appropriate representation. Consult a qualified attorney for advice about your situation.</div></div></section><section class="section section-ink">
+  <div class="section-inner" style="display:flex;justify-content:space-between;gap:28px;align-items:end;flex-wrap:wrap">
+    <div style="max-width:680px">
+      <div class="eyebrow">A considered first conversation</div>
+      <h2>Clarity begins with the right questions.</h2>
+      <p class="lead">Use the consultation planner to organize a general inquiry, or explore the practice map to find the right starting point. Every step is a demonstration — no real advice, no relationship formed.</p>
+    </div>
+    <div class="btn-row" style="margin-top:0">
+      <a class="btn btn-light" href="/examples/law-firms/consultation/">Plan a consultation <span class="arrow" aria-hidden="true"></span></a>
+      <a class="btn" style="border-color:#aeb8c4;color:#dbe1e8" href="/examples/law-firms/contact/">Contact</a>
+    </div>
+  </div>
+</section></main><footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand">Lockmere Counsel</div>
+      <p class="footer-tag">Clear counsel. Careful work.</p>
+      <p class="footer-small">A fictional professional-services demonstration created by DeployLocal. No real firm, no legal advice, no attorney-client relationship.</p>
+    </div>
+    <div>
+      <div class="footer-head">Practice</div>
+      <ul class="footer-links">
+        <li><a href="/examples/law-firms/practice/">All practice areas</a></li>
+        <li><a href="/examples/law-firms/explorer/">Practice explorer</a></li>
+        <li><a href="/examples/law-firms/process/">Process explorer</a></li>
+        <li><a href="/examples/law-firms/library/">Knowledge library</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-head">Firm</div>
+      <ul class="footer-links">
+        <li><a href="/examples/law-firms/firm/">Philosophy</a></li>
+        <li><a href="/examples/law-firms/professionals/">Professionals</a></li>
+        <li><a href="/examples/law-firms/about/">Firm information</a></li>
+        <li><a href="/examples/law-firms/faq/">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-head">Demonstration</div>
+      <ul class="footer-links">
+        <li><a href="/examples/law-firms/consultation/">Consultation planner</a></li>
+        <li><a href="/examples/law-firms/conflict-review/">Conflict review</a></li>
+        <li><a href="/examples/law-firms/portal/">Client portal</a></li>
+        <li><a href="/examples/law-firms/calculator/">Value calculator</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Lockmere Counsel · Fictional concept by <a href="https://www.deploylocal.app/">DeployLocal</a></span>
+    <span class="footer-bottom-links"><a href="/industries/law-firms/">Showcase</a> <a href="/examples/law-firms/contact/">Contact</a></span>
+  </div>
+</footer>
+<script src="/examples/law-firms/assets/lockmere.js" defer></script>
+</body></html>

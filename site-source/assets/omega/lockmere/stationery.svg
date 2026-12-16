@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Stationery concept showing letterhead and card layout">
+<rect width="1200" height="800" fill="#eceae4"/>
+<rect x="140" y="80" width="420" height="580" fill="#f7f4ef" stroke="#d8d2c8"/>
+<rect x="620" y="220" width="420" height="260" fill="#f7f4ef" stroke="#d8d2c8"/>
+<g transform="translate(180,130)">
+  <path d="M0 0h18v130h96v16H0V0Z" fill="#13263f"/><path d="M46 0h90v16H70v46h60v16H70v68H46V0Z" fill="#13263f" opacity=".55"/><path d="M-6 156h150" stroke="#c45d48" stroke-width="2"/>
+  <text x="0" y="190" font-family="Georgia,serif" font-size="20" fill="#13263f">Lockmere Counsel</text>
+  <text x="0" y="230" font-family="DM Sans,Arial,sans-serif" font-size="9" fill="#6a7178" letter-spacing="2">100 EXAMPLE AVENUE, SUITE 400</text>
+  <text x="0" y="248" font-family="DM Sans,Arial,sans-serif" font-size="9" fill="#6a7178" letter-spacing="2">SAN FRANCISCO, CA 00000</text>
+  <line x1="0" y1="300" x2="340" y2="300" stroke="#d8d2c8"/>
+  <line x1="0" y1="340" x2="340" y2="340" stroke="#d8d2c8"/>
+  <line x1="0" y1="380" x2="240" y2="380" stroke="#d8d2c8"/>
+</g>
+<g transform="translate(660,270)">
+  <path d="M0 0h14v100h74v12H0V0Z" fill="#13263f"/><path d="M36 0h70v12H54v36h46v12H54v52H36V0Z" fill="#13263f" opacity=".55"/><path d="M-4 120h116" stroke="#c45d48" stroke-width="2"/>
+  <text x="170" y="30" font-family="Georgia,serif" font-size="18" fill="#13263f">Elena Voss</text>
+  <text x="170" y="52" font-family="DM Sans,Arial,sans-serif" font-size="8" fill="#6a7178" letter-spacing="2">PRACTICE LEAD (FICTIONAL)</text>
+  <text x="170" y="96" font-family="DM Sans,Arial,sans-serif" font-size="8" fill="#6a7178" letter-spacing="1">hello@lockmere.example</text>
+</g>
+<text x="600" y="740" text-anchor="middle" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#6a7178" letter-spacing="6">GRAPHIC STUDY / STATIONERY CONCEPT</text>
+</svg>

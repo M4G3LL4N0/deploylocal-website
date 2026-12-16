@@ -1,0 +1,75 @@
+{
+  "when": "2026-12-16T18:31:26.694Z",
+  "results": [
+    {
+      "name": "explorer node click",
+      "pass": true,
+      "detail": "Commercial agreements"
+    },
+    {
+      "name": "explorer filter dims",
+      "pass": true,
+      "detail": "opacity=0.18"
+    },
+    {
+      "name": "process step switch",
+      "pass": true,
+      "detail": "Conflict review"
+    },
+    {
+      "name": "consultation validation",
+      "pass": true,
+      "detail": "Select a general inquiry category to continue."
+    },
+    {
+      "name": "consultation submit demo ref",
+      "pass": true,
+      "detail": "Demonstration request recorded locally.Reference: LMC-2026-5544Status: Submitted"
+    },
+    {
+      "name": "conflict exact match hold",
+      "pass": true,
+      "detail": "Potential conflict flag — human review required.Exact match: North Pier Trading Ltd (P-100"
+    },
+    {
+      "name": "conflict no-match not clearance",
+      "pass": true,
+      "detail": "No automated match found in the synthetic demo records.Searched: Completely Unknown LLC (P"
+    },
+    {
+      "name": "fee explorer updates",
+      "pass": true,
+      "detail": "Professional fee (illustrative)$5,000Explicit optional costs"
+    },
+    {
+      "name": "portal loads matter",
+      "pass": true,
+      "detail": "In review (demonstration)"
+    },
+    {
+      "name": "portal advance stage",
+      "pass": true,
+      "detail": "Active (demonstration)"
+    },
+    {
+      "name": "matters conflict hold",
+      "pass": true,
+      "detail": "hold shown"
+    },
+    {
+      "name": "matters blocked open on hold",
+      "pass": true,
+      "detail": "blocked"
+    },
+    {
+      "name": "calculator responds to zero",
+      "pass": true,
+      "detail": "zero case"
+    },
+    {
+      "name": "calculator negative case",
+      "pass": true,
+      "detail": "negative"
+    }
+  ]
+}

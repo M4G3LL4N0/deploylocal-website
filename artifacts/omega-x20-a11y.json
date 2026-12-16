@@ -1,0 +1,192 @@
+{
+  "checkedAt": "2026-12-16T18:29:24.319Z",
+  "routes": 37,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/law-firms/",
+      "violations": [],
+      "links": 43
+    },
+    {
+      "route": "/examples/law-firms/firm/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/law-firms/practice/",
+      "violations": [],
+      "links": 36
+    },
+    {
+      "route": "/examples/law-firms/practice/business-corporate/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/law-firms/practice/commercial-contracts/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/law-firms/practice/civil-litigation/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/law-firms/practice/employment/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/law-firms/practice/real-estate/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/law-firms/practice/estate-planning/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/law-firms/practice/intellectual-property/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/law-firms/practice/technology-business/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/law-firms/practice/dispute-resolution/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/law-firms/industries/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/law-firms/small-business/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/law-firms/individuals/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/law-firms/professionals/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/law-firms/professionals/profile-1/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/law-firms/professionals/profile-2/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/law-firms/professionals/profile-3/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/law-firms/explorer/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/law-firms/process/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/law-firms/library/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/law-firms/library/reading-a-contract/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/law-firms/library/business-structure-basics/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/law-firms/library/dispute-options/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/law-firms/consultation/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/law-firms/conflict-review/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/law-firms/fees/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/law-firms/portal/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/law-firms/matters/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/law-firms/calculator/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/law-firms/about/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/law-firms/faq/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/law-firms/contact/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/law-firms/concepts/institutional-authority/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/law-firms/concepts/modern-counsel/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/industries/law-firms/",
+      "violations": [],
+      "links": 15
+    }
+  ]
+}
