@@ -2799,7 +2799,13 @@
       "revisionHistory": [],
       "previewDeployment": null,
       "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
-      "deployedRecovery": "PASS"
+      "deployedRecovery": "PASS",
+      "status": "built-pending-acceptance",
+      "brand": "Object & Field",
+      "exampleRoute": "/examples/retail/",
+      "showcaseRoute": "/industries/retail/",
+      "branch": "omega-x-23-object-field-retail",
+      "notes": "Concept A Collected Living provisional flagship; Concept B Everyday Objects preserved. 47 example routes + showcase. Real WebGL 3D product studio (Ridge Vase lathe geometry). Functional commerce state (cart, variant stock, checkout reservations, pickup, returns, loyalty, ops ledger, calculator). Axe 48 routes 0; captures 48/48 desktop+mobile; interactions 22/22 + 10/10. Imagery: 2 generated photos (ceramic-vase, store-interior), visual QA pending, creative assets incomplete."
     },
     {
       "id": "48",

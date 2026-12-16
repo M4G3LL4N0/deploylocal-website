@@ -1,0 +1,247 @@
+{
+  "checkedAt": "2026-12-16T20:55:08.010Z",
+  "routes": 48,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/retail/about/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/retail/account/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/retail/calculator/",
+      "violations": [],
+      "links": 26
+    },
+    {
+      "route": "/examples/retail/cart/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/retail/checkout/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/retail/collections/accessories/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/retail/collections/ceramics/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/retail/collections/gifts/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/retail/collections/home-objects/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/retail/collections/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/retail/collections/lighting/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/retail/collections/stationery/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/retail/collections/textiles/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/retail/compare/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/retail/concepts/collected-living/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/retail/concepts/everyday-objects/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/retail/contact/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/retail/dashboard/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/retail/faq/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/retail/fulfillment/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/retail/gift-finder/",
+      "violations": [],
+      "links": 40
+    },
+    {
+      "route": "/examples/retail//",
+      "violations": [],
+      "links": 49
+    },
+    {
+      "route": "/examples/retail/inventory/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/retail/journal/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/retail/loyalty/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/retail/materials/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/retail/new-arrivals/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/retail/orders/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/retail/pickup/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/retail/products/arc-bookends/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/retail/products/brass-desk-tray/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/retail/products/column-lamp/",
+      "violations": [],
+      "links": 26
+    },
+    {
+      "route": "/examples/retail/products/field-notebook-set/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/retail/products/field-tote/",
+      "violations": [],
+      "links": 26
+    },
+    {
+      "route": "/examples/retail/products/fold-bowl-set/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/retail/products/gather-vessel-trio/",
+      "violations": [],
+      "links": 26
+    },
+    {
+      "route": "/examples/retail/products/kiln-carafe/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/retail/products/letterpress-card-library/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/retail/products/linen-throw/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/retail/products/ridge-vase/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/retail/products/woven-cushion/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/retail/search/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/retail/seasonal/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/retail/shop/",
+      "violations": [],
+      "links": 40
+    },
+    {
+      "route": "/examples/retail/store/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/retail/studio/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/retail/wishlist/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/industries/retail/",
+      "violations": [],
+      "links": 3
+    }
+  ]
+}

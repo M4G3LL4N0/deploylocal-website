@@ -1,0 +1,392 @@
+{
+  "viewport": "desktop",
+  "capturedAt": "2026-12-16T21:04:31.024Z",
+  "total": 48,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/retail/about/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-about.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/account/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-account.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/calculator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-calculator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/cart/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-cart.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/checkout/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-checkout.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/collections/accessories/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-collections-accessories.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/collections/ceramics/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-collections-ceramics.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/collections/gifts/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-collections-gifts.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/collections/home-objects/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-collections-home-objects.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/collections/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-collections.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/collections/lighting/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-collections-lighting.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/collections/stationery/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-collections-stationery.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/collections/textiles/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-collections-textiles.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/compare/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-compare.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/concepts/collected-living/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-concepts-collected-living.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/concepts/everyday-objects/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-concepts-everyday-objects.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/contact/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-contact.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/dashboard/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-dashboard.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/faq/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-faq.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/fulfillment/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-fulfillment.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/gift-finder/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-gift-finder.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail//",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/inventory/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-inventory.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/journal/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-journal.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/loyalty/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-loyalty.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/materials/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-materials.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/new-arrivals/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-new-arrivals.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/orders/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-orders.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/pickup/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-pickup.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/products/arc-bookends/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-products-arc-bookends.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/products/brass-desk-tray/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-products-brass-desk-tray.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/products/column-lamp/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-products-column-lamp.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/products/field-notebook-set/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-products-field-notebook-set.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/products/field-tote/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-products-field-tote.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/products/fold-bowl-set/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-products-fold-bowl-set.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/products/gather-vessel-trio/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-products-gather-vessel-trio.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/products/kiln-carafe/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-products-kiln-carafe.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/products/letterpress-card-library/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-products-letterpress-card-library.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/products/linen-throw/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-products-linen-throw.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/products/ridge-vase/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-products-ridge-vase.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/products/woven-cushion/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-products-woven-cushion.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/search/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-search.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/seasonal/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-seasonal.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/shop/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-shop.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/store/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-store.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/studio/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-studio.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/retail/wishlist/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/examples-retail-wishlist.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/retail/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x23/desktop/desktop/industries-retail.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

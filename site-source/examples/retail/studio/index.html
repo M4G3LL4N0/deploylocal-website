@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D Product Studio — Ridge Vase — Object & Field | DeployLocal</title>
+<meta name="description" content="Interactive 3D product studio for the fictional Ridge Vase — real WebGL geometry with orbit, zoom, materials, colour, and lighting controls.">
+<link rel="canonical" href="https://www.deploylocal.app/examples/retail/studio/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%23f5f1e8' width='32' height='32'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%234f5a3c' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%238f4a2a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/examples/retail/assets/objectfield.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="disclosure" role="region" aria-label="Demonstration notice">Fictional demonstration by DeployLocal. Not a real store, products, inventory, orders, or payments. No actual transactions or customer data.</div>
+<header class="site-header">
+  <a class="wordmark" href="/examples/retail/"><span class="wm-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.4"/><circle cx="16" cy="16" r="5" fill="#8f4a2a"/></svg></span><span class="wm-name">Object <span class="wm-amp">&amp;</span> Field</span></a>
+  <button class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+  <nav id="site-nav" class="site-nav" aria-label="Primary"><a href="/examples/retail/shop/">Shop</a><a href="/examples/retail/collections/">Collections</a><a href="/examples/retail/studio/" class="active">Studio</a><a href="/examples/retail/gift-finder/">Gift finder</a><a href="/examples/retail/store/">Store</a><a href="/examples/retail/cart/">Cart</a><a class="cart-pill" href="/examples/retail/cart/">Cart <span class="js-cart-count">0</span></a><a class="nav-cta" href="/examples/retail/collections/">Browse</a></nav>
+</header><main id="main"><section class="section section-white"><div class="section-inner"><div style="max-width:760px;margin-bottom:34px"><div class="eyebrow">3D product studio</div><h2>The Ridge Vase, in the round.</h2><p class="lead">A real, lightweight WebGL model — original procedural geometry (revolved lathe profile), not a photo or CSS illusion. Orbit, zoom, switch material, colour, lighting, and view.</p></div><div class="studio-shell">
+      <div>
+        <div class="viewer" aria-label="3D product studio">
+          <canvas id="object3d" role="img" aria-label="Interactive 3D model of the fictional Ridge Vase. Drag to orbit, scroll to zoom, use arrow keys to rotate."></canvas>
+          <div id="object3d-fallback" class="viewer-fallback">
+            <svg viewBox="0 0 520 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Static illustration of the Ridge Vase fallback">
+              <rect width="520" height="420" fill="#efe9dd"/>
+              <path d="M205 70h110l18 64c78 46 102 122 84 198l-21 70c-27 86-102 126-135 126s-108-40-135-126l-21-70c-18-76 6-152 84-198z" fill="#b9623d" stroke="#2c2b26" stroke-width="4"/>
+              <text x="260" y="402" font-family="Georgia,serif" font-size="16" fill="#5c5a52" text-anchor="middle">Static fallback — interactive 3D unavailable</text>
+            </svg>
+          </div>
+          <div class="viewer-note" id="object3d-status">Loading 3D studio…</div>
+        </div>
+        <p class="help" style="margin-top:10px">Drag to orbit · scroll/pinch to zoom · arrow keys adjust the view. Reduced-motion users get a static render.</p>
+      </div>
+      <div class="form-wrap">
+        <div class="field"><label for="o-material">Glaze / material</label><select id="o-material"><option value="matte">Matte stoneware</option><option value="satin">Satin glaze</option><option value="gloss">Gloss glaze</option></select></div>
+        <div class="field"><label for="o-color">Colour</label><select id="o-color"><option value="terracotta">Terracotta</option><option value="chalk">Chalk</option><option value="olive">Olive</option></select></div>
+        <div class="field-row"><div class="field"><label for="o-light">Lighting</label><select id="o-light"><option value="day">Daylight</option><option value="evening">Evening</option><option value="studio">Studio</option></select></div><div class="field"><label for="o-view">View</label><select id="o-view"><option value="threeq">Three-quarter</option><option value="front">Front</option><option value="detail">Detail</option><option value="top">Top</option></select></div></div>
+        <div class="field"><label for="o-open">Assembly / opening study (illustrative)</label><input id="o-open" type="range" min="0" max="100" value="0"></div>
+        <div class="btn-row"><button class="btn" id="o-reset" type="button">Reset view</button><a class="btn btn-fill" href="/examples/retail/products/ridge-vase/">View product</a></div>
+        <p class="note">Original conceptual geometry. Not manufactured, not to scale, not installation or safety guidance. Geometry is illustrative only.</p>
+      </div>
+    </div></div></section><section class="section section-olive"><div class="section-inner cta-row" style="display:flex;justify-content:space-between;gap:26px;align-items:end;flex-wrap:wrap"><div style="max-width:700px"><div class="eyebrow">Visit or browse</div><h2>Useful things, chosen slowly.</h2><p class="lead">Explore the fictional collection, try the 3D product studio, or plan a demo pickup at the store.</p></div><div class="btn-row" style="margin-top:0"><a class="btn btn-light" href="/examples/retail/shop/">Shop all</a><a class="btn btn-terra" href="/examples/retail/store/">Visit the store</a></div></div></section></main><script src="/examples/retail/assets/form3d.js" defer></script><footer class="site-footer">
+  <div class="footer-grid">
+    <div><div class="footer-brand">Object &amp; Field</div><p class="footer-tag">Useful things, chosen slowly.</p><p class="footer-small">A fictional independent retail demonstration by DeployLocal. No real store, products, inventory, orders, or payments.</p></div>
+    <div><div class="footer-head">Shop</div><ul class="footer-links"><li><a href="/examples/retail/shop/">All products</a></li><li><a href="/examples/retail/new-arrivals/">New arrivals</a></li><li><a href="/examples/retail/seasonal/">Seasonal edit</a></li><li><a href="/examples/retail/gift-finder/">Gift finder</a></li></ul></div>
+    <div><div class="footer-head">Experience</div><ul class="footer-links"><li><a href="/examples/retail/studio/">3D product studio</a></li><li><a href="/examples/retail/collections/">Collections</a></li><li><a href="/examples/retail/materials/">Materials</a></li><li><a href="/examples/retail/compare/">Compare</a></li></ul></div>
+    <div><div class="footer-head">Demo</div><ul class="footer-links"><li><a href="/examples/retail/account/">Customer account</a></li><li><a href="/examples/retail/dashboard/">Operations desk</a></li><li><a href="/examples/retail/calculator/">Value calculator</a></li><li><a href="/industries/retail/">Showcase</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Object &amp; Field · Fictional concept by <a href="https://www.deploylocal.app/">DeployLocal</a></span><span class="footer-bottom-links"><a href="/examples/retail/faq/">FAQ</a> <a href="/examples/retail/contact/">Contact</a></span></div>
+</footer>
+<script src="/examples/retail/assets/objectfield.js" defer></script>
+</body></html>
