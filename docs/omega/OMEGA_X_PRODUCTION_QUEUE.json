@@ -199,8 +199,15 @@
     {
       "n": 24,
       "slug": "pet-grooming",
-      "brand": "Tidy Tails Studio",
-      "status": "queued"
+      "brand": "Tumblecoat Grooming",
+      "status": "built-pending-acceptance",
+      "branch": "omega-x-24-tumblecoat-pet-grooming",
+      "conceptA": "Playful Companions (provisional flagship)",
+      "conceptB": "The Gentle Studio (preserved)",
+      "exampleRoute": "/examples/pet-grooming/",
+      "showcaseRoute": "/industries/pet-grooming/",
+      "nameConflictReview": "Provisional Tumblecoat Grooming retained; web search returned no results/no obvious collision. Not trademark clearance.",
+      "verification": "29 example routes + 1 showcase = 30 canonical. Axe 30/30 = 0. Captures desktop+mobile 30/30 clean. Interactions 16/17 desktop artifact (1 test-date lookup error; targeted ops recheck passed approved=1/1) + mobile nav/lookbook pass. Regression 48/48 = 0. Contact sheets 24/24/48, 0 missing. Imagery: 2 generated photos sequential, visual QA pending; campaign incomplete."
     },
     {
       "n": 25,

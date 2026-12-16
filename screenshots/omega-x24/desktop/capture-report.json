@@ -1,0 +1,248 @@
+{
+  "viewport": "desktop",
+  "capturedAt": "2026-12-16T21:35:14.683Z",
+  "total": 30,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/pet-grooming/about/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-about.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/booking/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-booking.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/calculator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-calculator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/coat-explorer/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-coat-explorer.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/concepts/gentle-studio/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-concepts-gentle-studio.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/concepts/playful-companions/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-concepts-playful-companions.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/configurator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-configurator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/contact/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-contact.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/estimator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-estimator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/faq/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-faq.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/groomers/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-groomers.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming//",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/lookbook/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-lookbook.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/ops/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-ops.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/packages/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-packages.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/pet-profile/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-pet-profile.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/philosophy/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-philosophy.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/plans/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-plans.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/portal/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-portal.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/products/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-products.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/resources/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-resources.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/services/bath-brush/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-services-bath-brush.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/services/coat-maintenance/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-services-coat-maintenance.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/services/full-groom/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-services-full-groom.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/services/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-services.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/services/nail-care/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-services-nail-care.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/services/puppy/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-services-puppy.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/services/senior/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-services-senior.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/pet-grooming/studio/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/examples-pet-grooming-studio.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/pet-grooming/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x24/desktop/desktop/industries-pet-grooming.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

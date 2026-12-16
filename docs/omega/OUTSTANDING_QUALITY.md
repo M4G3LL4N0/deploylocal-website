@@ -42,3 +42,9 @@ _Updated for Project 023 (pre-024 halfway review). Implementation progress is no
 - **Fully verified (full-route axe + full-route captures + interactions):** 020, 023. (Others have key-route verification; 001–019 verified per earlier records at their time.)
 - **Complete original visual campaigns:** none newly certified for 021–023; 020 has generated photos with visual QA pending.
 - **Pending founder acceptance:** all.
+
+## 9. Project 024 Tumblecoat update
+- Imagery: 2 generated photos (dog-portrait, studio-groom), visual QA PENDING; campaign incomplete; SVG illustrations + procedural fur canvas are supplements.
+- Verification: axe 30/0; captures 30/30 desktop+mobile; regression 48/0; contact sheets 24/24/48.
+- Repairs applied: 021 full captures 35/35; 022 full axe/captures + corrected 6/6 interactions; 023 studio slider removed.
+- Halfway audit: `docs/omega/OMEGA_X_HALFWAY_AUDIT.md`.
