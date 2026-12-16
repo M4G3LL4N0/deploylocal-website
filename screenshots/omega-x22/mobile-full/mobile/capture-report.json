@@ -1,0 +1,216 @@
+{
+  "viewport": "mobile",
+  "capturedAt": "2026-12-16T21:26:07.713Z",
+  "total": 26,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/garage-doors/about/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors-about.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/booking/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors-booking.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/calculator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors-calculator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/collections/contemporary/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors-collections-contemporary.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/collections/full-view/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors-collections-full-view.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/collections/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors-collections.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/collections/traditional/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors-collections-traditional.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/comparison/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors-comparison.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/concepts/architectural-integration/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors-concepts-architectural-integration.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/concepts/precision-motion/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors-concepts-precision-motion.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/configurator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors-configurator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/consultation/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors-consultation.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/contact/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors-contact.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/desk/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors-desk.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/estimator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors-estimator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/faq/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors-faq.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/gallery/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors-gallery.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/installation/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors-installation.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/materials/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors-materials.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/motion-lab/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors-motion-lab.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/portal/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors-portal.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/repair/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors-repair.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/service/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors-service.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/garage-doors/windows/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/examples-garage-doors-windows.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/garage-doors/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x22/mobile-full/mobile/industries-garage-doors.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

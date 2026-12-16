@@ -1,60 +1,15 @@
 {
-  "checkedAt": "2026-12-16T20:15:28.657Z",
-  "routes": 17,
+  "checkedAt": "2026-12-16T21:23:55.612Z",
+  "routes": 26,
   "totalViolations": 0,
   "results": [
     {
-      "route": "/examples/garage-doors/",
+      "route": "/examples/garage-doors/about/",
       "violations": [],
-      "links": 33
-    },
-    {
-      "route": "/examples/garage-doors/collections/",
-      "violations": [],
-      "links": 30
-    },
-    {
-      "route": "/examples/garage-doors/configurator/",
-      "violations": [],
-      "links": 27
-    },
-    {
-      "route": "/examples/garage-doors/materials/",
-      "violations": [],
-      "links": 29
-    },
-    {
-      "route": "/examples/garage-doors/comparison/",
-      "violations": [],
-      "links": 29
-    },
-    {
-      "route": "/examples/garage-doors/gallery/",
-      "violations": [],
-      "links": 29
-    },
-    {
-      "route": "/examples/garage-doors/estimator/",
-      "violations": [],
-      "links": 27
-    },
-    {
-      "route": "/examples/garage-doors/consultation/",
-      "violations": [],
-      "links": 26
+      "links": 25
     },
     {
       "route": "/examples/garage-doors/booking/",
-      "violations": [],
-      "links": 27
-    },
-    {
-      "route": "/examples/garage-doors/portal/",
-      "violations": [],
-      "links": 29
-    },
-    {
-      "route": "/examples/garage-doors/desk/",
       "violations": [],
       "links": 27
     },
@@ -64,14 +19,29 @@
       "links": 25
     },
     {
-      "route": "/examples/garage-doors/faq/",
+      "route": "/examples/garage-doors/collections/contemporary/",
       "violations": [],
-      "links": 27
+      "links": 29
     },
     {
-      "route": "/examples/garage-doors/contact/",
+      "route": "/examples/garage-doors/collections/full-view/",
       "violations": [],
-      "links": 27
+      "links": 29
+    },
+    {
+      "route": "/examples/garage-doors/collections/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/garage-doors/collections/traditional/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/garage-doors/comparison/",
+      "violations": [],
+      "links": 29
     },
     {
       "route": "/examples/garage-doors/concepts/architectural-integration/",
@@ -82,6 +52,81 @@
       "route": "/examples/garage-doors/concepts/precision-motion/",
       "violations": [],
       "links": 25
+    },
+    {
+      "route": "/examples/garage-doors/configurator/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/garage-doors/consultation/",
+      "violations": [],
+      "links": 26
+    },
+    {
+      "route": "/examples/garage-doors/contact/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/garage-doors/desk/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/garage-doors/estimator/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/garage-doors/faq/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/garage-doors/gallery/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/garage-doors/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/garage-doors/installation/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/garage-doors/materials/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/garage-doors/motion-lab/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/garage-doors/portal/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/garage-doors/repair/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/garage-doors/service/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/garage-doors/windows/",
+      "violations": [],
+      "links": 29
     },
     {
       "route": "/industries/garage-doors/",

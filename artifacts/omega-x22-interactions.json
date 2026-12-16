@@ -1,35 +1,36 @@
 {
-  "when": "2026-12-16T20:14:26.377Z",
+  "when": "2026-12-16T21:26:30.836Z",
+  "corrected": true,
   "results": [
     {
-      "n": "configurator changes",
-      "p": true,
-      "d": ""
+      "name": "configurator WebGL loads and responds",
+      "pass": true,
+      "detail": "{\"w\":751,\"h\":520}"
     },
     {
-      "n": "estimator updates",
-      "p": true,
-      "d": ""
+      "name": "estimator updates",
+      "pass": true,
+      "detail": ""
     },
     {
-      "n": "booking works",
-      "p": true,
-      "d": ""
+      "name": "booking creates then blocks conflict",
+      "pass": true,
+      "detail": "That slot is not available for the selected team/type (capac"
     },
     {
-      "n": "booking conflict",
-      "p": true,
-      "d": ""
+      "name": "portal advances",
+      "pass": true,
+      "detail": ""
     },
     {
-      "n": "portal advances",
-      "p": true,
-      "d": ""
+      "name": "zero demand → zero revenue, negative net, no payback",
+      "pass": true,
+      "detail": "{\"rev\":\"$0\",\"svc\":\"$0\",\"net\":\"$-900\",\"pb\":\"No payback under these assumptions\"}"
     },
     {
-      "n": "calc zero",
-      "p": false,
-      "d": ""
+      "name": "zero capacity caps completed installs",
+      "pass": true,
+      "detail": "{\"i\":\"0.0\",\"s\":\"0.0\"}"
     }
   ]
 }
