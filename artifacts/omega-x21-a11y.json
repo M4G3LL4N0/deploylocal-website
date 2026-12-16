@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-16T19:01:53.550Z",
-  "routes": 19,
-  "totalViolations": 1,
+  "checkedAt": "2026-12-16T20:06:22.192Z",
+  "routes": 35,
+  "totalViolations": 0,
   "results": [
     {
       "route": "/examples/barbershops/",
@@ -9,14 +9,84 @@
       "links": 33
     },
     {
+      "route": "/examples/barbershops/philosophy/",
+      "violations": [],
+      "links": 27
+    },
+    {
       "route": "/examples/barbershops/services/",
       "violations": [],
       "links": 33
     },
     {
+      "route": "/examples/barbershops/signature-cuts/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/barbershops/precision-cuts/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/barbershops/longer-styles/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/barbershops/texture-grooming/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/barbershops/beard/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/barbershops/shave/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/barbershops/packages/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/barbershops/barbers/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/barbershops/barbers/marlowe/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/barbershops/barbers/jett/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/barbershops/barbers/sage/",
+      "violations": [],
+      "links": 28
+    },
+    {
       "route": "/examples/barbershops/lookbook/",
       "violations": [],
       "links": 28
+    },
+    {
+      "route": "/examples/barbershops/lookbook/short-crops/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/barbershops/lookbook/texture/",
+      "violations": [],
+      "links": 27
     },
     {
       "route": "/examples/barbershops/explorer/",
@@ -29,9 +99,9 @@
       "links": 27
     },
     {
-      "route": "/examples/barbershops/barbers/",
+      "route": "/examples/barbershops/experience/",
       "violations": [],
-      "links": 30
+      "links": 27
     },
     {
       "route": "/examples/barbershops/menu/",
@@ -54,6 +124,11 @@
       "links": 27
     },
     {
+      "route": "/examples/barbershops/products/",
+      "violations": [],
+      "links": 25
+    },
+    {
       "route": "/examples/barbershops/dashboard/",
       "violations": [],
       "links": 29
@@ -69,7 +144,12 @@
       "links": 25
     },
     {
-      "route": "/examples/barbershops/products/",
+      "route": "/examples/barbershops/journal/",
+      "violations": [],
+      "links": 25
+    },
+    {
+      "route": "/examples/barbershops/about/",
       "violations": [],
       "links": 25
     },
@@ -90,14 +170,7 @@
     },
     {
       "route": "/examples/barbershops/concepts/cut-culture/",
-      "violations": [
-        {
-          "id": "color-contrast",
-          "impact": "serious",
-          "help": "Elements must meet minimum color contrast ratio thresholds",
-          "nodes": 1
-        }
-      ],
+      "violations": [],
       "links": 25
     },
     {
