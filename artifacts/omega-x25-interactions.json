@@ -1,0 +1,110 @@
+{
+  "when": "2026-12-16T22:09:18.365Z",
+  "results": [
+    {
+      "name": "3D progression loads + geometry changes by phase",
+      "pass": true,
+      "detail": "{\"c0\":36,\"c2\":684,\"c6\":1440}"
+    },
+    {
+      "name": "assembly explorer layers/highlight work",
+      "pass": true,
+      "detail": "324 parts"
+    },
+    {
+      "name": "CPM baseline total 26 weeks",
+      "pass": true,
+      "detail": "Project duration: 26 weeks (illustrative) · Critical activities: A, B,"
+    },
+    {
+      "name": "duration change recalculates CPM",
+      "pass": true,
+      "detail": "Project duration: 28 weeks (illustrative) · Critical activit"
+    },
+    {
+      "name": "circular dependency rejected, valid retained",
+      "pass": true,
+      "detail": "Circular dependency rejected — schedule must be ac"
+    },
+    {
+      "name": "schedule reset restores",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cost planner reconciles scenario A",
+      "pass": true,
+      "detail": "expected 4491871"
+    },
+    {
+      "name": "logistics zone moves + overlap detection",
+      "pass": true,
+      "detail": "Selected: Storage & deliveries · Position 68%, 40% · Size 20% × 34% (illustrativ"
+    },
+    {
+      "name": "synthetic RFP submitted + saved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "opportunity pipeline advances to Review",
+      "pass": true,
+      "detail": "Review"
+    },
+    {
+      "name": "synthetic award",
+      "pass": true,
+      "detail": "Awarded (demo)"
+    },
+    {
+      "name": "RFI Open→Answered→Closed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "submittal review → revision request",
+      "pass": true,
+      "detail": "Submitted>Revise requested"
+    },
+    {
+      "name": "pending CO does not change baseline",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "approved CO updates contract",
+      "pass": true,
+      "detail": "contract=18525000"
+    },
+    {
+      "name": "safety: human review required before close",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator zero inquiries: no payback, zero revenue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "zero PM capacity caps starts to 0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "zero collection separates cash from earned",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "portal shares ops data (CO/RFI)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

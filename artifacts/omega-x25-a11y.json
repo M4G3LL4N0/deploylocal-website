@@ -1,0 +1,197 @@
+{
+  "checkedAt": "2026-12-16T22:13:23.898Z",
+  "routes": 38,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/commercial-construction/about/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/commercial-construction/calculator/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/commercial-construction/concepts/engineered-future/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/commercial-construction/concepts/industrial-monument/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/commercial-construction/consultation/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/commercial-construction/contact/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/commercial-construction/cost-planner/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/commercial-construction/documents/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/commercial-construction/faq/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/commercial-construction/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/commercial-construction/logistics/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/commercial-construction/materials/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/commercial-construction/ops/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/commercial-construction/philosophy/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/commercial-construction/portal/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/commercial-construction/progression/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/commercial-construction/projects/foundry-adaptive/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/commercial-construction/projects/harborline-office/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/commercial-construction/projects/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/commercial-construction/projects/meridian-retail/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/commercial-construction/projects/northgate-distribution/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/commercial-construction/resources/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/commercial-construction/rfp/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/commercial-construction/safety/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/commercial-construction/schedule/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/commercial-construction/services/construction-management/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/commercial-construction/services/design-build/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/commercial-construction/services/general-contracting/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/commercial-construction/services/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/commercial-construction/services/industrial/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/commercial-construction/services/institutional/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/commercial-construction/services/office/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/commercial-construction/services/preconstruction/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/commercial-construction/services/renovations/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/commercial-construction/services/retail/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/commercial-construction/services/tenant-improvements/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/commercial-construction/structure/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/industries/commercial-construction/",
+      "violations": [],
+      "links": 3
+    }
+  ]
+}

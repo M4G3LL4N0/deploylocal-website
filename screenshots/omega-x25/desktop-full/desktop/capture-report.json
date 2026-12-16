@@ -1,0 +1,312 @@
+{
+  "viewport": "desktop",
+  "capturedAt": "2026-12-16T22:14:15.363Z",
+  "total": 38,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/commercial-construction/about/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-about.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/calculator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-calculator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/concepts/engineered-future/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-concepts-engineered-future.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/concepts/industrial-monument/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-concepts-industrial-monument.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/consultation/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-consultation.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/contact/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-contact.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/cost-planner/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-cost-planner.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/documents/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-documents.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/faq/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-faq.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/logistics/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-logistics.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/materials/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-materials.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/ops/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-ops.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/philosophy/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-philosophy.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/portal/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-portal.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/progression/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-progression.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/projects/foundry-adaptive/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-projects-foundry-adaptive.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/projects/harborline-office/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-projects-harborline-office.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/projects/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-projects.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/projects/meridian-retail/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-projects-meridian-retail.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/projects/northgate-distribution/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-projects-northgate-distribution.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/resources/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-resources.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/rfp/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-rfp.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/safety/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-safety.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/schedule/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-schedule.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/services/construction-management/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-services-construction-management.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/services/design-build/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-services-design-build.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/services/general-contracting/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-services-general-contracting.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/services/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-services.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/services/industrial/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-services-industrial.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/services/institutional/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-services-institutional.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/services/office/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-services-office.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/services/preconstruction/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-services-preconstruction.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/services/renovations/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-services-renovations.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/services/retail/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-services-retail.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/services/tenant-improvements/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-services-tenant-improvements.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/commercial-construction/structure/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/examples-commercial-construction-structure.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/commercial-construction/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x25/desktop-full/desktop/industries-commercial-construction.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}
