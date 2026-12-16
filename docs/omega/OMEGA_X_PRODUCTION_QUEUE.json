@@ -109,8 +109,10 @@
   {
    "n": 14,
    "slug": "auto-repair",
-   "brand": "Motorhaus Service",
-   "status": "queued"
+   "brand": "Bore & Stroke Automotive",
+   "status": "built-pending-acceptance",
+   "branch": "omega-x-14-motivehaus-auto-repair",
+   "concept": "A-mechanical-intelligence-provisional"
   },
   {
    "n": 15,

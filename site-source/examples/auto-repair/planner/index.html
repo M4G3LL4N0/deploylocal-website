@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="An educational checklist builder: age, mileage, usage, records and topics — nonbinding, manufacturer-deferring, VIN-free.">
+<meta name="theme-color" content="#23211c">
+<title>Maintenance planner | Bore & Stroke Automotive — fictional auto repair</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/auto-repair/planner/">
+<link rel="icon" href="/examples/auto-repair/favicon.svg">
+<link rel="stylesheet" href="/examples/auto-repair/assets/bore.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Maintenance planner — Bore & Stroke Automotive (fictional)">
+<meta property="og:description" content="An educational checklist builder: age, mileage, usage, records and topics — nonbinding, manufacturer-deferring, VIN-free."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="specbar"><b>N°14 — fictional garage</b> · no real repairs, diagnoses, bookings or invoices</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/auto-repair/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="#23211c" stroke-width="3"/><circle cx="20" cy="20" r="5" fill="#d9531a"/><path d="M20 4v8M20 28v8M4 20h8M28 20h8" stroke="#23211c" stroke-width="3"/></svg><span><span class="wm">Bore <em>&</em> Stroke</span><small>automotive · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/auto-repair/explorer/">Explorer</a><a href="/examples/auto-repair/repair/">Services</a><a href="/examples/auto-repair/inspection/">Inspect</a><a href="/examples/auto-repair/management/">Garage</a><a href="/examples/auto-repair/resources/">Journal</a><a class="cta" href="/examples/auto-repair/appointment/">Book service</a></nav></div></header><main id="main"><section class="block"><div class="wrap"><p class="kick">Signature · planner</p><h1>Pack for <em>the visit.</em></h1>
+<p class="lede">Five questions produce a discussion checklist — not intervals, not part recommendations. Your manufacturer's schedule and a qualified inspection decide; this page organizes the conversation.</p></div></section>
+<section class="block"><div class="wrap"><form class="sim" id="mpForm" onsubmit="return false">
+<label class="fl">Vehicle age<select id="M-age"><option value="">Choose…</option><option>Under 3 years</option><option>3–7 years</option><option>Over 7 years</option></select></label>
+<label class="fl">Mileage band<select id="M-mi"><option value="">Choose…</option><option>Under 36k</option><option>36k–80k</option><option>Over 80k</option></select></label>
+<label class="fl">Usage pattern<select id="M-use"><option value="">Choose…</option><option>Short city trips</option><option>Mixed commuting</option><option>Long highway / towing</option></select></label>
+<label class="fl">Records on hand<select id="M-rec"><option value="">Choose…</option><option>Full service history</option><option>Partial records</option><option>Unknown history</option></select></label>
+<fieldset><legend>Discussion topics (pick any)</legend><div class="pills" id="M-top">
+<button type="button" data-t="fluids" aria-pressed="false">Fluids</button><button type="button" data-t="brakes" aria-pressed="false">Brakes</button><button type="button" data-t="tires" aria-pressed="false">Tires & alignment</button><button type="button" data-t="cooling" aria-pressed="false">Cooling</button><button type="button" data-t="electrical" aria-pressed="false">Battery & electrical</button><button type="button" data-t="records" aria-pressed="false">Baseline inspection</button></div></fieldset>
+<div class="fbtns"><button class="btn org" type="button" id="M-go">Build my checklist</button><button class="btn line" type="button" id="M-reset">Reset</button></div>
+<div class="ticket" id="M-out" aria-live="polite">Answer above, then build.</div></form></div></section>
+<script>(function(){var tops={};
+document.getElementById('M-top').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var k=b.dataset.t;tops[k]=!tops[k];b.setAttribute('aria-pressed',String(!!tops[k]));});
+document.getElementById('M-go').onclick=function(){var a=document.getElementById('M-age').value,mi=document.getElementById('M-mi').value,u=document.getElementById('M-use').value,r=document.getElementById('M-rec').value;
+if(!a||!mi||!u||!r){document.getElementById('M-out').textContent='Four answers first — the checklist needs all of them.';return;}
+var t=Object.keys(tops).filter(function(k){return tops[k];});
+if(!t.length){document.getElementById('M-out').textContent='Pick at least one discussion topic.';return;}
+var lines=['CHECKLIST (discussion only, nonbinding)','AGE  '+a,'MILEAGE  '+mi,'USAGE  '+u,'RECORDS  '+r,''];
+t.forEach(function(k){lines.push('— '+k+': ask what was last done, what is due per the manufacturer, what the inspection shows');});
+if(r==='Unknown history')lines.push('— unknown history: request a baseline inspection before any interval debate');
+lines.push('','Intervals come from the manufacturer + condition. This page recommends no parts.');
+document.getElementById('M-out').textContent=lines.join('\n');};
+document.getElementById('M-reset').onclick=function(){tops={};document.querySelectorAll('#M-top button').forEach(function(x){x.setAttribute('aria-pressed','false');});['M-age','M-mi','M-use','M-rec'].forEach(function(id){document.getElementById(id).value='';});document.getElementById('M-out').textContent='Answer above, then build.';};
+window.__planner={build:function(){document.getElementById('M-go').click();return document.getElementById('M-out').textContent;}};})();</script></main><footer class="site"><div class="wrap"><span>Bore & Stroke Automotive · fictional demonstration. Educational only — not a repair manual, not a diagnosis, never drive a vehicle you suspect is unsafe.</span><nav aria-label="All pages"><a href="/examples/auto-repair/repair/">repair</a> <a href="/examples/auto-repair/maintenance/">maintenance</a> <a href="/examples/auto-repair/engine/">engine</a> <a href="/examples/auto-repair/brakes/">brakes</a> <a href="/examples/auto-repair/suspension/">suspension</a> <a href="/examples/auto-repair/transmission/">transmission</a> <a href="/examples/auto-repair/cooling/">cooling</a> <a href="/examples/auto-repair/electrical/">electrical</a> <a href="/examples/auto-repair/diagnostics/">diagnostics</a> <a href="/examples/auto-repair/fluids/">fluids</a> <a href="/examples/auto-repair/tires/">tires</a> <a href="/examples/auto-repair/climate/">climate</a> <a href="/examples/auto-repair/prepurchase/">prepurchase</a> <a href="/examples/auto-repair/fleet/">fleet</a> <a href="/examples/auto-repair/european/">european</a> <a href="/examples/auto-repair/explorer/">explorer</a> <a href="/examples/auto-repair/assembly/">assembly</a> <a href="/examples/auto-repair/motion/">motion</a> <a href="/examples/auto-repair/inspection/">inspection</a> <a href="/examples/auto-repair/planner/">planner</a> <a href="/examples/auto-repair/appointment/">appointment</a> <a href="/examples/auto-repair/estimate/">estimate</a> <a href="/examples/auto-repair/management/">management</a> <a href="/examples/auto-repair/process/">process</a> <a href="/examples/auto-repair/workshop/">workshop</a> <a href="/examples/auto-repair/studies/">studies</a> <a href="/examples/auto-repair/resources/">resources</a> <a href="/examples/auto-repair/about/">about</a> <a href="/examples/auto-repair/faq/">faq</a> <a href="/examples/auto-repair/calculator/">calculator</a> <a href="/examples/auto-repair/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

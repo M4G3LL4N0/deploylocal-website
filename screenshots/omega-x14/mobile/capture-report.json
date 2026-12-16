@@ -1,0 +1,280 @@
+{
+  "viewport": "mobile",
+  "capturedAt": "2026-12-16T01:39:51.412Z",
+  "total": 34,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/auto-repair/repair/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-repair.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/maintenance/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-maintenance.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/engine/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-engine.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/brakes/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-brakes.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/suspension/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-suspension.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/transmission/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-transmission.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/cooling/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-cooling.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/electrical/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-electrical.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/diagnostics/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-diagnostics.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/fluids/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-fluids.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/tires/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-tires.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/climate/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-climate.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/prepurchase/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-prepurchase.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/fleet/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-fleet.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/european/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-european.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/process/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-process.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/workshop/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-workshop.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/studies/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-studies.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/resources/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-resources.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/about/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-about.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/faq/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-faq.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/contact/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-contact.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/explorer/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-explorer.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/assembly/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-assembly.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/motion/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-motion.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/inspection/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-inspection.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/planner/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-planner.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/appointment/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-appointment.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/estimate/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-estimate.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/management/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-management.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/calculator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-calculator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/concepts/mechanical-intelligence.html",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-concepts-mechanical-intelligence-html.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/auto-repair/concepts/precision-works.html",
+      "status": 200,
+      "screenshot": "screenshots/omega-x14/mobile/examples-auto-repair-concepts-precision-works-html.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

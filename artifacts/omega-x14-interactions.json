@@ -1,0 +1,119 @@
+{
+  "checkedAt": "2026-12-16T01:36:28.086Z",
+  "passed": 16,
+  "total": 16,
+  "results": [
+    {
+      "name": "explorer",
+      "route": "/examples/auto-repair/explorer/",
+      "pass": true,
+      "detail": "list + svg-dot selection OK",
+      "jsErrors": []
+    },
+    {
+      "name": "assembly",
+      "route": "/examples/auto-repair/assembly/",
+      "pass": true,
+      "detail": "assembly OK",
+      "jsErrors": []
+    },
+    {
+      "name": "motion",
+      "route": "/examples/auto-repair/motion/",
+      "pass": true,
+      "detail": "motion OK",
+      "jsErrors": []
+    },
+    {
+      "name": "inspection",
+      "route": "/examples/auto-repair/inspection/",
+      "pass": true,
+      "detail": "inspection OK",
+      "jsErrors": []
+    },
+    {
+      "name": "planner",
+      "route": "/examples/auto-repair/planner/",
+      "pass": true,
+      "detail": "planner OK",
+      "jsErrors": []
+    },
+    {
+      "name": "appt-safety",
+      "route": "/examples/auto-repair/appointment/",
+      "pass": true,
+      "detail": "safety OK",
+      "jsErrors": []
+    },
+    {
+      "name": "appt-flow",
+      "route": "/examples/auto-repair/appointment/",
+      "pass": true,
+      "detail": "appt flow OK",
+      "jsErrors": []
+    },
+    {
+      "name": "appt-double",
+      "route": "/examples/auto-repair/appointment/",
+      "pass": true,
+      "detail": "double-book prevented",
+      "jsErrors": []
+    },
+    {
+      "name": "estimate",
+      "route": "/examples/auto-repair/estimate/",
+      "pass": true,
+      "detail": "estimate OK ($undefined)",
+      "jsErrors": []
+    },
+    {
+      "name": "management",
+      "route": "/examples/auto-repair/management/",
+      "pass": true,
+      "detail": "desk OK",
+      "jsErrors": []
+    },
+    {
+      "name": "flows",
+      "route": "/examples/auto-repair/management/",
+      "pass": true,
+      "detail": "shared state OK",
+      "jsErrors": []
+    },
+    {
+      "name": "calc",
+      "route": "/examples/auto-repair/calculator/",
+      "pass": true,
+      "detail": "calc OK",
+      "jsErrors": []
+    },
+    {
+      "name": "w320",
+      "route": "/examples/auto-repair/explorer/",
+      "pass": true,
+      "detail": "no overflow 320",
+      "jsErrors": []
+    },
+    {
+      "name": "w1920",
+      "route": "/examples/auto-repair/appointment/",
+      "pass": true,
+      "detail": "no overflow 1920",
+      "jsErrors": []
+    },
+    {
+      "name": "nav-mobile",
+      "route": "/examples/auto-repair/brakes/",
+      "pass": true,
+      "detail": "mobile nav OK",
+      "jsErrors": []
+    },
+    {
+      "name": "links",
+      "route": "/examples/auto-repair/",
+      "pass": true,
+      "detail": "50 links resolve",
+      "jsErrors": []
+    }
+  ]
+}

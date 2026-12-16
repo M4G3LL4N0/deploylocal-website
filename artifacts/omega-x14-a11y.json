@@ -1,0 +1,177 @@
+{
+  "checkedAt": "2026-12-16T01:38:11.947Z",
+  "routes": 34,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/auto-repair/repair/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/examples/auto-repair/maintenance/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/examples/auto-repair/engine/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/examples/auto-repair/brakes/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/examples/auto-repair/suspension/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/examples/auto-repair/transmission/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/examples/auto-repair/cooling/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/examples/auto-repair/electrical/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/examples/auto-repair/diagnostics/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/examples/auto-repair/fluids/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/examples/auto-repair/tires/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/examples/auto-repair/climate/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/examples/auto-repair/prepurchase/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/examples/auto-repair/fleet/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/examples/auto-repair/european/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/examples/auto-repair/process/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/examples/auto-repair/workshop/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/examples/auto-repair/studies/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/examples/auto-repair/resources/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/examples/auto-repair/about/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/examples/auto-repair/faq/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/examples/auto-repair/contact/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/examples/auto-repair/",
+      "violations": [],
+      "links": 51
+    },
+    {
+      "route": "/examples/auto-repair/explorer/",
+      "violations": [],
+      "links": 40
+    },
+    {
+      "route": "/examples/auto-repair/assembly/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/auto-repair/motion/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/auto-repair/inspection/",
+      "violations": [],
+      "links": 40
+    },
+    {
+      "route": "/examples/auto-repair/planner/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/auto-repair/appointment/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/auto-repair/estimate/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/auto-repair/management/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/auto-repair/calculator/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/auto-repair/concepts/mechanical-intelligence.html",
+      "violations": [],
+      "links": 0
+    },
+    {
+      "route": "/examples/auto-repair/concepts/precision-works.html",
+      "violations": [],
+      "links": 0
+    }
+  ]
+}
