@@ -54,3 +54,8 @@ _Updated for Project 023 (pre-024 halfway review). Implementation progress is no
 - Verification: axe 38/0; captures 38/38 desktop+mobile; interactions 21/21; regression 50/0; contact sheets 25/25/50.
 - 024 repair: stable-ID interaction suite 16/16 pass, artifact updated.
 - Hardware GPU: SwiftShader only; geometry conceptual.
+
+## 11. Project 026 Vesperlight update
+- Photography campaign INCOMPLETE: 4 generated photos (2 in this turn success + 2? see vesperlight-assets.json: 4 total files; 5th request failed insufficient credits). Six-series target not met; movement and quiet-details lack images. VISUAL QA PENDING.
+- Verification: axe 39/0; captures 39/39 desktop+mobile; interactions 19/19; regression 52/0; contact sheets 26/26/52.
+- Name: Stillform Photography rejected (existing businesses); Vesperlight Photography used; not trademark clearance.

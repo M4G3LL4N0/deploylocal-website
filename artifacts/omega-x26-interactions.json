@@ -1,0 +1,100 @@
+{
+  "when": "2026-12-16T23:04:57.723Z",
+  "results": [
+    {
+      "name": "exhibition next/keyboard/save",
+      "pass": true,
+      "detail": "1 / 4|2 / 4|3 / 4 saved=1"
+    },
+    {
+      "name": "archive orientation filter",
+      "pass": true,
+      "detail": "works=2"
+    },
+    {
+      "name": "archive contact sheet + viewer zoom/keyboard",
+      "pass": true,
+      "detail": "cells=2"
+    },
+    {
+      "name": "presentation lab transforms",
+      "pass": true,
+      "detail": "grayscale(1) brightness(1.2) contrast(1) sepia(0)"
+    },
+    {
+      "name": "print visualizer size + cart totals",
+      "pass": true,
+      "detail": "w=250px"
+    },
+    {
+      "name": "brief imports saved inspiration + submit",
+      "pass": true,
+      "detail": "img-03"
+    },
+    {
+      "name": "estimator reconciles total",
+      "pass": true,
+      "detail": "expected 2251"
+    },
+    {
+      "name": "booking request created",
+      "pass": true,
+      "detail": "SH-9016"
+    },
+    {
+      "name": "booking conflict blocked on revalidate",
+      "pass": true,
+      "detail": "Cannot book: Photographer or studio is already committed at that "
+    },
+    {
+      "name": "proofing selection limit 3 enforced",
+      "pass": true,
+      "detail": "sel=3"
+    },
+    {
+      "name": "proofing submit locks + syncs project",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "revision unlocks + sets stage",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ops proofing→revision allowed",
+      "pass": true,
+      "detail": "Revision"
+    },
+    {
+      "name": "delivery gate blocks until rights review",
+      "pass": true,
+      "detail": "stage stays Revision"
+    },
+    {
+      "name": "after human rights review delivery advances",
+      "pass": true,
+      "detail": "Delivery simulation"
+    },
+    {
+      "name": "calculator zero inquiries no payback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "zero photographer capacity caps completed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "zero collection separates invoiced vs collected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

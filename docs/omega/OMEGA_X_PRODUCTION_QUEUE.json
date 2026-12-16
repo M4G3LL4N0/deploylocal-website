@@ -225,8 +225,15 @@
     {
       "n": 26,
       "slug": "photography",
-      "brand": "Everframe Studio",
-      "status": "queued"
+      "brand": "Vesperlight Photography",
+      "status": "built-pending-acceptance",
+      "branch": "omega-x-26-stillform-photography",
+      "conceptA": "The Art of Seeing (provisional flagship)",
+      "conceptB": "The Contact Sheet (preserved)",
+      "exampleRoute": "/examples/photography/",
+      "showcaseRoute": "/industries/photography/",
+      "nameConflictReview": "Stillform Photography rejected — existing stillform-studio.framer.website and stillform.media. Vesperlight Photography selected; no obvious photography collision found; not trademark clearance.",
+      "verification": "38 example routes + 1 showcase = 39 canonical. Axe 39/39 = 0. Captures desktop+mobile 39/39 clean. Interactions 19/19 desktop + mobile nav/exhibition pass. Regression 52/52 = 0. Contact sheets 26/26/52, 0 missing. Imagery: 4 generated photos (sequential; 5th failed insufficient credits), visual QA pending; photography campaign INCOMPLETE."
     },
     {
       "n": 27,
