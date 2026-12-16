@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="One-time, weekly, biweekly, every-four-weeks — with the annual visit counts done right (52 / 26 / 13), pause/skip/cancel modeled.">
+<meta name="theme-color" content="#ffd23f">
+<title>Recurring plan designer | Sudsworth Cleaning Co. — fictional cleaning co.</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/cleaning/plans/">
+<link rel="icon" href="/examples/cleaning/favicon.svg">
+<link rel="stylesheet" href="/examples/cleaning/assets/suds.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Recurring plan designer — Sudsworth Cleaning Co. (fictional)">
+<meta property="og:description" content="One-time, weekly, biweekly, every-four-weeks — with the annual visit counts done right (52 / 26 / 13), pause/skip/cancel modeled."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="sticker-bar"><b>the good clean</b> · fictional cleaning co. · no real bookings, crews, subscriptions or visits</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/cleaning/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="22" r="13" fill="#2b3fe0"/><circle cx="15" cy="18" r="4" fill="#fff"/><circle cx="26" cy="15" r="2.5" fill="#ffd23f"/><circle cx="29" cy="24" r="1.8" fill="#ff6b57"/></svg><span><span class="wm">sud<em>sworth</em></span><small>cleaning co. · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/cleaning/configurator/">Configure</a><a href="/examples/cleaning/plans/">Plans</a><a href="/examples/cleaning/estimator/">Estimate</a><a href="/examples/cleaning/crew/">Crew</a><a class="cta" href="/examples/cleaning/booking/">Book a clean</a></nav></div></header><main id="main"><section class="block"><div class="wrap"><p class="kick">Signature · honest frequencies</p><h1>Every week <em>means week.</em></h1>
+<p class="lede">26 biweekly visits are not two per calendar month — the math below refuses to blur them. Pause, skip and cancel behave like they should.</p></div></section>
+<section class="block"><div class="wrap"><div class="grid2">
+<form class="sim" onsubmit="return false"><fieldset><legend>Plan</legend>
+<label class="fl">Per-visit price (illustrative)<input type="number" id="P-price" value="149" min="0"></label>
+<label class="fl">Frequency<select id="P-freq"><option value="1">One-time</option><option value="52">Weekly (52/yr)</option><option value="26">Every 2 weeks (26/yr)</option><option value="13">Every 4 weeks (13/yr)</option></select></label>
+<label class="fl">Simulation<select id="P-sim"><option value="active">Active</option><option value="paused">Paused 1 month</option><option value="skip">Skip 2 visits/yr</option><option value="cancel">Cancelled after 6 mo</option></select></label></fieldset>
+<div class="data" id="P-out" aria-live="polite"></div></form>
+<div class="card pop"><h3>Why 13, not 12</h3><p>Every-four-weeks divides the year, not the month: 52 ÷ 4 = 13 visits. Calendar-monthly would be 12 — a different promise. This page never confuses them, and neither do the invoices in fiction.</p><p class="cap">No dark patterns: cancel lives here, next to join.</p></div></div></div></section>
+<script>(function(){function n(id){return parseFloat(document.getElementById(id).value)||0;}
+function calc(){var price=n('P-price'),per=+document.getElementById('P-freq').value,sim=document.getElementById('P-sim').value;
+var visits=per,note='full year';
+if(sim==='paused'&&per>1){visits=Math.max(0,per-Math.round(per/12));note='paused one month';}
+if(sim==='skip'&&per>1){visits=Math.max(0,per-2);note='2 visits skipped';}
+if(sim==='cancel'){visits=per>1?Math.round(per/2):1;note='cancelled halfway — no fee, no guilt (fiction)';}
+var monthly=visits*price/12;
+document.getElementById('P-out').textContent='VISITS/YR  '+visits+' ('+note+')\nPER VISIT  $'+price+'\nMONTHLY EQUIVALENT  $'+Math.round(monthly)+'\nANNUAL  $'+Math.round(visits*price)+'\n\nFrequencies: weekly 52 · biweekly 26 · 4-weekly 13 — counted, not rounded.';return{visits:visits,monthly:monthly};}
+['P-price','P-freq','P-sim'].forEach(function(id){document.getElementById(id).addEventListener('change',calc);document.getElementById(id).addEventListener('input',calc);});
+calc();window.__plans=calc;})();</script></main><footer class="site"><div class="wrap"><span>Sudsworth Cleaning Co. · fictional demonstration. Educational only — no real homes, crews, bookings or outcomes.</span><nav aria-label="All pages"><a href="/examples/cleaning/residential/">residential</a> <a href="/examples/cleaning/standard/">standard</a> <a href="/examples/cleaning/deep/">deep</a> <a href="/examples/cleaning/movein/">movein</a> <a href="/examples/cleaning/moveout/">moveout</a> <a href="/examples/cleaning/apartment/">apartment</a> <a href="/examples/cleaning/commercial/">commercial</a> <a href="/examples/cleaning/office/">office</a> <a href="/examples/cleaning/recurring/">recurring</a> <a href="/examples/cleaning/rental/">rental</a> <a href="/examples/cleaning/additions/">additions</a> <a href="/examples/cleaning/checklist/">checklist</a> <a href="/examples/cleaning/configurator/">configurator</a> <a href="/examples/cleaning/plans/">plans</a> <a href="/examples/cleaning/estimator/">estimator</a> <a href="/examples/cleaning/booking/">booking</a> <a href="/examples/cleaning/portal/">portal</a> <a href="/examples/cleaning/crew/">crew</a> <a href="/examples/cleaning/calculator/">calculator</a> <a href="/examples/cleaning/process/">process</a> <a href="/examples/cleaning/resources/">resources</a> <a href="/examples/cleaning/areas/">areas</a> <a href="/examples/cleaning/about/">about</a> <a href="/examples/cleaning/faq/">faq</a> <a href="/examples/cleaning/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="One-time visits plus a retained recurring cohort sharing one crew pool — with travel buffers, churn and honest margins.">
+<meta name="theme-color" content="#ffd23f">
+<title>Business-value calculator | Sudsworth Cleaning Co. — fictional cleaning co.</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/cleaning/calculator/">
+<link rel="icon" href="/examples/cleaning/favicon.svg">
+<link rel="stylesheet" href="/examples/cleaning/assets/suds.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Business-value calculator — Sudsworth Cleaning Co. (fictional)">
+<meta property="og:description" content="One-time visits plus a retained recurring cohort sharing one crew pool — with travel buffers, churn and honest margins."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="sticker-bar"><b>the good clean</b> · fictional cleaning co. · no real bookings, crews, subscriptions or visits</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/cleaning/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="22" r="13" fill="#2b3fe0"/><circle cx="15" cy="18" r="4" fill="#fff"/><circle cx="26" cy="15" r="2.5" fill="#ffd23f"/><circle cx="29" cy="24" r="1.8" fill="#ff6b57"/></svg><span><span class="wm">sud<em>sworth</em></span><small>cleaning co. · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/cleaning/configurator/">Configure</a><a href="/examples/cleaning/plans/">Plans</a><a href="/examples/cleaning/estimator/">Estimate</a><a href="/examples/cleaning/crew/">Crew</a><a class="cta" href="/examples/cleaning/booking/">Book a clean</a></nav></div></header><main id="main"><section class="block"><div class="wrap"><p class="kick">Signature · honest economics</p><h1>Count crews, <em>not clicks.</em></h1>
+<p class="lede">Recurring customers accumulate and churn; visits share crew hours with one-time jobs. Margins carry labor, supplies and travel — never double-charged.</p></div></section>
+<section class="block"><div class="wrap"><div class="grid2">
+<form class="sim" id="calcForm" onsubmit="return false"><fieldset><legend>Demand</legend>
+<label class="fl">Additional qualified inquiries / month<input type="number" id="C-inq" value="90" min="0"></label>
+<label class="fl">Inquiry → booking %<input type="number" id="C-c1" value="42" min="0" max="100"></label>
+<label class="fl">Completion %<input type="number" id="C-c3" value="92" min="0" max="100"></label></fieldset>
+<fieldset><legend>One-time</legend>
+<label class="fl">Average one-time value $<input type="number" id="C-ov" value="165" min="0"></label>
+<label class="fl">One-time margin %<input type="number" id="C-om" value="52" min="0" max="100"></label></fieldset>
+<fieldset><legend>Recurring cohort</legend>
+<label class="fl">Enrollment % of completed<input type="number" id="C-en" value="35" min="0" max="100"></label>
+<label class="fl">Avg recurring visit $<input type="number" id="C-rv" value="135" min="0"></label>
+<label class="fl">Recurring margin %<input type="number" id="C-rm" value="58" min="0" max="100"></label>
+<label class="fl">Visits / customer / month<input type="number" id="C-vm" value="2.17" min="0" max="5" step="0.01"></label>
+<label class="fl">Monthly churn %<input type="number" id="C-ch" value="6" min="0" max="100"></label></fieldset>
+<fieldset><legend>Capacity</legend>
+<label class="fl">Available crew hours / month<input type="number" id="C-ah" value="380" min="0"></label>
+<label class="fl">Occupied crew hours<input type="number" id="C-oh" value="230" min="0"></label>
+<label class="fl">Avg visit duration (hrs)<input type="number" id="C-du" value="2.5" min="0" step="0.1"></label>
+<label class="fl">Travel + admin buffer (hrs)<input type="number" id="C-tr" value="0.75" min="0" step="0.05"></label>
+<label class="fl">Commercial opportunity $/mo<input type="number" id="C-co" value="1200" min="0"></label></fieldset>
+<fieldset><legend>Costs</legend>
+<label class="fl">Admin hours recovered / month<input type="number" id="C-adm" value="12" min="0"></label>
+<label class="fl">Avoidable expenses $/mo<input type="number" id="C-av" value="180" min="0"></label>
+<label class="fl">Setup investment $<input type="number" id="C-setup" value="3500" min="0"></label>
+<label class="fl">Monthly service cost $<input type="number" id="C-mo" value="300" min="0"></label></fieldset></form>
+<div><div class="data" id="C-out" aria-live="polite" style="min-height:340px"></div>
+<p class="cap">Booked ≠ completed ≠ collected. Recovered admin hours are hours, not cash. Illustrative — never a guarantee.</p></div></div></div></section>
+<script>(function(){function n(id){return parseFloat(document.getElementById(id).value)||0;}
+function money(x){return (x<0?'−':'')+'$'+Math.round(Math.abs(x)).toLocaleString('en-US');}
+function calc(){var done=n('C-inq')*n('C-c1')/100*n('C-c3')/100;
+var one=done*(1-n('C-en')/100),enr=done*n('C-en')/100;
+var steady=enr/(Math.max(0.001,n('C-ch')/100)),visits=steady*n('C-vm');
+var perVisit=n('C-du')+n('C-tr'),freeHrs=Math.max(0,n('C-ah')-n('C-oh'));
+var hoursNeeded=one*perVisit+visits*perVisit,scale=hoursNeeded>freeHrs&&hoursNeeded>0?freeHrs/hoursNeeded:1;
+one*=scale;visits*=scale;
+var rev1=one*n('C-ov'),revR=visits*n('C-rv');
+var contrib=rev1*n('C-om')/100+revR*n('C-rm')/100+n('C-co');
+var benefit=contrib+n('C-av')-n('C-mo');
+var pay=benefit>0?n('C-setup')/benefit:Infinity;
+var firstYr=0;for(var mch=1;mch<=12;mch++){var coh=enr*Math.pow(1-n('C-ch')/100,mch-1)*n('C-vm');firstYr+=coh*n('C-rv')*n('C-rm')/100;}
+var o='COMPLETED ONE-TIME  '+one.toFixed(1)+' / mo  · ENROLLED '+enr.toFixed(1)+' → STEADY COHORT '+steady.toFixed(1)+' customers'
++'\nRECURRING VISITS  '+visits.toFixed(1)+' / mo ('+n('C-vm')+' visits/customer — explicit frequency)'
++'\nHOURS  needed '+(one*perVisit+visits*perVisit).toFixed(1)+' vs free '+freeHrs+' → scale '+(scale*100).toFixed(0)+'% (one-time + recurring share one pool)'
++'\nREVENUE  one-time '+money(rev1)+' + recurring '+money(revR)
++'\nCONTRIBUTION  '+money(contrib)+' (margins carry labor/supplies/travel; + commercial '+money(n('C-co'))+')'
++'\nMONTHLY BENEFIT  '+money(benefit)+' / mo  (after '+money(n('C-mo'))+' service)'
++'\nFIRST-YEAR COHORT  '+money(firstYr)+' (churned month by month)'
++'\nPAYBACK  '+(isFinite(pay)?pay.toFixed(1)+' months':'— no positive benefit')+'\nADMIN TIME  '+n('C-adm')+' h/mo recovered (hours, not cash)';
+document.getElementById('C-out').textContent=o;return{one:one,visits:visits,benefit:benefit,pay:pay,firstYr:firstYr};}
+['C-inq','C-c1','C-c3','C-ov','C-om','C-en','C-rv','C-rm','C-vm','C-ch','C-ah','C-oh','C-du','C-tr','C-co','C-adm','C-av','C-setup','C-mo'].forEach(function(id){document.getElementById(id).addEventListener('input',calc);});
+calc();window.__busCalc=calc;})();</script></main><footer class="site"><div class="wrap"><span>Sudsworth Cleaning Co. · fictional demonstration. Educational only — no real homes, crews, bookings or outcomes.</span><nav aria-label="All pages"><a href="/examples/cleaning/residential/">residential</a> <a href="/examples/cleaning/standard/">standard</a> <a href="/examples/cleaning/deep/">deep</a> <a href="/examples/cleaning/movein/">movein</a> <a href="/examples/cleaning/moveout/">moveout</a> <a href="/examples/cleaning/apartment/">apartment</a> <a href="/examples/cleaning/commercial/">commercial</a> <a href="/examples/cleaning/office/">office</a> <a href="/examples/cleaning/recurring/">recurring</a> <a href="/examples/cleaning/rental/">rental</a> <a href="/examples/cleaning/additions/">additions</a> <a href="/examples/cleaning/checklist/">checklist</a> <a href="/examples/cleaning/configurator/">configurator</a> <a href="/examples/cleaning/plans/">plans</a> <a href="/examples/cleaning/estimator/">estimator</a> <a href="/examples/cleaning/booking/">booking</a> <a href="/examples/cleaning/portal/">portal</a> <a href="/examples/cleaning/crew/">crew</a> <a href="/examples/cleaning/calculator/">calculator</a> <a href="/examples/cleaning/process/">process</a> <a href="/examples/cleaning/resources/">resources</a> <a href="/examples/cleaning/areas/">areas</a> <a href="/examples/cleaning/about/">about</a> <a href="/examples/cleaning/faq/">faq</a> <a href="/examples/cleaning/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

@@ -1,0 +1,152 @@
+{
+  "checkedAt": "2026-12-16T05:32:59.222Z",
+  "routes": 29,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/cleaning/residential/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/cleaning/standard/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/cleaning/deep/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/cleaning/movein/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/cleaning/moveout/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/cleaning/apartment/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/cleaning/commercial/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/cleaning/office/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/cleaning/recurring/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/cleaning/rental/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/cleaning/additions/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/cleaning/process/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/cleaning/resources/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/cleaning/areas/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/cleaning/about/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/cleaning/faq/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/cleaning/contact/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/cleaning/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/cleaning/configurator/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/cleaning/checklist/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/cleaning/sweep/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/cleaning/estimator/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/cleaning/plans/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/cleaning/booking/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/cleaning/portal/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/cleaning/crew/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/cleaning/calculator/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/cleaning/concepts/good-clean.html",
+      "violations": [],
+      "links": 0
+    },
+    {
+      "route": "/examples/cleaning/concepts/fresh-space.html",
+      "violations": [],
+      "links": 0
+    }
+  ]
+}

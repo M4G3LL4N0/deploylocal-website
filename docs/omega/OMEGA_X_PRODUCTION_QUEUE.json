@@ -125,8 +125,10 @@
   {
    "n": 16,
    "slug": "cleaning",
-   "brand": "Purespace Cleaning",
-   "status": "queued"
+   "brand": "Sudsworth Cleaning Co.",
+   "status": "built-pending-acceptance",
+   "branch": "omega-x-16-brightform-cleaning",
+   "concept": "A-the-good-clean-provisional"
   },
   {
    "n": 17,

@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="Upcoming visits, scope, crew, schedule, history and support — synced with booking, local-only, never a secure portal.">
+<meta name="theme-color" content="#ffd23f">
+<title>Customer portal (simulation) | Sudsworth Cleaning Co. — fictional cleaning co.</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/cleaning/portal/">
+<link rel="icon" href="/examples/cleaning/favicon.svg">
+<link rel="stylesheet" href="/examples/cleaning/assets/suds.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Customer portal (simulation) — Sudsworth Cleaning Co. (fictional)">
+<meta property="og:description" content="Upcoming visits, scope, crew, schedule, history and support — synced with booking, local-only, never a secure portal."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="sticker-bar"><b>the good clean</b> · fictional cleaning co. · no real bookings, crews, subscriptions or visits</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/cleaning/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="22" r="13" fill="#2b3fe0"/><circle cx="15" cy="18" r="4" fill="#fff"/><circle cx="26" cy="15" r="2.5" fill="#ffd23f"/><circle cx="29" cy="24" r="1.8" fill="#ff6b57"/></svg><span><span class="wm">sud<em>sworth</em></span><small>cleaning co. · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/cleaning/configurator/">Configure</a><a href="/examples/cleaning/plans/">Plans</a><a href="/examples/cleaning/estimator/">Estimate</a><a href="/examples/cleaning/crew/">Crew</a><a class="cta" href="/examples/cleaning/booking/">Book a clean</a></nav></div></header><main id="main"><section class="block"><div class="wrap"><p class="kick">Signature · your visits</p><h1>Hello, <em>fictional you.</em></h1>
+<p class="lede">A predefined example customer plus your own bookings, read from the same local state as booking and the crew board. Demonstration only — no accounts, no authentication.</p></div></section>
+<section class="block"><div class="wrap"><div class="board"><div><h2>Upcoming</h2><div id="U-list" style="display:grid;gap:10px"></div></div>
+<div><h2>History & support</h2><div id="U-hist" style="display:grid;gap:10px"></div>
+<form class="sim" id="supForm" onsubmit="return false" style="margin-top:12px"><fieldset><legend>Example support request</legend>
+<label class="fl">Topic<select id="U-topic"><option>Reschedule question</option><option>Scope question</option><option>Supplies note</option></select></label>
+<label class="fl">Message<input type="text" id="U-msg" maxlength="120" placeholder="e.g. gate code changed (fictional)"></label>
+<div class="fbtns"><button class="btn coral" type="button" id="U-send">File request (local)</button></div>
+<div id="U-sent" aria-live="polite" style="font-size:13px"></div></fieldset></form></div></div></div></section>
+<script>(function(){
+function books(){try{return JSON.parse(localStorage.getItem('sw-bookings')||'[]');}catch(e){return[];}}
+function saveB(t){try{localStorage.setItem('sw-bookings',JSON.stringify(t));}catch(e){}}
+function render(){var b=books();var box=document.getElementById('U-list');
+var demo=[{ref:'SW-0001',level:'Standard',day:'(example Friday)',win:'10:00–12:00',crew:'Squad Sun (Maya + Jo)',freq:'Every 2 weeks',st:'Scheduled'}];
+var all=demo.concat(b);
+box.innerHTML=all.map(function(r){return '<div class="card" data-ref="'+r.ref+'"><h3>'+r.ref+' · '+r.level+'</h3><p>'+r.day+' '+r.win+'<br>'+r.crew+'<br>'+r.freq+' · '+r.st+'</p>'+(r.ref==='SW-0001'?'':'<div class="fbtns"><button class="btn line" type="button" data-cx>Cancel</button></div>')+'</div>';}).join('');
+box.querySelectorAll('[data-cx]').forEach(function(x){x.onclick=function(){var ref=x.closest('.card').dataset.ref;saveB(books().filter(function(b){return b.ref!==ref;}));render();};});
+var h=document.getElementById('U-hist');
+h.innerHTML='<div class="card"><h3>SW-0098 · Deep</h3><p>Completed (example) · checklist 24/24 · crew note: “baseboards loved” (fictional).</p></div><div class="card"><h3>SW-0091 · Standard</h3><p>Completed (example) · rescheduled once, no fee (fiction).</p></div>';}
+document.getElementById('U-send').onclick=function(){var m=document.getElementById('U-msg').value||'(no message)';
+document.getElementById('U-sent').textContent='Filed locally: '+document.getElementById('U-topic').value+' — “'+m+'”. Nobody receives it.';};
+render();window.__portal={render:render};})();</script></main><footer class="site"><div class="wrap"><span>Sudsworth Cleaning Co. · fictional demonstration. Educational only — no real homes, crews, bookings or outcomes.</span><nav aria-label="All pages"><a href="/examples/cleaning/residential/">residential</a> <a href="/examples/cleaning/standard/">standard</a> <a href="/examples/cleaning/deep/">deep</a> <a href="/examples/cleaning/movein/">movein</a> <a href="/examples/cleaning/moveout/">moveout</a> <a href="/examples/cleaning/apartment/">apartment</a> <a href="/examples/cleaning/commercial/">commercial</a> <a href="/examples/cleaning/office/">office</a> <a href="/examples/cleaning/recurring/">recurring</a> <a href="/examples/cleaning/rental/">rental</a> <a href="/examples/cleaning/additions/">additions</a> <a href="/examples/cleaning/checklist/">checklist</a> <a href="/examples/cleaning/configurator/">configurator</a> <a href="/examples/cleaning/plans/">plans</a> <a href="/examples/cleaning/estimator/">estimator</a> <a href="/examples/cleaning/booking/">booking</a> <a href="/examples/cleaning/portal/">portal</a> <a href="/examples/cleaning/crew/">crew</a> <a href="/examples/cleaning/calculator/">calculator</a> <a href="/examples/cleaning/process/">process</a> <a href="/examples/cleaning/resources/">resources</a> <a href="/examples/cleaning/areas/">areas</a> <a href="/examples/cleaning/about/">about</a> <a href="/examples/cleaning/faq/">faq</a> <a href="/examples/cleaning/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

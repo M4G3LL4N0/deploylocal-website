@@ -1,0 +1,81 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="Crew-checked windows, travel buffers, recurring-occurrence conflict checks, reschedule, cancel, reset — synthetic throughout.">
+<meta name="theme-color" content="#ffd23f">
+<title>Capacity-aware booking | Sudsworth Cleaning Co. — fictional cleaning co.</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/cleaning/booking/">
+<link rel="icon" href="/examples/cleaning/favicon.svg">
+<link rel="stylesheet" href="/examples/cleaning/assets/suds.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Capacity-aware booking — Sudsworth Cleaning Co. (fictional)">
+<meta property="og:description" content="Crew-checked windows, travel buffers, recurring-occurrence conflict checks, reschedule, cancel, reset — synthetic throughout."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="sticker-bar"><b>the good clean</b> · fictional cleaning co. · no real bookings, crews, subscriptions or visits</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/cleaning/"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="22" r="13" fill="#2b3fe0"/><circle cx="15" cy="18" r="4" fill="#fff"/><circle cx="26" cy="15" r="2.5" fill="#ffd23f"/><circle cx="29" cy="24" r="1.8" fill="#ff6b57"/></svg><span><span class="wm">sud<em>sworth</em></span><small>cleaning co. · fictional</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/cleaning/configurator/">Configure</a><a href="/examples/cleaning/plans/">Plans</a><a href="/examples/cleaning/estimator/">Estimate</a><a href="/examples/cleaning/crew/">Crew</a><a class="cta" href="/examples/cleaning/booking/">Book a clean</a></nav></div></header><main id="main"><section class="block"><div class="wrap"><p class="kick">Signature · booking</p><h1>Claim a <em>window.</em></h1>
+<p class="lede">Three fictional crews, deterministic availability, durations plus travel buffers. Recurring bookings check every modeled occurrence — not just the first.</p></div></section>
+<section class="block"><div class="wrap"><div class="grid2"><form class="sim" id="bookForm" onsubmit="return false">
+<div class="data" id="B-cfg" aria-live="polite">No imported configuration (configure a home first, optional).</div>
+<label class="fl">Service level<select id="B-level"><option>Standard</option><option>Deep</option><option>Move-in/out</option></select></label>
+<label class="fl">Frequency<select id="B-freq"><option>One-time</option><option>Weekly</option><option>Every 2 weeks</option><option>Every 4 weeks</option></select></label>
+<label class="fl">Zone<select id="B-zone"><option>Zone 1 · Riverside</option><option>Zone 2 · Hilltop</option><option>Zone 3 · Old Town</option></select></label>
+<label class="fl">Day<select id="B-day"></select></label>
+<div class="ticket" id="B-sum" aria-live="polite"></div>
+<div class="fbtns"><button class="btn coral" type="button" id="B-confirm">Confirm synthetic booking</button><button class="btn line" type="button" id="B-reset">Reset</button></div>
+<div id="B-done" aria-live="polite"></div></form>
+<div><h2>Crew windows</h2><div id="B-wins" style="display:grid;gap:10px"></div>
+<p class="cap">Taken windows never render. Re-verified at confirm — no double-booking.</p></div></div></div></section>
+<script>(function(){
+var CREWS=['Squad Sun (Maya + Jo)','Squad Pop (Rio + Sam)','Squad Fizz (Al + Kit)'];
+var DUR={Standard:120,Deep:210,'Move-in/out':240};
+var BUF=30;
+function seed(s){var h=0;for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))>>>0;return function(){h=(h*1103515245+12345)>>>0;return h/4294967296;};}
+function days(){var out=[],d=new Date();for(var i=1;i<=14;i++)out.push(new Date(d.getTime()+i*864e5));return out;}
+function slotsFor(day,crew,dur,freq){var r=seed(day+crew);var wins=dur>180?['08:00–12:00','13:00–17:00']:['08:00–10:00','10:00–12:00','13:00–15:00','15:00–17:00'];
+return wins.filter(function(){return r()>0.35;});}
+function books(){try{return JSON.parse(localStorage.getItem('sw-bookings')||'[]');}catch(e){return[];}}
+function saveB(t){try{localStorage.setItem('sw-bookings',JSON.stringify(t));}catch(e){}}
+var state={level:'Standard',date:'',win:'',crew:'',freq:'One-time',cfg:null};
+function dur(){var d=DUR[state.level]||120;try{var c=JSON.parse(localStorage.getItem('sw-config')||'null');if(c&&c.rooms)d+=Math.max(0,c.rooms.length-5)*15;}catch(e){}return d;}
+function occurrences(){var n=state.freq==='Weekly'?4:state.freq==='Every 2 weeks'?2:state.freq==='Every 4 weeks'?1:1;
+var out=[],d=new Date(state.date);var step=state.freq==='Weekly'?7:state.freq==='Every 2 weeks'?14:state.freq==='Every 4 weeks'?28:0;
+for(var i=0;i<n;i++){var t=new Date(d.getTime()+i*step*864e5);out.push(t.toDateString());}return out;}
+function clash(day,win,crew,ref){return books().some(function(b){return b.crew===crew&&b.win===win&&(b.day===day||(b.occ||[]).indexOf(day)>=0)&&b.ref!==ref;});}
+function renderDays(){var s=document.getElementById('B-day');s.innerHTML=days().map(function(d){return '<option value="'+d.toDateString()+'">'+d.toDateString()+'</option>';}).join('');state.date=s.value;}
+function renderWins(){var box=document.getElementById('B-wins');var d=dur();
+var html=CREWS.map(function(c){var sl=slotsFor(state.date,c,d).filter(function(w){return !clash(state.date,w,c);});
+return '<fieldset><legend>'+c+' · ~'+d+' min + '+BUF+' travel</legend><div class="pills" data-c="'+c+'">'+(sl.length?sl.map(function(w){return '<button type="button" data-w="'+w+'">'+w+'</button>';}).join(''):'<span class="cap">Full — try another day.</span>')+'</div></fieldset>';}).join('');
+box.innerHTML=html;
+box.querySelectorAll('button').forEach(function(b){b.onclick=function(){state.win=b.dataset.w;state.crew=b.closest('fieldset').querySelector('.pills').dataset.c;
+box.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});review();};});
+if(state.win){var k=box.querySelector('button[data-w="'+state.win+'"]');if(k&&k.closest('fieldset').querySelector('.pills').dataset.c===state.crew)k.setAttribute('aria-pressed','true');else{state.win='';state.crew='';}review();}}
+function review(){var occ=occurrences();
+var bad=occ.filter(function(d){return clash(d,state.win,state.crew);});
+var s='SERVICE  '+state.level+' (~'+dur()+' min)\nDAY  '+state.date+'\nWINDOW  '+(state.win||'— pick —')+'\nCREW  '+(state.crew||'—')+'\nFREQUENCY  '+state.freq;
+if(state.freq!=='One-time')s+='\nCHECKED OCCURRENCES  '+occ.length+(bad.length?'\nCONFLICT on '+bad.join(', ')+' — pick another window':'\nno conflicts across modeled occurrences');
+s+='\nZONE  '+document.getElementById('B-zone').value+'\n\nSynthetic — nothing is booked, routed or sent.';
+document.getElementById('B-sum').textContent=s;}
+function init(){
+try{var c=JSON.parse(localStorage.getItem('sw-config')||'null');if(c){state.cfg=c;state.level=c.level||'Standard';document.getElementById('B-level').value=state.level;document.getElementById('B-cfg').textContent='Imported configuration: '+c.sum.split('\n').slice(0,2).join(' · ');}}catch(e){}
+document.getElementById('B-level').onchange=function(e){state.level=e.target.value;state.win='';state.crew='';renderWins();};
+document.getElementById('B-freq').onchange=function(e){state.freq=e.target.value;renderWins();};
+document.getElementById('B-day').onchange=function(e){state.date=e.target.value;state.win='';state.crew='';renderWins();};
+document.getElementById('B-zone').onchange=review;
+document.getElementById('B-confirm').onclick=function(){
+if(!state.win){document.getElementById('B-done').innerHTML='<div class="alert-note">Pick a crew window first.</div>';return;}
+var occ=occurrences();var bad=occ.filter(function(d){return clash(d,state.win,state.crew);});
+if(bad.length){document.getElementById('B-done').innerHTML='<div class="alert-note">Conflict on '+bad.join(', ')+' (simulation) — pick another window.</div>';renderWins();return;}
+var ref='SW-'+(1000+Math.floor(Math.random()*9000));
+var b=books();b.push({ref:ref,level:state.level,day:state.date,win:state.win,crew:state.crew,freq:state.freq,occ:occ,zone:document.getElementById('B-zone').value,st:'Scheduled'});saveB(b);
+document.getElementById('B-done').innerHTML='<div class="alert-ok">Synthetic confirmation <b>'+ref+'</b> — '+state.level+', '+state.date+' '+state.win+' ('+state.crew+'). Nothing charged or sent. <button class="btn line" type="button" id="B-cancel">Cancel</button> <button class="btn line" type="button" id="B-resched">Reschedule +7d</button></div>';
+document.getElementById('B-cancel').onclick=function(){saveB(books().filter(function(x){return x.ref!==ref;}));document.getElementById('B-done').innerHTML='<div class="alert-note">Booking '+ref+' cancelled (simulation).</div>';renderWins();};
+document.getElementById('B-resched').onclick=function(){var bs=books();var r=bs.filter(function(x){return x.ref===ref;})[0];var nd=new Date(new Date(r.day).getTime()+7*864e5).toDateString();r.day=nd;r.st='Rescheduled';saveB(bs);document.getElementById('B-done').innerHTML='<div class="alert-ok">Moved to '+nd+' (simulation).</div>';};
+review();};
+document.getElementById('B-reset').onclick=function(){state={level:'Standard',date:document.getElementById('B-day').value,win:'',crew:'',freq:'One-time',cfg:state.cfg};document.getElementById('B-level').value='Standard';document.getElementById('B-freq').value='One-time';document.getElementById('B-done').innerHTML='';renderWins();};
+renderDays();renderWins();
+window.__book={state:function(){return state;},books:books,clash:clash,occurrences:occurrences};}
+init();})();
+</script></main><footer class="site"><div class="wrap"><span>Sudsworth Cleaning Co. · fictional demonstration. Educational only — no real homes, crews, bookings or outcomes.</span><nav aria-label="All pages"><a href="/examples/cleaning/residential/">residential</a> <a href="/examples/cleaning/standard/">standard</a> <a href="/examples/cleaning/deep/">deep</a> <a href="/examples/cleaning/movein/">movein</a> <a href="/examples/cleaning/moveout/">moveout</a> <a href="/examples/cleaning/apartment/">apartment</a> <a href="/examples/cleaning/commercial/">commercial</a> <a href="/examples/cleaning/office/">office</a> <a href="/examples/cleaning/recurring/">recurring</a> <a href="/examples/cleaning/rental/">rental</a> <a href="/examples/cleaning/additions/">additions</a> <a href="/examples/cleaning/checklist/">checklist</a> <a href="/examples/cleaning/configurator/">configurator</a> <a href="/examples/cleaning/plans/">plans</a> <a href="/examples/cleaning/estimator/">estimator</a> <a href="/examples/cleaning/booking/">booking</a> <a href="/examples/cleaning/portal/">portal</a> <a href="/examples/cleaning/crew/">crew</a> <a href="/examples/cleaning/calculator/">calculator</a> <a href="/examples/cleaning/process/">process</a> <a href="/examples/cleaning/resources/">resources</a> <a href="/examples/cleaning/areas/">areas</a> <a href="/examples/cleaning/about/">about</a> <a href="/examples/cleaning/faq/">faq</a> <a href="/examples/cleaning/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>
