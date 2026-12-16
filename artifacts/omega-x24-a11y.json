@@ -1,0 +1,157 @@
+{
+  "checkedAt": "2026-12-16T21:31:42.642Z",
+  "routes": 30,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/pet-grooming/about/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/pet-grooming/booking/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/pet-grooming/calculator/",
+      "violations": [],
+      "links": 25
+    },
+    {
+      "route": "/examples/pet-grooming/coat-explorer/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/pet-grooming/concepts/gentle-studio/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/pet-grooming/concepts/playful-companions/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/pet-grooming/configurator/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/pet-grooming/contact/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/pet-grooming/estimator/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/pet-grooming/faq/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/pet-grooming/groomers/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/pet-grooming//",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/pet-grooming/lookbook/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/pet-grooming/ops/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/pet-grooming/packages/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/pet-grooming/pet-profile/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/pet-grooming/philosophy/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/pet-grooming/plans/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/pet-grooming/portal/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/pet-grooming/products/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/pet-grooming/resources/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/pet-grooming/services/bath-brush/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/pet-grooming/services/coat-maintenance/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/pet-grooming/services/full-groom/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/pet-grooming/services/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/pet-grooming/services/nail-care/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/pet-grooming/services/puppy/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/pet-grooming/services/senior/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/pet-grooming/studio/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/industries/pet-grooming/",
+      "violations": [],
+      "links": 3
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "project": "OMEGA X Project 024 — Tumblecoat Grooming (pet-grooming)",
+  "brand": "Tumblecoat Grooming",
+  "nameConflictReview": {"provisional":"Tumblecoat Grooming","evidence":"Web search returned no results for exact name; no obvious collision surfaced.","result":"Retained as fictional provisional; not trademark clearance."},
+  "assets": [
+    {"file":"site-source/assets/omega/tumblecoat/dog-portrait.jpg","type":"ai-generated-photo","source":"sequential tools.generate_image (openrouter/google/gemini-nano-banana-3), job image_280c03cf0001or1MCTsdAqV9Af","rights":"tool-generated; provider terms not independently verified","inspection":"VISUAL QA PENDING — model cannot view images"},
+    {"file":"site-source/assets/omega/tumblecoat/studio-groom.jpg","type":"ai-generated-photo","source":"sequential tools.generate_image (openrouter/google/gemini-nano-banana-3), job image_280c140f8001Ihg67E3WpwjevQ","rights":"tool-generated; provider terms not independently verified","inspection":"VISUAL QA PENDING — model cannot view images"},
+    {"file":"site-source/examples/pet-grooming/assets/tumblecoat.js","type":"original-js","source":"created by agent this session","rights":"original","inspection":"runtime smoke passed"},
+    {"file":"site-source/examples/pet-grooming/assets/tumblecoat.css","type":"original-css","source":"created by agent","rights":"original","inspection":"reviewed"},
+    {"file":"inline-svg-illustrations","type":"original-inline-svg","source":"original illustrated pet characters and campaign compositions in JS/generator","rights":"original","inspection":"code-defined"}
+  ],
+  "notes": "Two sequential generation requests succeeded; campaign target 12-16 not met. Procedural fur canvas and SVG illustrations are supplements, not photography. No UNKNOWN/recovered assets. Visual inspection pending."
+}

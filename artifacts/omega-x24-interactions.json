@@ -1,0 +1,97 @@
+{
+  "when": "2026-12-16T21:34:17.632Z",
+  "results": [
+    {
+      "name": "configurator→estimator shared schema",
+      "pass": true,
+      "detail": "Base service (illustrative)$68.00Size adjustment$0.00Coat ha"
+    },
+    {
+      "name": "lookbook coat filter",
+      "pass": true,
+      "detail": "cards=2"
+    },
+    {
+      "name": "lookbook dialog keyboard",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "coat explorer responds + save",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "booking recurring occurrences created",
+      "pass": true,
+      "detail": "Requests recorded (synthetic): TC-1043, TC-6239, TC-5666, TC-6881 · 4 occurrences. Status:"
+    },
+    {
+      "name": "booking conflict blocked",
+      "pass": true,
+      "detail": "Cannot book: 2026-12-23 10:30 — Nova (fictional groomer) is already bo"
+    },
+    {
+      "name": "ops moves to admin review",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ops scheduling approval",
+      "pass": false,
+      "detail": "Requested"
+    },
+    {
+      "name": "human-review hold hides approve until reviewed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "record human review enables path",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "explicit approval after human review",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "portal shows shared appointments",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "portal cancel releases",
+      "pass": true,
+      "detail": "cancelled=1"
+    },
+    {
+      "name": "calculator zero demand no payback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator zero capacity caps",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "procedural fur canvas renders",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "recheck": {
+    "when": "2026-12-16T21:34:29.511Z",
+    "note": "Targeted recheck of ops approval: first appointment moved to Scheduled; remaining occurrences stay Requested.",
+    "approved": 1,
+    "requested": 0,
+    "total": 1
+  }
+}
