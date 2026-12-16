@@ -1,0 +1,91 @@
+{
+  "checkedAt": "2026-12-16T00:14:39.131Z",
+  "passed": 12,
+  "total": 12,
+  "results": [
+    {
+      "name": "net-node",
+      "route": "/examples/electrical/",
+      "pass": true,
+      "detail": "EV node -> EV charging — Level 1 vs Level 2 concepts, usage patterns an",
+      "jsErrors": []
+    },
+    {
+      "name": "net-keys",
+      "route": "/examples/electrical/explorer/",
+      "pass": true,
+      "detail": "solar + evnight shape OK",
+      "jsErrors": []
+    },
+    {
+      "name": "studio",
+      "route": "/examples/electrical/lighting/",
+      "pass": true,
+      "detail": "Outdoor · cool · ambient + accent · dim 30%",
+      "jsErrors": []
+    },
+    {
+      "name": "ev-est",
+      "route": "/examples/electrical/ev/",
+      "pass": true,
+      "detail": "80mi -> WALL ENERGY  26.14 kWh/day  (wheels 23.53 + 10% loss)",
+      "jsErrors": []
+    },
+    {
+      "name": "planner-safe",
+      "route": "/examples/electrical/planner/",
+      "pass": true,
+      "detail": "Filed locally as synthetic request AF-3316. A real studio would reply ",
+      "jsErrors": []
+    },
+    {
+      "name": "dispatch",
+      "route": "/examples/electrical/dispatch/",
+      "pass": true,
+      "detail": "5 cards, status advances, missing-info flagged",
+      "jsErrors": []
+    },
+    {
+      "name": "calc",
+      "route": "/examples/electrical/calculator/",
+      "pass": true,
+      "detail": "zero/cap/EV-subset OK",
+      "jsErrors": []
+    },
+    {
+      "name": "calc-math",
+      "route": "/examples/electrical/calculator/",
+      "pass": true,
+      "detail": "done=13.7 rev=37963 payback=0.3",
+      "jsErrors": []
+    },
+    {
+      "name": "width320",
+      "route": "/examples/electrical/",
+      "pass": true,
+      "detail": "no overflow at 320",
+      "jsErrors": []
+    },
+    {
+      "name": "width1920",
+      "route": "/examples/electrical/ev/",
+      "pass": true,
+      "detail": "no overflow at 1920",
+      "jsErrors": []
+    },
+    {
+      "name": "nav-mobile",
+      "route": "/examples/electrical/panels/",
+      "pass": true,
+      "detail": "mobile nav opens",
+      "jsErrors": []
+    },
+    {
+      "name": "links",
+      "route": "/examples/electrical/",
+      "pass": true,
+      "detail": "49 internal links resolve",
+      "jsErrors": []
+    }
+  ]
+}

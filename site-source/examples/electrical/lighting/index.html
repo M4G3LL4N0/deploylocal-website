@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="A conceptual lighting visualizer: rooms, color temperature, layers and dimming — illustrative, not a measured simulation.">
+<meta name="theme-color" content="#0d1117">
+<title>Architectural lighting studio | Arcford Electric — fictional electrical concept</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/electrical/lighting/">
+<link rel="icon" href="/examples/electrical/favicon.svg">
+<link rel="stylesheet" href="/examples/electrical/assets/arcford.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Architectural lighting studio — Arcford Electric (fictional concept)">
+<meta property="og:description" content="A conceptual lighting visualizer: rooms, color temperature, layers and dimming — illustrative, not a measured simulation."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="disclosure"><b>Fictional concept</b> · Fictional concept — no real business, licences, bookings or advice.</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/electrical/"><svg class="bolt" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="8" fill="#2f7bff"/><path d="M22 6 11 22h7l-2 12 12-16h-7l4-12z" fill="#c8f04a"/></svg><span><b>Arcford</b><small>electric · est. 2016 (fictional)</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/electrical/#services">Services</a><a href="/examples/electrical/lighting/">Lighting</a><a href="/examples/electrical/ev/">EV charging</a><a href="/examples/electrical/projects/">Projects</a><a href="/examples/electrical/planner/">Planner</a><a class="cta" href="/examples/electrical/contact/">Plan a visit</a></nav></div></header><main id="main"><div class="hero-dark"><div class="wrap"><div style="padding:56px 0 48px;max-width:900px">
+<p class="kicker">Signature · lighting studio</p><h1>See the room <span class="thin">before a wire runs.</span></h1><p class="lede">Pick a space, set the temperature, layer ambient, accent and task light, then drag the dimmer. The scene is a conceptual illustration — brightness and color here suggest mood, never measured lux.</p>
+<div class="actions"><a class="btn" href="/examples/electrical/ev/">Try the EV explorer</a><a class="btn ghost" href="/examples/electrical/explorer/">Full energy explorer</a></div></div></div></div>
+<section class="block"><div class="wrap"><div class="grid2">
+<div><div class="scene" id="scene" role="img" aria-label="Conceptual lighting visualization that changes with the selected room, temperature, layers and dimmer">
+<div class="room" id="roomLayer"></div>
+<div class="room" id="glowLayer"></div>
+<div class="lbl" id="sceneLbl">Living space · warm · ambient + accent</div></div>
+<p style="font-size:12px;color:var(--mut)">Conceptual design visualization. Not a photometric simulation; real lighting design needs on-site measurement.</p></div>
+<div><form class="sim" id="studioForm" onsubmit="return false">
+<fieldset><legend>Space</legend><div class="pill-group" role="group" aria-label="Room" id="roomBtns">
+<button type="button" data-room="living" aria-pressed="true">Living space</button><button type="button" data-room="kitchen" aria-pressed="false">Kitchen</button><button type="button" data-room="outdoor" aria-pressed="false">Outdoor patio</button><button type="button" data-room="commercial" aria-pressed="false">Commercial interior</button></div></fieldset>
+<fieldset><legend>Color temperature</legend><div class="pill-group" role="group" aria-label="Temperature" id="tempBtns">
+<button type="button" data-temp="warm" aria-pressed="true">Warm 2700K</button><button type="button" data-temp="neutral" aria-pressed="false">Neutral 3500K</button><button type="button" data-temp="cool" aria-pressed="false">Cool 5000K</button></div></fieldset>
+<fieldset><legend>Layers</legend><div class="pill-group" id="layerBtns">
+<button type="button" data-layer="ambient" aria-pressed="true">Ambient</button><button type="button" data-layer="accent" aria-pressed="true">Accent</button><button type="button" data-layer="task" aria-pressed="false">Task</button></div></fieldset>
+<fieldset><legend>Dimmer — <span id="dimVal">80%</span></legend>
+<input type="range" id="dimmer" min="5" max="100" value="80" aria-label="Example dimming level"></fieldset>
+<div class="data" id="studioOut" aria-live="polite"></div></form></div></div></div></section>
+<script>(function(){var room='living',temp='warm',layers={ambient:true,accent:true,task:false},dim=80;
+var bases={living:['#2a2118','#171310'],kitchen:['#20262e','#12161b'],outdoor:['#0e1a24','#070b10'],commercial:['#23262b','#141619']};
+var temps={warm:['#ffb46b','#ff8a3c'],neutral:['#ffd9a8','#e8b06a'],cool:['#cfe6ff','#8fb8e8']};
+function render(){var b=bases[room],t=temps[temp],d=dim/100;
+var on=[];if(layers.ambient)on.push('ambient');if(layers.accent)on.push('accent');if(layers.task)on.push('task');
+var glow='radial-gradient(500px 260px at 30% 20%, '+t[0]+Math.round(40+140*d).toString(16).padStart(2,'0')+', transparent 70%)';
+if(layers.accent)glow+=', radial-gradient(300px 200px at 72% 60%, '+t[1]+'55, transparent 70%)';
+if(layers.task)glow+=', radial-gradient(220px 160px at 50% 75%, #ffffff'+Math.round(30+120*d).toString(16).padStart(2,'0')+', transparent 70%)';
+document.getElementById('roomLayer').style.background='linear-gradient(180deg,'+b[0]+','+b[1]+')';
+var gl=document.getElementById('glowLayer');gl.style.background=glow;gl.style.opacity=(.25+.75*d).toFixed(2);
+document.getElementById('sceneLbl').textContent=room.charAt(0).toUpperCase()+room.slice(1)+' · '+temp+' · '+(on.join(' + ')||'all off')+' · dim '+dim+'%';
+document.getElementById('dimVal').textContent=dim+'%';
+document.getElementById('studioOut').textContent='SCENE '+room.toUpperCase()+' / '+temp.toUpperCase()+' / layers: '+(on.join(', ')||'none')+' / dim '+dim+'% — illustrative only.';}
+function group(id,fn){document.getElementById(id).addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;fn(b);render();});}
+group('roomBtns',function(b){room=b.dataset.room;var bs=document.querySelectorAll('#roomBtns button');bs.forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});});
+group('tempBtns',function(b){temp=b.dataset.temp;var bs=document.querySelectorAll('#tempBtns button');bs.forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});});
+group('layerBtns',function(b){var l=b.dataset.layer;layers[l]=!layers[l];b.setAttribute('aria-pressed',String(layers[l]));});
+document.getElementById('dimmer').addEventListener('input',function(e){dim=+e.target.value;render();});
+render();})();</script></main><footer class="site"><div class="wrap"><span>Arcford Electric · fictional demonstration. Educational only — not an electrician, not advice. Never touch energized equipment; in danger call 911.</span><nav aria-label="All Arcford pages"><a href="/examples/electrical/residential/">residential</a> <a href="/examples/electrical/commercial/">commercial</a> <a href="/examples/electrical/panels/">panels</a> <a href="/examples/electrical/inspections/">inspections</a> <a href="/examples/electrical/repairs/">repairs</a> <a href="/examples/electrical/lighting/">lighting</a> <a href="/examples/electrical/outdoor/">outdoor</a> <a href="/examples/electrical/ev/">ev</a> <a href="/examples/electrical/smart-home/">smart-home</a> <a href="/examples/electrical/backup/">backup</a> <a href="/examples/electrical/storage/">storage</a> <a href="/examples/electrical/efficiency/">efficiency</a> <a href="/examples/electrical/renovation/">renovation</a> <a href="/examples/electrical/maintenance/">maintenance</a> <a href="/examples/electrical/explorer/">explorer</a> <a href="/examples/electrical/projects/">projects</a> <a href="/examples/electrical/process/">process</a> <a href="/examples/electrical/resources/">resources</a> <a href="/examples/electrical/areas/">areas</a> <a href="/examples/electrical/about/">about</a> <a href="/examples/electrical/faq/">faq</a> <a href="/examples/electrical/planner/">planner</a> <a href="/examples/electrical/dispatch/">dispatch</a> <a href="/examples/electrical/calculator/">calculator</a> <a href="/examples/electrical/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="A guided intake with conservative safety escalation: smoke, fire, sparking and shock route to emergency guidance first.">
+<meta name="theme-color" content="#0d1117">
+<title>Electrical service planner | Arcford Electric — fictional electrical concept</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/electrical/planner/">
+<link rel="icon" href="/examples/electrical/favicon.svg">
+<link rel="stylesheet" href="/examples/electrical/assets/arcford.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Electrical service planner — Arcford Electric (fictional concept)">
+<meta property="og:description" content="A guided intake with conservative safety escalation: smoke, fire, sparking and shock route to emergency guidance first."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="disclosure"><b>Fictional concept</b> · Fictional concept — no real business, licences, bookings or advice.</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/electrical/"><svg class="bolt" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="8" fill="#2f7bff"/><path d="M22 6 11 22h7l-2 12 12-16h-7l4-12z" fill="#c8f04a"/></svg><span><b>Arcford</b><small>electric · est. 2016 (fictional)</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/electrical/#services">Services</a><a href="/examples/electrical/lighting/">Lighting</a><a href="/examples/electrical/ev/">EV charging</a><a href="/examples/electrical/projects/">Projects</a><a href="/examples/electrical/planner/">Planner</a><a class="cta" href="/examples/electrical/contact/">Plan a visit</a></nav></div></header><main id="main"><div class="hero-dark"><div class="wrap"><div style="padding:56px 0 48px;max-width:900px">
+<p class="kicker">Signature · guided intake</p><h1>Answer a few. <span class="thin">Route it right.</span></h1><p class="lede">Residential or commercial, category, details, timing — then a reviewable synthetic request. Safety first: danger signs escalate immediately and this page never diagnoses or dispatches.</p>
+<div class="actions"><a class="btn" href="/examples/electrical/dispatch/">See the dispatch side</a><a class="btn ghost" href="/examples/electrical/faq/">Read the FAQ</a></div></div></div></div>
+<section class="block"><div class="wrap"><form class="sim" id="planForm" onsubmit="return false" style="max-width:820px">
+<div class="stepdots" aria-hidden="true"><span class="on" id="d1"></span><span id="d2"></span><span id="d3"></span><span id="d4"></span></div>
+<fieldset data-ps="1"><legend>Step 1 — Safety check</legend>
+<label class="fl">Any of these right now? (check all that apply)</label>
+<div class="pill-group" id="safeBtns" role="group" aria-label="Danger signs">
+<button type="button" data-safe="smoke" aria-pressed="false">Smoke or burning smell</button><button type="button" data-safe="fire" aria-pressed="false">Flames or scorching</button><button type="button" data-safe="spark" aria-pressed="false">Sparking or arcing</button><button type="button" data-safe="shock" aria-pressed="false">Shock or tingle</button><button type="button" data-safe="none" aria-pressed="true">None of these</button></div>
+<div id="safeAlert" style="margin-top:12px"></div>
+<div class="fbtns"><button class="btn dark" type="button" data-go="2">Continue</button></div></fieldset>
+<fieldset data-ps="2" hidden><legend>Step 2 — Property & category</legend>
+<label class="fl">Property<select id="P-prop"><option value="">Choose…</option><option>Single-family home</option><option>Apartment / condo</option><option>Small business / retail</option><option>Office / facility</option></select></label>
+<label class="fl">Category<select id="P-cat"><option value="">Choose…</option><option>Panel upgrade inquiry</option><option>Lighting (indoor / outdoor)</option><option>EV charging inquiry</option><option>Backup power / storage</option><option>Renovation wiring</option><option>Something not working</option><option>General question</option></select></label>
+<div class="fbtns"><button class="btn line" type="button" data-go="1">Back</button><button class="btn dark" type="button" data-go="3">Continue</button></div></fieldset>
+<fieldset data-ps="3" hidden><legend>Step 3 — Details</legend>
+<label class="fl">Tell us a little more (plain words)<input type="text" id="P-detail" maxlength="140" placeholder="e.g. two rooms flicker when the AC starts"></label>
+<label class="fl">Example timing preference<select id="P-when"><option>Flexible — planning ahead</option><option>Within two weeks (example)</option><option>As soon as possible (example)</option></select></label>
+<div class="fbtns"><button class="btn line" type="button" data-go="2">Back</button><button class="btn dark" type="button" data-go="4">Review</button></div></fieldset>
+<fieldset data-ps="4" hidden><legend>Step 4 — Review & file (local simulation)</legend>
+<div class="ticket" id="P-sum" aria-live="polite">Nothing to review yet.</div>
+<div class="fbtns"><button class="btn line" type="button" data-go="3">Back</button><button class="btn" type="button" id="P-file">File synthetic request</button></div>
+<div id="P-filed" style="margin-top:10px" aria-live="polite"></div></fieldset></form></div></section>
+<script>(function(){var safe={};var fsm={prop:'',cat:''};
+function show(n){document.querySelectorAll('#planForm fieldset').forEach(function(f){f.hidden=f.dataset.ps!=String(n);});
+['d1','d2','d3','d4'].forEach(function(id,i){document.getElementById(id).className=i<n?'on':'';});}
+document.querySelectorAll('#planForm [data-go]').forEach(function(b){b.addEventListener('click',function(){
+var to=+b.dataset.go;
+if(to===3&&(!document.getElementById('P-prop').value||!document.getElementById('P-cat').value)){document.getElementById('P-sum').textContent='Choose a property and a category first.';show(2);return;}
+if(to===4){var s='PROPERTY  '+document.getElementById('P-prop').value+'\nCATEGORY  '+document.getElementById('P-cat').value+'\nDETAIL    '+(document.getElementById('P-detail').value||'—')+'\nTIMING    '+document.getElementById('P-when').value+'\nSAFETY    '+(Object.keys(safe).filter(function(k){return safe[k]&&k!=='none';}).join(', ')||'none reported')+'\n\nSynthetic — nothing is sent, booked or dispatched.';
+document.getElementById('P-sum').textContent=s;}
+show(to);});});
+document.getElementById('safeBtns').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var k=b.dataset.safe;
+if(k==='none'){safe={none:true};}else{safe[k]=!safe[k];safe.none=false;if(!Object.keys(safe).some(function(x){return safe[x]&&x!=='none';}))safe={none:true};}
+document.querySelectorAll('#safeBtns button').forEach(function(x){var on=x.dataset.safe==='none'?!!safe.none:!!safe[x.dataset.safe];x.setAttribute('aria-pressed',String(on));});
+var danger=Object.keys(safe).filter(function(x){return safe[x]&&x!=='none';});
+document.getElementById('safeAlert').innerHTML=danger.length?'<div class="alert-danger" role="alert"><b>Put safety first — do not investigate.</b><br>· Fire or smoke: leave the area and call <b>911</b>.<br>· Wires down or burning smell at equipment: call the utility emergency line.<br>· Do not touch panels, breakers, cords or water near electricity.<br>This page cannot diagnose anything and never dispatches help — contact emergency services directly.</div>':'';});
+document.getElementById('P-file').addEventListener('click',function(){var raw=(document.getElementById('P-prop').value+document.getElementById('P-cat').value+document.getElementById('P-detail').value).split('').reduce(function(a,c){return(a*33+c.charCodeAt(0))>>>0;},7);
+document.getElementById('P-filed').innerHTML='<div class="alert-ok">Filed locally as synthetic request <b>AF-'+String(raw%9000+1000)+'</b>. A real studio would reply within one business day (example). Nothing was sent anywhere.</div>';});
+window.__planShow=show;})();</script></main><footer class="site"><div class="wrap"><span>Arcford Electric · fictional demonstration. Educational only — not an electrician, not advice. Never touch energized equipment; in danger call 911.</span><nav aria-label="All Arcford pages"><a href="/examples/electrical/residential/">residential</a> <a href="/examples/electrical/commercial/">commercial</a> <a href="/examples/electrical/panels/">panels</a> <a href="/examples/electrical/inspections/">inspections</a> <a href="/examples/electrical/repairs/">repairs</a> <a href="/examples/electrical/lighting/">lighting</a> <a href="/examples/electrical/outdoor/">outdoor</a> <a href="/examples/electrical/ev/">ev</a> <a href="/examples/electrical/smart-home/">smart-home</a> <a href="/examples/electrical/backup/">backup</a> <a href="/examples/electrical/storage/">storage</a> <a href="/examples/electrical/efficiency/">efficiency</a> <a href="/examples/electrical/renovation/">renovation</a> <a href="/examples/electrical/maintenance/">maintenance</a> <a href="/examples/electrical/explorer/">explorer</a> <a href="/examples/electrical/projects/">projects</a> <a href="/examples/electrical/process/">process</a> <a href="/examples/electrical/resources/">resources</a> <a href="/examples/electrical/areas/">areas</a> <a href="/examples/electrical/about/">about</a> <a href="/examples/electrical/faq/">faq</a> <a href="/examples/electrical/planner/">planner</a> <a href="/examples/electrical/dispatch/">dispatch</a> <a href="/examples/electrical/calculator/">calculator</a> <a href="/examples/electrical/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>

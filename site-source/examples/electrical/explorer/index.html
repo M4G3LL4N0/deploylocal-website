@@ -1,0 +1,75 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="description" content="The full interactive energy visualization: selectable nodes, illustrative daily load shapes and seasonal sketches with text alternatives.">
+<meta name="theme-color" content="#0d1117">
+<title>Living Energy Network explorer | Arcford Electric — fictional electrical concept</title>
+<link rel="canonical" href="https://www.deploylocal.app/examples/electrical/explorer/">
+<link rel="icon" href="/examples/electrical/favicon.svg">
+<link rel="stylesheet" href="/examples/electrical/assets/arcford.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Living Energy Network explorer — Arcford Electric (fictional concept)">
+<meta property="og:description" content="The full interactive energy visualization: selectable nodes, illustrative daily load shapes and seasonal sketches with text alternatives."></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="disclosure"><b>Fictional concept</b> · Fictional concept — no real business, licences, bookings or advice.</div>
+<header class="topbar"><div class="topbar-in">
+<a class="wordmark" href="/examples/electrical/"><svg class="bolt" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="8" fill="#2f7bff"/><path d="M22 6 11 22h7l-2 12 12-16h-7l4-12z" fill="#c8f04a"/></svg><span><b>Arcford</b><small>electric · est. 2016 (fictional)</small></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">☰</button>
+<nav class="primary" id="primary-navigation" aria-label="Primary"><a href="/examples/electrical/#services">Services</a><a href="/examples/electrical/lighting/">Lighting</a><a href="/examples/electrical/ev/">EV charging</a><a href="/examples/electrical/projects/">Projects</a><a href="/examples/electrical/planner/">Planner</a><a class="cta" href="/examples/electrical/contact/">Plan a visit</a></nav></div></header><main id="main"><div class="hero-dark"><div class="wrap"><div style="padding:56px 0 48px;max-width:900px">
+<p class="kicker">Signature · full explorer</p><h1>The whole house, <span class="thin">one diagram.</span></h1><p class="lede">Eight conceptual nodes with animated pathways, plain-language notes, an illustrative 24-hour load sketch and seasonal guidance. Nothing here sizes equipment or guides installation.</p>
+<div class="actions"><a class="btn" href="/examples/electrical/#network">Back to home network</a><a class="btn ghost" href="/examples/electrical/lighting/">Lighting studio</a></div></div></div></div><div class="net-shell" role="group" aria-label="Living Energy Network — conceptual interactive diagram">
+<canvas id="net-cv" role="img" aria-label="Animated conceptual energy network showing supply, panel, lighting, appliances, HVAC, EV charging, battery and optional solar"></canvas>
+<div class="nodebar" role="group" aria-label="Choose a system element"><button data-n="supply" aria-pressed="false" type="button">Supply</button><button data-n="panel" aria-pressed="false" type="button">Panel</button><button data-n="light" aria-pressed="false" type="button">Lighting</button><button data-n="appl" aria-pressed="false" type="button">Appliances</button><button data-n="hvac" aria-pressed="false" type="button">HVAC</button><button data-n="ev" aria-pressed="false" type="button">EV</button><button data-n="batt" aria-pressed="false" type="button">Battery</button><button data-n="solar" aria-pressed="false" type="button">Solar</button></div>
+<p class="net-note" id="net-note" aria-live="polite"></p>
+<p style="font-size:11.5px;color:#9fb2cc;margin:6px 0 0">Conceptual illustration only — not a wiring diagram, load calculation or installation guide. Reduced-motion and offscreen pausing built in.</p></div>
+<script>(function(){
+var cv=document.getElementById('net-cv');if(!cv)return;
+var ctx=cv.getContext('2d');var W,H;function size(){var r=cv.getBoundingClientRect();W=cv.width=r.width*2;H=cv.height=680;}size();addEventListener('resize',size);
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var nodes={supply:{x:.08,y:.5},panel:{x:.3,y:.5},light:{x:.55,y:.22},appl:{x:.55,y:.5},hvac:{x:.55,y:.78},ev:{x:.8,y:.3},batt:{x:.8,y:.62},solar:{x:.8,y:.88}};
+var info={supply:['Utility supply','Conceptual service entry. An inspection page explains what a professional checks before any work.'],panel:['Service panel','The distribution heart. Panel upgrades are planned by licensed electricians after an on-site assessment.'],light:['Lighting','Ambient, accent and task layers. Try the lighting studio for a conceptual visualization.'],appl:['Appliances','Large loads live on dedicated circuits — a professional verifies capacity on site.'],hvac:['HVAC','Heating and cooling are major electrical loads; coordination matters in renovations.'],ev:['EV charging','Level 1 vs Level 2 concepts, usage patterns and a cost estimator live on the EV page.'],batt:['Battery storage','Stored energy concepts for outages and time-of-use — see the storage page.'],solar:['Solar (optional)','Daytime generation concept that can pair with storage. Sizing requires a professional assessment.']};
+var pulses=[];for(var i=0;i<26;i++)pulses.push({e:i%8,t:Math.random()});
+var edges=[['supply','panel'],['panel','light'],['panel','appl'],['panel','hvac'],['panel','ev'],['panel','batt'],['batt','ev'],['solar','batt']];
+var keys=Object.keys(nodes);var cur='panel';var running=true;var t=0;
+function pos(n){return{x:nodes[n].x*W,y:nodes[n].y*H};}
+function draw(){t+=.008;ctx.clearRect(0,0,W,H);
+ctx.lineWidth=3;edges.forEach(function(e,i){var a=pos(e[0]),b=pos(e[1]);
+var g=ctx.createLinearGradient(a.x,a.y,b.x,b.y);g.addColorStop(0,'#2f7bff');g.addColorStop(1,'#7dd3fc');
+ctx.strokeStyle='#22334d';ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();
+if(running){var p=(t+(i*.13))%1;var x=a.x+(b.x-a.x)*p,y=a.y+(b.y-a.y)*p;
+ctx.fillStyle='#c8f04a';ctx.beginPath();ctx.arc(x,y,7,0,7);ctx.fill();
+ctx.fillStyle='#c8f04a33';ctx.beginPath();ctx.arc(x,y,16,0,7);ctx.fill();}});
+keys.forEach(function(k){var p=pos(k);ctx.beginPath();ctx.arc(p.x,p.y,k===cur?20:14,0,7);
+ctx.fillStyle=k===cur?'#c8f04a':'#101826';ctx.fill();ctx.lineWidth=3;ctx.strokeStyle=k===cur?'#c8f04a':'#7dd3fc';ctx.stroke();});
+requestAnimationFrame(draw);}
+var note=document.getElementById('net-note');
+function pick(k){cur=k;note.innerHTML='<b>'+info[k][0]+'</b> — '+info[k][1];
+document.querySelectorAll('.nodebar button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.n===k));});}
+document.querySelectorAll('.nodebar button').forEach(function(b){b.addEventListener('click',function(){pick(b.dataset.n);});});
+var io=new IntersectionObserver(function(es){running=es[0].isIntersecting&&!reduce&&!document.hidden;},{threshold:.05});io.observe(cv);
+document.addEventListener('visibilitychange',function(){running=!document.hidden&&!reduce;});
+if(reduce){running=false;}
+pick('panel');draw();window.__netPick=pick;})();</script>
+
+<section class="block"><div class="wrap">
+<div class="grid2" style="margin-top:16px"><div class="card"><h3>Read it as text</h3>
+<table class="spec"><tr><th>Node</th><th>What it means here</th></tr>
+<tr><td>Supply</td><td>Utility service entry (concept)</td></tr><tr><td>Panel</td><td>Distribution and protection (concept)</td></tr>
+<tr><td>Lighting</td><td>Ambient, accent, task layers</td></tr><tr><td>Appliances</td><td>Dedicated-circuit loads</td></tr>
+<tr><td>HVAC</td><td>Heating and cooling loads</td></tr><tr><td>EV</td><td>Overnight charging load</td></tr><tr><td>Battery</td><td>Stored-energy buffer</td></tr><tr><td>Solar</td><td>Optional daytime generation</td></tr></table></div>
+<div><fieldset style="background:#fff"><legend>Illustrative day shape</legend>
+<div class="pill-group" id="shapeBtns" role="group" aria-label="Household scenario"><button type="button" data-sh="family" aria-pressed="true">Family home</button><button type="button" data-sh="remote" aria-pressed="false">Remote worker</button><button type="button" data-sh="evnight" aria-pressed="false">EV overnight</button></div>
+<canvas id="shapeCv" width="600" height="220" style="width:100%;height:220px" role="img" aria-label="Illustrative 24-hour relative load curve"></canvas>
+<p class="net-note" id="shapeNote" aria-live="polite" style="color:var(--mut)"></p></fieldset></div></div></div></section>
+<script>(function(){var cv=document.getElementById('shapeCv');if(!cv)return;var ctx=cv.getContext('2d');
+var shapes={family:[.3,.25,.25,.3,.5,.7,.6,.5,.4,.35,.35,.4,.45,.4,.4,.45,.6,.9,1,.85,.7,.55,.45,.35],
+remote:[.3,.25,.25,.3,.45,.6,.65,.6,.55,.55,.55,.55,.55,.5,.5,.5,.55,.7,.85,.8,.65,.5,.4,.32],
+evnight:[.9,.9,.85,.8,.5,.5,.45,.4,.35,.35,.35,.4,.45,.4,.4,.45,.6,.8,.9,.85,.9,.95,.95,.92]};
+var cur='family',notes={family:'Family home: twin peaks — morning rush and evening cooking, cooling and laundry.',remote:'Remote worker: elevated midday plateau from office equipment and cooling.',evnight:'EV overnight: a scheduled charging block fills the night valley — timing set by the owner, capacity by a professional.'};
+function draw(){ctx.clearRect(0,0,600,220);ctx.strokeStyle='#dde4ec';for(var h=0;h<=4;h++){ctx.beginPath();ctx.moveTo(0,20+h*45);ctx.lineTo(600,20+h*45);ctx.stroke();}
+var s=shapes[cur];ctx.beginPath();s.forEach(function(v,i){var x=20+i*(560/23),y=200-v*170;i?ctx.lineTo(x,y):ctx.moveTo(x,y);});
+ctx.strokeStyle='#2f7bff';ctx.lineWidth=3;ctx.stroke();ctx.lineTo(580,200);ctx.lineTo(20,200);ctx.closePath();ctx.fillStyle='#2f7bff22';ctx.fill();
+ctx.fillStyle='#5b6b80';ctx.font='12px monospace';ctx.fillText('00',20,215);ctx.fillText('06',170,215);ctx.fillText('12',300,215);ctx.fillText('18',430,215);ctx.fillText('24',560,215);
+document.getElementById('shapeNote').textContent=notes[cur]+' Relative shapes only — no kW values, no sizing.';}
+document.getElementById('shapeBtns').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;cur=b.dataset.sh;document.querySelectorAll('#shapeBtns button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});draw();});
+draw();})();</script></main><footer class="site"><div class="wrap"><span>Arcford Electric · fictional demonstration. Educational only — not an electrician, not advice. Never touch energized equipment; in danger call 911.</span><nav aria-label="All Arcford pages"><a href="/examples/electrical/residential/">residential</a> <a href="/examples/electrical/commercial/">commercial</a> <a href="/examples/electrical/panels/">panels</a> <a href="/examples/electrical/inspections/">inspections</a> <a href="/examples/electrical/repairs/">repairs</a> <a href="/examples/electrical/lighting/">lighting</a> <a href="/examples/electrical/outdoor/">outdoor</a> <a href="/examples/electrical/ev/">ev</a> <a href="/examples/electrical/smart-home/">smart-home</a> <a href="/examples/electrical/backup/">backup</a> <a href="/examples/electrical/storage/">storage</a> <a href="/examples/electrical/efficiency/">efficiency</a> <a href="/examples/electrical/renovation/">renovation</a> <a href="/examples/electrical/maintenance/">maintenance</a> <a href="/examples/electrical/explorer/">explorer</a> <a href="/examples/electrical/projects/">projects</a> <a href="/examples/electrical/process/">process</a> <a href="/examples/electrical/resources/">resources</a> <a href="/examples/electrical/areas/">areas</a> <a href="/examples/electrical/about/">about</a> <a href="/examples/electrical/faq/">faq</a> <a href="/examples/electrical/planner/">planner</a> <a href="/examples/electrical/dispatch/">dispatch</a> <a href="/examples/electrical/calculator/">calculator</a> <a href="/examples/electrical/contact/">contact</a></nav></div></footer>
+<script>var m=document.querySelector('.menu-btn'),n=document.querySelector('nav.primary');if(m){m.onclick=function(){var o=m.getAttribute('aria-expanded')==='true';m.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);m.textContent=o?'☰':'×';}}</script></body></html>
