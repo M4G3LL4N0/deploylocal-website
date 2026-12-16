@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220">
+  <rect width="800" height="220" fill="#f5f1ea"/>
+  <circle cx="110" cy="110" r="62" fill="none" stroke="#111" stroke-width="6"/>
+  <path d="M78 128 L96 78 L110 102 L124 78 L142 128" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="miter"/>
+  <line x1="78" y1="142" x2="142" y2="142" stroke="#d63c2f" stroke-width="6"/>
+  <text x="200" y="108" font-family="Arial Black, Impact, sans-serif" font-size="86" fill="#111" letter-spacing="2">CROWN &amp; COAL</text>
+  <text x="204" y="156" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#111" letter-spacing="16">BARBER CO.</text>
+  <line x1="200" y1="176" x2="740" y2="176" stroke="#111" stroke-width="2"/>
+  <text x="204" y="198" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#555" letter-spacing="6">FICTIONAL DEMONSTRATION / DEPLOYLOCAL</text>
+</svg>

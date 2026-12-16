@@ -1,0 +1,22 @@
+[
+  {
+    "n": "mobile nav opens",
+    "p": true,
+    "d": ""
+  },
+  {
+    "n": "mobile booking slots",
+    "p": true,
+    "d": "slots=9"
+  },
+  {
+    "n": "mobile queue join",
+    "p": true,
+    "d": ""
+  },
+  {
+    "n": "mobile calc zero",
+    "p": false,
+    "d": ""
+  }
+]

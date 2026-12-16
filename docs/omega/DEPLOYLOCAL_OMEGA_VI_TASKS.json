@@ -1747,7 +1747,13 @@
       "revisionHistory": [],
       "previewDeployment": null,
       "productionRelease": "PASS (deployed baseline recovered; source unavailable)",
-      "deployedRecovery": "PASS"
+      "deployedRecovery": "PASS",
+      "status": "built-pending-acceptance",
+      "brand": "Crown & Coal Barber Co.",
+      "exampleRoute": "/examples/barbershops/",
+      "showcaseRoute": "/industries/barbershops/",
+      "branch": "omega-x-21-foundry-barbershops",
+      "notes": "Concept B Cut Culture provisional flagship; Concept A Modern Heritage preserved. Name conflict: Foundry Barber Co rejected (existing FB storefront evidence). 34 example pages + 2 concepts + showcase. Axe 19 routes 0 after fixes; mobile/desktop captures 19/19 clean; interactions 11/12 smoke (1 test-script false negative) + manual double-book block confirmed. Generated photo tools-flatlay.jpg exists (visual QA pending); second image failed (credits)."
     },
     {
       "id": "30",

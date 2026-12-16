@@ -162,8 +162,14 @@
     {
       "n": 21,
       "slug": "barbershops",
-      "brand": "Northside Barber",
-      "status": "queued"
+      "brand": "Crown & Coal Barber Co.",
+      "status": "built-pending-acceptance",
+      "nameConflictReview": "Foundry Barber Co. provisional name rejected: Facebook storefront evidence of existing \"FOUNDRY BARBER CO.\" (82 Spencer Road, BT47 area) found in web search. Crown & Coal Barber Co. selected as fictional alternative; no obvious existing barbershop website match found in web search; not a trademark clearance.",
+      "branch": "omega-x-21-foundry-barbershops",
+      "conceptA": "Modern Heritage (preserved)",
+      "conceptB": "Cut Culture (provisional flagship)",
+      "exampleRoute": "/examples/barbershops/",
+      "showcaseRoute": "/industries/barbershops/"
     },
     {
       "n": 22,
