@@ -47,3 +47,10 @@ Concepts + captures, full site, automation + calculator, rebuilt showcase, manif
 
 ## 12 Electrical (Arcford Electric; renamed from provisional Voltworks Electrical after conflict review — an unrelated VoltWorks Electric operates in Perkasie, PA)
 - Branch `omega-x-12-voltworks-electrical` — Concept A (Current Intelligence) provisional flagship, 27 pages + 2 concepts, Living Energy Network, lighting studio, EV educator, safety-first planner, dispatch simulation, capacity-honest calculator, rebuilt showcase. Zero recovered UNKNOWN assets used. Founder retains concept choice. Acceptance PENDING.
+
+## Q1 checkpoint (12 sites, 2026-12-15)
+- 012 integrated in merge `c795752` + Showcase contrast fix; portfolio head `93eb1ee` pushed and remote-verified.
+- 317 sitemap URLs. 24-route homepage/showcase regression: axe 0.
+- Contact sheets: `screenshots/contact-sheets/q1-desktop-homepages.html`, `q1-mobile-homepages.html`, `q1-showcases.html` (24+24+24 frames, all present).
+- Repetition assessment: `artifacts/omega-x12-repetition-assessment.md` — anti-template PASS, no redesign warranted, independent approval PENDING.
+- Asset-rights: no new UNKNOWN assets in 012 (all original SVG/CSS/canvas). Remediation queue unchanged: Restaurants, Remodeling, Auto Detailing, Med Spas.
