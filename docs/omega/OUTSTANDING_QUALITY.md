@@ -94,3 +94,10 @@ _Updated for Project 023 (pre-024 halfway review). Implementation progress is no
 - Verification: axe 28/0; captures 28/28 desktop+mobile; interactions 32/32; responsive 28×6 widths clean; regression 64/0; contact sheets 32/32/64.
 - Name: Goodstride rejected (pet supplement/nonprofit), Stridewell/Pawspring rejected; Kindlewood Dog School used; not trademark clearance.
 - Render visual QA remains pending across 029–032; photography remediation queue unchanged.
+
+## 18. Project 033 Tint Taxonomy update
+- Visual campaign: photography INCOMPLETE (0 photographs; no image-gen request submitted; credits exhausted). **16 original Blender procedural product/nail-art/interior studies** (1000×700 PNG, 11,721,072 B total; WebP base 160,664 B ~1.37%) covering bottles, packaging, gloss/matte/chrome/pearl, nail tips, art, manicure/pedicure/studio interiors and still lifes. Stylized illustrations, not photographs or realistic hands. **VISUAL QA PENDING.**
+- Design engine: original layered five-nail SVG studio + procedural color lab, color-lab, lookbook, estimator, booking, memberships, portal, ops, calculator verified 44/44 interactions.
+- Verification: axe 26/0; captures 26/26 desktop+mobile; responsive 26×6 clean; regression 66/0; contact sheets 33/33/66.
+- Name: Lacquer Index rejected (Voila.today live demo + generic phrase); Tint Taxonomy selected; not trademark clearance.
+- Mobile heading overflow fixed (long uppercase display words at 320–390 px) before final captures. Render visual QA and earlier photography campaigns remain pending.

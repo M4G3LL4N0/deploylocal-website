@@ -1,0 +1,43 @@
+{
+  "when": "2026-12-17T07:12:06.851Z",
+  "widths": [
+    320,
+    375,
+    768,
+    1024,
+    1440,
+    1920
+  ],
+  "results": [
+    {
+      "width": 320,
+      "routes": 26,
+      "failures": []
+    },
+    {
+      "width": 375,
+      "routes": 26,
+      "failures": []
+    },
+    {
+      "width": 768,
+      "routes": 26,
+      "failures": []
+    },
+    {
+      "width": 1024,
+      "routes": 26,
+      "failures": []
+    },
+    {
+      "width": 1440,
+      "routes": 26,
+      "failures": []
+    },
+    {
+      "width": 1920,
+      "routes": 26,
+      "failures": []
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "project": "OMEGA X Project 033 — Tint Taxonomy Nail Studio (nail-salons)",
+  "provisionalBrand": "Lacquer Index Nail Studio",
+  "nameConflictReview": [
+    {
+      "candidate": "Lacquer Index Nail Studio",
+      "evidence": "Web search surfaced a live Voila.today demo website titled “Lacquer Index — Nail studio” (voila.today/demos), plus widespread generic use of the phrase “lacquer index” in beauty press (NYT 2012).",
+      "result": "Rejected — existing demo website and generic phrase collision."
+    },
+    {
+      "candidate": "Tint Taxonomy Nail Studio",
+      "evidence": "Exact web search for “Tint Taxonomy” nail/beauty returned no matching results.",
+      "result": "Selected as fictional brand; not trademark clearance."
+    }
+  ],
+  "originalVisualInventory": {
+    "totalRenders": 16,
+    "format": "1000×700 PNG originals from Blender 5.2.2 LTS Eevee; WebP derivatives 1000/600/400 q82 + base q84",
+    "totalOriginalPngBytes": 11721072,
+    "totalWebpBaseBytes": 160664,
+    "webpToPngRatioPct": 1.37,
+    "measuredRenderDurationsSec": [
+      2.3,
+      1.5,
+      1.4,
+      1.5,
+      1.4,
+      2.5,
+      1.9,
+      1.6,
+      1.6,
+      1.6,
+      2.7,
+      1.6,
+      1.3,
+      1.4,
+      1.4,
+      1.5
+    ],
+    "totalRenderDurationSec": 27.2,
+    "renders": {
+      "manicure-station.png": {
+        "orig": 724888,
+        "wh": [
+          1000,
+          700
+        ],
+        "meanRGB": [
+          211.5,
+          206.9,
+          202.3
+        ],
+        "stddev": 21.3,
+        "w1000": 7644,
+        "w600": 4238,
+        "w400": 2730,
+        "webp": 8298
+      },
+      "material-gloss.png": {
+        "orig": 744865,
+        "wh": [
+          1000,
+          700
+        ],
+        "meanRGB": [
+          194.4,
+          187.2,
+          186.7
+        ],
+        "stddev": 24.9,
+        "w1000": 10036,
+        "w600": 5662,
+        "w400": 3590,
+        "webp": 10936
+      },
+      "material-matte.png": {
+        "orig": 712570,
+        "wh": [
+          1000,
+          700
+        ],
+        "meanRGB": [
+          190.2,
+          191.0,
+          188.0
+        ],
+        "stddev": 22.5,
+        "w1000": 7892,
+        "w600": 4438,
+        "w400": 2894,
+        "webp": 8680
+      },
+      "material-metallic-chrome.png": {
+        "orig": 792537,
+        "wh": [
+          1000,
+          700
+        ],
+        "meanRGB": [
+          97.2,
+          93.9,
+          98.2
+        ],
+        "stddev": 45.2,
+        "w1000": 14310,
+        "w600": 7500,
+        "w400": 4892,
+        "webp": 15552
+      },
+      "material-pearl.png": {
+        "orig": 740893,
+        "wh": [
+          1000,
+          700
+        ],
+        "meanRGB": [
+          197.3,
+          194.6,
+          195.8
+        ],
+        "stddev": 14.4,
+        "w1000": 6632,
+        "w600": 3754,
+        "w400": 2368,
+        "webp": 7188
+      },
+      "nail-art-abstract.png": {
+        "orig": 710435,
+        "wh": [
+          1000,
+          700
+        ],
+        "meanRGB": [
+          200.7,
+          193.7,
+          192.9
+        ],
+        "stddev": 26.9,
+        "w1000": 9012,
+        "w600": 5014,
+        "w400": 3136,
+        "webp": 9704
+      },
+      "nail-art-geometric.png": {
+        "orig": 715986,
+        "wh": [
+          1000,
+          700
+        ],
+        "meanRGB": [
+          197.7,
+          190.4,
+          194.9
+        ],
+        "stddev": 30.0,
+        "w1000": 8692,
+        "w600": 5004,
+        "w400": 3134,
+        "webp": 9414
+      },
+      "nail-art-gradient.png": {
+        "orig": 682718,
+        "wh": [
+          1000,
+          700
+        ],
+        "meanRGB": [
+          204.4,
+          204.2,
+          203.1
+        ],
+        "stddev": 9.4,
+        "w1000": 5466,
+        "w600": 3062,
+        "w400": 1824,
+        "webp": 5966
+      },
+      "nail-tips-color-collection.png": {
+        "orig": 701759,
+        "wh": [
+          1000,
+          700
+        ],
+        "meanRGB": [
+          200.3,
+          195.4,
+          192.5
+        ],
+        "stddev": 25.6,
+        "w1000": 7012,
+        "w600": 3970,
+        "w400": 2544,
+        "webp": 7776
+      },
+      "packaging-sculptural.png": {
+        "orig": 731022,
+        "wh": [
+          1000,
+          700
+        ],
+        "meanRGB": [
+          190.1,
+          182.9,
+          182.0
+        ],
+        "stddev": 27.8,
+        "w1000": 8558,
+        "w600": 4874,
+        "w400": 3308,
+        "webp": 9228
+      },
+      "pedicure-environment.png": {
+        "orig": 719803,
+        "wh": [
+          1000,
+          700
+        ],
+        "meanRGB": [
+          194.4,
+          190.1,
+          184.9
+        ],
+        "stddev": 28.2,
+        "w1000": 7682,
+        "w600": 4162,
+        "w400": 2620,
+        "webp": 8342
+      },
+      "polish-bottle-hero.png": {
+        "orig": 742892,
+        "wh": [
+          1000,
+          700
+        ],
+        "meanRGB": [
+          199.5,
+          108.1,
+          107.9
+        ],
+        "stddev": 45.2,
+        "w1000": 12524,
+        "w600": 7182,
+        "w400": 4568,
+        "webp": 13508
+      },
+      "polish-bottles-collection.png": {
+        "orig": 722155,
+        "wh": [
+          1000,
+          700
+        ],
+        "meanRGB": [
+          191.7,
+          183.9,
+          181.4
+        ],
+        "stddev": 22.9,
+        "w1000": 9456,
+        "w600": 5292,
+        "w400": 3456,
+        "webp": 10212
+      },
+      "still-life-chrome.png": {
+        "orig": 789373,
+        "wh": [
+          1000,
+          700
+        ],
+        "meanRGB": [
+          126.9,
+          110.8,
+          97.3
+        ],
+        "stddev": 48.0,
+        "w1000": 14502,
+        "w600": 7628,
+        "w400": 4836,
+        "webp": 15974
+      },
+      "still-life-cobalt.png": {
+        "orig": 764531,
+        "wh": [
+          1000,
+          700
+        ],
+        "meanRGB": [
+          160.8,
+          167.5,
+          181.1
+        ],
+        "stddev": 22.1,
+        "w1000": 9108,
+        "w600": 4962,
+        "w400": 3198,
+        "webp": 9962
+      },
+      "studio-interior.png": {
+        "orig": 724645,
+        "wh": [
+          1000,
+          700
+        ],
+        "meanRGB": [
+          211.1,
+          205.1,
+          200.2
+        ],
+        "stddev": 21.0,
+        "w1000": 8948,
+        "w600": 5088,
+        "w400": 3322,
+        "webp": 9924
+      }
+    },
+    "reproducibleScript": "tools/render_nails.py",
+    "classification": "Original procedural Blender product, material, nail-tip, nail-art and interior studies — stylized illustrations, NOT photographs, realistic hands, real product samples or treatment results; photography campaign INCOMPLETE; visual QA PENDING (agent cannot visually inspect renders).",
+    "subjects": [
+      "polish bottle collection (6 colours)",
+      "cherry hero bottle",
+      "sculptural packaging",
+      "gloss material study",
+      "matte material study",
+      "metallic chrome material study",
+      "pearlescent material study",
+      "nail-tip colour collection",
+      "geometric nail art",
+      "gradient nail art",
+      "abstract nail art",
+      "manicure station",
+      "pedicure environment",
+      "studio interior",
+      "cobalt still life",
+      "chrome still life"
+    ]
+  },
+  "originalWebAssets": {
+    "siteGenerator": "tools/gen_nails.py",
+    "css": "site-source/examples/nail-salons/assets/tint.css",
+    "js": "site-source/examples/nail-salons/assets/tint.js",
+    "newBeautyTechnique": "Original layered SVG nail-art composition engine + procedural polish material renderer: parametric nail-tip geometry (round/oval/almond/square/coffin × short/medium/long), clipped SVG pattern/tip/accent layers, finish-specific gradient/highlight renderings (gloss/matte/chrome/pearl), shared by design studio, color lab, lookbook and portal; undo/redo history and saved comparison. No new WebGL framework; all nine existing WebGL implementations preserved."
+  },
+  "animationLibrariesAndResearch": [
+    {
+      "library": "fabric.js",
+      "reportedLicense": "MIT (npm 7.4.0)",
+      "commercialUse": "Permitted under MIT.",
+      "decision": "Research candidate only — not installed; custom layered SVG engine chosen to keep zero dependencies and accessible DOM/SVG controls."
+    },
+    {
+      "library": "konva",
+      "reportedLicense": "MIT (npm 10.14.0)",
+      "commercialUse": "Permitted under MIT.",
+      "decision": "Research candidate only — not installed."
+    },
+    {
+      "library": "MaterialX",
+      "reportedLicense": "Apache License 2.0 (AcademySoftwareFoundation/MaterialX LICENSE verified)",
+      "commercialUse": "Permitted under Apache 2.0 with notice/attribution obligations; no trademark rights granted.",
+      "decision": "Research candidate only — not installed; Blender procedural materials + SVG material renderer used."
+    },
+    {
+      "library": "google/model-viewer / glTF-Transform / three.js / react-three-fiber / drei / pixijs / lottie-web",
+      "reportedLicense": "Reference ecosystem only; licences not newly integrated.",
+      "commercialUse": "Not bundled.",
+      "decision": "Research/direction only; no stack migration, no new WebGL."
+    }
+  ],
+  "professionalReferencesInspected": [
+    {
+      "name": "Olive & June",
+      "url": "https://www.oliveandjune.com/",
+      "observation": "Live site inspected: shop-by-colour/shape/length/finish taxonomy, press-on and mani-system merchandising, education and loyalty programme. No copy, product names, imagery or trade dress reused."
+    },
+    {
+      "name": "Glosslab",
+      "url": "https://www.glosslab.com/",
+      "observation": "Live site inspected: restrained lifestyle/beauty product presentation, treatment bundles and editorial press quotes. No copy, imagery or branding reused."
+    },
+    {
+      "name": "OPI",
+      "url": "https://www.opi.com/",
+      "observation": "Live site inspected: dense shop-by-colour/tone/finish navigation, collections, professional education and nail-art editorial. No copy, shade names, imagery or branding reused."
+    },
+    {
+      "name": "essie",
+      "url": "https://www.essie.com/",
+      "observation": "Live site inspected: colour philosophy, browse-by-colour palette, chrome/collection merchandising, nail care. No copy, imagery or branding reused."
+    },
+    {
+      "name": "CND",
+      "url": "https://www.cnd.com/",
+      "observation": "Live site inspected: pro colour systems (SHELLAC/VINYLUX), enhancement systems, education/safety data resources. No copy, product names, imagery or branding reused."
+    },
+    {
+      "name": "Paintbox",
+      "url": "https://www.paintboxnails.com/",
+      "observation": "Reference point; fetch transport failed during this session."
+    },
+    {
+      "name": "Fresha / Booksy / Phorest",
+      "url": "https://www.fresha.com/ ; https://booksy.com/ ; https://www.phorest.com/",
+      "observation": "Referenced as salon-software discovery/scheduling/business-tooling context; direct fetch attempts failed/404 during session. No assets or interfaces copied."
+    }
+  ],
+  "hygieneSafetyReferences": [
+    {
+      "source": "US FDA — Nail Care Products",
+      "url": "https://www.fda.gov/cosmetics/cosmetic-products/nail-care-products",
+      "use": "General consumer product safety: ventilation, avoid eye/skin contact, formaldehyde/toluene and allergy information, label reading. No affiliation/endorsement."
+    },
+    {
+      "source": "OSHA — Health Hazards in Nail Salons: Chemical Hazards",
+      "url": "https://www.osha.gov/nail-salons/chemical-hazards",
+      "use": "Worker chemical hazard awareness (toluene, formaldehyde, other salon chemicals), ventilation/gloves/labels. No hazardous handling instructions provided."
+    },
+    {
+      "source": "OSHA — Health Hazards in Nail Salons: Biological Hazards",
+      "url": "https://www.osha.gov/nail-salons/biological-hazards",
+      "use": "Awareness of bloodborne pathogens standard in salon workplaces."
+    },
+    {
+      "source": "OSHA 3542 — Stay Healthy and Safe While Giving Manicures and Pedicures",
+      "url": "https://www.osha.gov/sites/default/files/publications/OSHA3542.pdf",
+      "use": "Worker guide reference for chemical exposure, ventilation, PPE, labels/SDS and sanitization. High-level educational notes only."
+    }
+  ],
+  "responsibleContent": "All nail technicians, products, services, prices, customers, appointments, memberships, inventory and records fictional. No fabricated licences, certifications, testimonials, completed treatments, health claims, diagnoses or medical advice. No diagnosis or automatic determination of service safety for injured/irritated/potentially infected nails: flags create human-review holds and booking pause. No “non-toxic”, “allergy-free”, or universal-safety claims. No real customer photos, health records or transactions.",
+  "rights": "All Blender renders, SVG nail-art engine, colour collections, look names, copy, UI, JS and CSS original this session. No external images, code libraries, product photography, trade dress or salon interfaces copied. Google Fonts linked (Syne, Space Grotesk) with system fallbacks; no proprietary assets. No UNKNOWN external assets."
+}

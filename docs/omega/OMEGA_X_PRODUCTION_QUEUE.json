@@ -317,8 +317,16 @@
     {
       "n": 33,
       "slug": "nail-salons",
-      "brand": "Gloss & Grain Nail Studio",
-      "status": "queued"
+      "brand": "Tint Taxonomy Nail Studio",
+      "status": "built-pending-acceptance",
+      "provisionalBrand": "Lacquer Index Nail Studio (rejected — existing Voila.today demo website + generic phrase collision)",
+      "branch": "omega-x-33-lacquer-index-nail-salons",
+      "conceptA": "Color Culture (provisional flagship)",
+      "conceptB": "Gloss Atelier (preserved)",
+      "exampleRoute": "/examples/nail-salons/",
+      "showcaseRoute": "/industries/nail-salons/",
+      "nameConflictReview": "Lacquer Index rejected after finding live Voila.today demo “Lacquer Index — Nail studio” and generic beauty-press use of “lacquer index”. Tint Taxonomy exact search returned no matching result; selected as fictional brand; not trademark clearance.",
+      "verification": "25 example routes + 1 showcase = 26 canonical. Axe 26/26=0. Captures desktop+mobile 26/26 clean. Interactions 44/44 desktop + reduced motion + mobile. Responsive 26 routes × 6 widths 320-1920 clean. Regression 66 routes=0. Contact sheets 33/33/66 0 missing. 16 original Blender renders 1000×700 PNG (11,721,072 B) + WebP derivatives (base 160,664 B ~1.37%). Photography incomplete; visual QA pending."
     },
     {
       "n": 34,
