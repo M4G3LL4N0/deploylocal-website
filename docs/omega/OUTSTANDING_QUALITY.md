@@ -107,3 +107,9 @@ _Updated for Project 023 (pre-024 halfway review). Implementation progress is no
 - Spatial: original WebGL conceptual building cutaway with geometry-changing roof/section/foundation/overlay/zone states, external accessible controls and static fallback. Tested headless Chromium SwiftShader only; fallback verified by blocking WebGL context. No hardware GPU claim.
 - Verification: axe 27/0; captures 27/27 desktop+mobile; interactions 35/35; responsive 27×6 clean; regression 68/0; contact sheets 34/34/68. Fixed `.pill` contrast on chartreuse; fixed recurring-plan reschedule validation consuming credits again.
 - Name: Perimeter Ecology retained (no exact pest-control brand match); not trademark clearance. Existing photography/asset-rights remediation unchanged.
+
+## 20. Project 035 Wanderfold Retreats update
+- Visual campaign: photography INCOMPLETE (no image-gen request; credits exhausted). **24 original stylized Blender procedural studies** (1000×700 PNG, 19,019,457 B total; WebP base 268,742 B, 1.41%) across six invented retreats × exterior/living/bedroom/outdoor. Not photographs or real properties. **VISUAL QA PENDING.** Aurelvale renders not reused.
+- Spatial: original WebGL Cinnabar House tour with geometry/camera/lighting changes, floor-plan sync and verified static fallback; SwiftShader only.
+- Verification: axe 29/0; captures 29/29 desktop+mobile; interactions 29/29; responsive 29×6 clean; regression 70/0; contact sheets 35/35/70. Fixed booking min-stay test assumptions and calculator cents/rounding bug in cost inputs. Bounded Project 034 recurrence wording correction evidenced.
+- Name: Elsewhere Stay Co. rejected (active Elsewhere Stays); Wanderfold Retreats selected; not trademark clearance.

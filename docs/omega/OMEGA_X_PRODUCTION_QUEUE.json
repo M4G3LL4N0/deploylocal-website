@@ -344,8 +344,16 @@
     {
       "n": 35,
       "slug": "vacation-rentals",
-      "brand": "Haven Stay Co.",
-      "status": "queued"
+      "brand": "Wanderfold Retreats",
+      "status": "built-pending-acceptance",
+      "provisionalBrand": "Elsewhere Stay Co. (rejected — active Elsewhere Stays villas in India)",
+      "branch": "omega-x-35-elsewhere-vacation-rentals",
+      "conceptA": "Somewhere Extraordinary (provisional flagship)",
+      "conceptB": "The Escape Atlas (preserved)",
+      "exampleRoute": "/examples/vacation-rentals/",
+      "showcaseRoute": "/industries/vacation-rentals/",
+      "nameConflictReview": "Elsewhere Stay Co rejected after finding active Elsewhere Stays luxury villa brand; Hushmere/Calmora/Wayward & Wild rejected; Wanderfold Retreats selected after no exact brand match; not trademark clearance.",
+      "verification": "28 example routes + 1 showcase = 29 canonical. Axe 29/29=0. Captures desktop+mobile 29/29 clean. Interactions 29/29 desktop + mobile. Responsive 29 routes × 6 widths 320-1920 clean. Regression 70 routes=0. Contact sheets 35/35/70 0 missing. 24 original Blender renders 1000×700 PNG (19,019,457 B) + WebP base 268,742 B (1.41%). Original WebGL retreat tour. Photography incomplete; visual QA pending."
     },
     {
       "n": 36,
