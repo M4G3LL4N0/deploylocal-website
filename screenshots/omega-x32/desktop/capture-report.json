@@ -1,0 +1,232 @@
+{
+  "viewport": "desktop",
+  "capturedAt": "2026-12-17T04:00:20.474Z",
+  "total": 28,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/dog-training/about/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-about.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/calculator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-calculator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/concepts/better-together/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-concepts-better-together.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/concepts/canine-intelligence/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-concepts-canine-intelligence.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/consultation/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-consultation.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/contact/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-contact.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/environments/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-environments.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/estimator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-estimator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/faq/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-faq.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/learning-lab/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-learning-lab.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/leash-recall/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-leash-recall.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/operations/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-operations.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/pathway/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-pathway.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/philosophy/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-philosophy.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/portal/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-portal.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/programs/enrichment/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-programs-enrichment.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/programs/everyday-skills/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-programs-everyday-skills.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/programs/group-education/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-programs-group-education.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/programs/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-programs.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/programs/owner-education/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-programs-owner-education.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/programs/private-coaching/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-programs-private-coaching.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/programs/puppy-foundations/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-programs-puppy-foundations.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/resources/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-resources.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/saved/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-saved.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/scheduling/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-scheduling.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dog-training/trainers/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/examples-dog-training-trainers.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/dog-training/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x32/desktop/desktop/industries-dog-training.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}
