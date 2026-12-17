@@ -1,0 +1,152 @@
+{
+  "checkedAt": "2026-12-17T01:24:22.547Z",
+  "routes": 29,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/solar-installation/about/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/solar-installation/booking/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/solar-installation/calculator/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/solar-installation/concepts/energy-intelligence/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/solar-installation/concepts/solar-modernism/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/solar-installation/configurator/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/solar-installation/consultation/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/solar-installation/contact/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/solar-installation/energy-lab/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/solar-installation/estimator/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/solar-installation/faq/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/solar-installation/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/solar-installation/ops/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/solar-installation/philosophy/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/solar-installation/portal/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/solar-installation/process/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/solar-installation/projects/flat-roof-works/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/solar-installation/projects/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/solar-installation/projects/rooftop-modernism/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/solar-installation/projects/shed-harvest/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/solar-installation/resources/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/solar-installation/services/battery-storage/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/solar-installation/services/commercial/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/solar-installation/services/education/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/solar-installation/services/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/solar-installation/services/maintenance/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/solar-installation/services/process/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/solar-installation/services/residential/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/industries/solar-installation/",
+      "violations": [],
+      "links": 3
+    }
+  ]
+}

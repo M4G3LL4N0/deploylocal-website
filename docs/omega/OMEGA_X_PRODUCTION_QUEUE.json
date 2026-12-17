@@ -251,8 +251,15 @@
     {
       "n": 28,
       "slug": "solar-installation",
-      "brand": "Solstice Solar",
-      "status": "queued"
+      "brand": "Helioform Energy",
+      "status": "built-pending-acceptance",
+      "branch": "omega-x-28-helioform-solar",
+      "conceptA": "Solar Modernism (provisional flagship)",
+      "conceptB": "Energy Intelligence (preserved)",
+      "exampleRoute": "/examples/solar-installation/",
+      "showcaseRoute": "/industries/solar-installation/",
+      "nameConflictReview": "Provisional Helioform Energy retained; exact-name web search returned no results/no obvious collision. Not trademark clearance.",
+      "verification": "28 example routes + 1 showcase = 29 canonical. Axe 29/29 = 0. Captures desktop+mobile 29/29 clean. Interactions 23/23 desktop + mobile nav/3D pass. Regression 56/56 = 0. Contact sheets 28/28/56, 0 missing. Imagery: 1 sequential generation attempt failed Insufficient credits; 0 photos; procedural WebGL/SVG only; creative assets incomplete."
     },
     {
       "n": 29,

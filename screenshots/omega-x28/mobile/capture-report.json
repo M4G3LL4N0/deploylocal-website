@@ -1,0 +1,240 @@
+{
+  "viewport": "mobile",
+  "capturedAt": "2026-12-17T01:25:41.265Z",
+  "total": 29,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/solar-installation/about/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-about.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/booking/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-booking.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/calculator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-calculator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/concepts/energy-intelligence/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-concepts-energy-intelligence.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/concepts/solar-modernism/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-concepts-solar-modernism.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/configurator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-configurator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/consultation/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-consultation.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/contact/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-contact.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/energy-lab/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-energy-lab.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/estimator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-estimator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/faq/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-faq.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/ops/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-ops.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/philosophy/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-philosophy.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/portal/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-portal.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/process/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-process.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/projects/flat-roof-works/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-projects-flat-roof-works.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/projects/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-projects.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/projects/rooftop-modernism/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-projects-rooftop-modernism.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/projects/shed-harvest/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-projects-shed-harvest.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/resources/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-resources.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/services/battery-storage/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-services-battery-storage.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/services/commercial/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-services-commercial.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/services/education/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-services-education.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/services/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-services.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/services/maintenance/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-services-maintenance.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/services/process/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-services-process.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/solar-installation/services/residential/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/examples-solar-installation-services-residential.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/solar-installation/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x28/mobile/mobile/industries-solar-installation.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}
