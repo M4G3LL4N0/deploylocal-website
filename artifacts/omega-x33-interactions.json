@@ -1,0 +1,225 @@
+{
+  "when": "2026-12-17T07:12:36.102Z",
+  "results": [
+    {
+      "name": "individual nail editing shape/length/finish/color/tip/pattern/gradient/accent",
+      "pass": true,
+      "detail": "n2=coffin/chrome nail1 unchanged=Cherry Reel"
+    },
+    {
+      "name": "undo and redo restore nail states",
+      "pass": true,
+      "detail": "undoAccent=false redoAccent=true"
+    },
+    {
+      "name": "apply color to all five nails",
+      "pass": true,
+      "detail": "Cherry Reel,Cherry Reel,Cherry Reel,Cherry Reel,Cherry Reel"
+    },
+    {
+      "name": "save design to portfolio",
+      "pass": true,
+      "detail": "saved=1"
+    },
+    {
+      "name": "save multiple designs and compare two side by side",
+      "pass": true,
+      "detail": "saved=2 compare=2"
+    },
+    {
+      "name": "send saved design to booking",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reset canvas changes nails without deleting saved designs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "color lab compares 3 colors with material + lighting changes and descriptive labels",
+      "pass": true,
+      "detail": "Cherry Reel,Cobalt Signal,Butter Bloom"
+    },
+    {
+      "name": "favourite color saved",
+      "pass": true,
+      "detail": "Cherry Reel"
+    },
+    {
+      "name": "lookbook filters, fullscreen dialog, direction-aware next and Escape close",
+      "pass": true,
+      "detail": "all=8 chrome=2 matte=1 LK-01->LK-02"
+    },
+    {
+      "name": "save inspiration look",
+      "pass": true,
+      "detail": "saved=1"
+    },
+    {
+      "name": "open lookbook look in design studio",
+      "pass": true,
+      "detail": "Cherry Reel · Cherry Reel · Matinee Butter · Cherry Reel · Final Cut Ink"
+    },
+    {
+      "name": "estimator base classic manicure",
+      "pass": true,
+      "detail": "Illustrative total price$48Modeled appointment duration45 minSequenceSingle serv"
+    },
+    {
+      "name": "estimator included components not double-charged + price/duration reconciliation",
+      "pass": true,
+      "detail": "editorial=true total=true"
+    },
+    {
+      "name": "estimator combined mani+pedi adds price, duration, transition",
+      "pass": true,
+      "detail": "Illustrative total price$187Modeled appointment duration173 minSequenceMani → pediCleanup buffer (applied at booking)15 minLine itemPriceDurationClassic Manicur"
+    },
+    {
+      "name": "estimator reset restores defaults",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "technician eligibility enforced for service config",
+      "pass": true,
+      "detail": "iris disabled on pedicure=true"
+    },
+    {
+      "name": "booking reserves technician + manicure station with cleanup buffer",
+      "pass": true,
+      "detail": "BK-8022 station=M1 slots=[{\"type\":\"tech\",\"id\":\"nova\",\"start\":540,\"end\":600},{\"type\":\"station\",\"id\":\"M1\",\"start\":540,\"end\":600}]"
+    },
+    {
+      "name": "second station allows parallel booking; third impossible",
+      "pass": true,
+      "detail": "BK-6724 station=M2"
+    },
+    {
+      "name": "station capacity conflict blocks impossible assignment",
+      "pass": true,
+      "detail": "No manicure station is available for that time block."
+    },
+    {
+      "name": "waitlist joins unavailable slot without resource hold",
+      "pass": true,
+      "detail": "WL-3064"
+    },
+    {
+      "name": "cancellation promotes waitlist after revalidation",
+      "pass": true,
+      "detail": "{\"status\":\"Confirmed\",\"station\":\"M1\"}"
+    },
+    {
+      "name": "stale confirmation rejected on revalidation",
+      "pass": true,
+      "detail": "Confirmation revalidation failed: Technician Iris Chen (fictional) is already committed at"
+    },
+    {
+      "name": "changing removal invalidates pending selection and duration",
+      "pass": true,
+      "detail": "Service configuration changed. Previously selected or pending slots were invalid"
+    },
+    {
+      "name": "combined mani+pedi reserves tech whole block, station then chair with 10-min transition",
+      "pass": true,
+      "detail": "[{\"type\":\"tech\",\"id\":\"nova\",\"start\":540,\"end\":670},{\"type\":\"station\",\"id\":\"M1\",\"start\":540,\"end\":595},{\"type\":\"chair\",\"id\":\"P1\",\"start\":595,\"end\":670}]"
+    },
+    {
+      "name": "reschedule moves private booking +1 day after revalidation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "booking reset clears appointments and waitlists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "membership enrollment credits and synchronous duplicate-redemption guard",
+      "pass": true,
+      "detail": "credits 2->1, redemptions=1"
+    },
+    {
+      "name": "membership pause/resume/cancel/reset and forfeiture",
+      "pass": true,
+      "detail": "Paused/Active/Cancelled/None"
+    },
+    {
+      "name": "nail-health concern triggers human-review hold and blocks automated service approval",
+      "pass": true,
+      "detail": "Human-review hold: this demo does not diagnose, assess, or approve services for "
+    },
+    {
+      "name": "operations requires human admin review before sequential advance; hold remains non-diagnostic",
+      "pass": true,
+      "detail": "stage=Design consultation"
+    },
+    {
+      "name": "portal shows shared designs, favourites, looks, taxonomy appointments and support",
+      "pass": true,
+      "detail": "Simulated customer portfolio. Shared local demo state across design studio, lookbook, color lab, booking, memberships an"
+    },
+    {
+      "name": "calculator default reconciles service/art/product/membership revenue, billed vs collected, payback",
+      "pass": true,
+      "detail": "Booking requests (inquiries × conversion)54.00Appointments demanded (attended)48.60Modeled appointments booked (demand)48.60Completed services (capacity-constrained)48.60Capacity max appointments537.52Average modeled minutes / appointment (incl. art time)58.0 "
+    },
+    {
+      "name": "calculator zero demand -> zero revenue and no payback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator membership-only separates dues from redemptions (redemption not new revenue)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator zero technician capacity blocks delivery",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator zero station capacity blocks delivery",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator service mix manicure-only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator service mix pedicure-only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator high-complexity art time + shared technician capacity saturates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator negative contribution and no possible payback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator reset restores defaults",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "FAQ accordion works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

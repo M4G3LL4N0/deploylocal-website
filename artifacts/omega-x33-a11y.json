@@ -1,0 +1,137 @@
+{
+  "checkedAt": "2026-12-17T07:12:22.068Z",
+  "routes": 26,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/nail-salons/about/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/nail-salons/booking/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/nail-salons/calculator/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/nail-salons/collections/",
+      "violations": [],
+      "links": 36
+    },
+    {
+      "route": "/examples/nail-salons/color-lab/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/nail-salons/concepts/color-culture/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/nail-salons/concepts/gloss-atelier/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/nail-salons/contact/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/nail-salons/design-studio/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/nail-salons/estimator/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/nail-salons/faq/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/nail-salons/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/nail-salons/lookbook/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/nail-salons/memberships/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/nail-salons/nail-art/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/nail-salons/operations/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/nail-salons/portal/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/nail-salons/resources/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/nail-salons/services/classic-manicure/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/nail-salons/services/classic-pedicure/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/nail-salons/services/extension-consult/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/nail-salons/services/gel-manicure/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/nail-salons/services/gel-pedicure/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/nail-salons/services/gel-removal/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/nail-salons/services/",
+      "violations": [],
+      "links": 47
+    },
+    {
+      "route": "/industries/nail-salons/",
+      "violations": [],
+      "links": 13
+    }
+  ]
+}
