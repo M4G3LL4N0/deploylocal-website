@@ -1,0 +1,140 @@
+{
+  "when": "2026-12-17T00:24:11.890Z",
+  "results": [
+    {
+      "name": "menu rules require courses",
+      "pass": true,
+      "detail": "Select at least one appetizers for Plated dining."
+    },
+    {
+      "name": "menu validates + prices + saves",
+      "pass": true,
+      "detail": "{\"per\":2370,\"total\":118500}"
+    },
+    {
+      "name": "service style blocks incompatible course",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dietary allergy triggers human review hold",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dietary shows example labels + cautions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookbook filter + dialog keyboard + inspiration save",
+      "pass": true,
+      "detail": "n=1"
+    },
+    {
+      "name": "tablescape 2D updates + persists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "event brief imports menu+tablescape+inspiration",
+      "pass": true,
+      "detail": "Event brief BRIEF-3242 saved. Guest count 60 · Plated dining"
+    },
+    {
+      "name": "estimator reconciles (cents rounding)",
+      "pass": true,
+      "detail": "expected 3491.40 guests=60 food=23.7"
+    },
+    {
+      "name": "timeline recalculates + rejects circular",
+      "pass": true,
+      "detail": "32→34"
+    },
+    {
+      "name": "consultation creates inquiry",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "opportunity pipeline advances to Proposal review",
+      "pass": true,
+      "detail": "Proposal review"
+    },
+    {
+      "name": "synthetic opportunity approval",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dietary human-review hold blocks advancement",
+      "pass": true,
+      "detail": "Administrative review/Administrative review"
+    },
+    {
+      "name": "after human dietary review advances",
+      "pass": true,
+      "detail": "Resource allocation"
+    },
+    {
+      "name": "event scheduling books with multi-resource check",
+      "pass": true,
+      "detail": "EV-9493"
+    },
+    {
+      "name": "confirmation revalidation blocks overlap",
+      "pass": true,
+      "detail": "Cannot book: Kitchen preparation capacity is already committ"
+    },
+    {
+      "name": "cancel releases resources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "rebooking after cancel works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "pending revision does not alter approved scope",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "portal shows pending revision alert",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "approved revision updates guest count + estimate",
+      "pass": true,
+      "detail": "{\"g\":70,\"est\":70}"
+    },
+    {
+      "name": "calc zero inquiries no payback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "zero kitchen capacity caps completed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "zero collection separates collected cash",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "zero guest count yields zero revenue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

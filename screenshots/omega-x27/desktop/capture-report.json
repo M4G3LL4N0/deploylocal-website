@@ -1,0 +1,320 @@
+{
+  "viewport": "desktop",
+  "capturedAt": "2026-12-17T00:25:51.668Z",
+  "total": 39,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/catering/about/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-about.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/booking/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-booking.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/calculator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-calculator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/concepts/culinary-theatre/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-concepts-culinary-theatre.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/concepts/the-gathering/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-concepts-the-gathering.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/consultation/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-consultation.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/contact/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-contact.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/dietary/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-dietary.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/estimator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-estimator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/event-planner/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-event-planner.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/faq/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-faq.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/journal/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-journal.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/lookbook/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-lookbook.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/menu-builder/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-menu-builder.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/menus/autumn-harvest/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-menus-autumn-harvest.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/menus/celebration-dinner/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-menus-celebration-dinner.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/menus/corporate-day/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-menus-corporate-day.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/menus/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-menus.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/menus/seasonal/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-menus-seasonal.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/menus/spring-table/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-menus-spring-table.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/menus/summer-gathering/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-menus-summer-gathering.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/menus/winter-feast/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-menus-winter-feast.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/ops/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-ops.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/philosophy/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-philosophy.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/portal/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-portal.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/production/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-production.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/services/buffet/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-services-buffet.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/services/cocktail/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-services-cocktail.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/services/corporate/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-services-corporate.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/services/family-style/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-services-family-style.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/services/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-services.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/services/plated/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-services-plated.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/services/private-dining/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-services-private-dining.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/services/social/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-services-social.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/services/wedding/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-services-wedding.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/tablescape/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-tablescape.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/catering/timeline/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/examples-catering-timeline.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/catering/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x27/desktop/desktop/industries-catering.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

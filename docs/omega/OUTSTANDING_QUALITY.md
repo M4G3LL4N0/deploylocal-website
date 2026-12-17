@@ -59,3 +59,9 @@ _Updated for Project 023 (pre-024 halfway review). Implementation progress is no
 - Photography campaign INCOMPLETE: 4 generated photos (2 in this turn success + 2? see vesperlight-assets.json: 4 total files; 5th request failed insufficient credits). Six-series target not met; movement and quiet-details lack images. VISUAL QA PENDING.
 - Verification: axe 39/0; captures 39/39 desktop+mobile; interactions 19/19; regression 52/0; contact sheets 26/26/52.
 - Name: Stillform Photography rejected (existing businesses); Vesperlight Photography used; not trademark clearance.
+
+## 12. Project 027 Saffronere update
+- Creative assets: IMPLEMENTED — CREATIVE ASSETS INCOMPLETE. 0 culinary photographs generated (1 sequential request failed: Insufficient credits). No responsive photo derivatives possible. Original editorial SVG illustrations and 2D tablescape SVG are explicit supplements; VISUAL QA PENDING.
+- Verification: axe 39/0; captures 39/39 desktop+mobile; interactions 27/27; regression 54/0; contact sheets 27/27/54.
+- Name: Saffron & Slate rejected (existing London caterer); Saffronere used; not trademark clearance.
+- Tablescape actual technology: 2D top-down SVG (not 3D).
