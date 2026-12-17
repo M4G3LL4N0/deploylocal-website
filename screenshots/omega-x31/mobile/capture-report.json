@@ -1,0 +1,279 @@
+{
+  "viewport": "mobile",
+  "capturedAt": "2026-12-17T03:42:14.733Z",
+  "total": 33,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/real-estate/about/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-about.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/atlas/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-atlas.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/calculator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-calculator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/collections/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-collections.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/compare/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-compare.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/concepts/architectural-living/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-concepts-architectural-living.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/concepts/property-atlas/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-concepts-property-atlas.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/contact/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-contact.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/faq/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-faq.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/floor-plans/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-floor-plans.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/journal/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-journal.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/mortgage-lab/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-mortgage-lab.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/operations/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-operations.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/philosophy/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-philosophy.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/portal/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-portal.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/proceeds-lab/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-proceeds-lab.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/properties/atlas-townhouse/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-properties-atlas-townhouse.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/properties/courtyard-house/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-properties-courtyard-house.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/properties/desert-modern/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-properties-desert-modern.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/properties/fern-cabin/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-properties-fern-cabin.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/properties/harbor-apartment/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-properties-harbor-apartment.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/properties/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-properties.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/properties/olive-grove-villa/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-properties-olive-grove-villa.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/properties/urban-loft/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-properties-urban-loft.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/properties/woodland-retreat/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-properties-woodland-retreat.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/saved/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-saved.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/seller-consultation/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-seller-consultation.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/services/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-services.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/team/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-team.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/tour/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-tour.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/real-estate/viewing/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/examples-real-estate-viewing.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/real-estate/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x31/mobile/mobile/industries-real-estate.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

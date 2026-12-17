@@ -290,8 +290,15 @@
     {
       "n": 31,
       "slug": "real-estate",
-      "brand": "Fieldstone Realty",
-      "status": "queued"
+      "brand": "Aurelvale Estates",
+      "status": "built-pending-acceptance",
+      "branch": "omega-x-31-veyra-real-estate",
+      "conceptA": "Architectural Living (provisional flagship)",
+      "conceptB": "The Property Atlas (preserved)",
+      "exampleRoute": "/examples/real-estate/",
+      "showcaseRoute": "/industries/real-estate/",
+      "nameConflictReview": "Veyra Estates rejected — Framer template, UK Companies House company, Namibia media brand surfaced. Aurelvale Estates selected; no obvious brokerage brand match; not trademark clearance.",
+      "verification": "32 example routes + 1 showcase = 33 canonical. Axe 33/33 = 0. Captures desktop+mobile 33/33 clean. Interactions 21/21 desktop + mobile nav/3D tour pass. Regression 62/62 = 0. Contact sheets 31/31/62, 0 missing. Visuals: 16 original Blender Eevee renders 1000x700 + WebP derivatives (orig 11,119,762 B; base WebP 175,724 B). Photography campaign incomplete (no image-gen requests; credits exhausted)."
     },
     {
       "n": 32,

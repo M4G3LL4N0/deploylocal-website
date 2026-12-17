@@ -1,0 +1,172 @@
+{
+  "checkedAt": "2026-12-17T03:40:37.841Z",
+  "routes": 33,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/real-estate/about/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/real-estate/atlas/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/real-estate/calculator/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/real-estate/collections/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/real-estate/compare/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/real-estate/concepts/architectural-living/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/real-estate/concepts/property-atlas/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/real-estate/contact/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/real-estate/faq/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/real-estate/floor-plans/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/real-estate/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/real-estate/journal/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/real-estate/mortgage-lab/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/real-estate/operations/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/real-estate/philosophy/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/real-estate/portal/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/real-estate/proceeds-lab/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/real-estate/properties/atlas-townhouse/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/real-estate/properties/courtyard-house/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/real-estate/properties/desert-modern/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/real-estate/properties/fern-cabin/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/real-estate/properties/harbor-apartment/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/real-estate/properties/",
+      "violations": [],
+      "links": 45
+    },
+    {
+      "route": "/examples/real-estate/properties/olive-grove-villa/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/real-estate/properties/urban-loft/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/real-estate/properties/woodland-retreat/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/real-estate/saved/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/real-estate/seller-consultation/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/real-estate/services/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/real-estate/team/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/real-estate/tour/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/real-estate/viewing/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/industries/real-estate/",
+      "violations": [],
+      "links": 3
+    }
+  ]
+}

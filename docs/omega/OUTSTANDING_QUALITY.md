@@ -81,3 +81,9 @@ _Updated for Project 023 (pre-024 halfway review). Implementation progress is no
 - Verification: axe 35/0; captures 35/35 desktop+mobile; interactions 23/23; regression 60/0; contact sheets 30/30/60.
 - 3D: original WebGL modeled plank/tile room visualizer; SwiftShader headless only.
 - 029 bounded source-verification note added (cementum + PDL omission) per ADA MouthHealthy + NIH StatPearls; see docs/omega/dentistry-content-review.md.
+
+## 16. Project 031 Aurelvale update
+- Visual campaign: photography INCOMPLETE (0 photographs; no image-gen request submitted; credits exhausted). 16 original Blender procedural property renders (1000×700 PNG, 11.12 MB total; WebP base total 175.7 KB ~1.6%) across 4 fictional properties. VISUAL QA PENDING for renders; explicitly not photographs.
+- Verification: axe 33/0; captures 33/33 desktop+mobile; interactions 21/21; regression 62/0; contact sheets 31/31/62.
+- 3D: original WebGL residence tour (912/816/360 vertices states) + synced floor-plan room state; SwiftShader headless only.
+- Name: Veyra Estates rejected (template/company/media collisions); Aurelvale Estates used; not trademark clearance.
