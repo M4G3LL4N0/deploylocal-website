@@ -1,0 +1,110 @@
+{
+  "when": "2026-12-17T03:39:44.358Z",
+  "results": [
+    {
+      "name": "3D tour loads + roof/section/furniture geometry changes + room sync",
+      "pass": true,
+      "detail": "counts 912/816/360 planRoom=kitchen"
+    },
+    {
+      "name": "tour reset restores geometry",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "discovery filters + no-result state",
+      "pass": true,
+      "detail": "all=4 arch=4 4bed=3"
+    },
+    {
+      "name": "save property persists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "atlas markers/list sync + zoom",
+      "pass": true,
+      "detail": "marks=8 tr=translate(0px, 0px) scale(1.25)"
+    },
+    {
+      "name": "floor plan room selection syncs state + gallery",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mortgage zero-interest handled",
+      "pass": true,
+      "detail": "Down payment$20,000Loan amount$80,000Monthly principal & interest$667Property taxes / month (illustrative)$0Homeowners i"
+    },
+    {
+      "name": "mortgage standard amortization computes P&I",
+      "pass": true,
+      "detail": "Down payment$20,000Loan amount$80,000Monthly principal & interest$888Property taxes / month (illustrative)$0Homeowners insurance / month$0Association fees / mon"
+    },
+    {
+      "name": "seller proceeds editable + reconciled",
+      "pass": true,
+      "detail": "Hypothetical sale price$1,850,000Mortgage payoff$980,000Negotiable brokerage compensation (2.5%)$46,"
+    },
+    {
+      "name": "viewing request books",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "confirmation revalidation blocks agent conflict",
+      "pass": true,
+      "detail": "Cannot book: Selected fictional agent is already committed a"
+    },
+    {
+      "name": "cancel releases slot",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "rebooking after cancel works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "human administrative review gate blocks buyer flow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "after human review advances",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "portal syncs saved/viewings/buyer stage",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc zero inquiries no payback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "zero agent capacity caps completed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "zero collection separates collected revenue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "zero compensation yields negative/no payback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}
