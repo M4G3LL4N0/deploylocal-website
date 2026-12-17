@@ -113,3 +113,9 @@ _Updated for Project 023 (pre-024 halfway review). Implementation progress is no
 - Spatial: original WebGL Cinnabar House tour with geometry/camera/lighting changes, floor-plan sync and verified static fallback; SwiftShader only.
 - Verification: axe 29/0; captures 29/29 desktop+mobile; interactions 29/29; responsive 29×6 clean; regression 70/0; contact sheets 35/35/70. Fixed booking min-stay test assumptions and calculator cents/rounding bug in cost inputs. Bounded Project 034 recurrence wording correction evidenced.
 - Name: Elsewhere Stay Co. rejected (active Elsewhere Stays); Wanderfold Retreats selected; not trademark clearance.
+
+## Claude rapid sprint (2026-12-17, branch improve/claude-rapid-20261217)
+- **Visual QA performed (Claude, actual image viewing, 512px previews):** `crowncoal/tools-flatlay.jpg`, `objectfield/ceramic-vase.jpg`, `objectfield/store-interior.jpg`, `stratum/construction-site.jpg`, `tumblecoat/dog-portrait.jpg` — all coherent, on-brand, no visible text/logos/watermarks, no anatomical or object-distortion defects observed at preview scale. Full-resolution pixel-level QA not done. 020 Lockmere and 026 Vesperlight photos still unreviewed.
+- **Performance:** WebP derivatives (q80) added for those 5; 4 used images swapped to WebP (≈2.5 MB → ≈0.3 MB). `tools-flatlay` is not referenced by any page (orphan).
+- **A11y:** removed "generated imagery, visual inspection pending" QA notes from alt text (alt now describes the image only).
+- **Not done:** no browser screenshot/axe re-run this sprint; ~200 other example pages still serve unoptimized `.jpg` from `/assets/omega/*` (systemic perf follow-up).
