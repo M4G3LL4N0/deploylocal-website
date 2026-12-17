@@ -331,8 +331,15 @@
     {
       "n": 34,
       "slug": "pest-control",
-      "brand": "Shield Pest",
-      "status": "queued"
+      "brand": "Perimeter Ecology",
+      "status": "built-pending-acceptance",
+      "branch": "omega-x-34-perimeter-ecology-pest-control",
+      "conceptA": "Environmental Intelligence (provisional flagship)",
+      "conceptB": "The Protected Perimeter (preserved)",
+      "exampleRoute": "/examples/pest-control/",
+      "showcaseRoute": "/industries/pest-control/",
+      "nameConflictReview": "Perimeter Ecology retained after exact search returned only generic perimeter/ecology phrases and no existing pest-control company; not trademark clearance.",
+      "verification": "26 example routes + 1 showcase = 27 canonical. Axe 27/27=0. Captures desktop+mobile 27/27 clean. Interactions 35/35 desktop + reduced-motion 3D + fallback + mobile. Responsive 27×6 widths 320-1920 clean. Regression 68/68=0. Contact sheets 34/34/68 0 missing. 16 original Blender renders 1000×700 PNG (12,164,497 B) + WebP base (160,616 B ~1.32%). Original WebGL cutaway + zone lab; SwiftShader only. Photography incomplete; visual QA pending."
     },
     {
       "n": 35,

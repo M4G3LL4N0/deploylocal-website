@@ -101,3 +101,9 @@ _Updated for Project 023 (pre-024 halfway review). Implementation progress is no
 - Verification: axe 26/0; captures 26/26 desktop+mobile; responsive 26×6 clean; regression 66/0; contact sheets 33/33/66.
 - Name: Lacquer Index rejected (Voila.today live demo + generic phrase); Tint Taxonomy selected; not trademark clearance.
 - Mobile heading overflow fixed (long uppercase display words at 320–390 px) before final captures. Render visual QA and earlier photography campaigns remain pending.
+
+## 19. Project 034 Perimeter Ecology update
+- Visual campaign: photography INCOMPLETE (0 photographs; no image-gen request; credits exhausted). **16 original stylized Blender procedural studies** (1000×700 PNG, 12,164,497 B total; WebP base 160,616 B ~1.32%) covering architecture, interiors, moisture, equipment, plus five clearly simplified educational pest studies. Not photographs or accurate specimens. **VISUAL QA PENDING.**
+- Spatial: original WebGL conceptual building cutaway with geometry-changing roof/section/foundation/overlay/zone states, external accessible controls and static fallback. Tested headless Chromium SwiftShader only; fallback verified by blocking WebGL context. No hardware GPU claim.
+- Verification: axe 27/0; captures 27/27 desktop+mobile; interactions 35/35; responsive 27×6 clean; regression 68/0; contact sheets 34/34/68. Fixed `.pill` contrast on chartreuse; fixed recurring-plan reschedule validation consuming credits again.
+- Name: Perimeter Ecology retained (no exact pest-control brand match); not trademark clearance. Existing photography/asset-rights remediation unchanged.

@@ -1,0 +1,180 @@
+{
+  "when": "2026-12-17T09:01:31.857Z",
+  "results": [
+    {
+      "name": "3D property lab loads and roof/section/foundation/overlay change geometry",
+      "pass": true,
+      "detail": "counts 1800/1404/1692/1512/1764"
+    },
+    {
+      "name": "inspection zone highlights geometry + camera view, reset restores",
+      "pass": true,
+      "detail": "zone=1800 reset=1800"
+    },
+    {
+      "name": "3D canvas keyboard orbit remains error-free",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "WebGL-unavailable static Blender fallback shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "environment explorer presets/sliders change diagram and summary without probability score",
+      "pass": true,
+      "detail": "{\"moist\":5,\"food\":3,\"shelter\":4,\"season\":3,\"access\":5,\"maint\":2}"
+    },
+    {
+      "name": "pest library neutral filters + saved studies persistence",
+      "pass": true,
+      "detail": "all=5 mammal=1 saved=1"
+    },
+    {
+      "name": "pest detail page describes identification limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "inspection planner saves synthetic brief and administrative checklist",
+      "pass": true,
+      "detail": "areas=kitchen,basement"
+    },
+    {
+      "name": "estimator separates one-time and recurring, included plan visits at $0 extra",
+      "pass": true,
+      "detail": "One-time service total$180Recurring monthly plan fee$59Plan included routine visits / quarter (not double-charged)3 visits at $0 extraIllustrative first-month total$239LineBasisAmountFollow-up inspect"
+    },
+    {
+      "name": "plan enrollment credits + duplicate-redemption guard $0 new revenue",
+      "pass": true,
+      "detail": "credits 3->2"
+    },
+    {
+      "name": "plan pause/resume/cancel forfeiture/reset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "booking reserves technician + vehicle + equipment for travel+visit block",
+      "pass": true,
+      "detail": "[{\"date\":\"2027-01-11\",\"type\":\"tech\",\"id\":\"t1\",\"start\":540,\"end\":630},{\"date\":\"2027-01-11\",\"type\":\"vehicle\",\"id\":\"V1\",\"start\":540,\"end\":630},{\"date\":\"2027-01-11\",\"type\":\"equipment\",\"id\":\"E1\",\"start\":540,\"end\":630}]"
+    },
+    {
+      "name": "second tech uses second vehicle and equipment kit in parallel",
+      "pass": true,
+      "detail": "V2/E2"
+    },
+    {
+      "name": "vehicle/equipment capacity blocks third visit; waitlist holds no resources",
+      "pass": true,
+      "detail": "No service vehicle available on 2027-01-11 for the full travel + visit block."
+    },
+    {
+      "name": "cancellation releases resources and promotes waitlist after revalidation",
+      "pass": true,
+      "detail": "{\"status\":\"Confirmed\",\"vehicle\":\"V1\"}"
+    },
+    {
+      "name": "stale confirmation rejected on revalidation",
+      "pass": true,
+      "detail": "Confirmation revalidation failed: Technician Alder Finch (fictional) is already committed "
+    },
+    {
+      "name": "recurring plan reserves and validates 3 occurrences, deducts 3 included visits at $0",
+      "pass": true,
+      "detail": "2027-02-01,2027-03-01,2027-03-29 credits=0"
+    },
+    {
+      "name": "reschedule moves +1 day after revalidating every occurrence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "scheduling reset clears appointments",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "consultation structural flag creates human-review hold, no clearance",
+      "pass": true,
+      "detail": "Human-review hold: a potential structural, health, environmental or chemical-saf"
+    },
+    {
+      "name": "human professional-review gate blocks; pending revision separate until approved",
+      "pass": true,
+      "detail": "stage=Professional assessment pending"
+    },
+    {
+      "name": "workflow advances sequentially after human review",
+      "pass": true,
+      "detail": "Proposal review (6/11) Human review recorded Qualified human"
+    },
+    {
+      "name": "portal syncs brief, saved study, plan credits, appointments, invoices and support",
+      "pass": true,
+      "detail": "Simulated owner portal. Shared local demo state for fictional property briefs, saved education studies, protection plans"
+    },
+    {
+      "name": "operations resolves portal follow-up",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator default reconciles one-time + plan dues, included visits $0, shared capacity, billed vs collected, payback",
+      "pass": true,
+      "detail": "Inspection requests (inquiries × conversion)40.00Attended inspections34.00Accepted proposals / completed customers (potential)20.40Recurring plan enrollments10.20One-time service demand (visits)10.20Recurring plan visit obligation"
+    },
+    {
+      "name": "calculator zero demand -> zero billed and no payback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator zero technician capacity blocks visits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator zero vehicle capacity blocks visits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator recurring-only scenario",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator shared-capacity saturation across one-time and recurring visits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator high direct costs -> negative contribution and no possible payback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator zero collection separates billed and collected cash",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator reset restores defaults",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "FAQ accordion works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no desktop page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "checkedAt": "2026-12-17T09:03:46.386Z",
+  "routes": 27,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/pest-control/about/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/pest-control/calculator/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/pest-control/commercial/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/pest-control/concepts/environmental-intelligence/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/pest-control/concepts/protected-perimeter/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/pest-control/consultation/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/pest-control/contact/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/pest-control/environment-explorer/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/pest-control/estimator/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/pest-control/faq/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/pest-control/",
+      "violations": [],
+      "links": 40
+    },
+    {
+      "route": "/examples/pest-control/inspection/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/pest-control/operations/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/pest-control/pest-library/ants/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/pest-control/pest-library/cockroaches/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/pest-control/pest-library/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/pest-control/pest-library/rodents/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/pest-control/pest-library/spiders/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/pest-control/pest-library/termites/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/pest-control/plans/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/pest-control/portal/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/pest-control/prevention/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/pest-control/property-lab/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/pest-control/residential/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/pest-control/resources/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/pest-control/scheduling/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/industries/pest-control/",
+      "violations": [],
+      "links": 15
+    }
+  ]
+}
