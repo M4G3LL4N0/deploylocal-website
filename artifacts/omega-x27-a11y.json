@@ -1,0 +1,202 @@
+{
+  "checkedAt": "2026-12-17T00:25:01.822Z",
+  "routes": 39,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/catering/about/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/catering/booking/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/catering/calculator/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/catering/concepts/culinary-theatre/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/catering/concepts/the-gathering/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/catering/consultation/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/catering/contact/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/catering/dietary/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/catering/estimator/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/catering/event-planner/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/catering/faq/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/catering/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/examples/catering/journal/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/catering/lookbook/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/catering/menu-builder/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/catering/menus/autumn-harvest/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/catering/menus/celebration-dinner/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/catering/menus/corporate-day/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/catering/menus/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/catering/menus/seasonal/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/catering/menus/spring-table/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/catering/menus/summer-gathering/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/catering/menus/winter-feast/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/catering/ops/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/catering/philosophy/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/catering/portal/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/catering/production/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/catering/services/buffet/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/catering/services/cocktail/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/catering/services/corporate/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/catering/services/family-style/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/catering/services/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/catering/services/plated/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/catering/services/private-dining/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/catering/services/social/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/catering/services/wedding/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/catering/tablescape/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/catering/timeline/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/industries/catering/",
+      "violations": [],
+      "links": 3
+    }
+  ]
+}

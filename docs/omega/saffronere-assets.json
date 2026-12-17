@@ -1,0 +1,17 @@
+{
+  "project": "OMEGA X Project 027 — Saffronere Catering (catering)",
+  "originalProvisionalBrand": "Saffron & Slate Catering",
+  "nameConflictReview": [
+    {"candidate":"Saffron & Slate Catering","evidence":"Web search found existing saffronandslate.co.uk (London luxury catering).","result":"Rejected"},
+    {"candidate":"Saffron & Hearth","evidence":"Web search found event listings for Saffron & Hearth winter spice workshops (Philadelphia).","result":"Rejected"},
+    {"candidate":"Saffron & Ember","evidence":"Web search found Saffron & Ember restaurant/templates and saffronandember.com.","result":"Rejected"},
+    {"candidate":"Saffronere Catering","evidence":"Web search for 'Saffronere' returned no results.","result":"Selected fictional brand; not trademark clearance."}
+  ],
+  "assets": [
+    {"file":"site-source/examples/catering/assets/saffron.js","type":"original-js","source":"created by agent this session — menu catalog, dietary explorer, lookbook illustrations, 2D tablescape SVG, planner, estimator, timeline, scheduling, portal, ops, calculator","rights":"original","inspection":"runtime smoke passed"},
+    {"file":"site-source/examples/catering/assets/saffron.css","type":"original-css","source":"created by agent this session","rights":"original","inspection":"reviewed"},
+    {"file":"inline-svg-illustrations","type":"original-inline-svg","source":"original editorial culinary illustrations generated in JS (dishArt, home art, tablescape SVG)","rights":"original","inspection":"code-defined; explicitly NOT photography"}
+  ],
+  "imageGeneration": {"attempts":1,"successes":0,"failures":1,"failure":"tools.generate_image sequential request for gathering-table.jpg returned 'Insufficient credits. Add more using https://openrouter.ai/settings/credits'","status":"Photography campaign INCOMPLETE (0 of 12–18 target images; no responsive derivatives possible)","visualQA":"PENDING — no photographs generated"},
+  "notes": "Original editorial illustrations and 2D SVG tablescape are supplemental graphics, not a fulfilled photography campaign. No UNKNOWN assets used. No 3D in this project."
+}

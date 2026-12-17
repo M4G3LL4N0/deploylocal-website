@@ -238,8 +238,15 @@
     {
       "n": 27,
       "slug": "catering",
-      "brand": "Field & Feast Catering",
-      "status": "queued"
+      "brand": "Saffronere Catering",
+      "status": "built-pending-acceptance",
+      "branch": "omega-x-27-saffron-slate-catering",
+      "conceptA": "The Gathering (provisional flagship)",
+      "conceptB": "Culinary Theatre (preserved)",
+      "exampleRoute": "/examples/catering/",
+      "showcaseRoute": "/industries/catering/",
+      "nameConflictReview": "Saffron & Slate Catering rejected — existing saffronandslate.co.uk luxury catering. Saffron & Hearth had event usage; Saffron & Ember existing restaurant/templates. Saffronere selected; no web results found; not trademark clearance.",
+      "verification": "38 example routes + 1 showcase = 39 canonical. Axe 39/39 = 0. Captures desktop+mobile 39/39 clean. Interactions 27/27 desktop + mobile nav/menu builder pass. Regression 54/54 = 0. Contact sheets 27/27/54, 0 missing. Photography: 0 images — generation failed Insufficient credits; creative assets incomplete; visual QA pending. 2D tablescape studio (SVG, not 3D)."
     },
     {
       "n": 28,
