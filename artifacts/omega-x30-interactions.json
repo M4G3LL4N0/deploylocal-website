@@ -1,0 +1,120 @@
+{
+  "when": "2026-12-17T02:53:19.710Z",
+  "results": [
+    {
+      "name": "3D visualizer loads + pattern/material/room geometry changes + persists",
+      "pass": true,
+      "detail": "counts 6336/11208/2880 room=bedroom"
+    },
+    {
+      "name": "visualizer reset restores geometry",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "surface lab renders + transfers to visualizer",
+      "pass": true,
+      "detail": "walnut"
+    },
+    {
+      "name": "pattern studio corrects impossible ratios and updates SVG",
+      "pass": true,
+      "detail": "w=0.80"
+    },
+    {
+      "name": "measurement converts ft→m, excludes unchecked, ceil package",
+      "pass": true,
+      "detail": "net=13.38 pkg=1"
+    },
+    {
+      "name": "price estimator reconciles itemized total",
+      "pass": true,
+      "detail": "exp=2859"
+    },
+    {
+      "name": "overlapping zones detected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "invalid zero dimension handled",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "sample request saved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "consultation inquiry imports visualizer state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "human measurement review hold blocks advancement",
+      "pass": true,
+      "detail": "Measurement review"
+    },
+    {
+      "name": "after human review advances",
+      "pass": true,
+      "detail": "Material selection"
+    },
+    {
+      "name": "pending revision leaves approved material unchanged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "approved revision updates material + history",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "installation block books",
+      "pass": true,
+      "detail": "INST-4694"
+    },
+    {
+      "name": "confirmation revalidation blocks over-capacity third overlapping request",
+      "pass": true,
+      "detail": "Cannot schedule: Installation crew capacity exceeded on 2026-12-30."
+    },
+    {
+      "name": "cancel releases resources for specific request",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "rebooking after cancel works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc zero demand no payback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "zero crew capacity caps completed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "zero collection separates cash",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "high material cost shows negative contribution",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}
