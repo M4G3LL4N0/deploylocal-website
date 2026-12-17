@@ -1,0 +1,150 @@
+{
+  "when": "2026-12-17T09:27:03.773Z",
+  "results": [
+    {
+      "name": "3D tour geometry changes roof/cutaway/furniture/evening and room viewpoint",
+      "pass": true,
+      "detail": "counts 2016/1944/1692/504/504"
+    },
+    {
+      "name": "3D room selection syncs floor-plan state and buttons; reset restores",
+      "pass": true,
+      "detail": "room=kitchen plan=kitchen reset=2016"
+    },
+    {
+      "name": "WebGL-unavailable fallback visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "discovery guest + date-availability filters and no-result state",
+      "pass": true,
+      "detail": "all=6 6guests=3 reset=6"
+    },
+    {
+      "name": "save stay persists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "atlas pan/zoom/filter/list sync and reset (fictional coords)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "itemized nightly quote weekend premium, disclosed cleaning, tax assumption, total, deposit separate",
+      "pass": true,
+      "detail": "NightRate basisNightlySat, Jan 16weekend$552Sun, Jan 17base$480Mon, Jan 18base$480Accommodation subtotal (3 nights)$1,512Illustrative weekly discount$0Cleaning fee (disclosed)$140Optional guest additions$0User-entered il"
+    },
+    {
+      "name": "hold created and blocks dates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "confirmed reservation from hold; overlapping dates blocked",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "minimum stay enforced",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cancellation refund reconciles with original total (100% tier)",
+      "pass": true,
+      "detail": "181720+0=181720"
+    },
+    {
+      "name": "partial cancellation tier reconciles refund + retained",
+      "pass": true,
+      "detail": "130130+130130=260260"
+    },
+    {
+      "name": "hold expires on test clock and stale confirmation rejected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "stale confirmation revalidation rejects conflict injected after hold",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "housekeeping derives unique tasks and flags crew conflicts for human review",
+      "pass": true,
+      "detail": "tasks=22 conflicts=4"
+    },
+    {
+      "name": "cancellation reconciles derived turnover tasks without duplicates",
+      "pass": true,
+      "detail": "22->24->22"
+    },
+    {
+      "name": "stay planner selects experiences, estimates spending and persists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator defaults: occupancy cap, revenue, mgmt vs owner, incremental vs channel shift, payback",
+      "pass": true,
+      "detail": "Available property nights / month168.0Existing occupied nights (before increment)92.40Genuinely incremental direct-booking nights75.60Channel-shift nights (existing occupancy re-channeled — NOT incremental nights)15.00Total occupied nights168.00Occupancy %100."
+    },
+    {
+      "name": "zero properties -> no payback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "full occupancy caps incremental nights",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "channel-shift-only is not counted as incremental occupied nights",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "zero demand scenario",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "zero commission reduces channel savings to negative processing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "negative contribution and no payback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator reset restores defaults",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "owner dashboard separates management revenue and owner proceeds; sums to accommodation revenue",
+      "pass": true,
+      "detail": "3,269+23,975=27,245"
+    },
+    {
+      "name": "guest portal shows itinerary, guide, stays state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "operations human reservation review gate blocks then advances sequentially; conflicts visible",
+      "pass": true,
+      "detail": "Synthetic confirmation (3/9) Human review recorded"
+    },
+    {
+      "name": "no desktop page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

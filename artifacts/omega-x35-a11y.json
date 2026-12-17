@@ -1,0 +1,152 @@
+{
+  "checkedAt": "2026-12-17T09:27:52.115Z",
+  "routes": 29,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/vacation-rentals/about/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/vacation-rentals/atlas/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/vacation-rentals/availability/",
+      "violations": [],
+      "links": 36
+    },
+    {
+      "route": "/examples/vacation-rentals/booking/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/vacation-rentals/calculator/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/vacation-rentals/collections/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/vacation-rentals/compare/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/examples/vacation-rentals/concepts/escape-atlas/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/vacation-rentals/concepts/somewhere-extraordinary/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/vacation-rentals/contact/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/vacation-rentals/experiences/",
+      "violations": [],
+      "links": 40
+    },
+    {
+      "route": "/examples/vacation-rentals/faq/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/vacation-rentals/housekeeping/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/vacation-rentals/",
+      "violations": [],
+      "links": 50
+    },
+    {
+      "route": "/examples/vacation-rentals/journal/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/vacation-rentals/operations/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/examples/vacation-rentals/owner/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/vacation-rentals/planner/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/vacation-rentals/portal/",
+      "violations": [],
+      "links": 36
+    },
+    {
+      "route": "/examples/vacation-rentals/retreats/cinnabar-desert/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/vacation-rentals/retreats/firline-cabin/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/vacation-rentals/retreats/",
+      "violations": [],
+      "links": 51
+    },
+    {
+      "route": "/examples/vacation-rentals/retreats/marigold-court/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/vacation-rentals/retreats/mosslight-glasshouse/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/vacation-rentals/retreats/salt-arc-coast/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/vacation-rentals/retreats/stillwater-pavilion/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/vacation-rentals/saved/",
+      "violations": [],
+      "links": 32
+    },
+    {
+      "route": "/examples/vacation-rentals/tour/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/industries/vacation-rentals/",
+      "violations": [],
+      "links": 13
+    }
+  ]
+}
