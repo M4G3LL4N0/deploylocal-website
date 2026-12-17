@@ -1,0 +1,307 @@
+{
+  "checkedAt": "2026-12-17T02:56:30.126Z",
+  "routes": 60,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/hvac/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/industries/hvac/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/examples/restaurants/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/industries/restaurants/",
+      "violations": [],
+      "links": 22
+    },
+    {
+      "route": "/examples/remodeling/",
+      "violations": [],
+      "links": 40
+    },
+    {
+      "route": "/industries/remodeling/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/examples/auto-detailing/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/industries/auto-detailing/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/examples/accounting/",
+      "violations": [],
+      "links": 42
+    },
+    {
+      "route": "/industries/accounting/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/examples/plumbing/",
+      "violations": [],
+      "links": 49
+    },
+    {
+      "route": "/industries/plumbing/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/examples/landscaping/",
+      "violations": [],
+      "links": 42
+    },
+    {
+      "route": "/industries/landscaping/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/examples/coffee-shops/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/industries/coffee-shops/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/examples/electrical/",
+      "violations": [],
+      "links": 51
+    },
+    {
+      "route": "/industries/electrical/",
+      "violations": [],
+      "links": 17
+    },
+    {
+      "route": "/examples/hair-salons/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/industries/hair-salons/",
+      "violations": [],
+      "links": 17
+    },
+    {
+      "route": "/examples/auto-repair/",
+      "violations": [],
+      "links": 51
+    },
+    {
+      "route": "/industries/auto-repair/",
+      "violations": [],
+      "links": 17
+    },
+    {
+      "route": "/examples/wedding-venues/",
+      "violations": [],
+      "links": 42
+    },
+    {
+      "route": "/industries/wedding-venues/",
+      "violations": [],
+      "links": 17
+    },
+    {
+      "route": "/examples/cleaning/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/industries/cleaning/",
+      "violations": [],
+      "links": 17
+    },
+    {
+      "route": "/examples/architecture/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/industries/architecture/",
+      "violations": [],
+      "links": 17
+    },
+    {
+      "route": "/examples/fitness/",
+      "violations": [],
+      "links": 40
+    },
+    {
+      "route": "/industries/fitness/",
+      "violations": [],
+      "links": 17
+    },
+    {
+      "route": "/examples/med-spas/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/industries/med-spas/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/examples/roofing/",
+      "violations": [],
+      "links": 47
+    },
+    {
+      "route": "/industries/roofing/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/examples/independent-hotels/",
+      "violations": [],
+      "links": 36
+    },
+    {
+      "route": "/industries/independent-hotels/",
+      "violations": [],
+      "links": 21
+    },
+    {
+      "route": "/examples/pool-services/",
+      "violations": [],
+      "links": 50
+    },
+    {
+      "route": "/industries/pool-services/",
+      "violations": [],
+      "links": 17
+    },
+    {
+      "route": "/examples/law-firms/",
+      "violations": [],
+      "links": 43
+    },
+    {
+      "route": "/industries/law-firms/",
+      "violations": [],
+      "links": 15
+    },
+    {
+      "route": "/examples/barbershops/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/industries/barbershops/",
+      "violations": [],
+      "links": 3
+    },
+    {
+      "route": "/examples/garage-doors/",
+      "violations": [],
+      "links": 33
+    },
+    {
+      "route": "/industries/garage-doors/",
+      "violations": [],
+      "links": 3
+    },
+    {
+      "route": "/examples/retail/",
+      "violations": [],
+      "links": 49
+    },
+    {
+      "route": "/industries/retail/",
+      "violations": [],
+      "links": 3
+    },
+    {
+      "route": "/examples/pet-grooming/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/industries/pet-grooming/",
+      "violations": [],
+      "links": 3
+    },
+    {
+      "route": "/examples/commercial-construction/",
+      "violations": [],
+      "links": 38
+    },
+    {
+      "route": "/industries/commercial-construction/",
+      "violations": [],
+      "links": 3
+    },
+    {
+      "route": "/examples/photography/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/industries/photography/",
+      "violations": [],
+      "links": 3
+    },
+    {
+      "route": "/examples/catering/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/industries/catering/",
+      "violations": [],
+      "links": 3
+    },
+    {
+      "route": "/examples/solar-installation/",
+      "violations": [],
+      "links": 37
+    },
+    {
+      "route": "/industries/solar-installation/",
+      "violations": [],
+      "links": 3
+    },
+    {
+      "route": "/examples/dentistry/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/industries/dentistry/",
+      "violations": [],
+      "links": 3
+    },
+    {
+      "route": "/examples/flooring/",
+      "violations": [],
+      "links": 36
+    },
+    {
+      "route": "/industries/flooring/",
+      "violations": [],
+      "links": 3
+    }
+  ]
+}

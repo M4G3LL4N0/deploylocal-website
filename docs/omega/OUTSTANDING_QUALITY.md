@@ -75,3 +75,9 @@ _Updated for Project 023 (pre-024 halfway review). Implementation progress is no
 - Visual campaign: photography INCOMPLETE (0 photographs; 1 sequential image request failed Insufficient credits). Original Blender procedural render produced (900×700 PNG ~543 KB) + WebP derivatives 900/600/400. Procedural render is explicitly not a photograph/scan/radiograph; visual QA pending. Original WebGL anatomy model verified under headless SwiftShader only.
 - Verification: axe 31/0; captures 31/31 desktop+mobile; interactions 23/23; regression 58/0; contact sheets 29/29/58.
 - Name: Oriel Dental Studio rejected (existing practices); Aster & Enamel Dental Studio used; not trademark clearance.
+
+## 15. Project 030 Grain & Level update
+- Visual campaign: photography INCOMPLETE (0 photographs; no image-gen request submitted because credits exhausted). 9 original Blender procedural interior/material renders (1000×700 PNG, ~6.8 MB total; WebP derivatives 17–30 KB base, 3–4% of PNG). VISUAL QA PENDING for renders. Explicitly not photographs.
+- Verification: axe 35/0; captures 35/35 desktop+mobile; interactions 23/23; regression 60/0; contact sheets 30/30/60.
+- 3D: original WebGL modeled plank/tile room visualizer; SwiftShader headless only.
+- 029 bounded source-verification note added (cementum + PDL omission) per ADA MouthHealthy + NIH StatPearls; see docs/omega/dentistry-content-review.md.

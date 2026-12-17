@@ -1,0 +1,101 @@
+{
+  "bedroom-walnut.png": {
+    "orig_png": 805209,
+    "wh": [
+      1000,
+      700
+    ],
+    "webp1000": 27808,
+    "webp600": 14518,
+    "webp400": 8288,
+    "webp_base": 29952
+  },
+  "hospitality-chevron.png": {
+    "orig_png": 770126,
+    "wh": [
+      1000,
+      700
+    ],
+    "webp1000": 17340,
+    "webp600": 9112,
+    "webp400": 5480,
+    "webp_base": 18964
+  },
+  "kitchen-limestone.png": {
+    "orig_png": 752763,
+    "wh": [
+      1000,
+      700
+    ],
+    "webp1000": 18020,
+    "webp600": 9908,
+    "webp400": 6090,
+    "webp_base": 19458
+  },
+  "living-room-oak.png": {
+    "orig_png": 776060,
+    "wh": [
+      1000,
+      700
+    ],
+    "webp1000": 25880,
+    "webp600": 13726,
+    "webp400": 7802,
+    "webp_base": 28004
+  },
+  "material-oak.png": {
+    "orig_png": 759390,
+    "wh": [
+      1000,
+      700
+    ],
+    "webp1000": 23576,
+    "webp600": 13084,
+    "webp400": 8252,
+    "webp_base": 24986
+  },
+  "material-resilient.png": {
+    "orig_png": 725764,
+    "wh": [
+      1000,
+      700
+    ],
+    "webp1000": 20718,
+    "webp600": 11684,
+    "webp400": 7424,
+    "webp_base": 22244
+  },
+  "material-stone.png": {
+    "orig_png": 710765,
+    "wh": [
+      1000,
+      700
+    ],
+    "webp1000": 19180,
+    "webp600": 10388,
+    "webp400": 6656,
+    "webp_base": 20534
+  },
+  "office-engineered.png": {
+    "orig_png": 791611,
+    "wh": [
+      1000,
+      700
+    ],
+    "webp1000": 29730,
+    "webp600": 14746,
+    "webp400": 8154,
+    "webp_base": 31830
+  },
+  "retail-herringbone.png": {
+    "orig_png": 799142,
+    "wh": [
+      1000,
+      700
+    ],
+    "webp1000": 15748,
+    "webp600": 8126,
+    "webp400": 4946,
+    "webp_base": 17550
+  }
+}

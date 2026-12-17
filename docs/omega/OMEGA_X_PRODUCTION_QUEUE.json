@@ -277,8 +277,15 @@
     {
       "n": 30,
       "slug": "flooring",
-      "brand": "Grain & Ground",
-      "status": "queued"
+      "brand": "Grain & Level Flooring",
+      "status": "built-pending-acceptance",
+      "branch": "omega-x-30-grain-ground-flooring",
+      "conceptA": "Material Architecture (provisional flagship)",
+      "conceptB": "Surface Laboratory (preserved)",
+      "exampleRoute": "/examples/flooring/",
+      "showcaseRoute": "/industries/flooring/",
+      "nameConflictReview": "Grain & Ground Flooring rejected (existing website concepts/templates surfaced); Grain & Level Flooring selected; no obvious exact brand match; not trademark clearance.",
+      "verification": "34 example routes + 1 showcase = 35 canonical. Axe 35/35 = 0. Captures desktop+mobile 35/35 clean. Interactions 23/23 desktop + mobile nav/visualizer pass. Regression 60/60 = 0. Contact sheets 30/30/60, 0 missing. Assets: 9 original Blender Eevee renders 1000x700 (~0.71–0.81 MB PNG) + WebP derivatives (1000/600/400 q82 + base q84 ~17–30 KB each); photography campaign incomplete (no image-gen request submitted; credits reportedly exhausted)."
     },
     {
       "n": 31,

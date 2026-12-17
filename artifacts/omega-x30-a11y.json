@@ -1,0 +1,182 @@
+{
+  "checkedAt": "2026-12-17T02:54:14.334Z",
+  "routes": 35,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/flooring/about/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/flooring/booking/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/flooring/calculator/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/flooring/concepts/material-architecture/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/flooring/concepts/surface-laboratory/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/flooring/consultation/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/flooring/contact/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/flooring/estimator/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/flooring/faq/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/flooring/",
+      "violations": [],
+      "links": 36
+    },
+    {
+      "route": "/examples/flooring/installation/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/flooring/maintenance/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/flooring/material-lab/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/flooring/materials/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/flooring/operations/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/flooring/pattern-studio/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/flooring/philosophy/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/flooring/portal/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/flooring/projects/bedroom-walnut/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/flooring/projects/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/flooring/projects/kitchen-limestone/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/flooring/projects/living-room-study/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/flooring/projects/retail-herringbone/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/flooring/resources/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/flooring/room-visualizer/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/flooring/samples/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/flooring/services/carpet/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/flooring/services/commercial/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/flooring/services/engineered/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/flooring/services/hardwood/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/flooring/services/",
+      "violations": [],
+      "links": 34
+    },
+    {
+      "route": "/examples/flooring/services/laminate/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/flooring/services/resilient/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/flooring/services/tile/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/industries/flooring/",
+      "violations": [],
+      "links": 3
+    }
+  ]
+}
