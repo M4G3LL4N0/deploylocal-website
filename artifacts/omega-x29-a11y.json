@@ -1,0 +1,162 @@
+{
+  "checkedAt": "2026-12-17T01:44:33.908Z",
+  "routes": 31,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/dentistry/about/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/dentistry/anatomy/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/dentistry/appointments/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/dentistry/calculator/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/dentistry/concepts/precision-care/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/dentistry/concepts/the-human-smile/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/dentistry/consultation/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/dentistry/contact/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/dentistry/cost-explorer/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/dentistry/discovery/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/dentistry/faq/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/dentistry/",
+      "violations": [],
+      "links": 39
+    },
+    {
+      "route": "/examples/dentistry/intake/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/dentistry/membership/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/dentistry/operations/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/dentistry/philosophy/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/dentistry/portal/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/dentistry/resources/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/dentistry/services/cosmetic/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/dentistry/services/education/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/dentistry/services/examinations/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/dentistry/services/hygiene/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/dentistry/services/implants/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/dentistry/services/",
+      "violations": [],
+      "links": 35
+    },
+    {
+      "route": "/examples/dentistry/services/orthodontics/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/dentistry/services/preventive/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/dentistry/services/restorative/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/dentistry/studio/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/dentistry/team/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/dentistry/treatment-education/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/industries/dentistry/",
+      "violations": [],
+      "links": 3
+    }
+  ]
+}

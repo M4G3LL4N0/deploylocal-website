@@ -264,8 +264,15 @@
     {
       "n": 29,
       "slug": "dentistry",
-      "brand": "Northstar Dental Studio",
-      "status": "queued"
+      "brand": "Aster & Enamel Dental Studio",
+      "status": "built-pending-acceptance",
+      "branch": "omega-x-29-oriel-dentistry",
+      "conceptA": "The Human Smile (provisional flagship)",
+      "conceptB": "Precision & Care (preserved)",
+      "exampleRoute": "/examples/dentistry/",
+      "showcaseRoute": "/industries/dentistry/",
+      "nameConflictReview": "Oriel Dental Studio rejected — existing Oriel Dental Practice (Stafford), orieldental.ca, Oriel Dental Clinic Chinook, Bautista Oriel Dental. Aster & Enamel selected; web search returned no results; not trademark clearance.",
+      "verification": "30 example routes + 1 showcase = 31 canonical. Axe 31/31 = 0. Captures desktop+mobile 31/31 clean. Interactions 23/23 desktop + mobile nav/3D pass. Regression 58/58 = 0. Contact sheets 29/29/58, 0 missing. Visual: 1 original Blender procedural render + 4 WebP derivatives (900 original PNG 543K; 900/600/400 WebP); photography incomplete (image generation 1 attempt failed Insufficient credits)."
     },
     {
       "n": 30,
