@@ -1,0 +1,256 @@
+{
+  "viewport": "mobile",
+  "capturedAt": "2026-12-17T01:45:58.841Z",
+  "total": 31,
+  "failed": 0,
+  "routes": [
+    {
+      "route": "/examples/dentistry/about/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-about.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/anatomy/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-anatomy.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/appointments/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-appointments.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/calculator/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-calculator.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/concepts/precision-care/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-concepts-precision-care.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/concepts/the-human-smile/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-concepts-the-human-smile.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/consultation/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-consultation.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/contact/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-contact.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/cost-explorer/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-cost-explorer.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/discovery/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-discovery.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/faq/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-faq.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/intake/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-intake.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/membership/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-membership.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/operations/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-operations.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/philosophy/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-philosophy.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/portal/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-portal.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/resources/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-resources.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/services/cosmetic/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-services-cosmetic.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/services/education/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-services-education.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/services/examinations/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-services-examinations.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/services/hygiene/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-services-hygiene.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/services/implants/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-services-implants.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/services/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-services.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/services/orthodontics/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-services-orthodontics.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/services/preventive/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-services-preventive.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/services/restorative/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-services-restorative.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/studio/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-studio.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/team/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-team.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/examples/dentistry/treatment-education/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/examples-dentistry-treatment-education.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "route": "/industries/dentistry/",
+      "status": 200,
+      "screenshot": "screenshots/omega-x29/mobile/mobile/industries-dentistry.png",
+      "horizontalOverflow": 0,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}

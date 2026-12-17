@@ -70,3 +70,8 @@ _Updated for Project 023 (pre-024 halfway review). Implementation progress is no
 - Creative assets: IMPLEMENTED — CREATIVE ASSETS INCOMPLETE. 0 architectural photographs (1 sequential request failed: Insufficient credits). Procedural WebGL roofline + SVG renders are supplements, not photography; no responsive photo derivatives. VISUAL QA: not applicable to photos (none); 3D render verified only via headless SwiftShader.
 - Verification: axe 29/0; captures 29/29 desktop+mobile; interactions 23/23; regression 56/0; contact sheets 28/28/56.
 - 3D: original procedural geometry; no hardware GPU profiling; conceptual only (not engineered plan/shading analysis).
+
+## 14. Project 029 Aster & Enamel update
+- Visual campaign: photography INCOMPLETE (0 photographs; 1 sequential image request failed Insufficient credits). Original Blender procedural render produced (900×700 PNG ~543 KB) + WebP derivatives 900/600/400. Procedural render is explicitly not a photograph/scan/radiograph; visual QA pending. Original WebGL anatomy model verified under headless SwiftShader only.
+- Verification: axe 31/0; captures 31/31 desktop+mobile; interactions 23/23; regression 58/0; contact sheets 29/29/58.
+- Name: Oriel Dental Studio rejected (existing practices); Aster & Enamel Dental Studio used; not trademark clearance.

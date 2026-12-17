@@ -1,0 +1,120 @@
+{
+  "when": "2026-12-17T01:44:15.614Z",
+  "results": [
+    {
+      "name": "3D anatomy model loads + layers/section/explode change geometry",
+      "pass": true,
+      "detail": "counts 5808→5040→5040"
+    },
+    {
+      "name": "reset restores layers/view",
+      "pass": true,
+      "detail": "5808 vs 5808"
+    },
+    {
+      "name": "treatment education tabs switch",
+      "pass": true,
+      "detail": "Crowns"
+    },
+    {
+      "name": "service discovery urgent escalation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "consultation creates inquiry",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cost explorer reconciles insurance assumption",
+      "pass": true,
+      "detail": "Estimated total (before hypothetical coverage)$95Hypothetica"
+    },
+    {
+      "name": "appointment books",
+      "pass": true,
+      "detail": "Synthetic appointment APT-1728 requested for 2026-12-30 10:0"
+    },
+    {
+      "name": "confirmation revalidation blocks hygienist conflict",
+      "pass": true,
+      "detail": "Cannot schedule: Hygienist capacity exceeded at that time."
+    },
+    {
+      "name": "waitlist join works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cancel releases appointment",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "rebooking after cancel works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "intake saves synthetic record with review flag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "admin human review hold blocks advancement",
+      "pass": true,
+      "detail": "Administrative review/Administrative review"
+    },
+    {
+      "name": "after admin review advances",
+      "pass": true,
+      "detail": "Appointment simulation"
+    },
+    {
+      "name": "professional review placeholder gate blocks",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "after recorded placeholder advances",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "membership enroll + credit accounting",
+      "pass": true,
+      "detail": "{\"plan\":\"plus\",\"status\":\"Active\",\"credits\":3,\"used\":1}"
+    },
+    {
+      "name": "pause/resume membership",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "portal syncs intake/appointments",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc zero demand no payback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "zero capacity caps completed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "zero collection separates cash",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}
