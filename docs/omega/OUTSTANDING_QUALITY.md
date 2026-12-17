@@ -87,3 +87,10 @@ _Updated for Project 023 (pre-024 halfway review). Implementation progress is no
 - Verification: axe 33/0; captures 33/33 desktop+mobile; interactions 21/21; regression 62/0; contact sheets 31/31/62.
 - 3D: original WebGL residence tour (912/816/360 vertices states) + synced floor-plan room state; SwiftShader headless only.
 - Name: Veyra Estates rejected (template/company/media collisions); Aurelvale Estates used; not trademark clearance.
+
+## 17. Project 032 Kindlewood update
+- Visual campaign: photography INCOMPLETE (0 photographs; no image-gen request submitted; credits exhausted). **14 original Blender procedural stylized character/environment renders** (1000×700 PNG, 10,014,660 B total; WebP base 113,676 B ~1.1%) across 5 portraits, studio, field, puppy class, equipment study, lineup, owner coaching and 3 sequence frames. Explicitly stylized illustrations, not realistic animals or photographs. **VISUAL QA PENDING.**
+- Learning animation: original SVG pose-to-pose canine character sequence (4 concepts × 4 steps) with captions, play/pause/replay, keyboard, reduced-motion and offscreen pause. No external animation library; no new WebGL.
+- Verification: axe 28/0; captures 28/28 desktop+mobile; interactions 32/32; responsive 28×6 widths clean; regression 64/0; contact sheets 32/32/64.
+- Name: Goodstride rejected (pet supplement/nonprofit), Stridewell/Pawspring rejected; Kindlewood Dog School used; not trademark clearance.
+- Render visual QA remains pending across 029–032; photography remediation queue unchanged.

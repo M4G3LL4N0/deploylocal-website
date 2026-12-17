@@ -303,8 +303,16 @@
     {
       "n": 32,
       "slug": "dog-training",
-      "brand": "Good Company Canine",
-      "status": "queued"
+      "brand": "Kindlewood Dog School",
+      "status": "built-pending-acceptance",
+      "provisionalBrand": "Goodstride Dog Training (rejected — pet supplement/nonprofit collisions)",
+      "branch": "omega-x-32-goodstride-dog-training",
+      "conceptA": "Better Together (provisional flagship)",
+      "conceptB": "Canine Intelligence (preserved)",
+      "exampleRoute": "/examples/dog-training/",
+      "showcaseRoute": "/industries/dog-training/",
+      "nameConflictReview": "Goodstride rejected (Goodstride Joint Liquid pet supplement, The Goodstride Project nonprofit); Stridewell rejected (chiropractic/shop/equine); Pawspring rejected (pet resort/water fountain); Kindlewood selected — no existing dog-training school found; not trademark clearance.",
+      "verification": "27 example routes + 1 showcase = 28 canonical. Axe 28/28=0. Captures desktop+mobile 28/28 clean. Interactions 32/32 desktop + mobile. Responsive 28 routes × 6 widths 320-1920 clean. Regression 64/64=0. Contact sheets 32/32/64 0 missing. 14 original Blender renders 1000×700 PNG (10,014,660 B) + WebP derivatives (base 113,676 B, ~1.1%). Photography incomplete; visual QA pending."
     },
     {
       "n": 33,

@@ -1,0 +1,165 @@
+{
+  "when": "2026-12-17T03:59:26.781Z",
+  "results": [
+    {
+      "name": "program filters, no-results + saved selections persist",
+      "pass": true,
+      "detail": "all=6 group=4 saved=1 savedPage=1"
+    },
+    {
+      "name": "learning lab steps, transforms, play/pause and sequence change",
+      "pass": true,
+      "detail": "tr translate(115,70) rotate(0 0 200) scale(1) -> translate(175,50) rotate(-4 0 200) scale(1.02)"
+    },
+    {
+      "name": "learning lab keyboard navigation",
+      "pass": true,
+      "detail": "step=2"
+    },
+    {
+      "name": "reduced-motion disables autoplay, steps still work",
+      "pass": true,
+      "detail": "{\"playing\":false,\"step\":0} step2=1"
+    },
+    {
+      "name": "learning pathway checkbox updates progress visualization",
+      "pass": true,
+      "detail": "0->6"
+    },
+    {
+      "name": "environment explorer switches scene and annotations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "package estimator reconciles credits and avoids double charge",
+      "pass": true,
+      "detail": "d1=true d2=true d3=true"
+    },
+    {
+      "name": "multiple participants share group class up to capacity",
+      "pass": true,
+      "detail": "confirmed=4"
+    },
+    {
+      "name": "full group series sends next enrollment to waitlist",
+      "pass": true,
+      "detail": "waitlist=1"
+    },
+    {
+      "name": "cancellation releases seat and promotes waitlist",
+      "pass": true,
+      "detail": "conf=4"
+    },
+    {
+      "name": "shared instructor/facility conflict blocked across recurring dates",
+      "pass": true,
+      "detail": "Cannot reserve: Instructor Maya Linden (fictional) is already committed on 2026-12-29 at 1"
+    },
+    {
+      "name": "facility-only conflict blocked",
+      "pass": true,
+      "detail": "Cannot reserve: Facility Studio A is already reserved on 2026-12-29 at 10:00."
+    },
+    {
+      "name": "private session reserves instructor+facility with buffer",
+      "pass": true,
+      "detail": "BK-9254"
+    },
+    {
+      "name": "private reschedule revalidates and moves +1 day",
+      "pass": true,
+      "detail": "2027-01-05"
+    },
+    {
+      "name": "confirmation revalidation blocks stale request",
+      "pass": true,
+      "detail": "Confirmation revalidation failed: Instructor Jonah Reed (fictional) is already committed on 2027-01-"
+    },
+    {
+      "name": "scheduling reset clears demo bookings",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "consultation welfare flag routes to human-review hold",
+      "pass": true,
+      "detail": "Demo inquiry saved as a HOLD for qualified human review: potential aggression, b"
+    },
+    {
+      "name": "human administrative review gate blocks then allows sequential transition",
+      "pass": true,
+      "detail": "stage=Instructor consultation"
+    },
+    {
+      "name": "owner portal syncs booking, practice, credits and review request",
+      "pass": true,
+      "detail": "credits 4 -> 3"
+    },
+    {
+      "name": "human instructor review resolves in portal without automated score",
+      "pass": true,
+      "detail": "Practice summary check-in requestInstructor-reviewed milestone (human-recorded)"
+    },
+    {
+      "name": "calculator default reconciles group/private revenue, billed vs collected, payback",
+      "pass": true,
+      "detail": "New enrollments (potential)14.40Group-class enrollments (seats)8.64Private packages sold (enrollments)5.76Group classes run (instructor time once per class)2Completed sessions (group 4-wk + private)57.60Private session credits redeemed — NOT new revenue23.04Gr"
+    },
+    {
+      "name": "calculator zero demand → zero revenue and no payback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator zero instructor capacity blocks delivery",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator zero facility capacity blocks delivery",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator full classes scenario",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator private-only scenario",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator group-only scenario",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator mixed shared-capacity saturation flag",
+      "pass": true,
+      "detail": "capacity-constrained"
+    },
+    {
+      "name": "calculator negative contribution and no payback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calculator reset restores defaults",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "FAQ accordion works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no page errors in desktop flow",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "project": "OMEGA X Project 032 — Kindlewood Dog School (dog-training)",
+  "provisionalBrand": "Goodstride Dog Training",
+  "nameConflictReview": [
+    {
+      "candidate": "Goodstride Dog Training",
+      "evidence": "Web search found Goodstride Joint Liquid pet supplement (Facebook campaign), The Goodstride Project student nonprofit (domainarrivals listing), and other Goodstride uses.",
+      "result": "Rejected to avoid pet-industry collision."
+    },
+    {
+      "candidate": "Stridewell",
+      "evidence": "Web search found StrideWell Chiropractic (UK), Stridewell considered essentials shop for life with dogs, equine/canine chiropractic and apparel uses.",
+      "result": "Rejected."
+    },
+    {
+      "candidate": "Pawspring",
+      "evidence": "Web search found Pawspring pet resort (Facebook), PawSpring Pet Water Fountain retail listings, and pawspring tags in pet content.",
+      "result": "Rejected."
+    },
+    {
+      "candidate": "Kindlewood Dog School",
+      "evidence": "Web search found Kindlewood apartment communities/rentals and a dog-obedience club address on Kindlewood Lane, but no existing Kindlewood dog-training brand or school.",
+      "result": "Selected as fictional brand; not trademark clearance."
+    }
+  ],
+  "originalVisualInventory": {
+    "totalRenders": 14,
+    "format": "1000×700 PNG originals from Blender 5.2.2 LTS Eevee; WebP derivatives 1000/600/400 q82 + base q84",
+    "totalOriginalPngBytes": 10014660,
+    "totalWebpBaseBytes": 113676,
+    "webpToPngRatioPct": 1.14,
+    "measuredRenderDurationsSec": [
+      2.2,
+      1.2,
+      1.3,
+      1.3,
+      1.2,
+      1.0,
+      1.1,
+      1.0,
+      1.4,
+      1.7,
+      1.8,
+      1.4,
+      1.7,
+      1.7
+    ],
+    "totalRenderDurationSec": 20.0,
+    "renders": {
+      "dog-portrait-1.png": {
+        "orig": 714233,
+        "wh": [
+          1000,
+          700
+        ],
+        "w1000": 7154,
+        "w600": 3822,
+        "w400": 2350,
+        "webp": 7864
+      },
+      "dog-portrait-2.png": {
+        "orig": 715035,
+        "wh": [
+          1000,
+          700
+        ],
+        "w1000": 6970,
+        "w600": 3564,
+        "w400": 2280,
+        "webp": 7490
+      },
+      "dog-portrait-3.png": {
+        "orig": 697861,
+        "wh": [
+          1000,
+          700
+        ],
+        "w1000": 5604,
+        "w600": 2976,
+        "w400": 1806,
+        "webp": 6132
+      },
+      "dog-portrait-4.png": {
+        "orig": 704256,
+        "wh": [
+          1000,
+          700
+        ],
+        "w1000": 6208,
+        "w600": 3266,
+        "w400": 1924,
+        "webp": 6710
+      },
+      "dog-portrait-5.png": {
+        "orig": 706287,
+        "wh": [
+          1000,
+          700
+        ],
+        "w1000": 6326,
+        "w600": 3290,
+        "w400": 2016,
+        "webp": 6866
+      },
+      "equipment-study.png": {
+        "orig": 748640,
+        "wh": [
+          1000,
+          700
+        ],
+        "w1000": 8430,
+        "w600": 4138,
+        "w400": 2546,
+        "webp": 9540
+      },
+      "field-guide-lineup.png": {
+        "orig": 706623,
+        "wh": [
+          1000,
+          700
+        ],
+        "w1000": 7210,
+        "w600": 3908,
+        "w400": 2394,
+        "webp": 8030
+      },
+      "owner-coaching.png": {
+        "orig": 739784,
+        "wh": [
+          1000,
+          700
+        ],
+        "w1000": 9100,
+        "w600": 5052,
+        "w400": 3174,
+        "webp": 10126
+      },
+      "puppy-class.png": {
+        "orig": 732049,
+        "wh": [
+          1000,
+          700
+        ],
+        "w1000": 8590,
+        "w600": 4708,
+        "w400": 2942,
+        "webp": 9368
+      },
+      "studio-indoor.png": {
+        "orig": 729372,
+        "wh": [
+          1000,
+          700
+        ],
+        "w1000": 9654,
+        "w600": 5214,
+        "w400": 3330,
+        "webp": 10576
+      },
+      "training-field.png": {
+        "orig": 686342,
+        "wh": [
+          1000,
+          700
+        ],
+        "w1000": 7352,
+        "w600": 4024,
+        "w400": 2510,
+        "webp": 8092
+      },
+      "training-sequence-1.png": {
+        "orig": 708886,
+        "wh": [
+          1000,
+          700
+        ],
+        "w1000": 6668,
+        "w600": 3648,
+        "w400": 2282,
+        "webp": 7266
+      },
+      "training-sequence-2.png": {
+        "orig": 711428,
+        "wh": [
+          1000,
+          700
+        ],
+        "w1000": 7006,
+        "w600": 3860,
+        "w400": 2346,
+        "webp": 7808
+      },
+      "training-sequence-3.png": {
+        "orig": 713864,
+        "wh": [
+          1000,
+          700
+        ],
+        "w1000": 6978,
+        "w600": 3836,
+        "w400": 2382,
+        "webp": 7808
+      }
+    },
+    "reproducibleScript": "tools/render_dogs.py",
+    "classification": "Original stylized procedural Blender character and environment illustrations — NOT photographs and NOT realistic animals; photography campaign INCOMPLETE; visual QA PENDING (agent cannot visually inspect images).",
+    "subjects": [
+      "5 canine character portraits across coat sizes/ear styles",
+      "indoor training studio",
+      "outdoor training field",
+      "puppy class environment",
+      "training equipment study",
+      "field guide lineup of 3 dogs",
+      "human-and-dog coaching study",
+      "3 educational sequence frames"
+    ]
+  },
+  "originalWebAssets": {
+    "siteGenerator": "tools/gen_dogs.py",
+    "css": "site-source/examples/dog-training/assets/goodstride.css",
+    "js": "site-source/examples/dog-training/assets/goodstride.js",
+    "tourNote": "No new WebGL added; all nine earlier WebGL implementations preserved. New canine-education graphic technique: original pose-to-pose SVG canine character animation with step captions, play/pause/replay, keyboard and reduced-motion controls, plus original Blender character renders used across program pages, home and showcase."
+  },
+  "animationLibrariesResearch": [
+    {
+      "library": "lottie-web",
+      "reportedLicense": "MIT (npm 5.13.0)",
+      "commercialUse": "Permitted under MIT; Lottie JSON animation files can carry separate rights.",
+      "decision": "Research only — not installed or bundled."
+    },
+    {
+      "library": "pixijs",
+      "reportedLicense": "MIT (npm query reported 7.1.4)",
+      "commercialUse": "Permitted under MIT.",
+      "decision": "Research only — not installed or bundled."
+    },
+    {
+      "library": "@rive-app/canvas / @rive-app/webgl",
+      "reportedLicense": "MIT runtime (npm 2.60.0 / 2.37.0)",
+      "commercialUse": "Runtime MIT; Rive editor and .riv asset usage may carry separate service/license terms.",
+      "decision": "Research only — not installed or bundled."
+    },
+    {
+      "library": "spine-runtimes (Esoteric Software)",
+      "reportedLicense": "Spine Runtimes License Agreement (updated April 5, 2025; npm LicenseRef-LICENSE)",
+      "commercialUse": "Integration/redistribution permitted with copyright/license notice, but each user of Products must obtain their own Spine Editor license; not OSI MIT.",
+      "decision": "Research only — rejected for this zero-dependency build."
+    }
+  ],
+  "educationalReferences": [
+    {
+      "source": "American Veterinary Society of Animal Behavior (AVSAB), Humane Dog Training Position Statement (2021) and Position Statements & Handouts",
+      "url": "https://avsab.org/resources/position-statements/",
+      "use": "Recommends reward-based training methods for all dog training, including behavior problems, and warns of aversive-method welfare/bond risks. General education reference; no affiliation or endorsement claimed."
+    }
+  ],
+  "designBusinessReferencePoints": [
+    "Wild One",
+    "Fable",
+    "BARK",
+    "Karen Pryor Academy",
+    "Fear Free",
+    "GoodPup",
+    "Zoom Room",
+    "independent dog-training businesses"
+  ],
+  "referenceNote": "Named as desk research/direction points only. No logos, copy, testimonials, credentials, photographs, or proprietary assets from these organizations were used; no affiliation or endorsement is claimed.",
+  "responsibleEducation": "All trainers/animals/services/prices/schedules/records fictional. Reward-based humane principles only. No diagnoses, credentials, certifications, testimonials, outcomes, bite-prevention, aggression-resolution or off-leash guarantees. Serious aggression, injury, distress or suspected medical concerns route to qualified human review and veterinary/behavior professional assessment. No aversive/punishment/intimidation/flooding instructions.",
+  "rights": "All Blender renders, SVG illustrations, HER-style guidance copy, UI, JS and CSS original this session. No external images, code libraries, fonts bundled (Google Fonts linked, system fallback), MLS or client data. No UNKNOWN external assets."
+}

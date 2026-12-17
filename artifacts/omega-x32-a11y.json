@@ -1,0 +1,147 @@
+{
+  "checkedAt": "2026-12-17T03:58:59.030Z",
+  "routes": 28,
+  "totalViolations": 0,
+  "results": [
+    {
+      "route": "/examples/dog-training/about/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/dog-training/calculator/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/dog-training/concepts/better-together/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/dog-training/concepts/canine-intelligence/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/dog-training/consultation/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/dog-training/contact/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/dog-training/environments/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/dog-training/estimator/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/dog-training/faq/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/dog-training/",
+      "violations": [],
+      "links": 42
+    },
+    {
+      "route": "/examples/dog-training/learning-lab/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/dog-training/leash-recall/",
+      "violations": [],
+      "links": 31
+    },
+    {
+      "route": "/examples/dog-training/operations/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/dog-training/pathway/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/dog-training/philosophy/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/dog-training/portal/",
+      "violations": [],
+      "links": 29
+    },
+    {
+      "route": "/examples/dog-training/programs/enrichment/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/dog-training/programs/everyday-skills/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/dog-training/programs/group-education/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/dog-training/programs/",
+      "violations": [],
+      "links": 41
+    },
+    {
+      "route": "/examples/dog-training/programs/owner-education/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/dog-training/programs/private-coaching/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/dog-training/programs/puppy-foundations/",
+      "violations": [],
+      "links": 30
+    },
+    {
+      "route": "/examples/dog-training/resources/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/dog-training/saved/",
+      "violations": [],
+      "links": 28
+    },
+    {
+      "route": "/examples/dog-training/scheduling/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/examples/dog-training/trainers/",
+      "violations": [],
+      "links": 27
+    },
+    {
+      "route": "/industries/dog-training/",
+      "violations": [],
+      "links": 13
+    }
+  ]
+}
