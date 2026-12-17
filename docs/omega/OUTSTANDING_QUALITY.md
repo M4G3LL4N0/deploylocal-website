@@ -65,3 +65,8 @@ _Updated for Project 023 (pre-024 halfway review). Implementation progress is no
 - Verification: axe 39/0; captures 39/39 desktop+mobile; interactions 27/27; regression 54/0; contact sheets 27/27/54.
 - Name: Saffron & Slate rejected (existing London caterer); Saffronere used; not trademark clearance.
 - Tablescape actual technology: 2D top-down SVG (not 3D).
+
+## 13. Project 028 Helioform update
+- Creative assets: IMPLEMENTED — CREATIVE ASSETS INCOMPLETE. 0 architectural photographs (1 sequential request failed: Insufficient credits). Procedural WebGL roofline + SVG renders are supplements, not photography; no responsive photo derivatives. VISUAL QA: not applicable to photos (none); 3D render verified only via headless SwiftShader.
+- Verification: axe 29/0; captures 29/29 desktop+mobile; interactions 23/23; regression 56/0; contact sheets 28/28/56.
+- 3D: original procedural geometry; no hardware GPU profiling; conceptual only (not engineered plan/shading analysis).

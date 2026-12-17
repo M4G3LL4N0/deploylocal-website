@@ -1,0 +1,120 @@
+{
+  "when": "2026-12-17T01:24:05.353Z",
+  "results": [
+    {
+      "name": "3D configurator loads + geometry changes + persists",
+      "pass": true,
+      "detail": "counts 1296→1764 saved=20/flat/false"
+    },
+    {
+      "name": "reset restores geometry/config",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "energy lab reconciles production + battery flow",
+      "pass": true,
+      "detail": "DC array capacity5.04 kWEstimated daily production (illustrative)19.9 kWhEstimat"
+    },
+    {
+      "name": "zero generation scenario balanced zero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "battery capacity cap prevents overcharge",
+      "pass": true,
+      "detail": "{\"soc\":5,\"rec\":true}"
+    },
+    {
+      "name": "savings separates gross gen value vs bill savings",
+      "pass": true,
+      "detail": "{\"sav\":1372,\"gross\":2297}"
+    },
+    {
+      "name": "no payback case shown",
+      "pass": true,
+      "detail": "Illustrative system price (editable)$16,940Annual gross generation value (at ret"
+    },
+    {
+      "name": "consultation creates inquiry",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "pipeline advances to synthetic approval",
+      "pass": true,
+      "detail": "Synthetic approval"
+    },
+    {
+      "name": "synthetic approval",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "human design-review gate blocks advancement",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "after recorded human review advances",
+      "pass": true,
+      "detail": "Proposal review"
+    },
+    {
+      "name": "permitting human gate also blocks",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "installation scheduling books with resource check",
+      "pass": true,
+      "detail": "INST-6206"
+    },
+    {
+      "name": "capacity-aware scheduling blocks third overlapping crew request",
+      "pass": true,
+      "detail": "Cannot schedule: Installation crews capacity exceeded."
+    },
+    {
+      "name": "cancellation releases specific request resources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "rebooking after cancel works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "pending revision keeps approved baseline unchanged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "approved revision updates module count + illustrative price",
+      "pass": true,
+      "detail": "total=20660"
+    },
+    {
+      "name": "calc zero inquiries no payback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "zero crew capacity caps completed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "zero collection separates cash",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "project": "OMEGA X Project 028 — Helioform Energy (solar-installation)",
+  "brand": "Helioform Energy",
+  "nameConflictReview": {"provisional":"Helioform Energy","evidence":"Web search for exact name returned no results/no obvious collision.","result":"Retained as fictional provisional; not trademark clearance."},
+  "assets": [
+    {"file":"site-source/examples/solar-installation/assets/solar3d.js","type":"original-webgl-module","source":"created by agent this session — procedural house roof, solar panel array, inverter/battery, sun position","rights":"original","inspection":"runtime smoke passed headless Chromium SwiftShader; geometry vertex count verified changes with config (1296 → 1764)"},
+    {"file":"site-source/examples/solar-installation/assets/helio.js","type":"original-js","source":"created by agent this session — energy model, battery flow, savings, consultation, scheduling, portal, ops, calculator","rights":"original","inspection":"23/23 interaction checks passed"},
+    {"file":"site-source/examples/solar-installation/assets/helio.css","type":"original-css","source":"created by agent this session","rights":"original","inspection":"reviewed"},
+    {"file":"inline-svg-procedural-renders","type":"original-inline-svg","source":"original procedural roofline illustrations in generator","rights":"original","inspection":"code-defined; explicitly NOT photography"}
+  ],
+  "imageGeneration": {"attempts":1,"successes":0,"failures":1,"failure":"tools.generate_image sequential request for rooftop-solar.jpg returned 'Insufficient credits. Add more using https://openrouter.ai/settings/credits'","status":"Architectural photography campaign INCOMPLETE (0 of 12–16 target images); no optimized responsive photo derivatives possible; procedural/WebGL renders are supplements, not photography"},
+  "notes": "No UNKNOWN assets used. No external product imagery or logos. Visual QA for procedural renders not claimed as photographic inspection."
+}
